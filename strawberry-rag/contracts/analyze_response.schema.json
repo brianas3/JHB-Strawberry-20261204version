@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "analyze_response.schema.json",
+  "title": "POST /analyze response (this project → UI and dashboard)",
+  "description": "Show 'message' first. 'advice' is present when the advisor ran; 'risk' when a pest was diagnosed and a county given. New optional fields may be added; existing ones keep their meaning.",
+  "type": "object",
+  "required": ["request_id", "received_at", "county", "status", "message", "talk_to_expert"],
+  "properties": {
+    "request_id": {"type": "string"},
+    "received_at": {"type": "string", "description": "ISO 8601, UTC"},
+    "county": {"type": ["string", "null"]},
+    "status": {"enum": ["answered", "sources_only", "not_found", "low_confidence", "healthy", "unknown_label",
+                        "retake_photo", "photo_required", "vision_unavailable", "vision_not_connected"]},
+    "message": {"type": "string"},
+    "error": {"type": "string", "description": "Exception class name when a partner service failed."},
+    "diagnosis": {
+      "type": "object",
+      "required": ["label", "confidence", "source"],
+      "properties": {
+        "label": {"type": ["string", "null"]},
+        "confidence": {"type": "number"},
+        "pest_group": {"type": "string"},
+        "display_name": {"type": "string"},
+        "source": {"enum": ["vision_service", "provided"]}
+      }
+    },
+    "advice": {"$ref": "#/$defs/advice"},
+    "risk": {
+      "type": ["object", "null"],
+      "required": ["status"],
+      "properties": {
+        "status": {"enum": ["ok", "not_connected", "unavailable"]},
+        "level": {"enum": ["low", "medium", "high"]},
+        "reason": {"type": "string"},
+        "message": {"type": "string"}
+      }
+    },
+    "talk_to_expert": {"$ref": "#/$defs/talk_to_expert"}
+  },
+  "$defs": {
+    "talk_to_expert": {
+      "type": "object",
+      "required": ["recommended", "reason", "contact"],
+      "properties": {"recommended": {"type": "boolean"}, "reason": {"type": "string"}, "contact": {"type": "string"}}
+    },
+    "step": {
+      "type": "object",
+      "required": ["category", "text", "citations"],
+      "properties": {
+        "category": {"enum": ["identification", "damage", "life_cycle", "monitoring", "cultural_control",
+                              "biological_control", "organic_control", "chemical_control", "management", "overview"]},
+        "text": {"type": "string"},
+        "citations": {"type": "array", "items": {"type": "string", "pattern": "^S\\d+$"}, "minItems": 1},
+        "support": {"enum": ["supported", "partial", "unverified"],
+                    "description": "Claim-check verdict. Show 'partial' steps with a 'check the source' badge."},
+        "support_note": {"type": "string", "description": "For partial steps: what the source does not cover."}
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["id", "url"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^S\\d+$"},
+        "url": {"type": "string"},
+        "title": {"type": "string"},
+        "section": {"type": "string"},
+        "category": {"type": "string"},
+        "pest_group": {"type": "string"},
+        "updated": {"type": "string", "description": "YYYY-MM, empty when the page shows no date"},
+        "excerpt": {"type": "string"}
+      }
+    },
+    "advice": {
+      "type": "object",
+      "required": ["status", "message", "talk_to_expert"],
+      "properties": {
+        "status": {"enum": ["answered", "sources_only", "not_found", "low_confidence", "healthy", "unknown_label"]},
+        "message": {"type": "string"},
+        "summary": {"type": "string"},
+        "steps": {"type": "array", "items": {"$ref": "#/$defs/step"}},
+        "confirm_in_field": {"type": "string"},
+        "warnings": {"type": "array", "items": {"type": "string"}},
+        "sources": {"type": "array", "items": {"$ref": "#/$defs/source"}},
+        "jh_products": {"type": "array", "description": "Only from jh_products.yaml (reviewed by JH); never chosen by the LLM. Each item is an entry in the format of jh_products.schema.json#/$defs/product, passed through unchanged (extra fields included)."},
+        "jh_products_note": {"type": "string"},
+        "cached": {"type": "boolean"},
+        "talk_to_expert": {"$ref": "#/$defs/talk_to_expert"}
+      }
+    }
+  }
+}

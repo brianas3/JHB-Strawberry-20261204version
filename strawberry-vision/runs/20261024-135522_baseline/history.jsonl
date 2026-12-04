@@ -1,0 +1,40 @@
+{"epoch": 1, "train_loss": 2.7695, "val_acc": 0.2257, "val_macro_recall": 0.1611, "seconds": 12.0, "saved": true}
+{"epoch": 2, "train_loss": 2.7008, "val_acc": 0.1732, "val_macro_recall": 0.1709, "seconds": 10.7, "saved": true}
+{"epoch": 3, "train_loss": 2.6534, "val_acc": 0.1971, "val_macro_recall": 0.1693, "seconds": 10.8}
+{"epoch": 4, "train_loss": 2.6021, "val_acc": 0.2973, "val_macro_recall": 0.2227, "seconds": 10.5, "saved": true}
+{"epoch": 5, "train_loss": 2.6053, "val_acc": 0.2439, "val_macro_recall": 0.2099, "seconds": 10.6}
+{"epoch": 6, "train_loss": 2.5714, "val_acc": 0.2842, "val_macro_recall": 0.2292, "seconds": 10.4, "saved": true}
+{"epoch": 7, "train_loss": 2.5592, "val_acc": 0.2804, "val_macro_recall": 0.2365, "seconds": 10.3, "saved": true}
+{"epoch": 8, "train_loss": 2.5599, "val_acc": 0.301, "val_macro_recall": 0.2487, "seconds": 10.9, "saved": true}
+{"epoch": 9, "train_loss": 2.55, "val_acc": 0.2978, "val_macro_recall": 0.2544, "seconds": 10.8, "saved": true}
+{"epoch": 10, "train_loss": 2.5284, "val_acc": 0.3155, "val_macro_recall": 0.24, "seconds": 10.4}
+{"epoch": 11, "train_loss": 2.5024, "val_acc": 0.3066, "val_macro_recall": 0.2448, "seconds": 10.9}
+{"epoch": 12, "train_loss": 2.4939, "val_acc": 0.2832, "val_macro_recall": 0.2422, "seconds": 10.8}
+{"epoch": 13, "train_loss": 2.501, "val_acc": 0.3277, "val_macro_recall": 0.2795, "seconds": 10.8, "saved": true}
+{"epoch": 14, "train_loss": 2.4807, "val_acc": 0.294, "val_macro_recall": 0.2574, "seconds": 10.9}
+{"epoch": 15, "train_loss": 2.4673, "val_acc": 0.2968, "val_macro_recall": 0.2507, "seconds": 10.7}
+{"epoch": 16, "train_loss": 2.4651, "val_acc": 0.3502, "val_macro_recall": 0.2789, "seconds": 11.0}
+{"epoch": 17, "train_loss": 2.4413, "val_acc": 0.3469, "val_macro_recall": 0.2858, "seconds": 11.1, "saved": true}
+{"epoch": 18, "train_loss": 2.4152, "val_acc": 0.3544, "val_macro_recall": 0.2857, "seconds": 10.7}
+{"epoch": 19, "train_loss": 2.4072, "val_acc": 0.353, "val_macro_recall": 0.2825, "seconds": 10.8}
+{"epoch": 20, "train_loss": 2.4227, "val_acc": 0.3558, "val_macro_recall": 0.2899, "seconds": 10.8, "saved": true}
+{"epoch": 21, "train_loss": 2.3776, "val_acc": 0.3347, "val_macro_recall": 0.2891, "seconds": 10.8}
+{"epoch": 22, "train_loss": 2.3743, "val_acc": 0.3591, "val_macro_recall": 0.2896, "seconds": 10.1}
+{"epoch": 23, "train_loss": 2.3503, "val_acc": 0.3783, "val_macro_recall": 0.3096, "seconds": 10.9, "saved": true}
+{"epoch": 24, "train_loss": 2.3359, "val_acc": 0.3769, "val_macro_recall": 0.3129, "seconds": 10.6, "saved": true}
+{"epoch": 25, "train_loss": 2.321, "val_acc": 0.4003, "val_macro_recall": 0.3294, "seconds": 10.8, "saved": true}
+{"epoch": 26, "train_loss": 2.3018, "val_acc": 0.3755, "val_macro_recall": 0.3146, "seconds": 10.9}
+{"epoch": 27, "train_loss": 2.2747, "val_acc": 0.4167, "val_macro_recall": 0.3402, "seconds": 11.0, "saved": true}
+{"epoch": 28, "train_loss": 2.2823, "val_acc": 0.4228, "val_macro_recall": 0.3538, "seconds": 10.5, "saved": true}
+{"epoch": 29, "train_loss": 2.2731, "val_acc": 0.4242, "val_macro_recall": 0.3569, "seconds": 10.8, "saved": true}
+{"epoch": 30, "train_loss": 2.2343, "val_acc": 0.4316, "val_macro_recall": 0.368, "seconds": 10.7, "saved": true}
+{"epoch": 31, "train_loss": 2.2311, "val_acc": 0.4466, "val_macro_recall": 0.3821, "seconds": 10.6, "saved": true}
+{"epoch": 32, "train_loss": 2.2094, "val_acc": 0.4471, "val_macro_recall": 0.3828, "seconds": 10.7, "saved": true}
+{"epoch": 33, "train_loss": 2.2164, "val_acc": 0.4452, "val_macro_recall": 0.378, "seconds": 10.9}
+{"epoch": 34, "train_loss": 2.2218, "val_acc": 0.4602, "val_macro_recall": 0.3985, "seconds": 10.7, "saved": true}
+{"epoch": 35, "train_loss": 2.1979, "val_acc": 0.4551, "val_macro_recall": 0.3932, "seconds": 10.9}
+{"epoch": 36, "train_loss": 2.1891, "val_acc": 0.4555, "val_macro_recall": 0.3944, "seconds": 10.5}
+{"epoch": 37, "train_loss": 2.1689, "val_acc": 0.4518, "val_macro_recall": 0.3895, "seconds": 10.6}
+{"epoch": 38, "train_loss": 2.1803, "val_acc": 0.4588, "val_macro_recall": 0.3948, "seconds": 11.0}
+{"epoch": 39, "train_loss": 2.165, "val_acc": 0.4579, "val_macro_recall": 0.3965, "seconds": 10.7}
+{"epoch": 40, "train_loss": 2.1682, "val_acc": 0.4569, "val_macro_recall": 0.3959, "seconds": 10.5}

@@ -1,0 +1,46 @@
+# Vision-model labels → knowledge-base pest groups.
+# The label list matches ../strawberry-vision/config.json classes (proposed; to be confirmed by JH).
+# Label keys are fixed identifiers (some say "damage" for history); the vision model recognises the
+# organism in the photo, so display names name the organism, never a confirmed cause of damage.
+# Keep this file the single source of truth shared by photo labelling (workflow
+# step 1.2) and the advisor. `pest_group` must match a pest_group in the KB
+# (see `python -m kb stats`).
+labels:
+  strawberry_healthy:            {healthy: true}
+  # JH Biotech's strawberry targets (invertebrates)
+  strawberry_spider_mite:        {pest_group: spider_mites, display_name: Spider mites}
+  strawberry_lygus_damage:       {pest_group: lygus_bugs, display_name: Lygus bugs}
+  # Other invertebrates covered by the knowledge base
+  strawberry_aphids:             {pest_group: aphids, display_name: Aphids}
+  strawberry_thrips:             {pest_group: thrips, display_name: Thrips}
+  strawberry_cyclamen_mite:      {pest_group: cyclamen_and_broad_mites, display_name: Cyclamen mite}
+  strawberry_slug_snail_damage:  {pest_group: snails_and_slugs, display_name: Slugs or snails}
+  strawberry_spotted_wing_drosophila: {pest_group: spotted_wing_drosophila, display_name: Spotted-wing drosophila}
+  strawberry_earwig_damage:      {pest_group: earwigs, display_name: Earwigs}
+  strawberry_leafrollers:        {pest_group: leafrollers, display_name: Leafrollers}
+  strawberry_armyworms:          {pest_group: armyworms, display_name: Armyworms}
+  strawberry_cutworms:           {pest_group: cutworms, display_name: Cutworms}
+  strawberry_corn_earworm:       {pest_group: corn_earworm, display_name: Corn earworm}
+  strawberry_loopers:            {pest_group: loopers, display_name: Loopers}
+  strawberry_root_weevils:       {pest_group: root_weevils_and_beetles, display_name: Root weevils and beetles}
+  strawberry_spittlebugs:        {pest_group: spittlebugs, display_name: Spittlebugs}
+  strawberry_pillbugs_sowbugs:   {pest_group: pillbugs_and_sowbugs, display_name: Pillbugs and sowbugs}
+  # The vision model's "not an invertebrate problem" class (trained on strawberry disease photos).
+  # Diseases are outside this system's scope, so the grower is sent to an expert.
+  strawberry_not_invertebrate:   {out_of_scope: true, display_name: Not an invertebrate pest}
+  # Whiteflies are not on UC IPM's 21-pest strawberry list (decision D1, 2026-10-24). The vision model keeps the
+  # class so whitefly photos are recognised instead of being called aphids or thrips; the grower is sent to an expert.
+  strawberry_whiteflies:
+    out_of_scope: true
+    display_name: Whiteflies (outside this system's scope)
+    message: >-
+      This looks like whiteflies. Whiteflies are not one of the strawberry pests this system covers, so it gives
+      no advice for them. Please ask an expert.
+  # Vision rejection class (beneficials, pollinators, other invertebrates that are not supported pests).
+  strawberry_other_invertebrate:
+    out_of_scope: true
+    display_name: Other invertebrate (not a supported pest)
+    message: >-
+      This looks like an invertebrate that is not one of the strawberry pests this system covers. It may be a
+      beneficial insect or mite (for example a predatory mite, lady beetle or pollinator). Do not spray on the
+      basis of this photo; ask an expert if you are unsure.

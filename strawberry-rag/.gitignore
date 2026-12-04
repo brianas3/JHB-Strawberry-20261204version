@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Regenerable with `python -m kb export`
+data/export/
+.env
+run/
+logs/
+data/cache/
+data/logs/
+# Demo screenshot backups (16 MB of PNG; regenerable with scripts/demo_screens.py)
+reports/demo_screens_*/
+
+# Release audit 2026-11-10 (docs/release/RELEASE.md)
+.env.*
+!.env.example
+.ruff_cache/

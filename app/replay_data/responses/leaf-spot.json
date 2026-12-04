@@ -1,0 +1,33 @@
+{
+ "request_id": "ccb108531a44",
+ "received_at": "2026-11-09T19:22:03+00:00",
+ "county": "Ventura",
+ "status": "unknown_label",
+ "diagnosis": {
+  "label": "strawberry_not_invertebrate",
+  "confidence": 0.9782,
+  "source": "vision_service"
+ },
+ "advice": {
+  "type": "diagnosis",
+  "diagnosis": {
+   "label": "strawberry_not_invertebrate",
+   "confidence": 0.9782
+  },
+  "status": "unknown_label",
+  "message": "This looks like a plant disease or another problem, not an insect, mite, slug or snail. This system covers invertebrate pests only. Please ask an expert.",
+  "talk_to_expert": {
+   "recommended": true,
+   "reason": "The photo suggests a problem outside invertebrate pests.",
+   "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+  },
+  "generated_at": "2026-11-09T19:22:03+00:00"
+ },
+ "talk_to_expert": {
+  "recommended": true,
+  "reason": "The photo suggests a problem outside invertebrate pests.",
+  "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+ },
+ "risk": null,
+ "message": "This looks like a plant disease or another problem, not an insect, mite, slug or snail. This system covers invertebrate pests only. Please ask an expert."
+}

@@ -1,0 +1,276 @@
+{
+  "_doc": "Classes and data sources. Labels are the keys of ../strawberry-rag/labels.yaml. 'core' taxa are the species UC IPM names for strawberry (from the KB's raw pages); 'extended' taxa only fill a class up to its cap and are flagged in the manifest. life_stage: iNaturalist annotation (larva = only caterpillars, the stage that damages strawberry). Predators UC IPM mentions (Rumina decollata, Labidura riparia) are deliberately excluded.",
+  "seed": 20261024,
+  "image_size": 288,
+  "inat": {
+    "quality_grade": "research",
+    "licenses": [
+      "cc0",
+      "cc-by",
+      "cc-by-nc"
+    ],
+    "commercial_ok_licenses": [
+      "cc0",
+      "cc-by"
+    ],
+    "photo_size": "medium",
+    "max_per_class": 700,
+    "request_interval_s": 1.1,
+    "user_agent": "nccu-capstone-strawberry-vision/0.1 (educational; contact via JH Biotech capstone)",
+    "host_context": {
+      "_doc": "Context photos from observations whose host-plant observation field names strawberry (Fragaria 50299, Fragaria × ananassa 55366). Reserved for test_context after visual review (D9, 2026-10-24).",
+      "fields": [
+        "Host Plant ID",
+        "Host plant",
+        "Insect Host Plant",
+        "Host Plant Genus"
+      ],
+      "host_taxon_ids": [
+        50299,
+        55366
+      ],
+      "skip_classes": [
+        "strawberry_healthy"
+      ]
+    }
+  },
+  "classes": {
+    "strawberry_spider_mite": {
+      "core": [
+        "Tetranychus urticae",
+        "Tetranychus cinnabarinus",
+        "Tetranychus turkestani",
+        "Eotetranychus lewisi"
+      ],
+      "extended": [
+        "Tetranychus"
+      ],
+      "photos_per_obs": 3
+    },
+    "strawberry_lygus_damage": {
+      "core": [
+        "Lygus hesperus",
+        "Lygus elisus"
+      ],
+      "extended": [
+        "Lygus"
+      ],
+      "stage_topup": {
+        "nymph": 200
+      }
+    },
+    "strawberry_aphids": {
+      "core": [
+        "Chaetosiphon fragaefolii",
+        "Aphis gossypii",
+        "Macrosiphum euphorbiae",
+        "Myzus persicae"
+      ],
+      "extended": [
+        "Aphididae"
+      ],
+      "photos_per_obs": 2,
+      "stage_topup": {
+        "nymph": 200
+      }
+    },
+    "strawberry_thrips": {
+      "core": [
+        "Frankliniella occidentalis"
+      ],
+      "extended": [
+        "Frankliniella",
+        "Thripidae"
+      ],
+      "photos_per_obs": 3
+    },
+    "strawberry_whiteflies": {
+      "_doc": "Out of the 21-pest scope (UC IPM agricultural guidelines only); kept so whitefly photos are recognised and sent to an expert instead of being called aphids or thrips. Research-grade Trialeurodes vaporariorum ran out at 123 observations (2026-10-24), so look-alike genera top up first, then needs-ID T. vaporariorum (train only). The earlier Aleyrodidae top-up (crown and giant whiteflies) stays in the data but is no longer collected.",
+      "core": [
+        "Trialeurodes vaporariorum",
+        "Trialeurodes packardi",
+        "Aleyrodes spiraeoides"
+      ],
+      "extended": [
+        "Trialeurodes",
+        "Aleyrodes",
+        "Bemisia"
+      ],
+      "photos_per_obs": 2,
+      "max_photos": 1500,
+      "needs_id_core": true
+    },
+    "strawberry_cyclamen_mite": {
+      "core": [
+        "Phytonemus pallidus",
+        "Polyphagotarsonemus latus"
+      ],
+      "photos_per_obs": 3
+    },
+    "strawberry_spotted_wing_drosophila": {
+      "core": [
+        "Drosophila suzukii"
+      ]
+    },
+    "strawberry_slug_snail_damage": {
+      "core": [
+        "Cornu aspersum",
+        "Deroceras reticulatum",
+        "Milax gagates",
+        "Arion hortensis",
+        "Limacus flavus",
+        "Lehmannia",
+        "Theba pisana"
+      ]
+    },
+    "strawberry_earwig_damage": {
+      "core": [
+        "Forficula auricularia"
+      ]
+    },
+    "strawberry_leafrollers": {
+      "core": [
+        "Argyrotaenia franciscana",
+        "Epiphyas postvittana",
+        "Clepsis peritana",
+        "Pandemis pyrusana"
+      ],
+      "life_stage": "larva",
+      "extended": [
+        "Tortricidae"
+      ]
+    },
+    "strawberry_armyworms": {
+      "core": [
+        "Spodoptera exigua"
+      ],
+      "extended": [
+        "Spodoptera"
+      ],
+      "life_stage": "larva"
+    },
+    "strawberry_cutworms": {
+      "core": [
+        "Peridroma saucia",
+        "Agrotis ipsilon"
+      ],
+      "extended": [
+        "Agrotis"
+      ],
+      "life_stage": "larva",
+      "only_genera": [
+        "Agrotis",
+        "Peridroma",
+        "Feltia",
+        "Euxoa",
+        "Noctua",
+        "Xestia"
+      ],
+      "note": "Noctuinae was too broad: it also holds armyworms (Spodoptera, Pseudaletia), Orthosia, borers, and many subfamily-level IDs. Only cutworm genera are kept (found 2026-10-24)."
+    },
+    "strawberry_corn_earworm": {
+      "core": [
+        "Helicoverpa zea"
+      ],
+      "life_stage": "larva",
+      "extended": [
+        "Helicoverpa"
+      ]
+    },
+    "strawberry_loopers": {
+      "core": [
+        "Trichoplusia ni"
+      ],
+      "extended": [
+        "Plusiinae"
+      ],
+      "life_stage": "larva"
+    },
+    "strawberry_root_weevils": {
+      "core": [
+        "Otiorhynchus sulcatus",
+        "Otiorhynchus cribricollis",
+        "Nemocestes incomptus",
+        "Pantomorus cervinus",
+        "Hoplia callipyge"
+      ],
+      "extended": [
+        "Otiorhynchus"
+      ]
+    },
+    "strawberry_spittlebugs": {
+      "core": [
+        "Philaenus spumarius",
+        "Aphrophora permutata",
+        "Clastoptera lineatocollis"
+      ],
+      "stage_topup": {
+        "nymph": 200
+      }
+    },
+    "strawberry_pillbugs_sowbugs": {
+      "core": [
+        "Armadillidium vulgare",
+        "Porcellio laevis",
+        "Porcellio scaber"
+      ]
+    },
+    "strawberry_other_invertebrate": {
+      "core": [
+        "Phytoseiidae",
+        "Coccinellidae",
+        "Orius",
+        "Geocoris",
+        "Nabis",
+        "Chrysopidae",
+        "Syrphidae",
+        "Apis mellifera",
+        "Bombus",
+        "Formicidae",
+        "Araneae",
+        "Carabidae"
+      ],
+      "per_taxon_max": 100,
+      "note": "Rejection class (D5): invertebrates that are NOT supported strawberry pests, mostly beneficials and pollinators found on strawberry (predatory mites, lady beetles, minute pirate/big-eyed/damsel bugs, lacewings, hover flies, bees, ants, spiders, ground beetles). A prediction means 'not a supported pest - do not spray on this basis'. Unsupported photo sets A/B/C in sv/ood.py stay out of training."
+    },
+    "strawberry_healthy": {
+      "core": [
+        "Fragaria × ananassa"
+      ],
+      "extended": [
+        "Fragaria"
+      ],
+      "note": "plant photos; 'healthy' is proposed, not verified"
+    }
+  },
+  "kaggle_afzaal": {
+    "label": "strawberry_not_invertebrate",
+    "note": "7 strawberry diseases (Afzaal et al., Sensors 2021). Out of scope for this block: the model learns to say 'not an invertebrate problem' so the grower goes to an expert."
+  },
+  "context_query": "strawberry",
+  "train": {
+    "val_fraction": 0.15,
+    "test_fraction": 0.15,
+    "min_test_per_class": 10
+  },
+  "exclude_taxa": {
+    "Steneotarsonemus phragmitidis": "reed gall mite on Phragmites; came in through the Tarsonemidae top-up and has nothing to do with strawberry (found in visual review 2026-10-24)"
+  },
+  "groups": {
+    "_doc": "Look-alike classes. When the species is uncertain, the summed group probability still tells the grower what kind of pest it is (and the top members).",
+    "caterpillars": [
+      "strawberry_leafrollers",
+      "strawberry_armyworms",
+      "strawberry_cutworms",
+      "strawberry_corn_earworm",
+      "strawberry_loopers"
+    ],
+    "small_sap_feeders": [
+      "strawberry_aphids",
+      "strawberry_whiteflies",
+      "strawberry_spider_mite",
+      "strawberry_thrips",
+      "strawberry_cyclamen_mite"
+    ]
+  }
+}

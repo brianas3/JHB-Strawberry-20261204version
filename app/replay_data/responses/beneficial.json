@@ -1,0 +1,33 @@
+{
+ "request_id": "568ec1b83adf",
+ "received_at": "2026-11-09T19:22:26+00:00",
+ "county": "Ventura",
+ "status": "unknown_label",
+ "diagnosis": {
+  "label": "strawberry_other_invertebrate",
+  "confidence": 0.9603,
+  "source": "vision_service"
+ },
+ "advice": {
+  "type": "diagnosis",
+  "diagnosis": {
+   "label": "strawberry_other_invertebrate",
+   "confidence": 0.9603
+  },
+  "status": "unknown_label",
+  "message": "This looks like an invertebrate that is not one of the strawberry pests this system covers. It may be a beneficial insect or mite (for example a predatory mite, lady beetle or pollinator). Do not spray on the basis of this photo; ask an expert if you are unsure.",
+  "talk_to_expert": {
+   "recommended": true,
+   "reason": "The photo suggests a problem outside invertebrate pests.",
+   "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+  },
+  "generated_at": "2026-11-09T19:22:26+00:00"
+ },
+ "talk_to_expert": {
+  "recommended": true,
+  "reason": "The photo suggests a problem outside invertebrate pests.",
+  "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+ },
+ "risk": null,
+ "message": "This looks like an invertebrate that is not one of the strawberry pests this system covers. It may be a beneficial insect or mite (for example a predatory mite, lady beetle or pollinator). Do not spray on the basis of this photo; ask an expert if you are unsure."
+}

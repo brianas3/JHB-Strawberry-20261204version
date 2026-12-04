@@ -1,0 +1,33 @@
+{
+ "request_id": "d4ab6f53d5b3",
+ "received_at": "2026-11-09T19:22:18+00:00",
+ "county": "Ventura",
+ "status": "unknown_label",
+ "diagnosis": {
+  "label": "strawberry_whiteflies",
+  "confidence": 0.9762,
+  "source": "vision_service"
+ },
+ "advice": {
+  "type": "diagnosis",
+  "diagnosis": {
+   "label": "strawberry_whiteflies",
+   "confidence": 0.9762
+  },
+  "status": "unknown_label",
+  "message": "This looks like whiteflies. Whiteflies are not one of the strawberry pests this system covers, so it gives no advice for them. Please ask an expert.",
+  "talk_to_expert": {
+   "recommended": true,
+   "reason": "The photo suggests a problem outside invertebrate pests.",
+   "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+  },
+  "generated_at": "2026-11-09T19:22:19+00:00"
+ },
+ "talk_to_expert": {
+  "recommended": true,
+  "reason": "The photo suggests a problem outside invertebrate pests.",
+  "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+ },
+ "risk": null,
+ "message": "This looks like whiteflies. Whiteflies are not one of the strawberry pests this system covers, so it gives no advice for them. Please ask an expert."
+}

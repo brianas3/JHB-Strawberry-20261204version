@@ -1,0 +1,36 @@
+{
+  "knn_threshold_val_p5": 0.564,
+  "softmax_tau": 0.7692,
+  "test_kept": {
+    "knn": 0.948,
+    "softmax": 0.934
+  },
+  "ood": {
+    "A_unsupported_pest_cyclamen_broad_mite": {
+      "photos": 40,
+      "rejected_knn": 0.3,
+      "rejected_softmax": 0.425,
+      "rejected_either": 0.475,
+      "auroc_knn": 0.894,
+      "auroc_softmax": 0.815
+    },
+    "B_off_topic_reed_gall_mite": {
+      "photos": 179,
+      "rejected_knn": 0.754,
+      "rejected_softmax": 0.654,
+      "rejected_either": 0.788,
+      "auroc_knn": 0.965,
+      "auroc_softmax": 0.93
+    },
+    "C_lookalike_non_target_caterpillars": {
+      "photos": 31,
+      "rejected_knn": 0.194,
+      "rejected_softmax": 0.258,
+      "rejected_either": 0.323,
+      "auroc_knn": 0.736,
+      "auroc_softmax": 0.701
+    }
+  },
+  "test_kept_by_both": 0.92,
+  "test_pairs": 3162
+}

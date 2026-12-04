@@ -1,0 +1,207 @@
+image_id,label,predicted,confidence,taxon,taxon_tier,source
+inat-733431750,strawberry_spider_mite,strawberry_spider_mite,0.953,Tetranychus,context,inaturalist
+inat-733431789,strawberry_spider_mite,strawberry_spider_mite,0.9589,Tetranychus,context,inaturalist
+inat-733431810,strawberry_spider_mite,strawberry_spider_mite,0.9433,Tetranychus,context,inaturalist
+inat-620711069,strawberry_spider_mite,strawberry_spider_mite,0.9517,Tetranychus,context,inaturalist
+inat-620711093,strawberry_spider_mite,strawberry_whiteflies,0.8987,Tetranychus,context,inaturalist
+inat-620711116,strawberry_spider_mite,strawberry_whiteflies,0.7544,Tetranychus,context,inaturalist
+inat-613336127,strawberry_spider_mite,strawberry_spider_mite,0.9494,Tetranychus urticae,context,inaturalist
+inat-523430120,strawberry_spider_mite,strawberry_spider_mite,0.5006,Tetranychus urticae,context,inaturalist
+inat-523430119,strawberry_spider_mite,strawberry_spider_mite,0.6686,Tetranychus urticae,context,inaturalist
+inat-181169964,strawberry_spider_mite,strawberry_spider_mite,0.9523,Tetranychus urticae,context,inaturalist
+inat-117716531,strawberry_spider_mite,strawberry_spider_mite,0.958,Tetranychus urticae,context,inaturalist
+inat-117716869,strawberry_spider_mite,strawberry_spider_mite,0.9532,Tetranychus urticae,context,inaturalist
+inat-117717175,strawberry_spider_mite,strawberry_spider_mite,0.9507,Tetranychus urticae,context,inaturalist
+inat-108841927,strawberry_spider_mite,strawberry_spider_mite,0.9512,Tetranychus urticae,context,inaturalist
+inat-13150927,strawberry_spider_mite,strawberry_whiteflies,0.9562,Tetranychus urticae,context,inaturalist
+inat-672496411,strawberry_lygus_damage,strawberry_lygus_damage,0.9231,Lygus,context,inaturalist
+inat-667724471,strawberry_lygus_damage,strawberry_lygus_damage,0.9358,Lygus,context,inaturalist
+inat-667724504,strawberry_lygus_damage,strawberry_healthy,0.9156,Lygus,context,inaturalist
+inat-652759934,strawberry_lygus_damage,strawberry_other_invertebrate,0.7726,Lygus,context,inaturalist
+inat-652759975,strawberry_lygus_damage,strawberry_lygus_damage,0.867,Lygus,context,inaturalist
+inat-652760002,strawberry_lygus_damage,strawberry_lygus_damage,0.9263,Lygus,context,inaturalist
+inat-652760036,strawberry_lygus_damage,strawberry_lygus_damage,0.8224,Lygus,context,inaturalist
+inat-576950622,strawberry_lygus_damage,strawberry_aphids,0.8135,Lygus,context,inaturalist
+inat-300182735,strawberry_lygus_damage,strawberry_lygus_damage,0.9349,Lygus,context,inaturalist
+inat-300182802,strawberry_lygus_damage,strawberry_lygus_damage,0.9438,Lygus,context,inaturalist
+inat-300182840,strawberry_lygus_damage,strawberry_lygus_damage,0.9405,Lygus,context,inaturalist
+inat-300182869,strawberry_lygus_damage,strawberry_lygus_damage,0.9405,Lygus,context,inaturalist
+inat-289726876,strawberry_lygus_damage,strawberry_aphids,0.6585,Lygus lineolaris,context,inaturalist
+inat-206586857,strawberry_lygus_damage,strawberry_lygus_damage,0.9278,Lygus,context,inaturalist
+inat-99368561,strawberry_lygus_damage,strawberry_lygus_damage,0.5569,Lygus hesperus,context,inaturalist
+inat-730366645,strawberry_aphids,strawberry_whiteflies,0.9505,Chaetosiphon,context,inaturalist
+inat-730366662,strawberry_aphids,strawberry_whiteflies,0.9458,Chaetosiphon,context,inaturalist
+inat-730366630,strawberry_aphids,strawberry_whiteflies,0.8564,Chaetosiphon,context,inaturalist
+inat-730366670,strawberry_aphids,strawberry_healthy,0.9377,Chaetosiphon,context,inaturalist
+inat-706642752,strawberry_aphids,strawberry_aphids,0.9433,Megoura viciae,context,inaturalist
+inat-706642838,strawberry_aphids,strawberry_aphids,0.9474,Megoura viciae,context,inaturalist
+inat-664208927,strawberry_aphids,strawberry_aphids,0.9533,Aulacorthum solani,context,inaturalist
+inat-664209273,strawberry_aphids,strawberry_aphids,0.9494,Aulacorthum solani,context,inaturalist
+inat-664209290,strawberry_aphids,strawberry_aphids,0.9476,Aulacorthum solani,context,inaturalist
+inat-664209376,strawberry_aphids,strawberry_aphids,0.9411,Aulacorthum solani,context,inaturalist
+inat-664209410,strawberry_aphids,strawberry_aphids,0.8853,Aulacorthum solani,context,inaturalist
+inat-664207853,strawberry_aphids,strawberry_aphids,0.9179,Periphyllus,context,inaturalist
+inat-664208804,strawberry_aphids,strawberry_aphids,0.851,Periphyllus,context,inaturalist
+inat-542921244,strawberry_aphids,strawberry_healthy,0.7647,Macrosiphini,context,inaturalist
+inat-499618263,strawberry_aphids,strawberry_whiteflies,0.8586,Aphididae,context,inaturalist
+inat-499618275,strawberry_aphids,strawberry_whiteflies,0.4659,Aphididae,context,inaturalist
+inat-499473731,strawberry_aphids,strawberry_healthy,0.3338,Aphididae,context,inaturalist
+inat-499618301,strawberry_aphids,strawberry_whiteflies,0.8793,Aphididae,context,inaturalist
+inat-458209666,strawberry_aphids,strawberry_aphids,0.9428,Aphididae,context,inaturalist
+inat-458209677,strawberry_aphids,strawberry_aphids,0.7736,Aphididae,context,inaturalist
+inat-458209686,strawberry_aphids,strawberry_aphids,0.9551,Aphididae,context,inaturalist
+inat-450501181,strawberry_aphids,strawberry_aphids,0.9482,Aphididae,context,inaturalist
+inat-450501175,strawberry_aphids,strawberry_aphids,0.9379,Aphididae,context,inaturalist
+inat-426108726,strawberry_aphids,strawberry_aphids,0.8159,Macrosiphum euphorbiae,context,inaturalist
+inat-293044615,strawberry_aphids,strawberry_aphids,0.9265,Aphididae,context,inaturalist
+inat-293044634,strawberry_aphids,strawberry_aphids,0.9286,Aphididae,context,inaturalist
+inat-293044653,strawberry_aphids,strawberry_aphids,0.9071,Aphididae,context,inaturalist
+inat-288633043,strawberry_aphids,strawberry_aphids,0.6788,Aphididae,context,inaturalist
+inat-288633092,strawberry_aphids,strawberry_aphids,0.919,Aphididae,context,inaturalist
+inat-288633137,strawberry_aphids,strawberry_healthy,0.9401,Aphididae,context,inaturalist
+inat-285995868,strawberry_aphids,strawberry_aphids,0.946,Wahlgreniella nervata,context,inaturalist
+inat-285995895,strawberry_aphids,strawberry_aphids,0.9442,Wahlgreniella nervata,context,inaturalist
+inat-285995930,strawberry_aphids,strawberry_aphids,0.9371,Wahlgreniella nervata,context,inaturalist
+inat-285995951,strawberry_aphids,strawberry_aphids,0.9457,Wahlgreniella nervata,context,inaturalist
+inat-280023606,strawberry_aphids,strawberry_whiteflies,0.9417,Aphididae,context,inaturalist
+inat-269994467,strawberry_aphids,strawberry_aphids,0.9437,Macrosiphini,context,inaturalist
+inat-269994489,strawberry_aphids,strawberry_aphids,0.8924,Macrosiphini,context,inaturalist
+inat-269994505,strawberry_aphids,strawberry_aphids,0.9218,Macrosiphini,context,inaturalist
+inat-269994539,strawberry_aphids,strawberry_aphids,0.9502,Macrosiphini,context,inaturalist
+inat-267304216,strawberry_aphids,strawberry_aphids,0.9464,Macrosiphini,context,inaturalist
+inat-241916969,strawberry_aphids,strawberry_aphids,0.8843,Macrosiphini,context,inaturalist
+inat-221241553,strawberry_aphids,strawberry_whiteflies,0.7587,Aphis,context,inaturalist
+inat-221241569,strawberry_aphids,strawberry_aphids,0.7786,Aphis,context,inaturalist
+inat-221241583,strawberry_aphids,strawberry_aphids,0.9148,Aphis,context,inaturalist
+inat-203147062,strawberry_aphids,strawberry_aphids,0.9543,Aphis,context,inaturalist
+inat-203147068,strawberry_aphids,strawberry_aphids,0.9481,Aphis,context,inaturalist
+inat-203147083,strawberry_aphids,strawberry_aphids,0.9393,Aphis,context,inaturalist
+inat-203147093,strawberry_aphids,strawberry_aphids,0.9133,Aphis,context,inaturalist
+inat-204195966,strawberry_aphids,strawberry_aphids,0.9112,Macrosiphum euphorbiae,context,inaturalist
+inat-134144992,strawberry_aphids,strawberry_aphids,0.9542,Aphididae,context,inaturalist
+inat-127882301,strawberry_aphids,strawberry_aphids,0.4859,Aphididae,context,inaturalist
+inat-114699885,strawberry_aphids,strawberry_aphids,0.9446,Macrosiphini,context,inaturalist
+inat-114699908,strawberry_aphids,strawberry_aphids,0.9429,Macrosiphini,context,inaturalist
+inat-110738123,strawberry_aphids,strawberry_aphids,0.8726,Aphididae,context,inaturalist
+inat-110738146,strawberry_aphids,strawberry_spittlebugs,0.7356,Aphididae,context,inaturalist
+inat-110738159,strawberry_aphids,strawberry_aphids,0.4595,Aphididae,context,inaturalist
+inat-110738173,strawberry_aphids,strawberry_aphids,0.8854,Aphididae,context,inaturalist
+inat-86683303,strawberry_aphids,strawberry_aphids,0.9497,Chaetosiphon fragaefolii,context,inaturalist
+inat-86683569,strawberry_aphids,strawberry_healthy,0.9428,Chaetosiphon fragaefolii,context,inaturalist
+inat-60012740,strawberry_aphids,strawberry_aphids,0.9393,Acyrthosiphon malvae,context,inaturalist
+inat-60012750,strawberry_aphids,strawberry_aphids,0.9426,Acyrthosiphon malvae,context,inaturalist
+inat-60012748,strawberry_aphids,strawberry_aphids,0.9515,Acyrthosiphon malvae,context,inaturalist
+inat-60012734,strawberry_aphids,strawberry_aphids,0.9331,Acyrthosiphon malvae,context,inaturalist
+inat-6845685,strawberry_aphids,strawberry_aphids,0.9424,Aphididae,context,inaturalist
+inat-1894854,strawberry_aphids,strawberry_aphids,0.936,Aphididae,context,inaturalist
+inat-1383420,strawberry_aphids,strawberry_lygus_damage,0.3923,Aphididae,context,inaturalist
+inat-1383421,strawberry_aphids,strawberry_aphids,0.9487,Aphididae,context,inaturalist
+inat-1383422,strawberry_aphids,strawberry_aphids,0.9428,Aphididae,context,inaturalist
+inat-229986174,strawberry_thrips,strawberry_thrips,0.9524,Thripinae,context,inaturalist
+inat-229986200,strawberry_thrips,strawberry_thrips,0.9197,Thripinae,context,inaturalist
+inat-229986227,strawberry_thrips,strawberry_spittlebugs,0.8167,Thripinae,context,inaturalist
+inat-659827046,strawberry_whiteflies,strawberry_healthy,0.6718,Aleyrodes,context,inaturalist
+inat-598771962,strawberry_whiteflies,strawberry_whiteflies,0.9432,Aleyrodinae,context,inaturalist
+inat-598771995,strawberry_whiteflies,strawberry_whiteflies,0.9432,Aleyrodinae,context,inaturalist
+inat-575343103,strawberry_whiteflies,strawberry_whiteflies,0.9504,Aleyrodidae,context,inaturalist
+inat-575343107,strawberry_whiteflies,strawberry_whiteflies,0.9553,Aleyrodidae,context,inaturalist
+inat-575343106,strawberry_whiteflies,strawberry_whiteflies,0.9462,Aleyrodidae,context,inaturalist
+inat-575343109,strawberry_whiteflies,strawberry_whiteflies,0.9486,Aleyrodidae,context,inaturalist
+inat-563572136,strawberry_whiteflies,strawberry_whiteflies,0.9439,Aleyrodes,context,inaturalist
+inat-500799885,strawberry_whiteflies,strawberry_whiteflies,0.9437,Aleyrodes proletella,context,inaturalist
+inat-494428193,strawberry_whiteflies,strawberry_whiteflies,0.9363,Aleyrodidae,context,inaturalist
+inat-494428185,strawberry_whiteflies,strawberry_whiteflies,0.9388,Aleyrodidae,context,inaturalist
+inat-328028525,strawberry_whiteflies,strawberry_whiteflies,0.9321,Aleyrodinae,context,inaturalist
+inat-145991874,strawberry_whiteflies,strawberry_spider_mite,0.7137,Aleyrodidae,context,inaturalist
+inat-145991900,strawberry_whiteflies,strawberry_whiteflies,0.9303,Aleyrodidae,context,inaturalist
+inat-1974437,strawberry_whiteflies,strawberry_whiteflies,0.9528,Aleyrodidae,context,inaturalist
+inat-1974438,strawberry_whiteflies,strawberry_whiteflies,0.9524,Aleyrodidae,context,inaturalist
+inat-1974439,strawberry_whiteflies,strawberry_whiteflies,0.9527,Aleyrodidae,context,inaturalist
+inat-564771231,strawberry_spotted_wing_drosophila,strawberry_spotted_wing_drosophila,0.9466,Drosophila suzukii,context,inaturalist
+inat-564771261,strawberry_spotted_wing_drosophila,strawberry_spotted_wing_drosophila,0.9479,Drosophila suzukii,context,inaturalist
+inat-564771293,strawberry_spotted_wing_drosophila,strawberry_spotted_wing_drosophila,0.9475,Drosophila suzukii,context,inaturalist
+inat-627376199,strawberry_slug_snail_damage,strawberry_slug_snail_damage,0.9405,Deroceras reticulatum,context,inaturalist
+inat-222721767,strawberry_slug_snail_damage,strawberry_slug_snail_damage,0.935,Deroceras reticulatum,context,inaturalist
+inat-99124326,strawberry_slug_snail_damage,strawberry_slug_snail_damage,0.9429,Cornu aspersum,context,inaturalist
+inat-2112511,strawberry_slug_snail_damage,strawberry_healthy,0.4305,Deroceras reticulatum,context,inaturalist
+inat-394421491,strawberry_earwig_damage,strawberry_earwig_damage,0.9309,Forficula auricularia,context,inaturalist
+inat-276199922,strawberry_leafrollers,strawberry_leafrollers,0.6464,Clepsis peritana,context,inaturalist
+inat-276199911,strawberry_leafrollers,strawberry_leafrollers,0.6156,Clepsis peritana,context,inaturalist
+inat-319122364,strawberry_cutworms,strawberry_cutworms,0.9405,Peridroma saucia,context,inaturalist
+inat-336417253,strawberry_corn_earworm,strawberry_aphids,0.3136,Helicoverpa zea,context,inaturalist
+inat-336417276,strawberry_corn_earworm,strawberry_corn_earworm,0.4278,Helicoverpa zea,context,inaturalist
+inat-336417297,strawberry_corn_earworm,strawberry_corn_earworm,0.9405,Helicoverpa zea,context,inaturalist
+inat-336417303,strawberry_corn_earworm,strawberry_corn_earworm,0.9359,Helicoverpa zea,context,inaturalist
+inat-377096380,strawberry_loopers,strawberry_loopers,0.9488,Plusiinae,context,inaturalist
+inat-377101137,strawberry_loopers,strawberry_loopers,0.9538,Plusiinae,context,inaturalist
+inat-377101140,strawberry_loopers,strawberry_loopers,0.9414,Plusiinae,context,inaturalist
+inat-377101151,strawberry_loopers,strawberry_loopers,0.946,Plusiinae,context,inaturalist
+inat-188201015,strawberry_loopers,strawberry_loopers,0.9434,Plusiinae,context,inaturalist
+inat-45381631,strawberry_loopers,strawberry_loopers,0.95,Argyrogrammatini,context,inaturalist
+inat-45381648,strawberry_loopers,strawberry_loopers,0.9442,Argyrogrammatini,context,inaturalist
+inat-45381618,strawberry_loopers,strawberry_loopers,0.9496,Argyrogrammatini,context,inaturalist
+inat-750691641,strawberry_root_weevils,strawberry_cutworms,0.1976,Otiorhynchus sulcatus,context,inaturalist
+inat-750691671,strawberry_root_weevils,strawberry_cutworms,0.5834,Otiorhynchus sulcatus,context,inaturalist
+inat-726758437,strawberry_root_weevils,strawberry_root_weevils,0.9533,Otiorhynchus sulcatus,context,inaturalist
+inat-726758457,strawberry_root_weevils,strawberry_spittlebugs,0.9147,Otiorhynchus sulcatus,context,inaturalist
+inat-726758469,strawberry_root_weevils,strawberry_root_weevils,0.9509,Otiorhynchus sulcatus,context,inaturalist
+inat-726758488,strawberry_root_weevils,strawberry_root_weevils,0.9513,Otiorhynchus sulcatus,context,inaturalist
+inat-533407655,strawberry_root_weevils,strawberry_root_weevils,0.953,Otiorhynchus sulcatus,context,inaturalist
+inat-421254013,strawberry_root_weevils,strawberry_healthy,0.8834,Otiorhynchus sulcatus,context,inaturalist
+inat-411462818,strawberry_root_weevils,strawberry_root_weevils,0.9507,Otiorhynchus singularis,context,inaturalist
+inat-411462848,strawberry_root_weevils,strawberry_root_weevils,0.9553,Otiorhynchus singularis,context,inaturalist
+inat-366082861,strawberry_root_weevils,strawberry_root_weevils,0.9504,Otiorhynchus armadillo,context,inaturalist
+inat-366082897,strawberry_root_weevils,strawberry_root_weevils,0.9384,Otiorhynchus armadillo,context,inaturalist
+inat-256956708,strawberry_root_weevils,strawberry_root_weevils,0.9468,Otiorhynchus ovatus,context,inaturalist
+inat-215731008,strawberry_root_weevils,strawberry_healthy,0.2909,Otiorhynchus raucus,context,inaturalist
+inat-215731081,strawberry_root_weevils,strawberry_healthy,0.9544,Otiorhynchus raucus,context,inaturalist
+inat-215731117,strawberry_root_weevils,strawberry_healthy,0.631,Otiorhynchus raucus,context,inaturalist
+inat-209233522,strawberry_root_weevils,strawberry_root_weevils,0.9483,Otiorhynchus sulcatus,context,inaturalist
+inat-209233538,strawberry_root_weevils,strawberry_root_weevils,0.9486,Otiorhynchus sulcatus,context,inaturalist
+inat-209233559,strawberry_root_weevils,strawberry_root_weevils,0.9508,Otiorhynchus sulcatus,context,inaturalist
+inat-209233578,strawberry_root_weevils,strawberry_root_weevils,0.9551,Otiorhynchus sulcatus,context,inaturalist
+inat-152121485,strawberry_root_weevils,strawberry_root_weevils,0.8936,Otiorhynchus ovatus,context,inaturalist
+inat-152121509,strawberry_root_weevils,strawberry_root_weevils,0.7656,Otiorhynchus ovatus,context,inaturalist
+inat-139353960,strawberry_root_weevils,strawberry_root_weevils,0.9519,Otiorhynchus sulcatus,context,inaturalist
+inat-139353881,strawberry_root_weevils,strawberry_root_weevils,0.9227,Otiorhynchus sulcatus,context,inaturalist
+inat-128772373,strawberry_root_weevils,strawberry_root_weevils,0.9478,Otiorhynchus sulcatus,context,inaturalist
+inat-676716367,strawberry_spittlebugs,strawberry_spittlebugs,0.9484,Philaenus spumarius,context,inaturalist
+inat-647170205,strawberry_spittlebugs,strawberry_healthy,0.9123,Philaenus spumarius,context,inaturalist
+inat-647170318,strawberry_spittlebugs,strawberry_spittlebugs,0.9443,Philaenus spumarius,context,inaturalist
+inat-647170413,strawberry_spittlebugs,strawberry_spittlebugs,0.5257,Philaenus spumarius,context,inaturalist
+inat-647170487,strawberry_spittlebugs,strawberry_spittlebugs,0.6334,Philaenus spumarius,context,inaturalist
+inat-517993827,strawberry_spittlebugs,strawberry_whiteflies,0.5448,Philaenus spumarius,context,inaturalist
+inat-514911509,strawberry_spittlebugs,strawberry_spittlebugs,0.9503,Philaenus spumarius,context,inaturalist
+inat-514911567,strawberry_spittlebugs,strawberry_spittlebugs,0.9478,Philaenus spumarius,context,inaturalist
+inat-506778107,strawberry_spittlebugs,strawberry_spittlebugs,0.9122,Philaenus spumarius,context,inaturalist
+inat-501965278,strawberry_spittlebugs,strawberry_spittlebugs,0.9285,Philaenus spumarius,context,inaturalist
+inat-450715424,strawberry_spittlebugs,strawberry_spittlebugs,0.9483,Philaenus spumarius,context,inaturalist
+inat-450715434,strawberry_spittlebugs,strawberry_spittlebugs,0.9506,Philaenus spumarius,context,inaturalist
+inat-450715445,strawberry_spittlebugs,strawberry_spittlebugs,0.9453,Philaenus spumarius,context,inaturalist
+inat-406677023,strawberry_pillbugs_sowbugs,strawberry_pillbugs_sowbugs,0.935,Porcellio scaber,context,inaturalist
+inat-406677089,strawberry_pillbugs_sowbugs,strawberry_pillbugs_sowbugs,0.94,Porcellio scaber,context,inaturalist
+inat-368001407,strawberry_pillbugs_sowbugs,strawberry_healthy,0.9431,Armadillidium vulgare,context,inaturalist
+inat-698427,strawberry_pillbugs_sowbugs,strawberry_healthy,0.9121,Armadillidium vulgare,context,inaturalist
+inat-378320650,strawberry_cutworms,strawberry_armyworms,0.8169,Noctua comes,context,inaturalist
+inat-378320678,strawberry_cutworms,strawberry_armyworms,0.5562,Noctua comes,context,inaturalist
+inat-378320691,strawberry_cutworms,strawberry_cutworms,0.9223,Noctua comes,context,inaturalist
+inat-378320722,strawberry_cutworms,strawberry_cutworms,0.8944,Noctua comes,context,inaturalist
+inat-173975265,strawberry_cutworms,strawberry_cutworms,0.9541,Noctua pronuba,context,inaturalist
+inat-173974796,strawberry_cutworms,strawberry_cutworms,0.9524,Noctua pronuba,context,inaturalist
+inat-174003100,strawberry_cutworms,strawberry_cutworms,0.9481,Noctua pronuba,context,inaturalist
+inat-602340211,strawberry_corn_earworm,strawberry_corn_earworm,0.8739,Helicoverpa armigera,context,inaturalist
+inat-602340233,strawberry_corn_earworm,strawberry_corn_earworm,0.8873,Helicoverpa armigera,context,inaturalist
+inat-602340219,strawberry_corn_earworm,strawberry_corn_earworm,0.9037,Helicoverpa armigera,context,inaturalist
+inat-602429620,strawberry_corn_earworm,strawberry_healthy,0.5681,Helicoverpa armigera,context,inaturalist
+inat-2981165,strawberry_corn_earworm,strawberry_corn_earworm,0.9061,Helicoverpa armigera,context,inaturalist
+inat-2981166,strawberry_corn_earworm,strawberry_corn_earworm,0.9418,Helicoverpa armigera,context,inaturalist
+inat-2981167,strawberry_corn_earworm,strawberry_corn_earworm,0.9391,Helicoverpa armigera,context,inaturalist
+inat-2981168,strawberry_corn_earworm,strawberry_corn_earworm,0.9457,Helicoverpa armigera,context,inaturalist
+inat-102578559,strawberry_aphids,strawberry_aphids,0.5754,Aphididae,context,inaturalist
+inat-102578566,strawberry_aphids,strawberry_lygus_damage,0.5849,Aphididae,context,inaturalist
+inat-77436033,strawberry_aphids,strawberry_aphids,0.9319,Aphis,context,inaturalist
+inat-77435932,strawberry_aphids,strawberry_aphids,0.9372,Aphis,context,inaturalist
+inat-77436110,strawberry_aphids,strawberry_aphids,0.7665,Aphis,context,inaturalist
+inat-77436228,strawberry_aphids,strawberry_aphids,0.9331,Aphis,context,inaturalist
+inat-721255915,strawberry_leafrollers,strawberry_corn_earworm,0.4532,Tortricidae,context,inaturalist
+inat-721255910,strawberry_leafrollers,strawberry_corn_earworm,0.7769,Tortricidae,context,inaturalist

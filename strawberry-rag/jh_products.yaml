@@ -1,0 +1,36 @@
+# pest_group → JH Biotech products. EMPTY ON PURPOSE until Ben fills it from JHB product labels and a
+# JH agronomist reviews each entry. An empty table is a valid answer ("pending JH review").
+#
+# Rules (docs/JH_PRODUCTS.md, schema: contracts/jh_products.schema.json, check: `python -m kb check-products`):
+# - only products whose label lists strawberry AND the pest (label_lists_strawberry / label_lists_pest: true);
+# - pest_group keys come from config.yaml → scope.pest_groups (the 21 UC IPM pests);
+# - every entry has a source (label URL or file + page) and reviewed_by / reviewed_on;
+# - entries that fail a check are never shown; the advisor never lets the LLM choose or invent products.
+#
+# Example entry format (NOT REAL DATA — every value below is a placeholder):
+# products:
+#   spider_mites:
+#     - name: "<product name>"
+#       product_line: "<JHB product line>"
+#       active_ingredient: "<as on the label>"
+#       label_lists_strawberry: true
+#       label_lists_pest: true
+#       label_pest_line: "<the label line naming the pest, quoted exactly>"
+#       epa_reg_no: "<EPA Reg. No.>"
+#       ca_registered: true
+#       omri: false
+#       rate: "<rate with units, as on the label>"
+#       rei: "<restricted-entry interval>"
+#       phi: "<pre-harvest interval>"
+#       restrictions: "<label restrictions>"
+#       source: {url: "<label link>", page: 2}        # or {file: "<label PDF>", page: 2}
+#       reviewed_by: "<JH agronomist>"
+#       reviewed_on: "YYYY-MM-DD"
+# supporting:                     # optional: plant-health products NOT labelled against the pest; never shown as a treatment
+#   spider_mites:
+#     - name: "<product name>"
+#       use: "<what the label says it is for>"
+#       source: {url: "<label link>", page: 1}
+#       reviewed_by: "<JH agronomist>"
+#       reviewed_on: "YYYY-MM-DD"
+products: {}

@@ -1,0 +1,58 @@
+# Repository-wide; each block has its own .gitignore too. These patterns also cover strawberry-weather/, whose own
+# .gitignore is not edited tonight (read-only block). Audit + exceptions: docs/release/RELEASE.md.
+
+# Secrets: every block keeps its keys in .env (templates are .env.example).
+.env
+.env.*
+!.env.example
+
+# Python / tool caches and virtualenvs
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node / Dart tool dirs (any block)
+node_modules/
+.dart_tool/
+.pub-cache/
+
+# Logs, pid files and run state (each block keeps them in logs/ and run/)
+*.log
+logs/
+run/
+nohup.out
+
+# Model weights and large numeric artefacts: Hugging Face / Git LFS, not git (docs/release/RELEASE.md)
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.gguf
+*.ckpt
+*.npz
+*.npy
+
+# Databases (regenerable). Exception kept: strawberry-rag/vectordb/ (the Dockerfile copies it; rebuild: kb index).
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.db
+!strawberry-rag/vectordb/chroma.sqlite3
+
+# Editor / agent / OS files
+.omp/
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Integration run logs (the integration_*.md and contracts_*.md reports are kept)
+integration/reports/logs/
+
+# Hand-testing photos exported from the vision test split (third-party licenses; regenerable)
+test_photos/
+test_photos.zip

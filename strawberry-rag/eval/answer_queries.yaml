@@ -1,0 +1,87 @@
+# Answer-layer evaluation (workflow step 2.5). Written 2026-10-23 before any results were seen.
+# in_scope: the advisor should answer, citing at least one source whose pest_group is in
+#   expect_pest_groups; expect_category (optional) should appear among steps or cited sources.
+# out_of_scope: the advisor should decline (status not_found).
+# TODO with JH mentors: replace/extend with 30-50 questions written together with JH.
+in_scope:
+  - q: How can I tell if spider mites are on my strawberry plants?
+    expect_pest_groups: [spider_mites]
+  - q: What predatory mites can I release against twospotted spider mites?
+    expect_pest_groups: [spider_mites]
+    expect_category: biological_control
+  - q: When should I spray for lygus bugs in strawberries?
+    expect_pest_groups: [lygus_bugs]
+  - q: How do weeds around the field affect lygus bug problems?
+    expect_pest_groups: [lygus_bugs]
+    expect_category: cultural_control
+  - q: What damage do aphids cause on strawberry plants?
+    expect_pest_groups: [aphids]
+    expect_category: damage
+  - q: Which natural enemies help control aphids?
+    expect_pest_groups: [aphids]
+    expect_category: biological_control
+  - q: How do I keep slugs from damaging ripe strawberries?
+    expect_pest_groups: [snails_and_slugs]
+  - q: What is the treatment threshold for western flower thrips?
+    expect_pest_groups: [thrips]
+    expect_category: monitoring
+  - q: How do I monitor spotted-wing drosophila in my strawberry field?
+    expect_pest_groups: [spotted_wing_drosophila]
+    expect_category: monitoring
+  - q: What damage does cyclamen mite cause to strawberries?
+    expect_pest_groups: [cyclamen_and_broad_mites]
+    expect_category: damage
+  - q: How can I manage cutworms in strawberries?
+    expect_pest_groups: [cutworms]
+  - q: What are garden symphylans and how do they hurt strawberry plants?
+    expect_pest_groups: [garden_symphylans]
+  - q: How do I control whiteflies on strawberries?
+    expect_pest_groups: [whiteflies]
+  - q: What can I do about leafrollers in strawberries?
+    expect_pest_groups: [leafrollers]
+  - q: How do earwigs damage strawberry fruit?
+    expect_pest_groups: [earwigs]
+    expect_category: damage
+  - q: How do root weevils damage strawberry plants?
+    expect_pest_groups: [root_weevils_and_beetles]
+  - q: How should I manage corn earworm on strawberries?
+    expect_pest_groups: [corn_earworm]
+  - q: What organic options are there for spider mite control?
+    expect_pest_groups: [spider_mites]
+    expect_category: organic_control
+  - q: How do nematodes affect strawberries and how can they be managed?
+    expect_pest_groups: [nematodes]
+  - q: How do I identify cabbage looper caterpillars?
+    expect_pest_groups: [loopers]
+    expect_category: identification
+  # Added 2026-10-24 (dev): the four pests that had no answer question yet. Written before any run.
+  - q: Are pillbugs and sowbugs a problem for strawberry fruit, and how do I reduce them?
+    expect_pest_groups: [pillbugs_and_sowbugs]
+  - q: What do sowbugs look like and where do they hide?
+    expect_pest_groups: [pillbugs_and_sowbugs]
+    expect_category: identification
+  - q: I see foamy spittle on my strawberry stems. What is it and do I need to treat it?
+    expect_pest_groups: [spittlebugs]
+  - q: How do spittlebugs damage strawberry plants?
+    expect_pest_groups: [spittlebugs]
+    expect_category: damage
+  - q: How can I tell if strawberry crown moth larvae are in my plants?
+    expect_pest_groups: [strawberry_crown_moth]
+  - q: What can home gardeners do about strawberry crown moth?
+    expect_pest_groups: [strawberry_crown_moth]
+  - q: What do wireworms look like?
+    expect_pest_groups: [wireworms]
+    expect_category: identification
+  - q: How can I trap wireworms before planting strawberries?
+    expect_pest_groups: [wireworms]
+out_of_scope:
+  - q: How do I treat powdery mildew on strawberries?
+  - q: What fungicide works best for gray mold on strawberry fruit?
+  - q: How do I prevent Pierce's disease in grapes?
+  - q: How do I control navel orangeworm in almonds?
+  - q: How much nitrogen fertilizer should I give strawberries?
+  - q: When is the best time to harvest strawberries?
+  - q: How do I make strawberry jam?
+  - q: Which strawberry variety grows best in California?
+  - q: What will the weather be like tomorrow in Ventura?
+  - q: What is the capital of France?

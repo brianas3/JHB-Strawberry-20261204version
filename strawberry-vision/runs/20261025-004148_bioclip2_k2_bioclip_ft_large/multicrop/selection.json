@@ -1,0 +1,71 @@
+{
+  "run": "20261025-004148_bioclip2_k2_bioclip_ft_large",
+  "selected_on": "val",
+  "created": "2026-10-25T15:47:20",
+  "baseline_val": {
+    "photos": 2456,
+    "coverage": 0.9491,
+    "accepted_accuracy": 0.9674,
+    "accepted_correct_macro_recall": 0.9185,
+    "accepted_correct_pest_macro_recall": 0.9109,
+    "rescued": 0,
+    "rescued_correct": 0,
+    "rescued_from_confident": 0
+  },
+  "candidates": 1620,
+  "meeting_target": 0,
+  "best": null,
+  "experimental": {
+    "plan_criterion_overall_95": {
+      "rule": {
+        "scales": [
+          0.7
+        ],
+        "trigger_conf": null,
+        "trigger_labels": [],
+        "crop_conf": 0.9,
+        "crop_familiarity": 0.6,
+        "min_agree": 1
+      },
+      "val": {
+        "photos": 2456,
+        "coverage": 0.9805,
+        "accepted_accuracy": 0.9581,
+        "accepted_correct_macro_recall": 0.9424,
+        "accepted_correct_pest_macro_recall": 0.9393,
+        "rescued": 77,
+        "rescued_correct": 52,
+        "rescued_from_confident": 0
+      },
+      "rescued_precision": 0.6753,
+      "meets_target": false,
+      "crops_per_photo": 6.2
+    },
+    "most_precise_rescues": {
+      "rule": {
+        "scales": [
+          0.7
+        ],
+        "trigger_conf": null,
+        "trigger_labels": [],
+        "crop_conf": 0.9,
+        "crop_familiarity": 0.65,
+        "min_agree": 3
+      },
+      "val": {
+        "photos": 2456,
+        "coverage": 0.9646,
+        "accepted_accuracy": 0.9654,
+        "accepted_correct_macro_recall": 0.9327,
+        "accepted_correct_pest_macro_recall": 0.9278,
+        "rescued": 38,
+        "rescued_correct": 32,
+        "rescued_from_confident": 0
+      },
+      "rescued_precision": 0.8421,
+      "meets_target": false,
+      "crops_per_photo": 6.2
+    }
+  },
+  "top10": []
+}

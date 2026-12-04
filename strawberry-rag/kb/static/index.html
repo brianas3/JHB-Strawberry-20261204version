@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strawberry Pest Advisor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Tokens. Paper = sage field notebook; ink = leaf-dark; trap = yellow sticky card (IPM monitoring);
+   berry = "talk to an expert"; leaf = a step that passed. */
+:root {
+  --paper: #EDF0E8; --card: #F8F9F4; --ink: #1D2B21; --muted: #56675B; --rule: #C6CFC0;
+  --trap: #F2CF1D; --trap-ink: #352C00; --berry: #A3233A; --leaf: #2F6B3F; --shade: rgba(29, 43, 33, .06);
+  --display: "Bricolage Grotesque", "Avenir Next Condensed", "Arial Narrow", sans-serif;
+  --body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --label: "Courier Prime", "Courier New", ui-monospace, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #121A15; --card: #1A241D; --ink: #E3EADE; --muted: #9BAD9E; --rule: #2E3B31;
+    --trap: #E9C318; --trap-ink: #2A2300; --berry: #E46D81; --leaf: #74C287; --shade: rgba(0, 0, 0, .25);
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { background: var(--paper); }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.5 var(--body); }
+a { color: inherit; text-decoration-color: var(--trap); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--trap); outline-offset: 2px; }
+.hidden { display: none !important; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+
+/* Header: wordmark + one-line purpose + service lights */
+header.top { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px 32px;
+  padding: 28px 0 18px; border-bottom: 2px solid var(--ink); }
+h1 { font: 800 clamp(34px, 5vw, 58px)/.92 var(--display); letter-spacing: -.02em; margin: 0; }
+h1 span { display: block; font-weight: 600; font-size: .42em; letter-spacing: 0; margin-top: 10px; color: var(--muted); max-width: 36ch; line-height: 1.25; }
+.lights { display: flex; flex-wrap: wrap; gap: 8px; font: 13px/1.2 var(--label); }
+.light { display: inline-flex; align-items: center; gap: 7px; padding: 6px 10px; border: 1px solid var(--rule); background: var(--card); border-radius: 999px; }
+.light i { width: 9px; height: 9px; border-radius: 50%; background: var(--muted); }
+.light.ok i { background: var(--leaf); } .light.off i { background: transparent; border: 1.5px solid var(--muted); }
+.light.warn i { background: var(--trap); }
+
+/* Two benches: input on the left, the specimen (result) on the right */
+.benches { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 28px; padding: 24px 0 40px; }
+@media (max-width: 960px) { .benches { grid-template-columns: 1fr; } }
+.bench { background: var(--card); border: 1px solid var(--rule); border-radius: 14px; padding: 20px; }
+.eyebrow { font: 700 12px/1 var(--label); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+
+.modes { display: inline-flex; background: var(--paper); border: 1px solid var(--rule); border-radius: 999px; padding: 4px; margin-bottom: 18px; }
+.modes button { border: 0; background: transparent; padding: 8px 16px; border-radius: 999px; cursor: pointer; font-weight: 700; color: var(--muted); }
+.modes button[aria-selected="true"] { background: var(--ink); color: var(--paper); }
+
+.drop { display: grid; place-items: center; text-align: center; min-height: 168px; border: 2px dashed var(--rule); border-radius: 12px;
+  padding: 18px; cursor: pointer; background: var(--paper); transition: border-color .15s, background .15s; }
+.drop:hover, .drop.over { border-color: var(--ink); background: var(--shade); }
+.drop strong { display: block; font: 800 20px/1.1 var(--display); }
+.drop small { color: var(--muted); }
+.drop img { max-height: 210px; max-width: 100%; border-radius: 8px; display: block; }
+.drop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+
+.tray { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px; margin: 14px 0 6px; }
+.sample { position: relative; border: 1px solid var(--rule); border-radius: 8px; padding: 0; background: var(--paper); cursor: pointer; overflow: hidden; text-align: left; }
+.sample img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
+.sample span { display: block; font: 11px/1.25 var(--label); padding: 5px 6px 6px; min-height: 38px; }
+.sample:hover { border-color: var(--ink); }
+.sample[aria-pressed="true"] { outline: 3px solid var(--trap); outline-offset: -3px; }
+.sample em { position: absolute; top: 5px; left: 5px; font: 700 10px/1 var(--label); font-style: normal; background: var(--trap); color: var(--trap-ink); padding: 3px 5px; border-radius: 3px; }
+
+.field { margin: 14px 0 0; }
+label, .lab { display: block; font-weight: 700; margin-bottom: 6px; }
+input[type=text], input[type=password], select, textarea { width: 100%; padding: 10px 12px; border: 1px solid var(--rule); border-radius: 8px; background: var(--paper); }
+textarea { resize: vertical; min-height: 84px; }
+.hint { color: var(--muted); font-size: 14px; margin: 6px 0 0; }
+.examples { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.examples button { border: 1px solid var(--rule); background: var(--paper); border-radius: 999px; padding: 5px 11px; font-size: 14px; cursor: pointer; }
+.examples button:hover { border-color: var(--ink); }
+.conf { display: flex; align-items: center; gap: 12px; } .conf input { flex: 1; accent-color: var(--ink); }
+.conf output { font: 700 15px var(--label); min-width: 3.5ch; }
+
+.go { margin-top: 18px; width: 100%; border: 0; border-radius: 10px; padding: 14px; cursor: pointer; background: var(--ink); color: var(--paper); font: 800 19px/1 var(--display); letter-spacing: .01em; }
+.go:disabled { opacity: .55; cursor: progress; }
+.busy { display: block; min-height: 1.5em; margin-top: 8px; color: var(--muted); font-size: 14px; }
+details { margin-top: 14px; border-top: 1px solid var(--rule); padding-top: 10px; }
+summary { cursor: pointer; font-weight: 700; color: var(--muted); }
+
+/* Result bench */
+.empty { color: var(--muted); min-height: 260px; display: grid; place-content: center; text-align: center; gap: 6px; }
+.empty b { font: 800 26px/1.1 var(--display); color: var(--ink); }
+
+/* The path of one request through the system's gates */
+.path { display: flex; flex-wrap: wrap; gap: 0; margin: 0 0 20px; padding: 0; list-style: none; font: 12px/1.2 var(--label); }
+.path li { position: relative; padding: 7px 10px 7px 22px; border: 1px solid var(--rule); margin: 0 -1px -1px 0; background: var(--paper); color: var(--muted); }
+.path li::before { content: ""; position: absolute; left: 8px; top: 50%; width: 8px; height: 8px; margin-top: -4px; border-radius: 50%; border: 1.5px solid var(--muted); }
+.path li.pass { color: var(--ink); } .path li.pass::before { background: var(--leaf); border-color: var(--leaf); }
+.path li.stop { color: var(--paper); background: var(--berry); border-color: var(--berry); font-weight: 700; }
+.path li.stop::before { border-color: var(--paper); background: var(--paper); }
+.path li.info::before { background: var(--trap); border-color: var(--trap); }
+@media (prefers-reduced-motion: no-preference) {
+  .path li { animation: lit .35s both; animation-delay: calc(var(--i) * 70ms); }
+  @keyframes lit { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+}
+
+.specimen { display: grid; grid-template-columns: minmax(0, 210px) minmax(0, 1fr); gap: 20px; align-items: start; }
+@media (max-width: 560px) { .specimen { grid-template-columns: 1fr; } }
+.mount { position: relative; }
+.mount img { width: 100%; border-radius: 10px; display: block; border: 1px solid var(--rule); }
+.mount .credit { font: 11px/1.3 var(--label); color: var(--muted); margin-top: 6px; overflow-wrap: anywhere; }
+/* Signature: an entomology collection label, pinned. "det." names who identified it — here, honestly, a model. */
+.tag { position: relative; margin: -26px 10px 0 18px; background: #FBFBF5; color: #1A1A14; border: 1.5px solid #1A1A14;
+  padding: 10px 12px 9px; font: 13px/1.35 var(--label); transform: rotate(-1.4deg); box-shadow: 2px 3px 0 var(--shade); }
+.tag::before { content: ""; position: absolute; top: -7px; left: 50%; width: 9px; height: 9px; margin-left: -4px; border-radius: 50%;
+  background: #333; box-shadow: 0 0 0 2px #FBFBF5; }
+.tag b { font-weight: 700; font-size: 14px; }
+.tag .det { border-top: 1px dashed #1A1A14; margin-top: 6px; padding-top: 5px; }
+.verdict { font: 800 clamp(26px, 3vw, 36px)/1.02 var(--display); letter-spacing: -.01em; margin: 2px 0 10px; }
+.verdict.expert { color: var(--berry); }
+.message { margin: 0 0 6px; }
+
+/* The four parts of every answer (the system's fixed output, so they are numbered) */
+.parts { margin-top: 22px; display: grid; gap: 14px; }
+.part { border-top: 2px solid var(--ink); padding-top: 10px; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 4px 12px; }
+.part > .n { font: 800 26px/1 var(--display); color: var(--ink); }
+.part h2 { font: 800 19px/1.2 var(--display); margin: 2px 0 6px; }
+.part .body { grid-column: 2; }
+.lanes { display: grid; gap: 12px; }
+.lane h3 { margin: 0 0 4px; font: 700 12px/1 var(--label); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.lane ul { margin: 0; padding-left: 18px; } .lane li { margin: 4px 0; }
+.cite { border: 1px solid var(--rule); background: var(--paper); border-radius: 4px; font: 700 11px/1 var(--label); padding: 3px 5px; margin-left: 5px; cursor: pointer; vertical-align: 2px; }
+.cite:hover { background: var(--trap); color: var(--trap-ink); border-color: var(--trap); }
+.partial { font: 12px var(--label); background: var(--trap); color: var(--trap-ink); padding: 1px 5px; border-radius: 3px; margin-left: 6px; }
+.pnote { display: block; color: var(--muted); font-size: 14px; }
+.box { border-radius: 10px; padding: 12px 14px; margin-top: 12px; background: var(--paper); border: 1px solid var(--rule); }
+.box.expert { border: 2px solid var(--berry); }
+.box.expert b { color: var(--berry); }
+.box.check { border-left: 6px solid var(--trap); }
+.muted { color: var(--muted); }
+.sources { margin-top: 20px; }
+.sources ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.sources li { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 8px; font-size: 15px; padding: 6px; border-radius: 6px; }
+.sources li.flash { background: var(--trap); color: var(--trap-ink); transition: background .3s; }
+.sid { font: 700 12px/1.8 var(--label); }
+.excerpt { grid-column: 2; color: var(--muted); font-size: 14px; }
+.byline { margin-top: 16px; font: 12px var(--label); color: var(--muted); }
+
+.usage table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 8px; }
+.usage th, .usage td { text-align: left; border-bottom: 1px solid var(--rule); padding: 6px 4px; }
+footer { border-top: 1px solid var(--rule); padding: 16px 0 40px; color: var(--muted); font-size: 14px; display: grid; gap: 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>Strawberry pest advisor<span>Send a photo or a question. Get cited UC IPM advice for the 21 invertebrate pests of strawberry.</span></h1>
+    <div class="lights" id="lights" aria-label="Service status"><span class="light"><i></i>Checking services…</span></div>
+  </header>
+
+  <div class="benches">
+    <section class="bench" aria-label="Your photo or question">
+      <div class="modes" role="tablist" aria-label="Input">
+        <button role="tab" id="t-photo" aria-selected="true">Photo</button>
+        <button role="tab" id="t-ask" aria-selected="false">Question</button>
+      </div>
+
+      <div id="p-photo">
+        <label class="drop" id="drop" for="photo">
+          <input id="photo" type="file" accept="image/*">
+          <div id="drop-body"><strong>Drop a photo here</strong><small>or choose a file: a leaf, fruit, flower or the insect itself</small></div>
+        </label>
+        <p class="eyebrow" style="margin-top:16px">Or try a sample photo</p>
+        <div class="tray" id="tray" aria-label="Sample photos"></div>
+        <div class="field">
+          <label for="county">County</label>
+          <input id="county" type="text" value="Ventura" autocomplete="off">
+        </div>
+        <details id="manual">
+          <summary>No photo? Choose the pest</summary>
+          <div class="field">
+            <label for="label">Pest</label>
+            <select id="label"></select>
+          </div>
+          <div class="field">
+            <span class="lab" id="conf-label">Confidence of the photo result</span>
+            <div class="conf"><input id="conf" type="range" min="0" max="1" step="0.01" value="0.9" aria-labelledby="conf-label">
+              <output id="conf-out" for="conf">90%</output></div>
+            <p class="hint" id="conf-hint">Below the model's threshold the grower is sent to an expert.</p>
+          </div>
+        </details>
+      </div>
+
+      <div id="p-ask" class="hidden">
+        <label for="q">Your question, in English</label>
+        <textarea id="q" rows="3">How do I control wireworms in strawberries?</textarea>
+        <div class="examples" aria-label="Example questions">
+          <button type="button">How can I prevent slugs?</button>
+          <button type="button">When should I spray for lygus bugs?</button>
+          <button type="button">What predatory mites work against spider mites?</button>
+          <button type="button">How do I treat gray mold?</button>
+        </div>
+      </div>
+
+      <button class="go" id="go">Analyze photo</button>
+      <span class="busy" id="busy" role="status" aria-live="polite"></span>
+
+      <details>
+        <summary>Settings</summary>
+        <div class="field">
+          <label for="key">API key</label>
+          <input id="key" type="password" autocomplete="off" placeholder="Saved in this browser only">
+        </div>
+        <p class="hint" id="chain">Checking AI writers…</p>
+      </details>
+      <details class="usage" id="usage">
+        <summary>Usage this week</summary>
+        <div id="usage-body">Open to load.</div>
+      </details>
+    </section>
+
+    <section class="bench" aria-label="Answer" aria-live="polite" id="out">
+      <div class="empty"><b>The answer appears here</b><span>Pick a sample photo or drop your own. You get the possible pest, what to do with UC IPM sources, today's regional risk and JH products.</span></div>
+    </section>
+  </div>
+
+  <footer>
+    <span>A helper, not a diagnosis. Before spraying anything, talk to a licensed PCA or agronomist.</span>
+    <span>Advice text © UC Regents (UC IPM), cited per step. Sample photos: iNaturalist observers (license on each photo) and Afzaal et al. 2021.</span>
+  </footer>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+const DEBUG = new URLSearchParams(location.search).has("debug");
+let mode = "photo", health = null, photo = null, photoURL = null, sample = null, labels = {};
+
+// IPM order: confirm and monitor first, chemical last.
+const LANES = [
+  ["identification", "Identify"], ["damage", "Damage"], ["life_cycle", "Life cycle"], ["monitoring", "Monitor"],
+  ["cultural_control", "Cultural control"], ["biological_control", "Biological control"],
+  ["organic_control", "Organic options"], ["chemical_control", "Chemical control"],
+  ["management", "Management"], ["overview", "Overview"]];
+
+try { $("key").value = localStorage.getItem("kb_key") || ""; } catch (e) {}
+
+function setMode(m) {
+  mode = m;
+  $("t-photo").setAttribute("aria-selected", m === "photo");
+  $("t-ask").setAttribute("aria-selected", m === "ask");
+  $("p-photo").classList.toggle("hidden", m !== "photo");
+  $("p-ask").classList.toggle("hidden", m !== "ask");
+  $("go").textContent = m === "ask" ? "Get answer" : "Analyze photo";
+}
+$("t-photo").onclick = () => setMode("photo");
+$("t-ask").onclick = () => setMode("ask");
+$("conf").oninput = () => { $("conf-out").textContent = Math.round($("conf").value * 100) + "%"; };
+document.querySelectorAll(".examples button").forEach(b => b.onclick = () => { $("q").value = b.textContent; run(); });
+
+// ---- photo input: file, drag and drop, or a sample
+function usePhoto(blob, name, meta) {
+  photo = blob; sample = meta || null;
+  if (photoURL) URL.revokeObjectURL(photoURL);
+  photoURL = URL.createObjectURL(blob);
+  $("drop-body").innerHTML = `<img src="${photoURL}" alt="${esc(meta ? meta.caption : "Your photo")}">`;
+  document.querySelectorAll(".sample").forEach(s => s.setAttribute("aria-pressed", meta && s.dataset.slug === meta.slug));
+  $("manual").open = false;
+}
+$("photo").onchange = () => { const f = $("photo").files[0]; if (f) usePhoto(f, f.name, null); };
+const drop = $("drop");
+["dragenter", "dragover"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add("over"); }));
+["dragleave", "drop"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove("over"); }));
+drop.addEventListener("drop", e => { const f = e.dataTransfer.files[0]; if (f && f.type.startsWith("image/")) usePhoto(f, f.name, null); });
+
+fetch("demo/demo.json").then(r => r.ok ? r.json() : {photos: []}).then(d => {
+  $("tray").innerHTML = d.photos.map(p => `<button class="sample" type="button" data-slug="${esc(p.slug)}" aria-pressed="false"
+      title="${esc(p.attribution)}">${p.strawberry_context ? "<em>on strawberry</em>" : ""}<img src="${esc(p.file)}" alt="" loading="lazy"><span>${esc(p.caption)}</span></button>`).join("");
+  document.querySelectorAll(".sample").forEach(btn => btn.onclick = async () => {
+    const p = d.photos.find(x => x.slug === btn.dataset.slug);
+    const blob = await (await fetch(p.file)).blob();
+    usePhoto(blob, p.slug + ".jpg", p);
+    run();
+  });
+}).catch(() => {});
+
+fetch("labels").then(r => r.json()).then(l => {
+  labels = l;
+  $("label").innerHTML = Object.entries(l).map(([k, v]) =>
+    `<option value="${esc(k)}">${esc(v.display_name || (v.healthy ? "Healthy plant" : k))}</option>`).join("");
+  $("label").value = "strawberry_spider_mite";
+});
+
+// ---- service status
+function quotaText(p) {
+  if (p.cooldown_remaining_s > 0) { const m = Math.ceil(p.cooldown_remaining_s / 60); return `paused ${m < 60 ? m + " min" : Math.ceil(m / 60) + " h"}`; }
+  const q = p.quota || {};
+  if (q.free_requests_remaining != null) return `${q.free_requests_remaining}/${q.free_requests_limit} left today`;
+  if (q.requests_remaining_today != null) return `${q.requests_remaining_today} left today`;
+  return p.name === "local-ollama" ? "no limit" : "ready";
+}
+function renderStatus(usedProvider) {
+  if (!health) return;
+  const writers = health.llm_providers.filter(p => p.configured);
+  const ready = writers.filter(p => !(p.cooldown_remaining_s > 0));
+  const vision = health.partners && health.partners.vision_url, risk = health.partners && health.partners.risk_url;
+  $("lights").innerHTML = [
+    `<span class="light ${vision ? "ok" : "off"}"><i></i>Photo model ${vision ? "on" : "off"}</span>`,
+    `<span class="light ${ready.length ? "ok" : "warn"}"><i></i>AI writers ${ready.length}/${writers.length}</span>`,
+    `<span class="light ${risk ? "ok" : "off"}"><i></i>Regional risk ${risk ? "on" : "not connected"}</span>`,
+    `<span class="light ${health.jh_products_configured ? "ok" : "off"}"><i></i>JH products ${health.jh_products_configured || "pending"}</span>`].join("");
+  const tokens = writers.filter(p => p.daily_token_limit).map(p => `${esc(p.name)} tokens used today: ${p.tokens_today} / ${p.daily_token_limit}`);
+  $("chain").innerHTML = "Writers, in order: " + (writers.map(p => `<b${p.name === usedProvider ? ' style="text-decoration:underline"' : ""}>${esc(p.name)}</b> (${esc(quotaText(p))})`).join(" → ") || "none — sources only")
+    + (tokens.length ? "<br>" + tokens.join(" · ") : "");
+  if (health.diagnosis_min_confidence != null)
+    $("conf-hint").textContent = `Below ${Math.round(health.diagnosis_min_confidence * 100)}% the grower is sent to an expert.`;
+}
+function loadHealth(used) {
+  return fetch("health").then(r => r.json()).then(h => { health = h; renderStatus(used); })
+    .catch(() => { $("lights").innerHTML = `<span class="light warn"><i></i>Can't reach the advisor</span>`; });
+}
+loadHealth();
+
+// ---- the path through the gates, from the answer's status
+function gates(top, isPhoto) {
+  const s = top.status, d = top.diagnosis || {}, risk = top.risk, adv = top.advice || top;
+  const P = (name, state, note) => ({name, state, note});
+  if (!isPhoto) {
+    const answered = s === "answered" || s === "sources_only";
+    return [P("Question about a pest", s === "not_found" && !(adv.sources || []).length && !(adv.closest_sources || []).length ? "stop" : (answered ? "pass" : "stop")),
+            P("UC IPM sources", answered ? "pass" : "skip"), P("Answer written", s === "answered" ? "pass" : s === "sources_only" ? "info" : "skip"),
+            P("Claims checked", answered ? "pass" : "skip")];
+  }
+  const order = ["Photo check", "Pest model", "Familiar photo", "Confident", "In scope", "UC IPM advice", "Regional risk", "JH products"];
+  const states = Object.fromEntries(order.map(n => [n, "skip"]));
+  const stopAt = {retake_photo: "Photo check", photo_required: "Photo check", vision_unavailable: "Pest model", vision_not_connected: "Pest model",
+                  unknown_label: "In scope", healthy: "In scope"}[s] || (s === "low_confidence" ? (d.unfamiliar ? "Familiar photo" : "Confident") : null);
+  for (const n of order) {
+    if (stopAt === n) { states[n] = s === "healthy" ? "info" : "stop"; break; }
+    if (["Regional risk", "JH products"].includes(n)) break;
+    states[n] = "pass";
+  }
+  if (s === "answered" || s === "sources_only") {
+    states["Regional risk"] = risk && risk.status === "ok" ? "pass" : "info";
+    states["JH products"] = (adv.jh_products || []).length ? "pass" : "info";
+  }
+  return order.map(n => P(n, states[n]));
+}
+
+function verdictOf(top, isPhoto) {
+  const d = top.diagnosis || {}, name = d.display_name || "";
+  if (!isPhoto && (top.status === "answered" || top.status === "sources_only")) return ["What UC IPM advises", ""];
+  return {answered: [`Possible ${name.toLowerCase() || "pest"}`, ""], sources_only: [`Possible ${name.toLowerCase() || "pest"}`, ""],
+          healthy: ["No supported pest recognised", ""], unknown_label: ["Ask an expert", "expert"], low_confidence: ["Ask an expert", "expert"],
+          retake_photo: ["Take a new photo", "expert"], photo_required: ["Add a photo", ""], not_found: ["Not covered here", "expert"],
+          vision_unavailable: ["Photo check unavailable", "expert"], vision_not_connected: ["Photo check not connected", "expert"]}[top.status] || [top.status, ""];
+}
+
+function specimenTag(top) {
+  const d = top.diagnosis || {}, today = new Date().toISOString().slice(0, 10);
+  const where = `STRAWBERRY · ${esc((top.county || "—").toUpperCase())} CO., CA`;
+  const p = d.confidence ? ` · p=${Math.round(d.confidence * 100)}%` : "";
+  let det, name = d.display_name || (labels[d.label] && labels[d.label].display_name) || "", line = name ? `<b>${esc(name)}</b>${p}` : "";
+  if (top.status === "retake_photo") { det = "not determined — photo unclear"; line = ""; }
+  else if (top.status === "low_confidence") {
+    // The model's guess was rejected by a gate. Growers never see it: a name next to "not determined" reads as a
+    // hint (an off-topic photo got "Whiteflies 21%"). Developers can add ?debug=1; the API response still has it.
+    det = d.unfamiliar ? "not determined — photo unlike the training set" : "not determined — model unsure";
+    line = DEBUG && name ? `best guess, not used: ${esc(name)}${p}` : "";
+  }
+  else if (top.status === "unknown_label") det = "det. AI photo model — outside the 21 pests";
+  else if (top.status === "healthy") { det = "det. AI photo model — no supported pest seen"; line = "health not verified"; }
+  else det = "det. AI photo model — not confirmed";
+  return `<div class="tag">${where}<br>${today}${line ? `<br>${line}` : ""}<div class="det">${det}</div></div>`;
+}
+
+function cites(ids) { return (ids || []).map(id => `<button class="cite" data-src="${esc(id)}" aria-label="Show source ${esc(id)}">${esc(id)}</button>`).join(""); }
+
+function render(top, isPhoto) {
+  // /analyze wraps the advisor's answer in "advice"; /ask returns it directly.
+  const r = top.advice ? {...top.advice, status: top.status, message: top.message, diagnosis: top.diagnosis, talk_to_expert: top.talk_to_expert} : top;
+  const steps = r.steps || [];
+  const lanes = LANES.map(([cat, name]) => {
+    const items = steps.filter(s => s.category === cat);
+    return items.length ? `<div class="lane"><h3>${name}</h3><ul>${items.map(s => `<li>${esc(s.text)}${cites(s.citations)}${
+      s.support === "partial" ? `<span class="partial" title="The source supports the main point, not every detail.">partly in source</span>${
+        s.support_note ? `<span class="pnote">Check: ${esc(s.support_note)}</span>` : ""}` : ""}</li>`).join("")}</ul></div>` : "";
+  }).join("");
+  const [verdict, vclass] = verdictOf(top, isPhoto);
+  const path = gates(top, isPhoto).map((g, i) => `<li class="${g.state}" style="--i:${i}">${esc(g.name)}</li>`).join("");
+  const risk = top.risk;
+  const riskText = !isPhoto ? `<p class="muted">Ask with a photo and a county to see the regional risk.</p>`
+    : risk && risk.level ? `<p><b>${esc(String(risk.level).toUpperCase())}</b>${risk.reason ? " — " + esc(risk.reason) : ""}${risk.mock ? " (test data)" : ""}</p>`
+    : `<p class="muted">${esc((risk && risk.message) || "Shown when a supported pest is identified.")}</p>`;
+  const products = (r.jh_products || []).length ? `<ul>${r.jh_products.map(p => `<li><b>${esc(p.name)}</b>${p.omri ? " (OMRI)" : ""} — ${esc(p.active_ingredient)}${p.rate ? " · " + esc(p.rate) : ""}${
+      p.rei ? " · REI " + esc(p.rei) : ""}${p.phi ? " · PHI " + esc(p.phi) : ""}<span class="pnote">Label: “${esc(p.label_pest_line)}”</span></li>`).join("")}</ul>`
+    : `<p class="muted">${esc(r.jh_products_note || "Shown when a supported pest is identified.")}</p>`;
+  const t = r.talk_to_expert || {};
+  const expert = t.recommended ? `<div class="box expert"><b>Talk to an expert.</b> ${esc(t.reason)} Contact ${esc(t.contact)}.</div>` : "";
+  const srcs = r.sources || r.closest_sources || [];
+  const sources = srcs.length ? `<div class="sources"><p class="eyebrow">Sources</p><ol>${srcs.map(s => `<li id="src-${esc(s.id || "")}"><span class="sid">${esc(s.id || "·")}</span>
+      <span><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a><span class="muted">${s.section ? " — " + esc(s.section) : ""}${s.updated ? ` · updated ${esc(s.updated)}` : ""}</span></span>
+      ${!steps.length && s.excerpt ? `<span class="excerpt">${esc(s.excerpt)}…</span>` : ""}</li>`).join("")}</ol></div>` : "";
+  const credit = sample ? `<div class="credit">${esc(sample.attribution)}${sample.synthetic ? "" : ` · <a href="${esc(sample.source)}" target="_blank" rel="noopener">source</a>`}</div>` : "";
+  const mount = isPhoto && photoURL ? `<div class="mount"><img src="${photoURL}" alt="${esc(sample ? sample.caption : "Your photo")}">${specimenTag(top)}${credit}</div>` : "";
+
+  $("out").innerHTML = `
+    <ol class="path" aria-label="What the system checked">${path}</ol>
+    <div class="${mount ? "specimen" : ""}">${mount}<div>
+      <p class="eyebrow">${isPhoto ? "Photo result" : "Answer"}</p>
+      <h2 class="verdict ${vclass}">${esc(verdict)}</h2>
+      <p class="message">${esc(r.message || r.summary || "")}</p>
+      ${expert}
+    </div></div>
+    ${r.status === "answered" || r.status === "sources_only" ? `<div class="parts">
+      ${isPhoto ? `<div class="part"><span class="n">1</span><h2>Possible pest</h2><div class="body"><p>${esc((r.diagnosis || {}).display_name || "")} — an AI photo prediction, not a confirmed diagnosis.</p></div></div>` : ""}
+      <div class="part"><span class="n">${isPhoto ? 2 : 1}</span><h2>What to do</h2><div class="body">
+        ${lanes ? `<div class="lanes">${lanes}</div>` : `<p class="muted">The AI writer is busy; the sources below have the guidance.</p>`}
+        ${r.confirm_in_field ? `<div class="box check"><b>Check in the field first:</b> ${esc(r.confirm_in_field)}</div>` : ""}
+        ${(r.warnings || []).map(w => `<div class="box">${esc(w)}</div>`).join("")}</div></div>
+      ${isPhoto ? `<div class="part"><span class="n">3</span><h2>Today's regional risk</h2><div class="body">${riskText}</div></div>
+      <div class="part"><span class="n">4</span><h2>JH Biotech products</h2><div class="body">${products}</div></div>` : ""}
+    </div>` : ""}
+    ${sources}
+    ${r.llm ? `<div class="byline">Written by ${esc(r.llm.model)} via ${esc(r.llm.provider)}${r.cached ? " · saved answer, checked against its sources" : ""}</div>` : ""}`;
+  return r.llm && !r.cached ? r.llm.provider : null;
+}
+
+$("out").addEventListener("click", (e) => {
+  const chip = e.target.closest(".cite"); if (!chip) return;
+  const li = document.getElementById("src-" + chip.dataset.src); if (!li) return;
+  li.scrollIntoView({behavior: reduced() ? "auto" : "smooth", block: "center"});
+  li.classList.add("flash"); setTimeout(() => li.classList.remove("flash"), 1600);
+});
+
+function loadUsage() {
+  const key = $("key").value.trim();
+  fetch("usage?days=7", {headers: key ? {"X-API-Key": key} : {}})
+    .then(r => r.ok ? r.json() : Promise.reject(r.status === 401 ? "Add the API key under Settings to see usage." : `Usage unavailable (${r.status}).`))
+    .then(u => {
+      const days = Object.entries(u.per_day);
+      $("usage-body").innerHTML = days.length ? `<table><thead><tr><th>Day (UTC)</th><th>Questions</th><th>Photos</th><th>Answered</th><th>Written by</th></tr></thead><tbody>${
+        days.map(([day, d]) => `<tr><td>${esc(day)}</td><td>${d.questions}</td><td>${d.diagnoses}</td><td>${d.answered}</td><td>${esc(Object.entries(d.providers).map(([p, n]) => `${p} ${n}`).join(", ") || "—")}</td></tr>`).join("")
+      }</tbody></table><p class="hint">${u.diagnoses.total} photo results logged, ${u.diagnoses.expert_recommended} sent to an expert. Test runs are not counted.</p>` : "No requests yet this week.";
+    })
+    .catch(msg => { $("usage-body").textContent = typeof msg === "string" ? msg : "Can't reach the advisor service."; });
+}
+$("usage").addEventListener("toggle", () => { if ($("usage").open) loadUsage(); });
+
+async function run() {
+  const key = $("key").value.trim();
+  try { localStorage.setItem("kb_key", key); } catch (e) {}
+  const isPhoto = mode === "photo";
+  let opts;
+  if (!isPhoto) {
+    if ($("q").value.trim().length < 3) { $("q").focus(); return; }
+    opts = {headers: {"Content-Type": "application/json"}, body: JSON.stringify({question: $("q").value})};
+  } else {
+    const fd = new FormData();
+    fd.append("county", $("county").value);
+    if (photo && !$("manual").open) fd.append("photo", photo, sample ? sample.slug + ".jpg" : (photo.name || "photo.jpg"));
+    else if ($("manual").open) { fd.append("label", $("label").value); fd.append("confidence", $("conf").value); photoURL = null; sample = null; }
+    else { $("drop").focus(); $("busy").textContent = "Add a photo first, or choose the pest under “No photo?”."; return; }
+    opts = {headers: {}, body: fd};
+  }
+  if (key) opts.headers["X-API-Key"] = key;
+  $("go").disabled = true;
+  $("busy").textContent = isPhoto ? "Checking the photo and reading UC IPM…" : "Reading UC IPM pages… answers with doses are double-checked and can take up to a minute.";
+  try {
+    const res = await fetch(isPhoto ? "analyze" : "ask", {method: "POST", ...opts});
+    const data = await res.json().catch(() => ({}));
+    if (res.status === 401) throw new Error("Missing or wrong API key. Add it under Settings.");
+    if (res.status === 429) throw new Error("Too many requests in a minute. Wait a moment and try again.");
+    if (!res.ok) throw new Error(data.detail || `The service answered ${res.status}. Try again in a minute.`);
+    const used = render(data, isPhoto);
+    // On a phone the answer sits below the inputs: bring it into view.
+    if (matchMedia("(max-width: 960px)").matches) $("out").scrollIntoView({behavior: reduced() ? "auto" : "smooth"});
+    loadHealth(used);
+    if ($("usage").open) loadUsage();
+  } catch (e) {
+    $("out").innerHTML = `<div class="empty"><b>No answer</b><span>${esc(e.message === "Failed to fetch" ? "Can't reach the advisor service. Check the connection and try again." : e.message)}</span></div>`;
+  } finally {
+    $("go").disabled = false; $("busy").textContent = "";
+  }
+}
+$("go").onclick = run;
+</script>
+</body>
+</html>

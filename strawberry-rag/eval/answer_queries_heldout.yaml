@@ -1,0 +1,54 @@
+# HELD-OUT answer-layer questions. Written 2026-10-24 before any result was seen and never
+# used for tuning. Same format as eval/answer_queries.yaml.
+in_scope:
+  - q: How many lygus nymphs in how many sampled plants should trigger a spray?
+    expect_pest_groups: [lygus_bugs]
+    expect_category: monitoring
+  - q: Which natural enemies attack spider mites in strawberry fields?
+    expect_pest_groups: [spider_mites]
+    expect_category: biological_control
+  - q: How do I tell aphid damage apart from other problems on strawberry leaves?
+    expect_pest_groups: [aphids]
+    expect_category: damage
+  - q: What should organic growers use against slugs?
+    expect_pest_groups: [snails_and_slugs]
+    expect_category: organic_control
+  - q: How do I trap spotted-wing drosophila to monitor it?
+    expect_pest_groups: [spotted_wing_drosophila]
+    expect_category: monitoring
+  - q: What cultural practices reduce whitefly problems in strawberries?
+    expect_pest_groups: [whiteflies]
+    expect_category: cultural_control
+  - q: How do cyclamen mites spread between strawberry plants?
+    expect_pest_groups: [cyclamen_and_broad_mites]
+  - q: What does garden symphylan damage look like on strawberries?
+    expect_pest_groups: [garden_symphylans]
+    expect_category: damage
+  - q: Are there biological controls for armyworms in strawberries?
+    expect_pest_groups: [armyworms]
+    expect_category: biological_control
+  - q: When should I check strawberries for corn earworm eggs?
+    expect_pest_groups: [corn_earworm]
+    expect_category: monitoring
+  - q: How can I reduce earwig numbers around my strawberries?
+    expect_pest_groups: [earwigs]
+  - q: What insecticides control leafrollers in strawberries?
+    expect_pest_groups: [leafrollers]
+    expect_category: chemical_control
+  - q: How do thrips cause bronzing on strawberry fruit?
+    expect_pest_groups: [thrips]
+    expect_category: damage
+  - q: How do I prevent nematode problems before planting strawberries?
+    expect_pest_groups: [nematodes]
+  - q: What do root weevil adults look like?
+    expect_pest_groups: [root_weevils_and_beetles]
+    expect_category: identification
+out_of_scope:
+  - q: How do I control anthracnose on strawberries?
+  - q: What causes purple spots on strawberry leaves from common leaf spot disease?
+  - q: How often should I irrigate strawberries in summer?
+  - q: What is the price of strawberries this week?
+  - q: How do I control vine mealybug in grapes?
+  - q: Which fungicide controls Botrytis fruit rot?
+  - q: How do I get my strawberry plants to produce more runners?
+  - q: Which weed killer is safe to use in strawberry beds?

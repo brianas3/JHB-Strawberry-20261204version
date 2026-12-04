@@ -1,0 +1,35 @@
+{
+    "model_version": "convnext_small:20261024-155133_convnext_small_288",
+    "plant_part": null,
+    "threshold": 0.7692,
+    "label": "strawberry_cutworms",
+    "confidence": 0.9612,
+    "image_ok": true,
+    "target_type": "pest_observed",
+    "note": "AI prediction of the invertebrate most likely visible in the photo, not an expert-confirmed diagnosis. The cause of any visible damage is not assessed; confirm in the field.",
+    "reason": null,
+    "abstain": false,
+    "top3": [
+        {
+            "label": "strawberry_cutworms",
+            "confidence": 0.9612
+        },
+        {
+            "label": "strawberry_leafrollers",
+            "confidence": 0.0033
+        },
+        {
+            "label": "strawberry_spotted_wing_drosophila",
+            "confidence": 0.0031
+        }
+    ],
+    "group": {
+        "name": "caterpillars",
+        "confidence": 0.9711,
+        "members": [
+            "strawberry_cutworms",
+            "strawberry_leafrollers",
+            "strawberry_corn_earworm"
+        ]
+    }
+}

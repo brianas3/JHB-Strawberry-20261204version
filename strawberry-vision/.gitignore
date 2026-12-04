@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+logs/
+# Images are re-downloadable (data/inat/photos.jsonl and data/afzaal/images.jsonl list every source URL);
+# iNaturalist photos keep their own licenses and Kaggle images have third-party copyrights.
+data/raw/
+data/cache/
+data/downloads/
+data/review/*.jpg
+# Model weights (~110-200 MB each); reports, configs and model cards are kept.
+runs/*/model.pt
+runs/production
+
+# Release audit 2026-11-10 (docs/release/RELEASE.md):
+# crop-experiment feature caches (10-170 MB each, regenerable with `sv multicrop`) and kNN banks (17 MB each,
+# rebuilt by `sv evaluate`; the production one ships with model.pt on Hugging Face / Git LFS).
+runs/**/*.npz
+runs/*/knn_bank.pt
+# JH Biotech material (their photos, product PDFs, jh.zip): not ours to publish; the owner decides what may go.
+data/jh_dropbox/

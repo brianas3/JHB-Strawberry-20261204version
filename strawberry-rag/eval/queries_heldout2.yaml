@@ -1,0 +1,54 @@
+# Fresh held-out retrieval set #2, written 2026-10-24 BEFORE any run against it, for the named-pest routing
+# decision (the first held-out set had been used for three decisions). Written by the assistant, not with JH.
+# Coverage: one grower-style question per pest group of the 21-pest scope (most name the pest the way a grower
+# would), plus four that describe a problem without naming the pest. Never edit to make results pass.
+queries:
+  - q: what do I do about aphids on my strawberry leaves
+    expect_pest_groups: [aphids]
+  - q: armyworms are chewing holes in my strawberry leaves, how do I stop them
+    expect_pest_groups: [armyworms]
+  - q: how do cyclamen mites damage strawberry plants
+    expect_pest_groups: [cyclamen_and_broad_mites]
+  - q: is there a way to keep corn earworm out of strawberry fruit
+    expect_pest_groups: [corn_earworm]
+  - q: cutworms are cutting off my young strawberry plants at night
+    expect_pest_groups: [cutworms]
+  - q: how can I trap earwigs in a strawberry bed
+    expect_pest_groups: [earwigs]
+  - q: what are garden symphylans and how do I get rid of them
+    expect_pest_groups: [garden_symphylans]
+  - q: hoplia beetles feeding on strawberry flowers
+    expect_pest_groups: [root_weevils_and_beetles]
+  - q: when should I worry about loopers in strawberries
+    expect_pest_groups: [loopers]
+  - q: which insecticides work against lygus bugs
+    expect_pest_groups: [lygus_bugs]
+  - q: can nematodes be controlled without fumigation
+    expect_pest_groups: [nematodes]
+  - q: sowbugs are eating ripe strawberries touching the soil
+    expect_pest_groups: [pillbugs_and_sowbugs]
+  - q: copper barriers against snails around strawberry planters
+    expect_pest_groups: [snails_and_slugs]
+  - q: how many spider mites per leaflet before I release predators
+    expect_pest_groups: [spider_mites]
+  - q: should I spray spittlebugs on my strawberries
+    expect_pest_groups: [spittlebugs]
+  - q: how do I trap spotted-wing drosophila flies
+    expect_pest_groups: [spotted_wing_drosophila]
+  - q: strawberry crown moth larvae inside the crown, what can I do
+    expect_pest_groups: [strawberry_crown_moth]
+  - q: how do I control leafrollers webbing leaves together
+    expect_pest_groups: [leafrollers]
+  - q: thrips damage on strawberry flowers and fruit
+    expect_pest_groups: [thrips]
+  - q: root weevil larvae in the roots of strawberry plants
+    expect_pest_groups: [root_weevils_and_beetles]
+  - q: wireworms in the soil before planting strawberries
+    expect_pest_groups: [wireworms]
+  # no pest named
+  - q: leaves curled and covered in a clear sticky substance
+    expect_pest_groups: [aphids]
+  - q: frothy white foam on strawberry stems
+    expect_pest_groups: [spittlebugs]
+  - q: silvery slime trails on the fruit in the morning
+    expect_pest_groups: [snails_and_slugs]

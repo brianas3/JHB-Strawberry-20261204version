@@ -1,0 +1,119 @@
+{
+  "doc_id": "pestnotes__armyworms",
+  "url": "https://ipm.ucanr.edu/home-and-landscape/armyworms/",
+  "final_url": "https://ipm.ucanr.edu/home-and-landscape/armyworms/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Notes (Home and Landscape)",
+  "source_tier": "primary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pestnotes",
+  "discovered_from": "https://ipm.ucanr.edu/home-and-landscape/strawberry/",
+  "link_text": "Armyworms",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Armyworms",
+  "pest_group": "armyworms",
+  "strawberry_specific": false,
+  "fetched_at": "2026-10-23T10:22:25+00:00",
+  "raw_path": "data/raw/html/pestnotes__armyworms.html",
+  "raw_sha256": "856274de0ed8384b24b8b58e55bae86d60ed77f97b361f392a2bb511270a0c16",
+  "title": "Armyworms",
+  "template": "pest_notes",
+  "scientific_name": "Spodoptera spp.",
+  "dates": {},
+  "publication": null,
+  "authors": [],
+  "acknowledgements": [],
+  "sections": [
+    {
+      "heading_path": [
+        "Identification"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Armyworm larvae feed in groups, which distinguishes them from other vegetable pests such as corn earworms and loopers. Markings on newly hatched armyworms are usually hard to distinguish from those of other caterpillars; older larvae have distinct lengthwise stripes. The surface of the armyworm skin is smooth. View armyworm species and look-alike caterpillars."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Life Cycle"
+      ],
+      "category": "life_cycle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Armyworm eggs are laid in fluffy masses on the crowns of seedlings and leaves of older plants. Newly hatched larvae feed together near the egg cluster and gradually disperse as they grow. Older larvae chew irregular pieces from leaves and feed on green fruit. Larvae usually do not feed on fruit until the third or fourth instar, but in later generations, they may enter fruit soon after hatching. Armyworms pupate in a cell on or just below the soil surface. The adult is a gray and brown mottled moth. The life cycle takes about a month in warm weather and there are about three to five generations per year."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Armyworms may feed on the crowns of seedlings. On larger plants, armyworm caterpillars skeletonize leaves. In tomatoes, strawberries, and cucurbits they make shallow (occasionally deeper) gouges in fruit."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Solutions"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Handpick. Virus diseases, parasites (Hyposoter and Trichogramma), and general predators may be effective on caterpillars. Eggs are protected from parasites by fluff. Bacillus thuringiensis or other insecticides such as spinosad may be used against young caterpillars but are needed only when numbers are high on seedlings. Ignore armyworms in sweet corn, where they do not usually cause major damage."
+        }
+      ]
+    }
+  ],
+  "treatments": [],
+  "references": [],
+  "notices": [
+    "The pesticide information on this page may become out of date as products and active ingredients change or become unavailable. Some of the pesticides listed are only available for use by licensed pesticide applicators. No endorsements of named products are intended, nor is criticism implied of products not mentioned."
+  ],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/PESTS/ID/idcaterpillar.html",
+      "text": "View armyworm species and look-alike caterpillars"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/S/I-LP-SGUA-AD.001.html",
+      "text": "adult"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/DISEASES/viraldis.html",
+      "text": "Virus diseases"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/caterpillar-hyposoter-parasitoid/",
+      "text": "Hyposoter"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/trichogramma-parasitoids/",
+      "text": "Trichogramma"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/GARDEN/CONTROLS/genpredators.html",
+      "text": "general predators"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=95",
+      "text": "Bacillus thuringiensis"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=64",
+      "text": "spinosad"
+    }
+  ],
+  "content_sha256": "2e835becb5a2d570ac9c5fe0567fc4b03d396ffb6469e256b57571eed8b8d1b9",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

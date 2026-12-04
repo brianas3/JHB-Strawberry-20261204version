@@ -1,0 +1,766 @@
+<!-- INF10\startRequest.cfm -->
+
+<!-- page-view-home-and-landscape\index.cfm -->
+
+<!-- ck:4456 --><!-- rp:/home-and-landscape/earwigs --><!-- isPA:false --> 
+
+<!-- // Debug: ~infVer:10.0.0~/home-and-landscape/earwigs~ck:4456~sk:9~v:0~pk:HLS~pv:01~tn:pn-qt-2x8~tv:2025~tk:1~ -->
+
+<!-- INF10\header-v5.cfm -->
+
+
+
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	
+	
+	
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap" />
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700&amp;subset=latin,latin-ext" type="text/css" />
+	
+	
+	
+	<link rel="stylesheet" href="/assets_v7/styles/bootstrap-1.css" type="text/css" />
+	<link rel="icon" type="image/png" href="/assets_v7/images/favicon.ico" />
+			
+	
+	
+	
+	
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+	
+		<script src="https://unpkg.com/htmx.org@1.6.1"></script>
+	
+		<link href="/assets_v7/fontawesome7_1_0/css/fontawesome.min.css" rel="stylesheet">
+  		<link href="/assets_v7/fontawesome7_1_0/css/brands.min.css" rel="stylesheet">
+  		<link href="/assets_v7/fontawesome7_1_0/css/solid.min.css" rel="stylesheet">
+		<link href="/assets_v7/fontawesome7_1_0/css/regular.min.css" rel="stylesheet">
+	
+		<!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NPR7B4');</script>
+		<!-- End Google Tag Manager -->
+	
+	
+	
+
+	<script async src="https://cse.google.com/cse.js?cx=005318318591192111806:oa2cd9kjx8k"></script>
+
+	<style>	
+		.icon-bar {
+		position: fixed;
+		z-index: 500;
+		top: calc(100vh - (100vh - 40%));
+		right: 0;
+		left: calc(100vw - 105px);
+		width: 140px;
+		-webkit-transform: translateY(-50%);
+		-ms-transform: translateY(-50%);
+		transform: translateY(-50%);
+		transform: rotate(-90deg);
+		}
+
+		.icon-bar a {
+		display: block;
+		text-align: center;
+		padding: 14px;
+		transition: all 0.3s ease;
+		color: white !important;
+		font-size: 14px;
+		border-bottom: none;
+		}
+		
+		.icon-bar a:hover {
+		background-color: #000;
+		}
+		
+		.pdf {
+		background: #bb0000;
+		color: white;
+		}
+
+		.print {
+		background: #008EAA;
+		color: white;
+		}
+		
+		.feedback {
+		background: #008EAA;
+		color: white;
+		}
+
+		@media print { 
+			.icon-bar {
+				display: none !important;
+			}
+		}
+	</style>
+	
+	
+		
+	<title>Earwigs / Home and Landscape / UC Statewide IPM Program (UC IPM)</title>
+</head>
+
+<body>
+	
+		<!-- Google Tag Manager (noscript) -->
+		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NPR7B4" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- End Google Tag Manager (noscript) -->
+	<!-- WWW03\Templates\WWW_headerNav_3_2023.cfm -->
+
+<div class="modal fade" id="notificationsModal" tabindex="-1" aria-labelledby="notificationsModal" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content" >
+            <div class="modal-header flex-wrap">
+                <div class="modal-title" id="notificationsModalLabel">Notifications</div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="notificationsModalContent">
+                Loading...
+
+            </div>
+            <div class="modal-footer d-block">
+                <button type="button" class="btn btn-text float-start" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<nav class="navbar navbar-expand-lg navbar-light shadow megamenu-nav" id="nav"  >
+    <div class="container-fluid">
+        
+            <a class="navbar-brand" href="/" onclick="_sz.push(['event', 'Mega Menu', 'Logo', 'UC IPM']);"><img src="/assets_v7/images/logo/header-logo-ipm.png" width="150px" alt="UC IPM logo"></a>
+            
+        <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-content" aria-label="mobile menu" onclick="_sz.push(['event', 'Mega Menu', 'Manage Pests', 'Collapsed']);">
+            <div class="hamburger-toggle">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </button>
+        <div class="collapse navbar-collapse" id="navbar-content">
+            <ul class="navbar-nav mr-auto mb-2 mb-lg-0">
+                <li class="nav-item dropdown dropdown-mega position-static">
+                    <a class="nav-link dropdown-toggle toggle-animation" href="#" data-bs-toggle="dropdown" data-bs-auto-close="outside" onclick="_sz.push(['event', 'Mega Menu', 'Manage Pests', '/page-view-home-and-landscape/index.cfm?requestPage=/home-and-landscape/earwigs/']);">Manage
+                        Pests<i class="fas fa-chevron-down ms-1"></i></a>
+                    <div class="nav-dropdown dropdown-menu">
+                        <div class="mega-content">
+                            <div class="container-fluid">
+                                <div class="row">
+                                    <div class="col-lg-4 col-sm-12 col-md-12 mb-1 mt-1">
+                                        <p data-bs-toggle="collapse" href="#collapseExample-1" role="button" aria-expanded="false" aria-controls="collapseExample" class="toggle-animation mb-0 mt-3 mb-3 no-click">Home &amp; Landscape<i class="fas fa-chevron-down ms-1 d-inline d-lg-none"></i></p>
+                                        <div class="list-group collapse hidden-collapse" id="collapseExample-1">
+
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/" class="dropdown-item">Home, Garden, Turf and Landscape Pests</a>
+                                            <a href="https://ucanr.edu/blogs/UCIPMurbanpests/" class="dropdown-item">Blog</a>
+                                            <a href="https://ucanr.edu/site/urban-community-ipm-webinars" class="dropdown-item">Webinars</a>
+                                            <a href="https://ipm.ucanr.edu/IPMPROJECT/videolibrary.html" class="dropdown-item">Video</a>
+                                            
+                                            <a href="https://ipm.ucanr.edu/invasive-and-exotic-pests/" class="dropdown-item">Invasive and Exotic Pests</a>
+
+                                            <h6 class="dropdown-header mt-4">Tools</h6>
+                                            
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/" class="dropdown-item">Pesticide Active Ingredient Database</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/plant-problem-diagnostic-tool/" class="dropdown-item">Plant Problem Diagnostic Tool</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/seasonal-landscape-ipm-checklist/" class="dropdown-item">Seasonal Landscape IPM Checklist</a>
+                                            
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/wildlife-pest-identification/" class="dropdown-item">Wildlife Identification Tool</a>
+                                            <a href="https://ipm.ucanr.edu/natural-enemies/" class="dropdown-item">Natural Enemies Gallery</a>
+                                            <a href="https://ipm.ucanr.edu/PMG/weeds_intro.html" class="dropdown-item">Weed Gallery</a>
+                                            <h6 class="dropdown-header mt-4">Resources</h6>
+                                            
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/resources-for-landscape-professionals/" class="dropdown-item">Landscape Professionals</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/resources-for-multi-unit-housing-managers/" class="dropdown-item">Multi-unit Housing Managers</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/retail-nursery-and-garden-center-ipm-news/" class="dropdown-item">Retail Nurseries and Garden Centers</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/resources-for-schools-and-child-care-centers/" class="dropdown-item">Schools and Child Care Centers</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/resources-for-structural-pest-management-professionals/" class="dropdown-item">Structural Pest Management Professionals</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/master-gardeners/" class="dropdown-item">UC Master Gardeners</a>
+                                            
+                                            
+                                            
+                                            
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4 col-sm-12 col-md-12 mb-1 mt-1">
+                                        <p data-bs-toggle="collapse" href="#collapseExample-2" role="button" aria-expanded="false" aria-controls="collapseExample" class="toggle-animation mb-0 mt-3 mb-3 no-click">Agriculture<i class="fas fa-chevron-down ms-1 d-inline d-lg-none"></i></p>
+                                        <div class="list-group collapse hidden-collapse" id="collapseExample-2">
+                                            <a href="https://ipm.ucanr.edu/agriculture/" class="dropdown-item">Pest Management Guidelines</a>
+                                            <a href="https://ipm.ucanr.edu/invasive-and-exotic-pests/" class="dropdown-item">Invasive and Exotic Pests</a>
+                                            <a href="https://ipm.ucanr.edu/GENERAL/pesticides.html" class="dropdown-item">Pesticide Information</a>
+                                            <h6 class="dropdown-header mt-4">Tools</h6>
+                                            <a href="https://ipm.ucanr.edu/bee-precaution-pesticide-ratings/" class="dropdown-item">Bee Precaution Pesticide Ratings</a>
+                                            <a href="https://ipm.ucanr.edu/agriculture/pest-manage/" class="dropdown-item">PestManage Decision Support Tool</a>
+                                            <a href="https://ipm.ucanr.edu/WEATHER/" class="dropdown-item">Weather, Models and Degree Days</a>
+                                            <span class="border-top"></span>
+                                            <h6 class="dropdown-header mt-4 mb-2">Resources</h6>
+                                            <a href="https://ipm.ucanr.edu/PMG/glossary.html" class="dropdown-item">Glossary</a>
+                                            <a href="https://ipm.ucanr.edu/mitigation/" class="dropdown-item">Mitigating Pesticides</a>
+                                            <a href="https://ipm.ucanr.edu/natural-enemies/" class="dropdown-item">Natural Enemies Gallery</a>
+                                            <a href="https://ipm.ucanr.edu/GENERAL/links.html" class="dropdown-item">Pest Management Sites</a>
+                                            <a href="https://ipm.ucanr.edu/PMG/weeds_intro.html" class="dropdown-item">Weed Gallery</a>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4 col-sm-12 col-md-12 mb-1 mt-1">
+                                        <p data-bs-toggle="collapse" href="#collapseExample-3" role="button" aria-expanded="false" aria-controls="collapseExample" class="toggle-animation mb-0 mt-3 mb-3 no-click">Natural Areas<i class="fas fa-chevron-down ms-1 d-inline d-lg-none"></i></p>
+                                        <div class="list-group collapse hidden-collapse" id="collapseExample-3">
+                                            <a href="https://ipm.ucanr.edu/natural-area-pests/" class="dropdown-item">Natural Area Pests</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="https://ipm.ucanr.edu/events/" onclick="_sz.push(['event', 'Mega Menu', 'Events and Trainings', '/page-view-home-and-landscape/index.cfm?requestPage=/home-and-landscape/earwigs/']);">Events
+                        and Trainings</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="https://ipm.ucanr.edu/about/" aria-disabled="true" onclick="_sz.push(['event', 'Mega Menu', 'About', '/page-view-home-and-landscape/index.cfm?requestPage=/home-and-landscape/earwigs/']);">About</a>
+                </li>
+            </ul>
+            <ul class="navbar-nav d-flex ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#searchModal" aria-disabled="true" onclick="_sz.push(['event', 'Mega Menu', 'Search', '/page-view-home-and-landscape/index.cfm?requestPage=/home-and-landscape/earwigs/']);"><i class="fa-solid fa-magnifying-glass me-2"></i>Search</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="https://ipm.ucanr.edu/make-a-gift/" onclick="_sz.push(['event', 'Mega Menu', 'Donate', '/page-view-home-and-landscape/index.cfm?requestPage=/home-and-landscape/earwigs/']);">Donate</a>
+                </li>
+                
+                
+                
+                
+                
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Account Settings Modal -->
+<div class="modal fade" id="accountSettingsModal" tabindex="-1" aria-labelledby="accountSettingsModalLabel" aria-hidden="true">
+	<div class="modal-dialog">
+		<div class="modal-content" >
+            <div class="modal-header" >
+                <div class="modal-title" id="accountSettingsModalLabel">Account Settings</div>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="accountSettingsModalBody">
+
+            </div>
+            <div class="modal-footer d-block">
+                <button type="button" class="btn btn-text float-start" data-bs-dismiss="modal" aria-label="Close">Close</button>
+                <button type="button" class="btn btn-primary float-end" hx-trigger="click" hx-post="htmx-INF-10-htmx-accountSettingsModalContent.cfm?submit=submit" hx-target="#accountSettingsModalBody" name="submit" value="submit" hx-include="[name='firstName'],[name='lastName']">
+                    Save
+                </button>
+            </div>
+		</div>
+	</div>
+</div>
+
+<script>
+    document.addEventListener('click', function (e) {
+        // Hamburger menu
+        if (e.target.classList.contains('hamburger-toggle')) {
+            e.target.children[0].classList.toggle('active');
+        }
+    })
+    var dropDownToggle = document.querySelectorAll('.toggle-animation');
+    dropDownToggle.forEach((dropdown) => {
+        dropdown.addEventListener('click', function () {
+            var icon = this.querySelector('.fas');
+            icon.classList.toggle('fa-chevron-down');
+            icon.classList.toggle('fa-chevron-up');
+        });
+    });
+    //change for medium and below
+    var adjustIconFloat = () => {
+        var breakpoint = 992;
+        var icons = document.querySelectorAll('.fa-chevron-down');
+        if (window.innerWidth <= breakpoint) {
+            icons.forEach(icon => {
+                icon.style.float = 'right';
+            });
+        } else {
+            icons.forEach(icon => {
+                icon.style.float = '';
+            });
+        }
+    }
+    window.addEventListener('resize', adjustIconFloat);
+    adjustIconFloat();
+</script>
+
+
+
+
+
+
+
+
+	
+
+	
+
+	<!-- Search Modal -->
+	<div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+		<div class="modal-dialog modal-xl modal-dialog-scrollable">
+			<div class="modal-content">
+				<div class="modal-header">
+					<p class="h1 modal-title fs-5" id="searchModalLabel">Search</p>
+					<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" onclick="_sz.push(['event', 'Search Modal', 'Button', 'X']);"></button>
+				</div>
+				<div class="modal-body">
+					<form class="row g-3" onsubmit="location.href = '#gsc.tab=0&gsc.q=' + document.getElementById('searchInput').value + '&gsc.sort='; return false;">
+						<div class="col">
+							<label for="searchInput" class="visually-hidden">search</label>
+							<input type="search" class="form-control" id="searchInput" placeholder="What's your pest problem?">
+						</div>
+						<div class="col-auto">
+							<button type="button" class="btn btn-primary" onclick="location.href = '#gsc.tab=0&gsc.q=' + document.getElementById('searchInput').value + '&gsc.sort='; _sz.push(['event', 'Search Modal', 'Button', 'Search']);">Search</button>
+						</div>
+					</form>
+					<div class="gcse-searchresults-only"></div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	
+
+<!-- HLS01\Templates\HLS_pn-qt-2x8_1_2025.cfm -->
+
+<!-- INF10\inf_contents-v10.cfm -->
+
+
+
+ 
+<main>
+    <div class="content-header-wrap urban">
+       <!-- INF10\inf_breadcrumb-v10.cfm -->
+
+
+
+<div class="breadcrumb-wrapper">
+	<div class="container">
+		<div class="row justify-content-center">
+			<div class="col-md-10 col-sm-12">
+				<nav aria-label="breadcrumb">
+					<ol class="breadcrumb">
+						<li class="breadcrumb-item"><a href="/">UC IPM</a></li><li class="breadcrumb-item"><a href="/home-and-landscape/">Home and Landscape</a></li>
+					</ol>
+				</nav>
+			</div>
+		</div>
+	</div>
+</div>
+
+       
+        <header>
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-sm-12">
+                        <p class="eyebrow">Home and Landscape</p>
+                        <h1>Earwigs</h1>
+                        <div class="info">
+                            
+                            
+                            
+                            <!--<div>Published on January 25, 2022</div>-->
+                            <div>Updated: 10/2012</div>
+                        </div>
+                        <div class="icons">
+                            <a href="https://ipm.ucanr.edu/PDF/PESTNOTES/pnearwigs.pdf" aria-label="Open PDF document"><i class="fa-solid fa-file-pdf"></i></a> 
+            <a href="https://www.linkedin.com/shareArticle/?mini=true&url=https://ipm.ucanr.edu/home-and-landscape/earwigs/" target="_blank" aria-label="Share on LinkedIn"><i class="fab fa-linkedin"></i></a>
+        
+            <a href="https://bsky.app/intent/compose?text=Learn%20about%20Earwigs%20at%20UC%20IPM%2E%20https%3A%2F%2Fipm%2Eucanr%2Eedu%2Fhome%2Dand%2Dlandscape%2Fearwigs%2F" target="_blank"  aria-label="Share on Bluesky"><i class="fa-brands fa-square-bluesky"></i></a>
+        
+            <a href="https://www.facebook.com/sharer/sharer.php?u=https://ipm.ucanr.edu/home-and-landscape/earwigs/" target="_blank" aria-label="Share on Facebook"><i class="fab fa-facebook-square"></i></a>
+        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        
+            <div class="banner mb-5">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-md-10 col-sm-12">
+                            <img class="img-fluid" src='/PMG/IMAGES/E/I-DM-EANN-AD.004banner.jpg' width="100%" height="100%" border="0" alt='Lateral view of a dark long slender insect with dark antennae, brownish legs, and a long dark pincher at the rear on a white background. Credit: Krystle Hickman, UC IPM' title='Adult ringlegged earwig, Euborellia annulipes. Credit: Krystle Hickman, UC IPM'>
+                            
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-2 col-md-2 d-none d-md-block">
+                <div class="position-sticky sticky-top side-nav-wrap-scroll" style="top:30px; z-index:0;">
+                    <nav id="navbar-example3" class="side-nav">
+                        <div class="h3 mb-3">On this page</div>
+                            
+                                <a class="nav-link" href="#QUICK_233_1">Quick Tips</a>
+                                <a class="nav-link" href="#INTRODUCTION_65_1">Pest Notes: Introduction</a>
+                            
+                                <a class="nav-link" href="#IDENTIFICATION_247_1">Identification</a>
+                            
+                                <a class="nav-link" href="#LIFE_241_1">Life Cycle</a>
+                            
+                                <a class="nav-link" href="#DAMAGE_51_1">Damage</a>
+                            
+                                <a class="nav-link" href="#MANAGEMENT_52_1">Management</a>
+                            
+                                <a class="nav-link" href="#REFERENCES_266_1">References</a>
+                            
+                            <a class="nav-link" href="#RESOURCES">Resources</a>
+                            <a class="nav-link" href="#PUBLICATIONINFORMATION">Publication Information</a>
+                    </nav>
+                </div>
+            </div>
+            <div class="col-md-8 col-lg-8 col-sm-12 content-body">
+                <span class="in-nav-mobile d-block d-md-none">
+                    <a class="heading" data-bs-toggle="collapse" href="#HeaderSection" aria-expanded="false" aria-controls="HeaderSection">On this page<i class="fas fa-chevron-down float-end"></i>
+                    </a>
+                    <ul class="collapse" id="HeaderSection">
+                        
+                            <li class="nav-item"><a href="#QUICK_233_1">Quick Tips</a></li>
+                            <li class="nav-item"><a href="#INTRODUCTION_65_1">Pest Notes: Introduction</a></li>
+                        
+                            <li class="nav-item"><a href="#IDENTIFICATION_247_1">Identification</a></li>
+                        
+                            <li class="nav-item"><a href="#LIFE_241_1">Life Cycle</a></li>
+                        
+                            <li class="nav-item"><a href="#DAMAGE_51_1">Damage</a></li>
+                        
+                            <li class="nav-item"><a href="#MANAGEMENT_52_1">Management</a></li>
+                        
+                            <li class="nav-item"><a href="#REFERENCES_266_1">References</a></li>
+                        
+                        <li class="nav-item"><a href="#RESOURCES">Resources</a></li>
+                        <li class="nav-item"><a href="#PUBLICATIONINFORMATION">Publication Information</a></li>
+                    </ul>
+                </span>
+                
+                <div data-bs-spy="scroll" data-bs-target="#navbar-example3" data-bs-offset="0" tabindex="0">
+                     
+                        <div class="callout" id="item-0">
+                            <div class="callout-title">
+                                <span id="QUICK_233_1"></span>
+                                <p class="h3">Quick Tips</p>
+                            </div>
+                            <div class="callout-body" id="calloutBody">
+                                <p><strong>While their prominent tail-end pincers might look ferocious, earwigs aren’t harmful to people.</strong>&nbsp;Earwigs can seriously damage seedlings and chew holes in flowers, soft fruit, and corn silks, but earwigs also play a beneficial role by feeding on aphids and other insects. Earwigs feed at night and hide during the day in dark, cool, moist places such as within flowers, vegetables, mulch, or weeds. To manage earwigs, reduce hiding places and moisture, and trap daily until they’re gone.</p>
+<p class="h3">Should you be concerned about earwigs in your garden?</p>
+<ul>
+  <li>Yes, if you are growing      vegetables, herbaceous flowering plants, sweet corn, or plants with soft      fruits such as strawberries and apricots.</li>
+  <li>No, if your garden is      primarily lawn, trees, native plants, and woody ornamentals.</li>
+</ul>
+<p class="h3">Reduce outdoor hiding places.</p>
+<ul>
+  <li>Remove dense undergrowth of      vines, ground cover, and weeds around vegetable and flower gardens.</li>
+  <li>Prune out fruit tree      suckers.</li>
+  <li>Remove leaves, boards,      boxes, trash, and other debris.</li>
+  <li>Move flowerpots and other      garden objects and structures that can harbor earwigs.</li>
+</ul>
+<p class="h3">Trap earwigs until they’re gone.</p>
+<ul>
+  <li>Trap earwigs with rolled      newspaper, bamboo tubes, or short pieces of hose. Place these traps on the      soil near plants just before dark and shake accumulated earwigs into a      container of soapy water in the morning.</li>
+  <li>Fill a low-sided can with      vegetable oil and a drop of bacon grease or fish oil to attract and trap      earwigs.</li>
+  <li>Daily trapping will reduce      earwig populations to tolerable levels.</li>
+</ul>
+<p class="h3">What other ways can you control earwigs outside?</p>
+<ul>
+  <li>Drip irrigate where      possible to reduce moisture.</li>
+  <li>Keep earwigs out of stone fruit      trees with a band of sticky substance such as Tanglefoot around the trunk,      and harvest fruit as soon as it ripens.</li>
+  <li>Insecticides should rarely      be needed.</li>
+</ul>
+<p class="h3">How can you control earwigs inside your home?</p>
+<p>Earwigs might come indoors when conditions outside are too dry, too hot, or too cold. Large numbers of earwigs can be annoying but aren’t a health hazard. If earwigs are found inside the home, follow these steps:</p>
+<ul>
+  <li>Sweep up or vacuum them up.</li>
+  <li>Seal cracks or other entry      points.</li>
+  <li>Limit shelter such as mulch      and leaves near buildings.</li>
+  <li>Remove debris from gutters.</li>
+  <li>Keep water away from      structures.</li>
+  <li>Replace white outdoor      lights with yellow ones, which are less attractive to earwigs.</li>
+  <li>Indoor use of pesticides      won’t prevent earwigs from entering so aren’t recommended.</li>
+</ul> <p>Download a <a href="https://ipm.ucanr.edu/PDF/QT/qtearwigs.pdf">PDF of this Quick Tips</a>. Descargue un <a href="https://ipm.ucanr.edu/PDF/QTSP/qtspearwigs.pdf">PDF de estos Notas Breves</a>.</p>
+                            </div>
+                            <div class="p-3 text-center">
+                                <a href="#" data-bs-toggle="collapse" data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample" class="gradient-vertical" id="expandContent"  onclick="expandQuickTips(event, 'calloutBody', 'expandContent', 'gradient-vertical')">
+                                    Read more Quick Tips for this pest
+                                </a>
+                            </div>
+                        </div>
+                    
+                                        <h2 id="INTRODUCTION_65_1">Pest Notes: Introduction</h2>
+                                    
+                                <!-- cot:1/cse:65/muc:1-->
+                                <p>Earwigs are among the most readily recognized insect pests in home gardens. Although earwigs can devastate seedling vegetables or annual flowers and often seriously damage maturing soft fruit or corn silks, they also have a beneficial role in the landscape and have been shown to be important predators of aphids. </p>
+      
+<p>Although several species occur, the most common in California gardens is the European earwig, <i>Forficula auricularia</i>, which was accidentally introduced into North America from Europe in the early 1900s. The striped earwig, <i>Labidura riparia</i>, occurs in Southern California and can annoy residents when it is attracted to lights. It has a very disagreeable odor when crushed. However, the striped earwig doesn&rsquo;t damage plants.</p> 
+                <img class="img-fluid-content" src='/PMG/IMAGES/F/I-DM-FAUR-AD.006.jpg' alt='Earwig on walnut leaf. Credit: Jack Kelly Clark, UC IPM' title='European earwig. Credit: Jack Kelly Clark, UC IPM'>
+                <figcaption >European earwig. Credit: Jack Kelly Clark, UC IPM</figcaption>
+            
+                                    <!-- CSE:27/2 -->
+                                
+                                        <h2 id="IDENTIFICATION_247_1">Identification</h2>
+                                    
+                                <!-- cot:1/cse:247/muc:1-->
+                                <p>The <a href="/PMG/F/I-DM-FAUR-AD.007.html">adult earwig</a> is readily identified by a pair of prominent appendages that resemble forceps at the tail end of its body. Used for defense, the forceps are somewhat curved in the male but straighter in the female. The adult body is about 3/4 inch long and reddish brown. Most species have wings under short, hard wing covers, but they seldom fly. Immature earwigs look like adults except they are smaller and lack wings. </p>
+        
+      <p>Contrary to popular myth and despite their ferocious appearance, earwigs generally don’t attack humans, although they are capable of biting if trapped in clothing or sat upon.</p> 
+                                        <h2 id="LIFE_241_1">Life Cycle</h2>
+                                    
+                                <!-- cot:1/cse:241/muc:1-->
+                                <p>Earwigs feed most actively at night and seek out dark, cool, moist places to hide during the day. Common hiding places are under loose clods of soil, boards, or dense growth of vines or weeds or even within fruit damaged by other pests such as snails, birds, or cutworms. </p>
+        
+          <p>Female earwigs dig cells in the ground in the fall and winter where they lay masses of 30 or more eggs. Eggs hatch into small, light brown nymphs and remain in the cell protected and fed by their mother until their first molt. Second-instar nymphs may forage at night but still return to the nest during the day. Third- and fourth-instar nymphs are darker and forage on their own. Generally there is one generation a year, but females produce two broods. </p>
+          
+         <p> Part of the earwig population hibernates during the winter as pairs buried in cells in the soil. In the hotter parts of California, earwigs may be relatively inactive during the summer. In milder California climates, some remain active all year.</p> 
+                                        <h2 id="DAMAGE_51_1">Damage</h2>
+                                    
+                                <!-- cot:1/cse:51/muc:1-->
+                                <p>European earwigs feed on a variety of dead and living organisms, including insects, mites, and growing shoots of plants. They are voracious feeders on soft-bodied insects such as aphids and insect eggs and can exert significant biological control under some circumstances. In yards that are planted to turf and contain mature ornamental plants, damage by earwigs is unlikely to be of concern.</p>
+        
+        <p>  European earwigs can cause substantial damage to seedling plants and soft fruit as well as to sweet corn. Damaged seedlings may be missing all or parts of their leaves and stem. Leaves on older plants, including fruit trees, have numerous irregular holes or are chewed around the edges. This damage may resemble that caused by caterpillars. Look for webbing, frass (excrement), or pupae that would indicate the presence of caterpillars.</p> 
+                <img class="img-fluid-content" src='/PMG/IMAGES/F/I-DM-FAUR-CD.001.jpg' alt='Damaged leaves showing chewed holes, 1/3X; Yolo Co., . Credit: Jack Kelly Clark, UC IPM' title='Crop damaged by European earwig. Credit: Jack Kelly Clark, UC IPM'>
+                <figcaption >Crop damaged by European earwig. Credit: Jack Kelly Clark, UC IPM</figcaption>
+            
+                                    <!-- CSE:27/2 -->
+                                
+                                <!-- cot:1/cse:51/muc:2-->
+                                 <p> Earwigs may attack soft fruit such as apricots, strawberries, raspberries, or blackberries but don’t harm hard fruit such as apples. On stone fruit, look for shallow gouges or holes that extend deeply into the fruit. On strawberries, distinguish earwig damage from that of snails and slugs by checking for the slime trails snails and slugs leave behind. On corn, earwigs feed on silks and prevent pollination, causing poor kernel development. Earwigs may also seriously damage flowers including zinnias, marigolds, and dahlias. To confirm that earwigs are causing the damage, go out at night with a flashlight to observe the pests in action.</p>
+         
+          <p>Earwigs may seek refuge indoors when conditions outside are too dry, hot, or cold. Large accumulations of earwigs can be annoying but present no health hazards. Sweep or vacuum them up and seal entry points. Earwigs eventually die indoors because there is little for them to eat.</p> 
+                <img class="img-fluid-content" src='/PMG/IMAGES/F/I-DM-FAUR-CD.005.jpg' alt='Shallow hole chewed in ripe fruit, with abundant frass Credit: Jack Kelly Clark, UC IPM' title='Earwig feeding damage on apricot. Credit: Jack Kelly Clark, UC IPM'>
+                <figcaption >Earwig feeding damage on apricot. Credit: Jack Kelly Clark, UC IPM</figcaption>
+            
+                                    <!-- CSE:27/2 -->
+                                
+                                        <h2 id="MANAGEMENT_52_1">Management</h2>
+                                    
+                                <!-- cot:1/cse:52/muc:1-->
+                                <p>Management of earwigs requires an integrated program that takes advantage of their habitat preferences. As moisture-loving insects, earwigs wouldn’t normally thrive in California’s arid climate without the moisture and shade provided by irrigated gardens. Where earwigs are a problem, consider reducing hiding places and surface moisture levels. Initiate a regular trapping program. If these measures are followed, insecticide treatments shouldn’t be necessary. Baits are available for earwigs but often aren’t very effective. Keep in mind that earwigs are omnivores and are beneficial in some situations, such as when they feed on aphids, and don’t need to be managed in many situations.</p>
+
+        
+      <h3>Trapping</h3>
+        <p>A key element of an earwig management program is trapping. Place numerous traps throughout the yard, hiding the traps near shrubbery and ground cover plantings or against fences. A low-sided can, such as a cat food or tuna fish can, with 1/2 inch of oil in the bottom makes an excellent trap. Fish oil such as tuna fish oil is very attractive to earwigs, or vegetable oil with a drop of bacon grease can be used. These traps are most effective if sunk into the ground so the top of the can is at soil level. Dump captured earwigs and refill cans with oil. </p>
+        
+        <p>  Other common types of traps are a rolled-up newspaper, corrugated cardboard, bamboo tubes, or a short piece of hose. Place these traps on the soil near plants just before dark and shake accumulated earwigs out into a pail of soapy water in the morning. Earwigs can also be dropped into a sturdy plastic bag and crushed. Continue these procedures every day until you are no longer catching earwigs. </p> 
+                <img class="img-fluid-content" src='/PMG/IMAGES/F/I-DM-FAUR-TR.003.jpg' alt='A low-sided can sunk into the ground and filled with vegetable oil and a drop of fish oil. Credit: Mary Louise Flint' title='A low-sided can sunk into the ground and filled with vegetable oil and a drop of fish oil makes a good earwig trap. Credit: Mary Louise Flint'>
+                <figcaption >A low-sided can sunk into the ground and filled with vegetable oil and a drop of fish oil makes a good earwig trap. Credit: Mary Louise Flint</figcaption>
+            
+                                    <!-- CSE:27/2 -->
+                                
+                                <!-- cot:1/cse:52/muc:2-->
+                                <iframe class="iframe-content" src="https://www.youtube.com/embed/42yz-hV0sSI?si=Yksr4FWqDAY1H_H8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
+
+<figcaption>How to Trap Earwigs (2:25)</figcaption>
+
+<h3>Sanitation and Other Controls</h3>
+        <p>Complement the trapping program by removing refuge sites for earwigs, such as ivy, weeds, piles of rubbish, and leaves. Never allow heavy ground cover such as ivy to grow near vegetable gardens. Watch out for mulches; they often harbor earwigs. Natural enemies including toads, birds, and other predators may play an important role in some gardens. Chickens and ducks will consume many earwigs.</p>
+        
+        <p>  For fruit trees keep weeds, brush, and suckers away from the base of the trunk throughout the year, as this overgrowth provides refuge for earwigs. Monitor populations with folded newspapers or burlap bags placed at the base of trees. On the lower trunks of older fruit trees, carefully scrape off all loose bark. Trunks can be treated with Tanglefoot, a sticky substance that prevents earwigs from climbing up the trunks to reach ripening stone fruit. Also, keeping fruit trees properly pruned, thinning heavy crops, and picking fruit as soon as it ripens will help keep earwigs from becoming pests. Remember that earwigs can be beneficial in trees when they are feeding on aphids, so keeping them out isn’t always recommended unless the tree produces soft fruit.</p>
+        
+        <h3>Chemical Control</h3>
+       <p>Where insecticides are desired, those containing <a href="/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=64">spinosad</a> (e.g., SluggoPlus baits or spinosad sprays) are the most effective, environmentally sound products. However, baits often aren’t very effective where there are other attractive food sources. Sprinkle baits around susceptible plants before they become infested or around the foundation of the house where earwigs may be entering. Dampening the bait after application may soften it and make it more attractive. Once earwigs are in susceptible plants or in fruit trees with ripening fruit, baits are unlikely to control the problem. Other more toxic insecticides are available, including <a href="/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=111">carbaryl</a>*, but aren’t usually needed if the cultural practices above are followed. </p>
+    
+<p>For best effect and to protect bees, apply at night and before the infestation is severe, following all label directions and making sure the product is labeled for use around any plants that may be treated. Combine the use of insecticides with the trapping and sanitation procedures described above. </p>
+
+        
+      <h3>Inside the Home</h3>
+        <p>Indoors, earwigs can be swept or vacuumed up; be sure to kill and dispose of them promptly so they won’t reinvade. If earwigs are a regular problem in a building, inspect the area to see how they are getting into the house and seal up cracks and entry points. Remove materials outside the perimeter of the building that could provide harborage, such as ivy growing up walls, ground cover, bark mulches, debris (especially leaves in gutters), wood piles, leaf litter, piles of newspapers, or other organic matter. </p>
+        
+        <p>  Also, keep water and moisture away from the structure by repairing drain spouts, grading the area so water drains away from the structure, and ventilating crawl spaces to minimize moisture. Insecticide treatments indoors aren’t recommended, since they will do little to prevent invasions. If earwigs are attracted to outdoor lighting, use yellow or sodium vapor lightbulbs, which are less attractive to these insects.</p>
+		
+		<p>*As of August 1, 2020, pesticides containing the active ingredient carbaryl are restricted use materials in California. A valid pesticide applicator’s license is required for their possession and use. For more information see the <a href="https://www.cdpr.ca.gov/docs/county/cacltrs/penfltrs/penf2020/202010.htm">California Department of Pesticide Regulation website</a>.</p> 
+                                            <div class="alert alert-warning mt-3">The pesticide information on this page may become out of date as products and active ingredients change or become unavailable. Some of the pesticides listed are only available for use by licensed pesticide applicators. No endorsements of named products are intended, nor is criticism implied of products not mentioned.</div>
+                                        
+                                        <h2 id="REFERENCES_266_1">References</h2>
+                                    
+                                <!-- cot:1/cse:266/muc:1-->
+                                <p>Flint, M. L. 1998. <a href="/IPMPROJECT/ADS/manual_gardenfarms.html"><i>Pests
+of the Garden and Small Farm</i></a>. 2nd ed. Oakland: Univ. Calif. Agric. Nat.
+Res. Publ. 3332.</p>
+      <p>Moore, W. S., C. S. Koehler, and P. Svihra. Aug. 1994. HortScript #7. <i>Earwigs
+          and Their Control.</i> Univ. Calif. Coop. Ext. Marin County.</p> 
+
+                    <h2 id="RESOURCES">Resources</h2>
+                    <ul>
+                        <li><a href="/IPMPROJECT/about_urban.html">About Pest Notes</a></li>
+                        <li><a href="/PMG/glossary.html">Glossary</a></li>
+                        <li><a href="https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/compare-active-ingredients/?conKey=4456">Compare Risks from Pesticides Mentioned</a></li>
+                        <li><a href="/PMG/PESTNOTES/warning.html">WARNING ON THE USE OF PESTICIDES</a></li>
+                        <li><a href="/PMG/PESTNOTES/index.html">List of other Pest Notes</a></li>
+                    </ul>
+
+					
+
+                    <h2 id="PUBLICATIONINFORMATION">Publication Information</h2>
+                    <div class="authors bg-color-light-blue">
+                        <img src="https://ipm.ucanr.edu/assets_v7/images/uc-peer-reviewed.png" title="UC Peer Reviewed Logo" alt="UC Peer Reviewed Logo">
+                        <p><strong>Pest Notes</strong>: Earwigs</p>
+                        <p><strong>UC ANR Publication 74102</strong></p>
+                        
+                            <p><strong>Author(s)</strong></p>
+                            
+                                    <p>M.L. Flint (emeritus), UC IPM and Entomology, UC Davis</p>
+                                
+                    </div>
+                </div>
+            </div>
+        </div>
+</main>
+
+<meta property="og:url"                content="https://ipm.ucanr.edu/home-and-landscape/earwigs/" />
+<meta property="og:type"               content="website" />
+<meta property="og:title"              content="Earwigs / Home and Landscape / UC Statewide IPM Program (UC IPM)" />
+<meta property="og:description"        content="Earwigs are among the most readily recognized insect pests in home gardens. Although earwigs can devastate seedling vegetables or annual flowers and often seriously damage maturing soft fruit or corn silks, they also have a beneficial role in the landscape and have been shown to be important predators of aphids. 
+      
+Although several species occur, the most common in California gardens is the European earwig, Forficula auricularia, which was accidentally introduced into North America from Europe in the early 1900s. The striped earwig, Labidura riparia, occurs in Southern California and can annoy residents when it is attracted to lights. It has a very disagreeable odor when crushed. However, the striped earwig doesn&rsquo;t damage plants." />
+<meta property="og:image"              content="https://ipm.ucanr.edu/PMG/IMAGES/E/I-DM-EANN-AD.004banner.jpg" />
+
+<script>
+    //$(document).ready(function () {
+       // /*
+       // $("#collapseExample").on("hide.bs.collapse", function(){
+       //   $("#multiCollapseExampleText").html('<span class="glyphicon glyphicon-collapse-down"></span> Open');
+       // });
+       // */
+        //$("#collapseExample").on("show.bs.collapse", function () {
+            //$("#multiCollapseExampleText").html('');
+        //});
+    //}); 
+
+    const expandQuickTips = (e, contentId, expandLinkId, gradientClass) => {
+    e.preventDefault();
+    const content = document.getElementById(contentId); //content div to expand/collapse
+    const expandLink = document.getElementById(expandLinkId); //expand link el
+
+    content.classList.remove(gradientClass); // css for gradient
+    content.style.maxHeight = 'none';
+    expandLink.style.display = 'none';
+};
+
+// intially hide content
+const setInitQuickTipsHeight = (contentId,expandLinkId) => {
+    const expandLink = document.getElementById(expandLinkId); //expand link el
+    const content = document.getElementById(contentId); 
+    const totalHeight = content.scrollHeight; 
+    const initialHeight = totalHeight * 0.25; 
+    const threshold = 200;
+    if (totalHeight > threshold) {
+        content.style.maxHeight = initialHeight + 'px';
+        content.style.overflow = 'hidden';
+    } else {
+        content.style.maxHeight = totalHeight + 'px'; 
+        expandLink.style.display = 'none';
+    }
+};
+setInitQuickTipsHeight('calloutBody','expandContent');
+</script><!-- INF10\footer-v5.cfm -->
+
+<!-- # WWW03\Templates\WWW_footerNav_3_2023.cfm -->
+
+
+
+
+
+<footer class="footer-old">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-3 col-md-3 col-sm-6">
+        <h2 class="h3">Managing Pests</h2>
+        <ul class="footer-links-wrap">
+          <li><a href="/agriculture/">Agriculture</a></li>
+          <li><a href="/home-and-landscape/">Home and Landscape</a></li>
+          <li><a href="/natural-area-pests/">Natural Area Pests</a></li>
+          <li><a href="/GENERAL/pesticides.html">Pesticide Safety</a></li>
+          <li><a href="/invasive-and-exotic-pests/">Invasive and Exotic Pests</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-3 col-sm-6">
+        <h2 class="h3">About</h2>
+        <ul class="footer-links-wrap">
+          <li><a href="/about/">About UC IPM</a></li>
+          <li><a href="/highlights/">Annual Reports</a></li>
+          <li><a href="/strategic-plan/">UC IPM Strategic Plan</a></li>
+          <li><a href="/IPMPROJECT/programs.html">UC IPM Programs</a></li>
+          <li><a href="/what-is-ipm/">What is IPM?</a></li>
+          <li><a href="/whats-new/">What's New</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-3 col-sm-6">
+        <h2 class="h3">Resources</h2>
+        <ul class="footer-links-wrap">
+          <li><a href="/PMG/glossary.html">Glossary</a></li>
+          <li><a href="/GENERAL/links.html">Links</a></li>
+          <li><a href="/GENERAL/pesticides.html">Pesticide Information</a></li>
+          <li><a href="/IPMPROJECT/pubsmenu.html">Publications and Newsletter</a></li>
+          <li><a href="/IPMPROJECT/recursos-espanol.html"><span lang="es">Recursos en espa&ntilde;ol</span></a></li>
+          <li><a href="/IPMPROJECT/workshops.html">Trainings and Events</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-3 col-sm-6">
+        <h2 class="h3">Get In Touch</h2>
+        <ul class="footer-links-wrap">
+          <li><a href="mailto:ipm-webmaster@ucanr.edu?subject=RE: Earwigs">Contact Us</a></li>
+          <li><a href="mailto:ipm-webmaster@ucanr.edu?subject=Feedback: Earwigs">Feedback</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="footer-secondary">
+  <div class="container">
+    <div class="row">
+      <div class="col-12 footer-secondary-content-wrap">
+        <img src="/assets_v7/images/logo/anr.png" alt="UC IPM logo with an outline of the state of california in the back drop and the UC ANR logo below." width="500px" class="mt-3 mb-3">
+        <div>
+          <div class="footer-icons">
+            
+            <a href="https://www.linkedin.com/showcase/uc-integrated-pest-management/" aria-label="Follow UC IPM on Linkedin"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.youtube.com/user/UCIPM" aria-label="Follow UC IPM on Youtube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.instagram.com/ucipm/" aria-label="Follow UC IPM on Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/UCIPM/" aria-label="Follow UC IPM on Facebook"><i class="fab fa-facebook-square"></i></a>
+          </div>
+        </div>
+        <div class="footer-secondary-link-wrap" role="region" aria-label="UC IPM Home and Landscape specific social media options">
+          <span class="footer-secondary-bolded-text">Home and Landscape: </span><a href="https://www.instagram.com/ucipmurban/">Instagram</a> | <a href="https://www.facebook.com/ucipmurban/">Facebook</a></div>
+        <div class="footer-secondary-link-wrap" role="region" aria-label="Copyright, usage notices and other links.">
+          <a href="/GENERAL/copyright.html">Use Permissions and Citations</a>
+          |
+          <a href="/nondiscrimination-statements/">Nondiscrimination Statement</a>
+          |
+          <a href="/GENERAL/acknowledgments.html">Acknowledgements</a>
+          |
+          <a href="/accessibility/">Accessibility</a>
+          |
+          <a href="https://ucanr.edu/?privacyStatement">Privacy Statement</a>
+          |
+          <a href="/ADMIN/">Staff-Only Page</a>
+          
+          <p class="small fc-uc-dark-blue mt-5">&copy;1996&mdash;2026 Statewide IPM Program, Agriculture and Natural Resources, University of California Regents of the University of California unless otherwise noted.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+	<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js" integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+" crossorigin="anonymous"></script>
+
+
+<script async src="https://siteimproveanalytics.com/js/siteanalyze_8343.js"></script>
+
+
+
+</body>
+</html>

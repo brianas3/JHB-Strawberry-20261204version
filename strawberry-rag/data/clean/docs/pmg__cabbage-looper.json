@@ -1,0 +1,279 @@
+{
+  "doc_id": "pmg__cabbage-looper",
+  "url": "https://ipm.ucanr.edu/agriculture/strawberry/cabbage-looper/",
+  "final_url": "https://ipm.ucanr.edu/agriculture/strawberry/cabbage-looper/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+  "source_tier": "supplementary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pmg",
+  "discovered_from": "https://ipm.ucanr.edu/agriculture/strawberry/",
+  "link_text": "Cabbage Looper",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Cabbage Looper",
+  "pest_group": "loopers",
+  "strawberry_specific": true,
+  "fetched_at": "2026-10-23T10:23:37+00:00",
+  "raw_path": "data/raw/html/pmg__cabbage-looper.html",
+  "raw_sha256": "92da5b8660d9d2c659bfd342f4f991efaf849311f39eb61a6707bbc900b097c4",
+  "title": "Cabbage Looper",
+  "template": "pmg",
+  "scientific_name": null,
+  "dates": {
+    "text_updated_raw": "Text Updated: 07/18",
+    "text_updated": "2018-07",
+    "treatment_table_updated_raw": "Treatment Table Updated: 07/18",
+    "treatment_table_updated": "2018-07",
+    "updated": "2018-07"
+  },
+  "publication": "UC IPM Pest Management Guidelines: Strawberry UC ANR Publication 3468",
+  "authors": [
+    "F.G. Zalom (emeritus), Entomology, UC Davis",
+    "M.P. Bolda, UC Cooperative Extension Santa Cruz County",
+    "S.K. Dara, UC Cooperative Extension Santa Barbara County",
+    "S.V. Joseph, Entomology, University of Georgia"
+  ],
+  "acknowledgements": [
+    "A.D. Howell, UC Cooperative Extension Ventura County (Lewis mite)",
+    "P.A. Phillips (emeritus), UC Cooperative Extension Ventura County",
+    "N.C. Toscano, Entomology, UC Riverside"
+  ],
+  "sections": [
+    {
+      "heading_path": [
+        "Description of the Pest"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Loopers are green caterpillars that have a narrow, white stripe along each side and several narrow lines down the back; they move with a characteristic arching or looping motion with the help of three pairs of true legs in the front and three pairs of false legs towards the end. Eggs are similar in appearance to corn earworm eggs but are flatter and laid singly on the undersides of leaflets. Adult moths have brown, mottled forewings marked in the center with a small, silver figure 8."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Young larvae feed primarily on the undersides of leaves, skeletonizing them. High numbers can damage fruit but this is very uncommon."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Insecticide applications for loopers are seldom necessary in strawberries because they are frequently controlled by naturally occurring parasitic wasps and seldom feed on fruit. If insecticide applications are necessary, time them to egg hatch."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Biological Control"
+      ],
+      "category": "biological_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Loopers are commonly controlled by parasitic wasps Hyposoter exiguae, Copidosoma truncatellum, and Trichogramma spp., and by outbreaks of nuclear polyhedrosis virus."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Organically Acceptable Methods"
+      ],
+      "category": "organic_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use biological controls, as well as sprays of Bacillus thuringiensis and the Entrust formulation of spinosad on organically certified strawberries."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Monitoring and Treatment Decisions"
+      ],
+      "category": "monitoring",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cabbage looper is most likely to become a pest in strawberries when the field is planted next to lettuce fields. There are no established treatment thresholds for cabbage loopers in strawberries. If an insecticide application is necessary, the preferred practice is to apply Bacillus thuringiensis just after egg hatch. Eggs are often found when monitoring mites with a leaf-brushing machine. Save a few leaves with eggs and observe when egg hatch begins and apply an insecticide. When monitoring other pests, look for signs of looper feeding such as leaflets with holes, feces, and caterpillars feeding at the edge of a hole."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Monitoring and Treatment Decisions"
+      ],
+      "category": "chemical_control",
+      "blocks": [
+        {
+          "type": "table_note",
+          "text": "Not all registered pesticides are listed. The following are ranked with the pesticides having the greatest IPM value listed first—the most effective and least harmful to natural enemies, honey bees, and the environment are at the top of the table. When choosing a pesticide, consider information relating to air and water quality, resistance management, and the pesticide's properties and application timing. Always read the label of the product being used."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option A: BACILLUS THURINGIENSIS ssp. KURSTAKI#\n- Example trade name: Various products; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: 11A\nComments: Use when loopers are in the first or second instar stage. Apply to plants when they are dry."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option B: BACILLUS THURINGIENSIS ssp. AIZAWAI#\n- Example trade name: Agree WG; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: 11A"
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option C: SPINOSAD\n- Example trade name: Entrust)#; Amount per acre: 1.25–2 oz; REI‡ (hours): 4; PHI‡ (days): 1\n- Example trade name: Success; Amount per acre: 4–6 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5\nComments: Most effective against younger larvae. Rotate to an insecticide with a different mode of action after two successive applications. Maintaining proper pH of the spray tank water is critical for maximum efficacy. Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option D: METHOXYFENOZIDE\n- Example trade name: Intrepid 2F; Amount per acre: 6–12 fl oz; REI‡ (hours): 4; PHI‡ (days): 3\nMode-of-action group: 18"
+        },
+        {
+          "type": "table_note",
+          "text": "‡\nRestricted entry interval (REI) is the number of hours (unless otherwise noted) from treatment until the treated area can be safely entered without protective clothing. Preharvest interval (PHI) is the number of days from treatment to harvest. In some cases, the REI exceeds the PHI. The longer of two intervals is the minimum time that must elapse before harvest.\n#\nAcceptable for use on organically grown produce.\n[1]\nRotate insecticides with a different mode-of-action group number, and do not use products with the same mode-of-action group number more than twice per season to help prevent the development of resistance. For example, the organophosphates have a group number of 1B; insecticides with a 1B group number should be alternated with insecticides that have a group number other than 1B. Mode-of-action group numbers for insecticides and miticides (un=unknown or uncertain mode of action) are assigned by IRAC (Insecticide Resistance Action Committee)."
+        }
+      ]
+    }
+  ],
+  "treatments": [
+    {
+      "label": "A",
+      "group": "",
+      "active_ingredient": "BACILLUS THURINGIENSIS ssp. KURSTAKI#",
+      "products": [
+        {
+          "trade_name": "Various products",
+          "Amount per acre": "Label rates",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "11A",
+      "comments": "Use when loopers are in the first or second instar stage. Apply to plants when they are dry.",
+      "notes": [],
+      "text": "Treatment option A: BACILLUS THURINGIENSIS ssp. KURSTAKI#\n- Example trade name: Various products; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: 11A\nComments: Use when loopers are in the first or second instar stage. Apply to plants when they are dry."
+    },
+    {
+      "label": "B",
+      "group": "",
+      "active_ingredient": "BACILLUS THURINGIENSIS ssp. AIZAWAI#",
+      "products": [
+        {
+          "trade_name": "Agree WG",
+          "Amount per acre": "Label rates",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "11A",
+      "comments": "",
+      "notes": [],
+      "text": "Treatment option B: BACILLUS THURINGIENSIS ssp. AIZAWAI#\n- Example trade name: Agree WG; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: 11A"
+    },
+    {
+      "label": "C",
+      "group": "",
+      "active_ingredient": "SPINOSAD",
+      "products": [
+        {
+          "trade_name": "Entrust)#",
+          "Amount per acre": "1.25–2 oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "1"
+        },
+        {
+          "trade_name": "Success",
+          "Amount per acre": "4–6 fl oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "1"
+        }
+      ],
+      "mode_of_action": "5",
+      "comments": "Most effective against younger larvae. Rotate to an insecticide with a different mode of action after two successive applications. Maintaining proper pH of the spray tank water is critical for maximum efficacy. Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging.",
+      "notes": [],
+      "text": "Treatment option C: SPINOSAD\n- Example trade name: Entrust)#; Amount per acre: 1.25–2 oz; REI‡ (hours): 4; PHI‡ (days): 1\n- Example trade name: Success; Amount per acre: 4–6 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5\nComments: Most effective against younger larvae. Rotate to an insecticide with a different mode of action after two successive applications. Maintaining proper pH of the spray tank water is critical for maximum efficacy. Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+    },
+    {
+      "label": "D",
+      "group": "",
+      "active_ingredient": "METHOXYFENOZIDE",
+      "products": [
+        {
+          "trade_name": "Intrepid 2F",
+          "Amount per acre": "6–12 fl oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "3"
+        }
+      ],
+      "mode_of_action": "18",
+      "comments": "",
+      "notes": [],
+      "text": "Treatment option D: METHOXYFENOZIDE\n- Example trade name: Intrepid 2F; Amount per acre: 6–12 fl oz; REI‡ (hours): 4; PHI‡ (days): 3\nMode-of-action group: 18"
+    }
+  ],
+  "references": [],
+  "notices": [],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TRNI-LV.038.html",
+      "text": "Loopers"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TRNI-LV.043.html",
+      "text": "characteristic arching or looping motion"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TRNI-EG.011.html",
+      "text": "Eggs"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TRNI-AD.003.html",
+      "text": "Adult moths"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/caterpillar-hyposoter-parasitoid/",
+      "text": "Hyposoter exiguae"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TRNI-CT.008.html",
+      "text": "Copidosoma truncatellum"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/trichogramma-parasitoids/",
+      "text": "Trichogramma"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TRNI-NP.010.html",
+      "text": "nuclear polyhedrosis virus"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/agriculture/strawberry/Relative-Toxicities-of-Insecticides-and-Miticides-Used-in-Strawberry-to-Natural-Enemies-and-Honey-Bees/",
+      "text": "least harmful to natural enemies, honey bees"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/mitigation/",
+      "text": "environment"
+    },
+    {
+      "url": "http://irac-online.org/",
+      "text": "IRAC (Insecticide Resistance Action Committee)"
+    }
+  ],
+  "content_sha256": "09260e92fe923a6bc5588fe89ebb3f186be07fbcc38c857a44adde888a37db89",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

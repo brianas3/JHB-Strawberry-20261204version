@@ -1,0 +1,15 @@
+{
+  "county": "Ventura",
+  "pest_group": "nematodes",
+  "date": "2026-11-20",
+  "name": "Nematodes",
+  "basis": "weather",
+  "rules_review": "team draft, pending JH agronomist review",
+  "data_source": "Open-Meteo forecast model for Oxnard (strawberry area) (34.20, -119.18); data CC BY 4.0",
+  "uc_ipm_pages": [
+    "https://ipm.ucanr.edu/home-and-landscape/nematodes/"
+  ],
+  "risk_status": "no_data",
+  "message": "no 7-day mean soil temperature data for this day",
+  "reason": "no 7-day mean soil temperature data for this day"
+}

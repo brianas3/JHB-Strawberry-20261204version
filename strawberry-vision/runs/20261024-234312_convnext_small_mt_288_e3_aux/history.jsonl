@@ -1,0 +1,20 @@
+{"epoch": 1, "train_loss": 3.2409, "val_acc": 0.8384, "val_macro_recall": 0.8508, "seconds": 57.2, "saved": true}
+{"epoch": 2, "train_loss": 1.7745, "val_acc": 0.8852, "val_macro_recall": 0.8882, "seconds": 48.4, "saved": true}
+{"epoch": 3, "train_loss": 1.5785, "val_acc": 0.8787, "val_macro_recall": 0.8831, "seconds": 46.2}
+{"epoch": 4, "train_loss": 1.4713, "val_acc": 0.9011, "val_macro_recall": 0.9044, "seconds": 45.6, "saved": true}
+{"epoch": 5, "train_loss": 1.3912, "val_acc": 0.8982, "val_macro_recall": 0.9008, "seconds": 42.3}
+{"epoch": 6, "train_loss": 1.3425, "val_acc": 0.9015, "val_macro_recall": 0.9032, "seconds": 51.1}
+{"epoch": 7, "train_loss": 1.3135, "val_acc": 0.9116, "val_macro_recall": 0.9133, "seconds": 56.3, "saved": true}
+{"epoch": 8, "train_loss": 1.2875, "val_acc": 0.908, "val_macro_recall": 0.9075, "seconds": 56.0}
+{"epoch": 9, "train_loss": 1.2544, "val_acc": 0.9096, "val_macro_recall": 0.9099, "seconds": 55.5}
+{"epoch": 10, "train_loss": 1.2226, "val_acc": 0.9121, "val_macro_recall": 0.9112, "seconds": 55.7}
+{"epoch": 11, "train_loss": 1.2213, "val_acc": 0.9145, "val_macro_recall": 0.9151, "seconds": 49.2, "saved": true}
+{"epoch": 12, "train_loss": 1.1906, "val_acc": 0.9145, "val_macro_recall": 0.9138, "seconds": 45.3}
+{"epoch": 13, "train_loss": 1.1785, "val_acc": 0.9157, "val_macro_recall": 0.915, "seconds": 48.5}
+{"epoch": 14, "train_loss": 1.1695, "val_acc": 0.9169, "val_macro_recall": 0.915, "seconds": 44.1}
+{"epoch": 15, "train_loss": 1.1605, "val_acc": 0.919, "val_macro_recall": 0.9184, "seconds": 47.4, "saved": true}
+{"epoch": 16, "train_loss": 1.1631, "val_acc": 0.919, "val_macro_recall": 0.9172, "seconds": 47.0}
+{"epoch": 17, "train_loss": 1.1486, "val_acc": 0.9178, "val_macro_recall": 0.9168, "seconds": 44.5}
+{"epoch": 18, "train_loss": 1.15, "val_acc": 0.9202, "val_macro_recall": 0.9196, "seconds": 49.2, "saved": true}
+{"epoch": 19, "train_loss": 1.1449, "val_acc": 0.9198, "val_macro_recall": 0.9193, "seconds": 45.9}
+{"epoch": 20, "train_loss": 1.1435, "val_acc": 0.9198, "val_macro_recall": 0.9193, "seconds": 45.7}

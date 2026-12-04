@@ -1,0 +1,50 @@
+{
+ "request_id": "cd2fcaf9401b",
+ "received_at": "2026-11-09T19:22:34+00:00",
+ "county": "Ventura",
+ "status": "low_confidence",
+ "diagnosis": {
+  "model_version": "bioclip2:20261025-004148_bioclip2_k2_bioclip_ft_large",
+  "plant_part": null,
+  "threshold": 0.1981,
+  "label": "strawberry_whiteflies",
+  "confidence": 0.2247,
+  "image_ok": true,
+  "target_type": "pest_observed",
+  "note": "AI prediction of the invertebrate most likely visible in the photo, not an expert-confirmed diagnosis. The cause of any visible damage is not assessed; confirm in the field.",
+  "reason": null,
+  "abstain": true,
+  "top3": [
+   {
+    "label": "strawberry_whiteflies",
+    "confidence": 0.2247
+   },
+   {
+    "label": "strawberry_earwig_damage",
+    "confidence": 0.2011
+   },
+   {
+    "label": "strawberry_other_invertebrate",
+    "confidence": 0.1321
+   }
+  ],
+  "group": {
+   "name": "small_sap_feeders",
+   "confidence": 0.3456,
+   "members": [
+    "strawberry_whiteflies",
+    "strawberry_aphids",
+    "strawberry_spider_mite"
+   ]
+  },
+  "familiarity": 0.3226,
+  "unfamiliar": true,
+  "source": "vision_service"
+ },
+ "message": "This photo does not look like the photos our model learned from, so it may not show a supported strawberry pest. Please take a close-up of the insect or damage, or ask an expert.",
+ "talk_to_expert": {
+  "recommended": true,
+  "reason": "The photo is unlike the model's training photos.",
+  "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+ }
+}

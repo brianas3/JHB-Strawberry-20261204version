@@ -1,0 +1,37 @@
+{
+  "request_id": "ffa398276b62",
+  "received_at": "2026-10-24T07:37:33+00:00",
+  "county": "Monterey",
+  "status": "low_confidence",
+  "diagnosis": {
+    "label": "strawberry_thrips",
+    "confidence": 0.41,
+    "pest_group": "thrips",
+    "display_name": "Thrips",
+    "source": "provided"
+  },
+  "advice": {
+    "type": "diagnosis",
+    "diagnosis": {
+      "label": "strawberry_thrips",
+      "confidence": 0.41,
+      "pest_group": "thrips",
+      "display_name": "Thrips"
+    },
+    "status": "low_confidence",
+    "message": "The photo might show thrips, but we are not sure enough to advise. Please take another clear photo or have an expert look at the plant.",
+    "talk_to_expert": {
+      "recommended": true,
+      "reason": "Photo confidence 41% is below 73%.",
+      "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+    },
+    "generated_at": "2026-10-24T07:37:33+00:00"
+  },
+  "talk_to_expert": {
+    "recommended": true,
+    "reason": "Photo confidence 41% is below 73%.",
+    "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+  },
+  "risk": null,
+  "message": "The photo might show thrips, but we are not sure enough to advise. Please take another clear photo or have an expert look at the plant."
+}

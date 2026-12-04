@@ -1,0 +1,36 @@
+{
+  "model_version": "bioclip2:20261025-010852_bioclip2_k3_bioclip_ft_large_aux",
+  "plant_part": null,
+  "threshold": 0.2461,
+  "label": "strawberry_spider_mite",
+  "confidence": 0.9861,
+  "image_ok": true,
+  "target_type": "pest_observed",
+  "note": "AI prediction of the invertebrate most likely visible in the photo, not an expert-confirmed diagnosis. The cause of any visible damage is not assessed; confirm in the field.",
+  "reason": null,
+  "abstain": false,
+  "top3": [
+    {
+      "label": "strawberry_spider_mite",
+      "confidence": 0.9861
+    },
+    {
+      "label": "strawberry_aphids",
+      "confidence": 0.0034
+    },
+    {
+      "label": "strawberry_earwig_damage",
+      "confidence": 0.0009
+    }
+  ],
+  "familiarity": 0.7938,
+  "group": {
+    "name": "small_sap_feeders",
+    "confidence": 0.9909,
+    "members": [
+      "strawberry_spider_mite",
+      "strawberry_aphids",
+      "strawberry_thrips"
+    ]
+  }
+}

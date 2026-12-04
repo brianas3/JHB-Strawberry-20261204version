@@ -1,0 +1,597 @@
+{
+  "run": "20261025-001055_convnext_small_22k_288_e5_22k",
+  "model": "convnext_small_22k",
+  "evaluated": "2026-10-25T11:01:50.289244",
+  "classes": [
+    "strawberry_spider_mite",
+    "strawberry_lygus_damage",
+    "strawberry_aphids",
+    "strawberry_thrips",
+    "strawberry_whiteflies",
+    "strawberry_spotted_wing_drosophila",
+    "strawberry_slug_snail_damage",
+    "strawberry_earwig_damage",
+    "strawberry_leafrollers",
+    "strawberry_armyworms",
+    "strawberry_cutworms",
+    "strawberry_corn_earworm",
+    "strawberry_loopers",
+    "strawberry_root_weevils",
+    "strawberry_spittlebugs",
+    "strawberry_pillbugs_sowbugs",
+    "strawberry_other_invertebrate",
+    "strawberry_healthy",
+    "strawberry_not_invertebrate"
+  ],
+  "temperature": 0.9037,
+  "threshold": {
+    "threshold": 0.5799,
+    "val_coverage": 0.9735,
+    "val_accepted_accuracy": 0.9502,
+    "val_balanced_accepted_accuracy": 0.9502,
+    "target_reached": true,
+    "rule": "plain"
+  },
+  "target_accepted_accuracy": 0.95,
+  "blur_threshold": 54.61,
+  "blur_hard_threshold": 9.99,
+  "knn": {
+    "k": 10,
+    "keep": 0.95,
+    "threshold": 0.6431
+  },
+  "val": {
+    "images": 2456,
+    "accuracy": 0.934,
+    "macro_recall": 0.9365,
+    "classes_present": 19,
+    "top3_accuracy": 0.9678,
+    "ece": 0.0298,
+    "coverage_at_threshold": 0.9422,
+    "accepted_accuracy": 0.9611,
+    "group_accuracy": 0.978,
+    "per_class": {
+      "strawberry_spider_mite": {
+        "support": 147,
+        "recall": 0.9864,
+        "precision": 0.9932,
+        "f1": 0.9898
+      },
+      "strawberry_lygus_damage": {
+        "support": 122,
+        "recall": 0.9836,
+        "precision": 0.96,
+        "f1": 0.9717
+      },
+      "strawberry_aphids": {
+        "support": 146,
+        "recall": 0.8767,
+        "precision": 0.8951,
+        "f1": 0.8858
+      },
+      "strawberry_thrips": {
+        "support": 74,
+        "recall": 0.8784,
+        "precision": 0.9028,
+        "f1": 0.8904
+      },
+      "strawberry_whiteflies": {
+        "support": 202,
+        "recall": 0.9703,
+        "precision": 0.9159,
+        "f1": 0.9423
+      },
+      "strawberry_spotted_wing_drosophila": {
+        "support": 80,
+        "recall": 1.0,
+        "precision": 0.9639,
+        "f1": 0.9816
+      },
+      "strawberry_slug_snail_damage": {
+        "support": 95,
+        "recall": 0.9895,
+        "precision": 1.0,
+        "f1": 0.9947
+      },
+      "strawberry_earwig_damage": {
+        "support": 100,
+        "recall": 0.98,
+        "precision": 0.98,
+        "f1": 0.98
+      },
+      "strawberry_leafrollers": {
+        "support": 101,
+        "recall": 0.8218,
+        "precision": 0.6241,
+        "f1": 0.7094
+      },
+      "strawberry_armyworms": {
+        "support": 155,
+        "recall": 0.4968,
+        "precision": 0.9506,
+        "f1": 0.6525
+      },
+      "strawberry_cutworms": {
+        "support": 107,
+        "recall": 0.972,
+        "precision": 0.9541,
+        "f1": 0.963
+      },
+      "strawberry_corn_earworm": {
+        "support": 107,
+        "recall": 0.9907,
+        "precision": 0.9217,
+        "f1": 0.955
+      },
+      "strawberry_loopers": {
+        "support": 93,
+        "recall": 0.9462,
+        "precision": 0.8,
+        "f1": 0.867
+      },
+      "strawberry_root_weevils": {
+        "support": 92,
+        "recall": 0.9891,
+        "precision": 1.0,
+        "f1": 0.9945
+      },
+      "strawberry_spittlebugs": {
+        "support": 133,
+        "recall": 0.9925,
+        "precision": 0.9778,
+        "f1": 0.9851
+      },
+      "strawberry_pillbugs_sowbugs": {
+        "support": 67,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "strawberry_other_invertebrate": {
+        "support": 158,
+        "recall": 0.9304,
+        "precision": 0.9245,
+        "f1": 0.9274
+      },
+      "strawberry_healthy": {
+        "support": 94,
+        "recall": 1.0,
+        "precision": 0.94,
+        "f1": 0.9691
+      },
+      "strawberry_not_invertebrate": {
+        "support": 383,
+        "recall": 0.9896,
+        "precision": 1.0,
+        "f1": 0.9948
+      }
+    },
+    "ece_before_calibration": 0.0456
+  },
+  "test_labels_not_in_model": {
+    "strawberry_cyclamen_mite": 3
+  },
+  "test": {
+    "images": 3226,
+    "accuracy": 0.9492,
+    "macro_recall": 0.9503,
+    "classes_present": 19,
+    "top3_accuracy": 0.9879,
+    "ece": 0.0327,
+    "coverage_at_threshold": 0.9352,
+    "accepted_accuracy": 0.9761,
+    "group_accuracy": 0.9675,
+    "per_class": {
+      "strawberry_spider_mite": {
+        "support": 148,
+        "recall": 0.9459,
+        "precision": 0.9272,
+        "f1": 0.9365
+      },
+      "strawberry_lygus_damage": {
+        "support": 157,
+        "recall": 0.9682,
+        "precision": 0.9441,
+        "f1": 0.956
+      },
+      "strawberry_aphids": {
+        "support": 201,
+        "recall": 0.8856,
+        "precision": 0.9036,
+        "f1": 0.8945
+      },
+      "strawberry_thrips": {
+        "support": 205,
+        "recall": 0.961,
+        "precision": 0.9336,
+        "f1": 0.9471
+      },
+      "strawberry_whiteflies": {
+        "support": 285,
+        "recall": 0.9368,
+        "precision": 0.9639,
+        "f1": 0.9502
+      },
+      "strawberry_spotted_wing_drosophila": {
+        "support": 141,
+        "recall": 0.9716,
+        "precision": 0.9786,
+        "f1": 0.9751
+      },
+      "strawberry_slug_snail_damage": {
+        "support": 120,
+        "recall": 0.975,
+        "precision": 0.9213,
+        "f1": 0.9474
+      },
+      "strawberry_earwig_damage": {
+        "support": 107,
+        "recall": 0.9907,
+        "precision": 0.955,
+        "f1": 0.9725
+      },
+      "strawberry_leafrollers": {
+        "support": 172,
+        "recall": 0.8895,
+        "precision": 0.9162,
+        "f1": 0.9027
+      },
+      "strawberry_armyworms": {
+        "support": 91,
+        "recall": 0.9231,
+        "precision": 0.9333,
+        "f1": 0.9282
+      },
+      "strawberry_cutworms": {
+        "support": 105,
+        "recall": 0.9238,
+        "precision": 0.9065,
+        "f1": 0.9151
+      },
+      "strawberry_corn_earworm": {
+        "support": 108,
+        "recall": 0.9815,
+        "precision": 0.955,
+        "f1": 0.968
+      },
+      "strawberry_loopers": {
+        "support": 130,
+        "recall": 0.9692,
+        "precision": 0.9403,
+        "f1": 0.9545
+      },
+      "strawberry_root_weevils": {
+        "support": 259,
+        "recall": 0.9382,
+        "precision": 0.9878,
+        "f1": 0.9624
+      },
+      "strawberry_spittlebugs": {
+        "support": 156,
+        "recall": 0.9423,
+        "precision": 0.9735,
+        "f1": 0.9577
+      },
+      "strawberry_pillbugs_sowbugs": {
+        "support": 190,
+        "recall": 0.9632,
+        "precision": 0.9946,
+        "f1": 0.9786
+      },
+      "strawberry_other_invertebrate": {
+        "support": 198,
+        "recall": 0.9091,
+        "precision": 0.8911,
+        "f1": 0.9
+      },
+      "strawberry_healthy": {
+        "support": 104,
+        "recall": 0.9904,
+        "precision": 0.9279,
+        "f1": 0.9581
+      },
+      "strawberry_not_invertebrate": {
+        "support": 349,
+        "recall": 0.9914,
+        "precision": 0.9943,
+        "f1": 0.9928
+      }
+    },
+    "familiar_share": 0.9427,
+    "photo_gate_rejection_rate": 0.0009,
+    "accuracy_by_life_stage": {
+      "adult": {
+        "images": 439,
+        "accuracy": 0.9544
+      },
+      "egg": {
+        "images": 2,
+        "accuracy": 1.0
+      },
+      "larva": {
+        "images": 606,
+        "accuracy": 0.934
+      },
+      "nymph": {
+        "images": 117,
+        "accuracy": 0.8974
+      },
+      "unknown": {
+        "images": 2062,
+        "accuracy": 0.9554
+      }
+    },
+    "accuracy_by_taxon_tier": {
+      "context": 0.8864,
+      "core": 0.9524,
+      "extended": 0.9493,
+      "dataset": 0.9914
+    },
+    "accuracy_by_source": {
+      "inaturalist": {
+        "images": 2877,
+        "accuracy": 0.944
+      },
+      "kaggle_afzaal": {
+        "images": 349,
+        "accuracy": 0.9914
+      }
+    }
+  },
+  "test_context": {
+    "images": 206,
+    "accuracy": 0.8398,
+    "macro_recall": 0.8359,
+    "classes_present": 15,
+    "top3_accuracy": 0.9126,
+    "ece": 0.0801,
+    "coverage_at_threshold": 0.8786,
+    "accepted_accuracy": 0.8895,
+    "group_accuracy": 0.9078,
+    "per_class": {
+      "strawberry_spider_mite": {
+        "support": 15,
+        "recall": 0.6667,
+        "precision": 0.9091,
+        "f1": 0.7692
+      },
+      "strawberry_lygus_damage": {
+        "support": 15,
+        "recall": 0.9333,
+        "precision": 1.0,
+        "f1": 0.9655
+      },
+      "strawberry_aphids": {
+        "support": 74,
+        "recall": 0.8514,
+        "precision": 0.9545,
+        "f1": 0.9
+      },
+      "strawberry_thrips": {
+        "support": 3,
+        "recall": 1.0,
+        "precision": 0.75,
+        "f1": 0.8571
+      },
+      "strawberry_whiteflies": {
+        "support": 17,
+        "recall": 0.8235,
+        "precision": 0.7368,
+        "f1": 0.7778
+      },
+      "strawberry_spotted_wing_drosophila": {
+        "support": 3,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "strawberry_slug_snail_damage": {
+        "support": 4,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "strawberry_earwig_damage": {
+        "support": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "strawberry_leafrollers": {
+        "support": 4,
+        "recall": 0.25,
+        "precision": 1.0,
+        "f1": 0.4
+      },
+      "strawberry_armyworms": {
+        "support": 0,
+        "recall": null,
+        "precision": null,
+        "f1": null
+      },
+      "strawberry_cutworms": {
+        "support": 8,
+        "recall": 1.0,
+        "precision": 0.8889,
+        "f1": 0.9412
+      },
+      "strawberry_corn_earworm": {
+        "support": 12,
+        "recall": 0.75,
+        "precision": 0.8182,
+        "f1": 0.7826
+      },
+      "strawberry_loopers": {
+        "support": 8,
+        "recall": 1.0,
+        "precision": 0.7273,
+        "f1": 0.8421
+      },
+      "strawberry_root_weevils": {
+        "support": 25,
+        "recall": 0.84,
+        "precision": 1.0,
+        "f1": 0.913
+      },
+      "strawberry_spittlebugs": {
+        "support": 13,
+        "recall": 0.9231,
+        "precision": 1.0,
+        "f1": 0.96
+      },
+      "strawberry_pillbugs_sowbugs": {
+        "support": 4,
+        "recall": 0.5,
+        "precision": 0.6667,
+        "f1": 0.5714
+      },
+      "strawberry_other_invertebrate": {
+        "support": 0,
+        "recall": null,
+        "precision": 0.0,
+        "f1": null
+      },
+      "strawberry_healthy": {
+        "support": 0,
+        "recall": null,
+        "precision": 0.0,
+        "f1": null
+      },
+      "strawberry_not_invertebrate": {
+        "support": 0,
+        "recall": null,
+        "precision": 0.0,
+        "f1": null
+      }
+    },
+    "familiar_share": 0.9078,
+    "photo_gate_rejection_rate": 0.0
+  },
+  "test_context_visible": {
+    "images": 167,
+    "accuracy": 0.9461,
+    "macro_recall": 0.9302,
+    "classes_present": 15,
+    "top3_accuracy": 0.994,
+    "ece": 0.0576,
+    "coverage_at_threshold": 0.9162,
+    "accepted_accuracy": 0.9739,
+    "group_accuracy": 0.982,
+    "per_class": {
+      "strawberry_spider_mite": {
+        "support": 8,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "strawberry_lygus_damage": {
+        "support": 12,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "strawberry_aphids": {
+        "support": 64,
+        "recall": 0.9531,
+        "precision": 1.0,
+        "f1": 0.976
+      },
+      "strawberry_thrips": {
+        "support": 3,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "strawberry_whiteflies": {
+        "support": 14,
+        "recall": 1.0,
+        "precision": 0.9333,
+        "f1": 0.9655
+      },
+      "strawberry_spotted_wing_drosophila": {
+        "support": 3,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "strawberry_slug_snail_damage": {
+        "support": 4,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "strawberry_earwig_damage": {
+        "support": 1,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "strawberry_leafrollers": {
+        "support": 4,
+        "recall": 0.25,
+        "precision": 1.0,
+        "f1": 0.4
+      },
+      "strawberry_armyworms": {
+        "support": 0,
+        "recall": null,
+        "precision": null,
+        "f1": null
+      },
+      "strawberry_cutworms": {
+        "support": 8,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "strawberry_corn_earworm": {
+        "support": 12,
+        "recall": 0.75,
+        "precision": 0.8182,
+        "f1": 0.7826
+      },
+      "strawberry_loopers": {
+        "support": 8,
+        "recall": 1.0,
+        "precision": 0.7273,
+        "f1": 0.8421
+      },
+      "strawberry_root_weevils": {
+        "support": 20,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "strawberry_spittlebugs": {
+        "support": 4,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "strawberry_pillbugs_sowbugs": {
+        "support": 2,
+        "recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "strawberry_other_invertebrate": {
+        "support": 0,
+        "recall": null,
+        "precision": 0.0,
+        "f1": null
+      },
+      "strawberry_healthy": {
+        "support": 0,
+        "recall": null,
+        "precision": 0.0,
+        "f1": null
+      },
+      "strawberry_not_invertebrate": {
+        "support": 0,
+        "recall": null,
+        "precision": 0.0,
+        "f1": null
+      }
+    }
+  }
+}

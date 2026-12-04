@@ -1,0 +1,676 @@
+{
+  "run": "20261025-004148_bioclip2_k2_bioclip_ft_large",
+  "created": "2026-10-25T19:43:34",
+  "candidates": 2400,
+  "meeting_target": 290,
+  "r1_thresholds": [
+    0.5142,
+    0.6425,
+    0.7407,
+    0.8565
+  ],
+  "r2_oof_auc": 0.9527,
+  "evaluated": {
+    "selected": {
+      "rule": {
+        "scales": [
+          0.6,
+          0.7
+        ],
+        "trigger_conf": null,
+        "trigger_labels": [],
+        "crop_conf": 0.9,
+        "crop_familiarity": 0.0,
+        "min_agree": 3,
+        "rejector": "R2",
+        "rejector_threshold": 0.5
+      },
+      "val_rescued_precision": 0.9615,
+      "sets": {
+        "val": {
+          "before": {
+            "photos": 2456,
+            "coverage": 0.9491,
+            "accepted_accuracy": 0.9674,
+            "accepted_correct_macro_recall": 0.9185,
+            "accepted_correct_pest_macro_recall": 0.9109,
+            "rescued": 0,
+            "rescued_correct": 0,
+            "rescued_from_confident": 0
+          },
+          "after": {
+            "photos": 2456,
+            "coverage": 0.9703,
+            "accepted_accuracy": 0.9673,
+            "accepted_correct_macro_recall": 0.9417,
+            "accepted_correct_pest_macro_recall": 0.9385,
+            "rescued": 52,
+            "rescued_correct": 50,
+            "rescued_from_confident": 0
+          }
+        },
+        "test": {
+          "before": {
+            "photos": 3226,
+            "coverage": 0.9544,
+            "accepted_accuracy": 0.989,
+            "accepted_correct_macro_recall": 0.9464,
+            "accepted_correct_pest_macro_recall": 0.9419,
+            "rescued": 0,
+            "rescued_correct": 0,
+            "rescued_from_confident": 0
+          },
+          "after": {
+            "photos": 3226,
+            "coverage": 0.9737,
+            "accepted_accuracy": 0.9863,
+            "accepted_correct_macro_recall": 0.9628,
+            "accepted_correct_pest_macro_recall": 0.9614,
+            "rescued": 62,
+            "rescued_correct": 53,
+            "rescued_from_confident": 0
+          }
+        },
+        "test_context": {
+          "before": {
+            "photos": 206,
+            "coverage": 0.932,
+            "accepted_accuracy": 0.901,
+            "accepted_correct_macro_recall": 0.8451,
+            "accepted_correct_pest_macro_recall": 0.8451,
+            "rescued": 0,
+            "rescued_correct": 0,
+            "rescued_from_confident": 0
+          },
+          "after": {
+            "photos": 206,
+            "coverage": 0.966,
+            "accepted_accuracy": 0.9045,
+            "accepted_correct_macro_recall": 0.8931,
+            "accepted_correct_pest_macro_recall": 0.8931,
+            "rescued": 7,
+            "rescued_correct": 7,
+            "rescued_from_confident": 0
+          }
+        },
+        "ood_A_unsupported_pest_cyclamen_broad_mite": {
+          "before": {
+            "photos": 40,
+            "confident_rate": 0.65,
+            "confident_pest_rate": 0.375,
+            "rescued": 0
+          },
+          "after": {
+            "photos": 40,
+            "confident_rate": 0.725,
+            "confident_pest_rate": 0.425,
+            "rescued": 3
+          }
+        },
+        "ood_B_off_topic_reed_gall_mite": {
+          "before": {
+            "photos": 179,
+            "confident_rate": 0.0503,
+            "confident_pest_rate": 0.0503,
+            "rescued": 0
+          },
+          "after": {
+            "photos": 179,
+            "confident_rate": 0.1285,
+            "confident_pest_rate": 0.1285,
+            "rescued": 14
+          }
+        },
+        "ood_C_lookalike_non_target_caterpillars": {
+          "before": {
+            "photos": 31,
+            "confident_rate": 0.5806,
+            "confident_pest_rate": 0.5806,
+            "rescued": 0
+          },
+          "after": {
+            "photos": 31,
+            "confident_rate": 0.6452,
+            "confident_pest_rate": 0.6452,
+            "rescued": 2
+          }
+        }
+      },
+      "ood_gate": {
+        "confident_rate_before": 53,
+        "confident_rate_after": 72,
+        "confident_pest_rate_before": 42,
+        "confident_pest_rate_after": 60,
+        "passes": false
+      }
+    },
+    "most_precise": {
+      "rule": {
+        "scales": [
+          0.7
+        ],
+        "trigger_conf": null,
+        "trigger_labels": [],
+        "crop_conf": 0.9,
+        "crop_familiarity": 0.0,
+        "min_agree": 3,
+        "rejector": "R2",
+        "rejector_threshold": 0.8
+      },
+      "val_rescued_precision": 1.0,
+      "sets": {
+        "val": {
+          "before": {
+            "photos": 2456,
+            "coverage": 0.9491,
+            "accepted_accuracy": 0.9674,
+            "accepted_correct_macro_recall": 0.9185,
+            "accepted_correct_pest_macro_recall": 0.9109,
+            "rescued": 0,
+            "rescued_correct": 0,
+            "rescued_from_confident": 0
+          },
+          "after": {
+            "photos": 2456,
+            "coverage": 0.9597,
+            "accepted_accuracy": 0.9678,
+            "accepted_correct_macro_recall": 0.9307,
+            "accepted_correct_pest_macro_recall": 0.9254,
+            "rescued": 26,
+            "rescued_correct": 26,
+            "rescued_from_confident": 0
+          }
+        },
+        "test": {
+          "before": {
+            "photos": 3226,
+            "coverage": 0.9544,
+            "accepted_accuracy": 0.989,
+            "accepted_correct_macro_recall": 0.9464,
+            "accepted_correct_pest_macro_recall": 0.9419,
+            "rescued": 0,
+            "rescued_correct": 0,
+            "rescued_from_confident": 0
+          },
+          "after": {
+            "photos": 3226,
+            "coverage": 0.9585,
+            "accepted_accuracy": 0.9887,
+            "accepted_correct_macro_recall": 0.9503,
+            "accepted_correct_pest_macro_recall": 0.9465,
+            "rescued": 13,
+            "rescued_correct": 12,
+            "rescued_from_confident": 0
+          }
+        },
+        "test_context": {
+          "before": {
+            "photos": 206,
+            "coverage": 0.932,
+            "accepted_accuracy": 0.901,
+            "accepted_correct_macro_recall": 0.8451,
+            "accepted_correct_pest_macro_recall": 0.8451,
+            "rescued": 0,
+            "rescued_correct": 0,
+            "rescued_from_confident": 0
+          },
+          "after": {
+            "photos": 206,
+            "coverage": 0.9466,
+            "accepted_accuracy": 0.9026,
+            "accepted_correct_macro_recall": 0.8677,
+            "accepted_correct_pest_macro_recall": 0.8677,
+            "rescued": 3,
+            "rescued_correct": 3,
+            "rescued_from_confident": 0
+          }
+        },
+        "ood_A_unsupported_pest_cyclamen_broad_mite": {
+          "before": {
+            "photos": 40,
+            "confident_rate": 0.65,
+            "confident_pest_rate": 0.375,
+            "rescued": 0
+          },
+          "after": {
+            "photos": 40,
+            "confident_rate": 0.65,
+            "confident_pest_rate": 0.375,
+            "rescued": 0
+          }
+        },
+        "ood_B_off_topic_reed_gall_mite": {
+          "before": {
+            "photos": 179,
+            "confident_rate": 0.0503,
+            "confident_pest_rate": 0.0503,
+            "rescued": 0
+          },
+          "after": {
+            "photos": 179,
+            "confident_rate": 0.0615,
+            "confident_pest_rate": 0.0615,
+            "rescued": 2
+          }
+        },
+        "ood_C_lookalike_non_target_caterpillars": {
+          "before": {
+            "photos": 31,
+            "confident_rate": 0.5806,
+            "confident_pest_rate": 0.5806,
+            "rescued": 0
+          },
+          "after": {
+            "photos": 31,
+            "confident_rate": 0.5806,
+            "confident_pest_rate": 0.5806,
+            "rescued": 0
+          }
+        }
+      },
+      "ood_gate": {
+        "confident_rate_before": 53,
+        "confident_rate_after": 55,
+        "confident_pest_rate_before": 42,
+        "confident_pest_rate_after": 44,
+        "passes": false
+      }
+    },
+    "most_precise_none": {
+      "rule": {
+        "scales": [
+          0.5
+        ],
+        "trigger_conf": null,
+        "trigger_labels": [],
+        "crop_conf": 0.5,
+        "crop_familiarity": 0.0,
+        "min_agree": 2,
+        "rejector": "none",
+        "rejector_threshold": null
+      },
+      "val_rescued_precision": 0.9048,
+      "sets": {
+        "val": {
+          "before": {
+            "photos": 2456,
+            "coverage": 0.9491,
+            "accepted_accuracy": 0.9674,
+            "accepted_correct_macro_recall": 0.9185,
+            "accepted_correct_pest_macro_recall": 0.9109,
+            "rescued": 0,
+            "rescued_correct": 0,
+            "rescued_from_confident": 0
+          },
+          "after": {
+            "photos": 2456,
+            "coverage": 0.9577,
+            "accepted_accuracy": 0.9668,
+            "accepted_correct_macro_recall": 0.9274,
+            "accepted_correct_pest_macro_recall": 0.9215,
+            "rescued": 21,
+            "rescued_correct": 19,
+            "rescued_from_confident": 0
+          }
+        },
+        "test": {
+          "before": {
+            "photos": 3226,
+            "coverage": 0.9544,
+            "accepted_accuracy": 0.989,
+            "accepted_correct_macro_recall": 0.9464,
+            "accepted_correct_pest_macro_recall": 0.9419,
+            "rescued": 0,
+            "rescued_correct": 0,
+            "rescued_from_confident": 0
+          },
+          "after": {
+            "photos": 3226,
+            "coverage": 0.9606,
+            "accepted_accuracy": 0.9874,
+            "accepted_correct_macro_recall": 0.9505,
+            "accepted_correct_pest_macro_recall": 0.9468,
+            "rescued": 20,
+            "rescued_correct": 15,
+            "rescued_from_confident": 0
+          }
+        },
+        "test_context": {
+          "before": {
+            "photos": 206,
+            "coverage": 0.932,
+            "accepted_accuracy": 0.901,
+            "accepted_correct_macro_recall": 0.8451,
+            "accepted_correct_pest_macro_recall": 0.8451,
+            "rescued": 0,
+            "rescued_correct": 0,
+            "rescued_from_confident": 0
+          },
+          "after": {
+            "photos": 206,
+            "coverage": 0.9417,
+            "accepted_accuracy": 0.9021,
+            "accepted_correct_macro_recall": 0.8522,
+            "accepted_correct_pest_macro_recall": 0.8522,
+            "rescued": 2,
+            "rescued_correct": 2,
+            "rescued_from_confident": 0
+          }
+        },
+        "ood_A_unsupported_pest_cyclamen_broad_mite": {
+          "before": {
+            "photos": 40,
+            "confident_rate": 0.65,
+            "confident_pest_rate": 0.375,
+            "rescued": 0
+          },
+          "after": {
+            "photos": 40,
+            "confident_rate": 0.7,
+            "confident_pest_rate": 0.4,
+            "rescued": 2
+          }
+        },
+        "ood_B_off_topic_reed_gall_mite": {
+          "before": {
+            "photos": 179,
+            "confident_rate": 0.0503,
+            "confident_pest_rate": 0.0503,
+            "rescued": 0
+          },
+          "after": {
+            "photos": 179,
+            "confident_rate": 0.2235,
+            "confident_pest_rate": 0.2179,
+            "rescued": 31
+          }
+        },
+        "ood_C_lookalike_non_target_caterpillars": {
+          "before": {
+            "photos": 31,
+            "confident_rate": 0.5806,
+            "confident_pest_rate": 0.5806,
+            "rescued": 0
+          },
+          "after": {
+            "photos": 31,
+            "confident_rate": 0.6452,
+            "confident_pest_rate": 0.6452,
+            "rescued": 2
+          }
+        }
+      },
+      "ood_gate": {
+        "confident_rate_before": 53,
+        "confident_rate_after": 88,
+        "confident_pest_rate_before": 42,
+        "confident_pest_rate_after": 75,
+        "passes": false
+      }
+    },
+    "most_precise_R1": {
+      "rule": {
+        "scales": [
+          0.5
+        ],
+        "trigger_conf": null,
+        "trigger_labels": [],
+        "crop_conf": 0.5,
+        "crop_familiarity": 0.0,
+        "min_agree": 3,
+        "rejector": "R1",
+        "rejector_threshold": 0.5142
+      },
+      "val_rescued_precision": 0.9048,
+      "sets": {
+        "val": {
+          "before": {
+            "photos": 2456,
+            "coverage": 0.9491,
+            "accepted_accuracy": 0.9674,
+            "accepted_correct_macro_recall": 0.9185,
+            "accepted_correct_pest_macro_recall": 0.9109,
+            "rescued": 0,
+            "rescued_correct": 0,
+            "rescued_from_confident": 0
+          },
+          "after": {
+            "photos": 2456,
+            "coverage": 0.9577,
+            "accepted_accuracy": 0.9668,
+            "accepted_correct_macro_recall": 0.9275,
+            "accepted_correct_pest_macro_recall": 0.9217,
+            "rescued": 21,
+            "rescued_correct": 19,
+            "rescued_from_confident": 0
+          }
+        },
+        "test": {
+          "before": {
+            "photos": 3226,
+            "coverage": 0.9544,
+            "accepted_accuracy": 0.989,
+            "accepted_correct_macro_recall": 0.9464,
+            "accepted_correct_pest_macro_recall": 0.9419,
+            "rescued": 0,
+            "rescued_correct": 0,
+            "rescued_from_confident": 0
+          },
+          "after": {
+            "photos": 3226,
+            "coverage": 0.9613,
+            "accepted_accuracy": 0.9874,
+            "accepted_correct_macro_recall": 0.951,
+            "accepted_correct_pest_macro_recall": 0.9474,
+            "rescued": 22,
+            "rescued_correct": 17,
+            "rescued_from_confident": 0
+          }
+        },
+        "test_context": {
+          "before": {
+            "photos": 206,
+            "coverage": 0.932,
+            "accepted_accuracy": 0.901,
+            "accepted_correct_macro_recall": 0.8451,
+            "accepted_correct_pest_macro_recall": 0.8451,
+            "rescued": 0,
+            "rescued_correct": 0,
+            "rescued_from_confident": 0
+          },
+          "after": {
+            "photos": 206,
+            "coverage": 0.9417,
+            "accepted_accuracy": 0.9021,
+            "accepted_correct_macro_recall": 0.8522,
+            "accepted_correct_pest_macro_recall": 0.8522,
+            "rescued": 2,
+            "rescued_correct": 2,
+            "rescued_from_confident": 0
+          }
+        },
+        "ood_A_unsupported_pest_cyclamen_broad_mite": {
+          "before": {
+            "photos": 40,
+            "confident_rate": 0.65,
+            "confident_pest_rate": 0.375,
+            "rescued": 0
+          },
+          "after": {
+            "photos": 40,
+            "confident_rate": 0.7,
+            "confident_pest_rate": 0.4,
+            "rescued": 2
+          }
+        },
+        "ood_B_off_topic_reed_gall_mite": {
+          "before": {
+            "photos": 179,
+            "confident_rate": 0.0503,
+            "confident_pest_rate": 0.0503,
+            "rescued": 0
+          },
+          "after": {
+            "photos": 179,
+            "confident_rate": 0.2123,
+            "confident_pest_rate": 0.2067,
+            "rescued": 29
+          }
+        },
+        "ood_C_lookalike_non_target_caterpillars": {
+          "before": {
+            "photos": 31,
+            "confident_rate": 0.5806,
+            "confident_pest_rate": 0.5806,
+            "rescued": 0
+          },
+          "after": {
+            "photos": 31,
+            "confident_rate": 0.6452,
+            "confident_pest_rate": 0.6452,
+            "rescued": 2
+          }
+        }
+      },
+      "ood_gate": {
+        "confident_rate_before": 53,
+        "confident_rate_after": 86,
+        "confident_pest_rate_before": 42,
+        "confident_pest_rate_after": 73,
+        "passes": false
+      }
+    },
+    "most_precise_R2": {
+      "rule": {
+        "scales": [
+          0.7
+        ],
+        "trigger_conf": null,
+        "trigger_labels": [],
+        "crop_conf": 0.9,
+        "crop_familiarity": 0.0,
+        "min_agree": 3,
+        "rejector": "R2",
+        "rejector_threshold": 0.8
+      },
+      "val_rescued_precision": 1.0,
+      "sets": {
+        "val": {
+          "before": {
+            "photos": 2456,
+            "coverage": 0.9491,
+            "accepted_accuracy": 0.9674,
+            "accepted_correct_macro_recall": 0.9185,
+            "accepted_correct_pest_macro_recall": 0.9109,
+            "rescued": 0,
+            "rescued_correct": 0,
+            "rescued_from_confident": 0
+          },
+          "after": {
+            "photos": 2456,
+            "coverage": 0.9597,
+            "accepted_accuracy": 0.9678,
+            "accepted_correct_macro_recall": 0.9307,
+            "accepted_correct_pest_macro_recall": 0.9254,
+            "rescued": 26,
+            "rescued_correct": 26,
+            "rescued_from_confident": 0
+          }
+        },
+        "test": {
+          "before": {
+            "photos": 3226,
+            "coverage": 0.9544,
+            "accepted_accuracy": 0.989,
+            "accepted_correct_macro_recall": 0.9464,
+            "accepted_correct_pest_macro_recall": 0.9419,
+            "rescued": 0,
+            "rescued_correct": 0,
+            "rescued_from_confident": 0
+          },
+          "after": {
+            "photos": 3226,
+            "coverage": 0.9585,
+            "accepted_accuracy": 0.9887,
+            "accepted_correct_macro_recall": 0.9503,
+            "accepted_correct_pest_macro_recall": 0.9465,
+            "rescued": 13,
+            "rescued_correct": 12,
+            "rescued_from_confident": 0
+          }
+        },
+        "test_context": {
+          "before": {
+            "photos": 206,
+            "coverage": 0.932,
+            "accepted_accuracy": 0.901,
+            "accepted_correct_macro_recall": 0.8451,
+            "accepted_correct_pest_macro_recall": 0.8451,
+            "rescued": 0,
+            "rescued_correct": 0,
+            "rescued_from_confident": 0
+          },
+          "after": {
+            "photos": 206,
+            "coverage": 0.9466,
+            "accepted_accuracy": 0.9026,
+            "accepted_correct_macro_recall": 0.8677,
+            "accepted_correct_pest_macro_recall": 0.8677,
+            "rescued": 3,
+            "rescued_correct": 3,
+            "rescued_from_confident": 0
+          }
+        },
+        "ood_A_unsupported_pest_cyclamen_broad_mite": {
+          "before": {
+            "photos": 40,
+            "confident_rate": 0.65,
+            "confident_pest_rate": 0.375,
+            "rescued": 0
+          },
+          "after": {
+            "photos": 40,
+            "confident_rate": 0.65,
+            "confident_pest_rate": 0.375,
+            "rescued": 0
+          }
+        },
+        "ood_B_off_topic_reed_gall_mite": {
+          "before": {
+            "photos": 179,
+            "confident_rate": 0.0503,
+            "confident_pest_rate": 0.0503,
+            "rescued": 0
+          },
+          "after": {
+            "photos": 179,
+            "confident_rate": 0.0615,
+            "confident_pest_rate": 0.0615,
+            "rescued": 2
+          }
+        },
+        "ood_C_lookalike_non_target_caterpillars": {
+          "before": {
+            "photos": 31,
+            "confident_rate": 0.5806,
+            "confident_pest_rate": 0.5806,
+            "rescued": 0
+          },
+          "after": {
+            "photos": 31,
+            "confident_rate": 0.5806,
+            "confident_pest_rate": 0.5806,
+            "rescued": 0
+          }
+        }
+      },
+      "ood_gate": {
+        "confident_rate_before": 53,
+        "confident_rate_after": 55,
+        "confident_pest_rate_before": 42,
+        "confident_pest_rate_after": 44,
+        "passes": false
+      }
+    }
+  }
+}

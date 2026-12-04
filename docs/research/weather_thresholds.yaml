@@ -1,0 +1,708 @@
+# Proposed changes to strawberry-weather/rules.yaml (version 2): one proposal per tier, modifier and default.
+# Companion to weather_thresholds.md (same folder), which has the quotes, the classification of every number and
+# the search log. Written 2026-11-10 by the overnight weather-research worker. strawberry-weather/ was NOT changed:
+# the block owner decides what to apply.
+#
+# HOW TO READ
+# - `tier` is the index in rules.yaml (0 = first tier, checked first); `modifier` is a modifier name; `default` is the
+#   default level. `current` repeats the rule as it is today.
+# - `action`:
+#     keep     = the numbers are already sourced (UC IPM or a citation below); `cite` adds a citation if new.
+#     replace  = change the condition to the cited value(s) in `proposed` (the `cite` keys are in `citations`).
+#     demote   = the tier rests on a number with no source: lower it (to medium, or to a note without a level change
+#                for modifiers) until an expert or field data confirm the number. `proposed` shows the result.
+#     no_rule  = remove the tier (or keep basis none): no source links weather to this pest's damage, or the tier is
+#                redundant once the others are changed.
+#     add      = a new tier for a pest that has none today (only where the literature gives a usable number).
+# - `class` of each current number: a = number stated by UC IPM; b = UC IPM words turned into a number by the team;
+#   c = team draft without any source. See the .md for the quote behind every (a).
+# - Policy used (conservative, written for the owner to accept or change):
+#     P1 a `high` level may rest only on (a) numbers or cited literature values; otherwise demote to medium;
+#     P2 a medium tier with a (b)/(c) number stays only when UC IPM names the mechanism and it is the pest's main
+#        weather signal; it is then flagged `team_number: true`; duplicates and contradicted tiers are removed;
+#     P3 a modifier whose cut-off has no source becomes a note (text only, no level change);
+#     P4 where a source gives a value for the same mechanism, use it, on the matching feature (mean vs daily max);
+#     P5 basis-none pests get a rule only if a source ties a weather variable to the stage that does the damage.
+# - Lab/extension temperatures are constant or mean air temperatures. rules.yaml applies several of them to tmax5_f
+#   (5-day mean of daily HIGHS); `proposed` moves them to tmean5_f (5-day mean of (max+min)/2) where that applies.
+# - New features named in `needs_feature` do not exist in wx/features.py today.
+
+version: 1
+date: "2026-11-10"
+applies_to: "strawberry-weather/rules.yaml version 2 (read-only tonight, not modified)"
+status: "research proposal, pending owner decision and JH agronomist / UCCE review"
+
+evidence_labels:
+  uc_ipm_number: "the pest's top tier rests on a number UC IPM publishes (guideline, Pest Note or UC IPM phenology-model page)"
+  uc_ipm_season: "only the time of year UC IPM gives; weather does not change the level (never above medium)"
+  literature: "the top tier rests on a value from a cited study or extension publication outside UC IPM"
+  no_source: "no rule, or the rule rests only on team numbers"
+
+citations:
+  # --- UC IPM (strawberry Pest Management Guidelines = pmg, Pest Notes = pn, phenology-model pages = model)
+  ucipm_pn_aphids: {title: "Pest Notes: Aphids", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/home-and-landscape/aphids/", type: extension}
+  ucipm_pmg_aphids: {title: "Strawberry PMG: Aphids", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/agriculture/strawberry/aphids/", type: extension}
+  ucipm_gpa_model: {title: "Phenology model: Green Peach Aphid", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/weather/phenology-models-description/green-peach-aphid/", type: model, crop: "potato (Pennsylvania)"}
+  ucipm_pn_armyworms: {title: "Pest Notes: Armyworms", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/home-and-landscape/armyworms/", type: extension}
+  ucipm_pmg_baw: {title: "Strawberry PMG: Beet Armyworm", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/agriculture/strawberry/beet-armyworm/", type: extension}
+  ucipm_baw_model: {title: "Phenology model: Beet Armyworm (Hogg and Gutierrez 1980, Hilgardia 48:1-36)", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/weather/phenology-models-description/beet-armyworm/", type: model, crop: "cotton, Corcoran CA (field)"}
+  ucipm_pn_broad_cyclamen: {title: "Pest Notes: Broad Mite and Cyclamen Mite", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/home-and-landscape/broad-mite-and-cyclamen-mite/", type: extension}
+  ucipm_pmg_cyclamen: {title: "Strawberry PMG: Cyclamen Mite", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/agriculture/strawberry/cyclamen-mite/", type: extension}
+  ucipm_pmg_cew: {title: "Strawberry PMG: Corn Earworm", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/", type: extension}
+  ucipm_cew_model: {title: "Phenology model: Corn Earworm, Cotton Bollworm, Tomato Fruitworm (Hartstack et al. 1976)", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/weather/phenology-models-description/corn-earworm-cotton-bollworm-tomato-fruitworm/", type: model, crop: "College Station TX (field)"}
+  ucipm_pmg_cutworms: {title: "Strawberry PMG: Cutworms", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/agriculture/strawberry/cutworms/", type: extension}
+  ucipm_pn_earwigs: {title: "Pest Notes: Earwigs", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/home-and-landscape/earwigs/", type: extension}
+  ucipm_pmg_earwig: {title: "Strawberry PMG: European Earwig", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/agriculture/strawberry/european-earwig/", type: extension}
+  ucipm_pmg_symphylans: {title: "Strawberry PMG: Garden Symphylans", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/agriculture/strawberry/garden-symphylans/", type: extension}
+  ucipm_pn_hoplia: {title: "Pest Notes: Hoplia Beetle (Publication 7499)", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/home-and-landscape/hoplia-beetle/", type: extension}
+  ucipm_pmg_looper: {title: "Strawberry PMG: Cabbage Looper", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/agriculture/strawberry/cabbage-looper/", type: extension}
+  ucipm_pmg_lygus: {title: "Strawberry PMG: Lygus Bug", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/", type: extension}
+  ucipm_pn_lygus: {title: "Pest Notes: Lygus Bugs", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/home-and-landscape/lygus-bugs/", type: extension}
+  ucipm_lygus_model: {title: "Phenology model: Lygus Bug (Pickel, Welch and Walsh 1990, Santa Cruz County extension publication)", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/weather/phenology-models-description/lygus-bug/", type: model, crop: "strawberry, Santa Cruz County CA (field)"}
+  ucipm_pn_nematodes: {title: "Pest Notes: Nematodes", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/home-and-landscape/nematodes/", type: extension}
+  ucipm_pn_pillbugs: {title: "Pest Notes: Pillbugs and Sowbugs", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/", type: extension}
+  ucipm_pn_snails: {title: "Pest Notes: Snails and Slugs", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/", type: extension}
+  ucipm_pmg_slugs: {title: "Strawberry PMG: Slugs", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/agriculture/strawberry/slugs/", type: extension}
+  ucipm_pn_spider_mites: {title: "Pest Notes: Spider Mites", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/home-and-landscape/spider-mites/", type: extension}
+  ucipm_pmg_lewis_mite: {title: "Strawberry PMG: Lewis Spider Mite", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/", type: extension}
+  ucipm_pmg_spider_mites: {title: "Strawberry PMG: Spider Mites", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/", type: extension}
+  ucipm_tssm_model: {title: "Phenology model: Twospotted Spider Mite (Carey and Bradley 1982, Acarologia 23:333-345)", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/weather/phenology-models-description/twospotted-spider-mite/", type: model, crop: "cotton, Five Points CA (laboratory)"}
+  ucipm_pn_spittlebugs: {title: "Pest Notes: Spittlebugs", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/home-and-landscape/spittlebugs/", type: extension}
+  ucipm_pn_swd: {title: "Pest Notes: Spotted Wing Drosophila", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/home-and-landscape/spotted-wing-drosophila/", type: extension}
+  ucipm_pmg_swd: {title: "Strawberry PMG: Spotted-Wing Drosophila", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/agriculture/strawberry/spotted-wing-drosophila/", type: extension}
+  ucipm_pn_crown_moth: {title: "Pest Notes: Strawberry Crown Moth", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/home-and-landscape/strawberry-crown-moth/", type: extension}
+  ucipm_pmg_leafrollers: {title: "Strawberry PMG: Leafrollers", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/", type: extension}
+  ucipm_pmg_wft: {title: "Strawberry PMG: Western Flower Thrips", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/agriculture/strawberry/western-flower-thrips/", type: extension}
+  ucipm_pn_thrips: {title: "Pest Notes: Thrips", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/home-and-landscape/thrips/", type: extension}
+  ucipm_pn_weevils: {title: "Pest Notes: Weevils", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/home-and-landscape/weevils/", type: extension}
+  ucipm_pn_bvw: {title: "Pest Notes: Black Vine Weevil", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/home-and-landscape/black-vine-weevil/", type: extension}
+  ucipm_pn_wireworms: {title: "Pest Notes: Wireworms", publisher: "UC Statewide IPM Program", url: "https://ipm.ucanr.edu/home-and-landscape/wireworms/", type: extension}
+  # --- Literature (all opened 2026-11-10; DOIs and PubMed IDs re-checked against Crossref / NCBI the same night)
+  bayu2017: {authors: "Bayu MSYI, Ullah MS, Takano Y, Gotoh T", year: 2017, title: "Impact of constant versus fluctuating temperatures on the development and life history parameters of Tetranychus urticae", venue: "Experimental and Applied Acarology 72(3):205-227", doi: "10.1007/s10493-017-0151-9", url: "https://pubmed.ncbi.nlm.nih.gov/28707033", verified: abstract, type: lab}
+  praslicka2004: {authors: "Praslicka J, Huszar J", year: 2004, title: "Influence of temperature and host plants on the development and fecundity of the spider mite Tetranychus urticae", venue: "Plant Protection Science 40(4):141-144", url: "https://www.agriculturejournals.cz/pdfs/pps/2004/04/05.pdf", verified: full_text, type: lab}
+  messelink2020: {authors: "Messelink G, Leman A", year: 2020, title: "Are low humidity levels a limiting factor for spider mite control by phytoseiid predators under fluctuating climatic conditions?", venue: "IOBC-WPRS Bulletin 149:101-102", url: "https://edepot.wur.nl/519096", verified: full_text, type: greenhouse}
+  shibuya2016: {authors: "Shibuya T, Itagaki K, Ueyama S, Hirai N, Endo R", year: 2016, title: "Atmospheric humidity influences oviposition rate of Tetranychus urticae through morphological responses of host Cucumis sativus leaves", venue: "Journal of Economic Entomology 109(1):255-258", doi: "10.1093/jee/tov312", url: "https://pubmed.ncbi.nlm.nih.gov/26511981", verified: abstract, type: lab}
+  ubara2015: {authors: "Ubara M, Osakabe M", year: 2015, title: "Suspension of egg hatching caused by high humidity and submergence in spider mites", venue: "Environmental Entomology 44(4):1210-1219", doi: "10.1093/ee/nvv080", url: "https://pubmed.ncbi.nlm.nih.gov/26314067", verified: abstract, type: lab}
+  okada2021: {authors: "Okada S, Yano S", year: 2021, title: "Oviposition-site shift in phytophagous mites reflects a trade-off between predator avoidance and rainstorm resistance", venue: "Biology Letters 17(3):20200669", doi: "10.1098/rsbl.2020.0669", url: "https://pubmed.ncbi.nlm.nih.gov/33653092", verified: abstract, type: field_and_lab}
+  ximenez2017: {authors: "Ximenez-Embun MG, Castanera P, Ortego F", year: 2017, title: "Drought stress in tomato increases the performance of adapted and non-adapted strains of Tetranychus urticae", venue: "Journal of Insect Physiology 96:73-81", doi: "10.1016/j.jinsphys.2016.10.015", url: "https://pubmed.ncbi.nlm.nih.gov/27789296", verified: abstract, type: lab}
+  stoyenoff2001: {authors: "Stoyenoff JL", year: 2001, title: "Plant washing as a pest management technique for control of aphids", venue: "Journal of Economic Entomology 94(6):1492-1499", url: "https://pubmed.ncbi.nlm.nih.gov/11777054", verified: abstract, type: field, crop: "hibiscus (hose washing, not rain)"}
+  dara2017: {authors: "Dara SK, Fernandez de Soto J", year: 2017, title: "Biology and Management of Spider Mites in Strawberry", venue: "UC Cooperative Extension San Luis Obispo / Santa Barbara", url: "https://ucanr.edu/sites/default/files/2018-05/284203.pdf", verified: full_text, type: extension}
+  vt2021_cyclamen: {authors: "Lopez L, Samtani J, Flanagan R", year: 2021, title: "Cyclamen Mite in Virginia Strawberries (ENTO-451NP)", venue: "Virginia Cooperative Extension", url: "https://ext.vt.edu/content/pubs_ext_vt_edu/en/ENTO/ENTO-451/ENTO-451.html", verified: full_text, type: extension}
+  ncsu_cyclamen: {authors: "Lopez L, Burrack H, Toennisson A", year: "2014, rev. 2024", title: "Cyclamen Mites in Strawberries", venue: "NC State Extension", url: "https://content.ces.ncsu.edu/cyclamen-mites-in-strawberries", verified: full_text, type: extension}
+  uconn_broad_mite: {authors: "Pundt L", year: "2001, rev. 2024", title: "Managing Broad Mites on Greenhouse Crops", venue: "University of Connecticut IPM", url: "https://ipm.cahnr.uconn.edu/ipm-managing-broad-mites-on-greenhouse-crops/", verified: full_text, type: extension}
+  luypaert2014: {authors: "Luypaert G, Witters J, Van Huylenbroeck J, Maes M, De Riek J, De Clercq P", year: 2014, title: "Temperature-dependent development of the broad mite Polyphagotarsonemus latus on Rhododendron simsii", venue: "Experimental and Applied Acarology 63(3):389-400", doi: "10.1007/s10493-014-9777-z", url: "https://pubmed.ncbi.nlm.nih.gov/24509789", verified: abstract, type: lab}
+  ferreira2006: {authors: "Ferreira RCF, de Oliveira JV, Haji FNP, Gondim MGC Jr", year: 2006, title: "Biology, thermal requirements and fertility life table of the broad mite Polyphagotarsonemus latus in grape cv. Italia (in Portuguese)", venue: "Neotropical Entomology 35(1):126-132", doi: "10.1590/s1519-566x2006000100017", url: "https://pubmed.ncbi.nlm.nih.gov/17352078", verified: abstract, type: lab}
+  cooper2012: {authors: "Cooper WR, Spurgeon DW", year: 2012, title: "Temperature dependent development of Lygus hesperus nymphs", venue: "Journal of Economic Entomology 105(3):860-865", doi: "10.1603/ec11312", url: "https://pubmed.ncbi.nlm.nih.gov/22812122", verified: abstract, type: lab}
+  mcdonald1998: {authors: "McDonald JR, Bale JS, Walters KFA", year: 1998, title: "Effect of temperature on development of the Western Flower Thrips, Frankliniella occidentalis", venue: "European Journal of Entomology 95:301-306", url: "https://www.eje.cz/pdfs/eje/1998/02/14.pdf", verified: full_text, type: lab}
+  nondillo2008: {authors: "Nondillo A, Redaelli LR, Botton M, Pinent SM, Gitz R", year: 2008, title: "Thermal requirements and estimate of the annual number of generations of Frankliniella occidentalis on strawberry crop (in Portuguese)", venue: "Neotropical Entomology 37(6):646-650", doi: "10.1590/s1519-566x2008000600004", url: "https://pubmed.ncbi.nlm.nih.gov/19169551", verified: abstract, type: lab, crop: strawberry}
+  uspest_wft: {authors: "Oregon State University IPPC (USPEST.org)", year: "n.d.", title: "Western flower thrips degree-day model (vegetables), validation status: under development", url: "http://www.uspest.org/cgi-bin/ddmodel2.pl?spp=wft&uco=1&shd=0&mkg=0", verified: extension_page, type: model}
+  schneeberger2026: {authors: "Schneeberger L, Mouratidis A, Dekumbis V, Norgrove L, Sutter L", year: 2026, title: "Factors driving thrips pressure across strawberry-growing regions in Switzerland", venue: "Journal of Pest Science", doi: "10.1007/s10340-025-02000-2", url: "https://link.springer.com/article/10.1007/s10340-025-02000-2", verified: full_text, type: field, crop: strawberry}
+  parajulee2007: {authors: "Parajulee MN", year: 2007, title: "Influence of constant temperatures on life history parameters of the cotton aphid, Aphis gossypii, infesting cotton", venue: "Environmental Entomology 36(4):666-672", doi: "10.1603/0046-225x(2007)36[666:ioctol]2.0.co;2", url: "https://pubmed.ncbi.nlm.nih.gov/17716456", verified: abstract, type: lab}
+  bernardi2012: {authors: "Bernardi D, Garcia MS, Botton M, Nava DE", year: 2012, title: "Biology and fertility life table of the green aphid Chaetosiphon fragaefolli on strawberry cultivars", venue: "Journal of Insect Science 12:28", url: "https://pubmed.ncbi.nlm.nih.gov/22958325", verified: abstract, type: lab, crop: strawberry}
+  bernardi2013: {authors: "Bernardi D, Araujo ES, Zawadneak MA, Botton M, Mogor AF, Garcia MS", year: 2013, title: "Aphid species and population dynamics associated with strawberry", venue: "Neotropical Entomology", url: "https://pubmed.ncbi.nlm.nih.gov/27193281", verified: abstract, type: field, crop: strawberry}
+  yuan2026: {authors: "Yuan Q, Dong Z, Ly Z", year: 2026, title: "Humidity modulates the effects of high temperature on the thermal tolerance of 4 aphid species", venue: "Journal of Insect Science", url: "https://pubmed.ncbi.nlm.nih.gov/41707063", verified: abstract, type: lab}
+  tochen2014: {authors: "Tochen S, Dalton DT, Wiman N, Hamm C, Shearer PW, Walton VM", year: 2014, title: "Temperature-related development and population parameters for Drosophila suzukii on cherry and blueberry", venue: "Environmental Entomology 43(2):501-510", doi: "10.1603/EN13200", url: "https://pubmed.ncbi.nlm.nih.gov/24612968", verified: abstract, type: lab}
+  tochen2016: {authors: "Tochen S, Woltz JM, Dalton DT, Lee JC, Wiman NG, Walton VM", year: 2016, title: "Humidity affects populations of Drosophila suzukii in blueberry", venue: "Journal of Applied Entomology", url: "https://ir.library.oregonstate.edu/downloads/qb98mh25h", verified: full_text, type: lab_and_field}
+  ryan2016: {authors: "Ryan GD, Emiljanowicz L, Wilkinson F, Kornya M, Newman JA", year: 2016, title: "Thermal tolerances of the spotted-wing drosophila Drosophila suzukii", venue: "Journal of Economic Entomology 109(2):746-752", doi: "10.1093/jee/tow006", url: "https://pubmed.ncbi.nlm.nih.gov/26880397", verified: abstract, type: lab}
+  enriquez2017: {authors: "Enriquez T, Colinet H", year: 2017, title: "Basal tolerance to heat and cold exposure of the spotted wing drosophila, Drosophila suzukii", venue: "PeerJ 5:e3112", doi: "10.7717/peerj.3112", url: "https://pubmed.ncbi.nlm.nih.gov/28348931", verified: abstract, type: lab}
+  wiman2014: {authors: "Wiman NG, Walton VM, Dalton DT, et al.", year: 2014, title: "Integrating temperature-dependent life table data into a matrix projection model for Drosophila suzukii population estimation", venue: "PLoS ONE 9(9):e106909", doi: "10.1371/journal.pone.0106909", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4156384", verified: full_text, type: model}
+  uspest_swd: {authors: "Coop L, Dreves A (OSU IPPC)", year: 2015, title: "Spotted Wing Drosophila Degree-Day Model (vers. 3)", venue: "USPEST.org", url: "https://uspest.org/wea/swdmodel2.pdf", verified: full_text, type: model}
+  lawton2022: {authors: "Lawton D, Huseth AS, Kennedy GG, Morey AC, Hutchison WD, Reisig DD, et al.", year: 2022, title: "Pest population dynamics are related to a continental overwintering gradient", venue: "PNAS 119(37):e2203230119", doi: "10.1073/pnas.2203230119", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9477387/", verified: full_text, type: model_and_field}
+  morey2012: {authors: "Morey AC, Hutchison WD, Venette RC, Burkness EC", year: 2012, title: "Cold hardiness of Helicoverpa zea pupae", venue: "Environmental Entomology 41(1):172-179", doi: "10.1603/EN11026", url: "https://pubmed.ncbi.nlm.nih.gov/22525073", verified: abstract, type: lab}
+  ncsu_cew: {authors: "Lopez L", year: "2014, rev. 2026", title: "Corn Earworm in Strawberries", venue: "NC State Extension", url: "https://content.ces.ncsu.edu/corn-earworm-in-strawberries", verified: full_text, type: extension, crop: strawberry}
+  capinera_cl: {authors: "Capinera JL", year: "1999, rev. 2017", title: "Cabbage Looper, Trichoplusia ni (EENY-116)", venue: "UF/IFAS EDIS (mirror copy)", url: "https://www.growables.org/informationVeg/documents/CabbageLooper.pdf", verified: full_text, type: extension}
+  capinera_edis_baw: {authors: "Capinera JL", year: "1999, rev. 2017", title: "Beet Armyworm, Spodoptera exigua (EENY105)", venue: "UF/IFAS EDIS (mirror copy)", url: "http://growables.org/informationVeg/documents/BeetArmyworm.pdf", verified: full_text, type: extension}
+  franklin2010: {authors: "Franklin MT, Ritland CE, Myers JH", year: 2010, title: "Genetic analysis of cabbage loopers, Trichoplusia ni, a seasonal migrant in western North America", venue: "Evolutionary Applications 4(1):89-99", doi: "10.1111/j.1752-4571.2010.00135.x", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3352513/", verified: full_text, type: field}
+  varela2008: {authors: "Varela LG, Johnson MW, Strand L, Wilen CA, Pickel C", year: 2008, title: "Light brown apple moth's arrival in California worries commodity groups", venue: "California Agriculture 62(2):57-61", url: "https://californiaagriculture.org/article/109235-light-brown-apple-moth-s-arrival-in-california-worries-commodity-groups.pdf", verified: full_text, type: review}
+  coop2019_lbam: {authors: "Coop L, Barker B (OSU IPPC)", year: 2019, title: "IPPC Model Synthesis Summary: Light Brown Apple Moth Phenology (degree-day) Model v2.0", url: "http://mint.ippc.orst.edu/wea/LBAM_model_analysis2.pdf", verified: full_text, type: model}
+  pnw_crown_moth: {authors: "Pacific Northwest Insect Management Handbook", year: "2015, mod. 2026", title: "Strawberry - Strawberry crown moth", url: "https://pnwhandbooks.org/insect/small-fruit/strawberry/strawberry-strawberry-crown-moth", verified: full_text, type: extension, crop: strawberry}
+  capinera_earwig: {authors: "Capinera JL", year: 2010, title: "European Earwig, Forficula auricularia (EENY483)", venue: "UF/IFAS EDIS", doi: "10.32473/edis-in875-2010", url: "https://ask.ifas.ufl.edu/publication/IN875", verified: full_text, type: review}
+  binns2021: {authors: "Binns M, Hoffmann AA, van Helden M, Heddle T, Hill MP, Macfadyen S, Nash MA, Umina PA", year: 2021, title: "Lifecycle of the invasive omnivore, Forficula auricularia, in Australian grain growing environments", venue: "Pest Management Science", doi: "10.1002/ps.6206", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7986395", verified: full_text, type: field}
+  lordan2015: {authors: "Lordan J, Alegre S, Moerkens R, Sarasua MJ, Alins G", year: 2015, title: "Phenology and interspecific association of Forficula auricularia and Forficula pubescens in apple orchards", venue: "Spanish Journal of Agricultural Research 13(1):e10-003", doi: "10.5424/sjar/2015131-6814", url: "https://repository.uantwerpen.be/docman/irua/137f0b/470ba4dd.pdf", verified: full_text, type: field}
+  ahdb_slugs: {authors: "AHDB (UK)", year: "n.d.", title: "What conditions favour slugs?", venue: "AHDB Knowledge Library", url: "https://potatoes.ahdb.org.uk/knowledge-library/what-conditions-favour-slugs", verified: full_text, type: extension}
+  kozlowski2011: {authors: "Kozlowski J, Jaskulska M, Kaluski T, Kozlowska M", year: 2011, title: "The effect of temperature and humidity on the grazing activity of Deroceras reticulatum and the damage to rape plants", venue: "Folia Malacologica 19(4)", doi: "10.2478/v10125-011-0017-4", url: "https://doi.org/10.2478/v10125-011-0017-4", verified: abstract, type: lab}
+  willis2008: {authors: "Willis JC, Bohan DA, Powers SJ, Choi YH, Park J, Gussin E", year: 2008, title: "The importance of temperature and moisture to the egg-laying behaviour of a pest slug, Deroceras reticulatum", venue: "Annals of Applied Biology 153(1):105-115", doi: "10.1111/j.1744-7348.2008.00242.x", url: "https://researchportal.ukhsa.gov.uk/en/publications/the-importance-of-temperature-and-moisture-to-the-egg-laying-beha", verified: abstract, type: lab}
+  willis2006: {authors: "Willis JC, Bohan DA, Choi YH, Conrad KF, Semenov MA", year: 2006, title: "Use of an individual-based model to forecast the effect of climate change on the dynamics, abundance and geographical range of the pest slug Deroceras reticulatum in the UK", venue: "Global Change Biology 12(9):1643-1657", doi: "10.1111/j.1365-2486.2006.01201.x", url: "https://researchportal.ukhsa.gov.uk/en/publications/use-of-an-individual-based-model-to-forecast-the-effect-of-climat", verified: abstract, type: model}
+  price2024: {authors: "Price CSV, Harris WE, Forbes E, Walters KFA", year: 2024, title: "Spatial aggregations of the grey field slug Deroceras reticulatum are unstable under abnormally high soil moisture conditions", venue: "Insects 15(10):819", doi: "10.3390/insects15100819", url: "https://doi.org/10.3390/insects15100819", verified: abstract, type: lab_and_field}
+  dekle_cornu: {authors: "Dekle GW, Fasulo TR", year: "2001 (current web version)", title: "Brown Garden Snail, Cornu aspersum (EENY240)", venue: "UF/IFAS EDIS", url: "https://ask.ifas.ufl.edu/publication/IN396", verified: full_text, type: extension}
+  smigel2008: {authors: "Smigel JT, Gibbs AG", year: 2008, title: "Conglobation in the pill bug, Armadillidium vulgare, as a water conservation mechanism", venue: "Journal of Insect Science 8:44", doi: "10.1673/031.008.4401", url: "https://doi.org/10.1673/031.008.4401", verified: abstract, type: lab}
+  franklin_pillbug: {authors: "Franklin JA, Byron MA, Gillett-Kaufman JL", year: "n.d.", title: "Pillbug, Roly-Poly, Woodlouse Armadillidium vulgare (EENY630)", venue: "UF/IFAS EDIS", url: "https://edis.ifas.ufl.edu/publication/IN1099", verified: full_text, type: extension}
+  lago2023: {authors: "Lago C, Gimenez-Romero A, Morente M, Matias MA, Moreno A, Fereres A", year: 2023, title: "Degree-day-based model to predict egg hatching of Philaenus spumarius", venue: "Environmental Entomology", doi: "10.1093/ee/nvad013", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10272708", verified: full_text, type: field_and_model}
+  chartois2023: {authors: "Chartois M, Mesmin X, Quiquerez I, Borgomano S, Farigoule P, et al.", year: 2023, title: "Environmental factors driving the abundance of Philaenus spumarius in mesomediterranean habitats of Corsica (France)", venue: "Scientific Reports 13", doi: "10.1038/s41598-023-28601-4", url: "https://www.nature.com/articles/s41598-023-28601-4", verified: full_text, type: field}
+  beal2021: {authors: "Beal DJ, Cooper ML, Daugherty MP, Purcell AH, Almeida RPP", year: 2021, title: "Seasonal abundance and infectivity of Philaenus spumarius, a vector of Xylella fastidiosa in California vineyards", venue: "Environmental Entomology 50(2):467-476", doi: "10.1093/ee/nvaa178", url: "https://doi.org/10.1093/ee/nvaa178", verified: abstract, type: field}
+  umble2006: {authors: "Umble J, Dufour R, Fisher G, Fisher J, Leap J, Van Horn M", year: 2006, title: "Symphylans: Soil Pest Management Options (ATTRA IP283)", venue: "NCAT / ATTRA", url: "https://www.ncat.org/publication/symphylans", verified: full_text, type: extension}
+  brouwer2021: {authors: "Brouwer B, Diehl B, et al.", year: 2021, title: "Biology and Management of Wireworms in Western Washington (FS364E)", venue: "Washington State University Extension", url: "https://wpcdn.web.wsu.edu/wp-extension/uploads/sites/2056/2023/06/FS364E.pdf", verified: full_text, type: extension}
+  barsics2013: {authors: "Barsics F, Haubruge E, Verheggen FJ", year: 2013, title: "Wireworms' management: an overview of the existing methods, with particular regards to Agriotes spp.", venue: "Insects 4(1):117-152", doi: "10.3390/insects4010117", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4553433/", verified: full_text, type: review}
+  goodell1989: {authors: "Goodell PB, Ferris H", year: 1989, title: "Influence of environmental factors on the hatch and survival of Meloidogyne incognita", venue: "Journal of Nematology 21(3):328-334", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2618941", verified: abstract, type: lab}
+  vrain1978: {authors: "Vrain TC, Barker KR, Holtzman GI", year: 1978, title: "Influence of low temperature on rate of development of Meloidogyne incognita and M. hapla larvae", venue: "Journal of Nematology 10(2):166-171", url: "https://pubmed.ncbi.nlm.nih.gov/19305832", verified: abstract, type: lab_and_field}
+  ploeg1999: {authors: "Ploeg AT, Maris PC", year: 1999, title: "Effects of temperature on the duration of the life cycle of a Meloidogyne incognita population", venue: "Nematology 1(4):389-393", doi: "10.1163/156854199508388", url: "https://doi.org/10.1163/156854199508388", verified: abstract, type: lab}
+  desaeger_mhapla: {authors: "Desaeger J", year: "n.d. (current web version)", title: "Meloidogyne hapla, the Northern Root-Knot Nematode, in Florida Strawberries and Associated Double-Cropped Vegetables (ENY-070)", venue: "UF/IFAS EDIS", url: "https://ask.ifas.ufl.edu/publication/IN1224", verified: full_text, type: extension, crop: strawberry}
+  lamondia2002: {authors: "LaMondia JA", year: 2002, title: "Seasonal populations of Pratylenchus penetrans and Meloidogyne hapla in strawberry roots", venue: "Journal of Nematology 34(4):409-413", url: "https://pubmed.ncbi.nlm.nih.gov/19265965", verified: abstract, type: field, crop: strawberry}
+  pnw_root_weevil: {authors: "Pacific Northwest Insect Management Handbook", year: "n.d.", title: "Strawberry - Root weevil", url: "https://pnwhandbooks.org/insect/small-fruit/strawberry/strawberry-root-weevil", verified: full_text, type: extension, crop: strawberry}
+  molinar2003: {authors: "Molinar R, Norton M", year: 2003, title: "Hoplia - A New Pest in Strawberries", venue: "UC Cooperative Extension Fresno / Merced", url: "https://ucanr.edu/sites/default/files/2010-08/40473.pdf", verified: full_text, type: field_observation, crop: strawberry}
+
+pests:
+
+  aphids:
+    current_basis: weather
+    proposed_basis: weather
+    evidence_label: uc_ipm_number
+    team_numbers_remaining: false
+    proposals:
+      - tier: 0
+        current: {level: high, when: "month 2-4; tmax5_f 65-80; rh5 >= 65"}
+        class: {month: b, tmax5_f_65_80: a, rh5_65: b}
+        action: demote
+        proposed: {level: medium, when: "month 2-4; tmax5_f 65-80"}
+        cite: [ucipm_pmg_aphids, ucipm_pn_aphids]
+        reason: "UC IPM says 'humidity is high' but gives no value and no study found one (searched aphid RH effects; only extreme-heat work, yuan2026); high may not rest on the team's 65%."
+      - tier: 1
+        current: {level: medium, when: "month 1-5; tmax5_f 65-80"}
+        class: {month: b, tmax5_f_65_80: a}
+        action: keep
+        cite: [ucipm_pmg_aphids, ucipm_pn_aphids, bernardi2013]
+        reason: "UC IPM late-March peak and 65-80 F; a Brazilian strawberry field study also finds a spring peak. Note: 65-80 F is a generic home-garden statement, applied to daily highs by the team."
+      - default: low
+        action: keep
+        reason: "UC IPM: decline in May-June and when hot temperatures arrive."
+
+  armyworms:
+    current_basis: seasonal
+    proposed_basis: seasonal
+    evidence_label: uc_ipm_number
+    team_numbers_remaining: false
+    proposals:
+      - tier: 0
+        current: {level: medium, when: "month 3-10; tmax5_f >= 70"}
+        class: {month: b, tmax5_f_70: b}
+        action: replace
+        proposed: {level: medium, when: "month 3-10; tmean5_f >= 54"}
+        cite: [ucipm_baw_model, ucipm_pmg_baw]
+        reason: "54.0 F is the beet armyworm lower developmental threshold on UC IPM's model page (field, Corcoran CA); 70 F daily high has no source. Meaning: development possible, not damage."
+      - default: low
+        action: keep
+        reason: "Outside the UC IPM seasons or too cool for development."
+
+  broad_and_cyclamen_mites:
+    current_basis: weather
+    proposed_basis: weather
+    evidence_label: literature
+    team_numbers_remaining: false
+    note: "Both mites arrive mainly on infested nursery stock (UC IPM cyclamen mite PMG); weather says only whether conditions suit them, so the rule is capped at medium."
+    proposals:
+      - tier: 0
+        current: {level: high, when: "tmax5_f >= 77; rh5 >= 75 (broad mite)"}
+        class: {tmax5_f_77: b, rh5_75: b}
+        action: replace
+        proposed: {level: medium, when: "tmean5_f 70-80; rh5 >= 80"}
+        cite: [uconn_broad_mite, ferreira2006, luypaert2014]
+        reason: "UConn: 70-80 F with 80-90% RH favour broad mite (greenhouse); Ferreira: fastest growth at 25 C (77 F) mean; both are air/rearing temperatures, so mean not daily high. Capped at medium (not strawberry, presence depends on transplants)."
+      - tier: 1
+        current: {level: high, when: "tmax5_f < 70; rh5 >= 80; leafwet5 >= 40 (cyclamen mite)"}
+        class: {tmax5_f_70: b, rh5_80: b, leafwet5_40: b}
+        action: replace
+        proposed: {level: medium, when: "tmean5_f 60-80; rh5 >= 70"}
+        cite: [vt2021_cyclamen, ncsu_cyclamen]
+        reason: "Virginia strawberry factsheet: optimum 60-80 F with 70-90% RH; leaf wetness has no source and the mites live in folded crown leaves. Capped at medium for the same reason as tier 0. The VT text does not say mean or high; mean chosen (development temperature)."
+      - tier: 2
+        current: {level: medium, when: "tmax5_f >= 70; rh5 >= 70"}
+        class: {tmax5_f_70: b, rh5_70: b}
+        action: no_rule
+        reason: "Team numbers; replaced by the sourced windows of tiers 0 and 1, which are now medium."
+      - tier: 3
+        current: {level: medium, when: "tmax5_f < 70; rh5 >= 75"}
+        class: {tmax5_f_70: b, rh5_75: b}
+        action: no_rule
+        reason: "Team numbers; replaced by tier 1."
+      - default: low
+        action: keep
+        cite: [vt2021_cyclamen, ncsu_cyclamen, luypaert2014]
+        reason: "Dry air (VT: eggs collapse under dry conditions), below about 50 F (NCSU: cyclamen mite reproduction resumes above 50 F) or above 96 F (VT: lethal)."
+
+  corn_earworm:
+    current_basis: weather
+    proposed_basis: weather
+    evidence_label: uc_ipm_number
+    team_numbers_remaining: false
+    proposals:
+      - tier: 0
+        current: {level: high, when: "month 4-6; tmax5_f >= 70"}
+        class: {month_start_4: b, month_end_6: c, tmax5_f_70: b}
+        action: replace
+        proposed: {level: high, when: "month 4-6; tmean5_f >= 55"}
+        cite: [ucipm_pmg_cew, ucipm_cew_model, ncsu_cew]
+        reason: "UC IPM's own temperature for corn earworm in strawberry is the 55 F base (147 DD > 55 F from hatch to 4th instar); the TX model gives 54.7 F. 'Temperatures start to warm' read as mean above the development base. The June end stays a team choice (UC IPM: 'April and later')."
+      - tier: 1
+        current: {level: medium, when: "month 3-6"}
+        class: {month: a}
+        action: keep
+        cite: [ucipm_pmg_cew]
+        reason: "UC IPM: adults emerge early March to mid-April."
+      - modifier: mild_winter
+        current: {shift: 1, min_level: medium, when: "winter_tmean_anom_f >= 1.5"}
+        class: {winter_tmean_anom_f_1_5: b}
+        action: demote
+        proposed: "note only, no level change: 'UC IPM: problems follow a mild winter (this winter was X F warmer than normal)'"
+        cite: [ucipm_pmg_cew, lawton2022, morey2012]
+        reason: "No source for +1.5 F. The literature measures overwintering by soil temperature (pupae die below 0 C, survive at 5 C); a sourced version needs a winter minimum soil-temperature feature and would rarely trigger on the South Coast [inference]."
+        needs_feature: "winter mean minimum soil temperature (Dec-Feb), if the sourced version is wanted"
+      - default: low
+        action: keep
+        reason: "Outside the spring flight."
+
+  cutworms:
+    current_basis: seasonal
+    proposed_basis: seasonal
+    evidence_label: uc_ipm_season
+    team_numbers_remaining: false
+    proposals:
+      - tier: 0
+        current: {level: medium, when: "month in [3,4,5,9,10,11]"}
+        class: {month: b}
+        action: keep
+        cite: [ucipm_pmg_cutworms]
+        reason: "UC IPM: most damage in fall and spring; no source links weather to cutworm damage in California strawberries (the Midwest black cutworm model assumes migrant moths)."
+      - default: low
+        action: keep
+        reason: "Outside the UC IPM damage seasons."
+
+  earwigs:
+    current_basis: weather
+    proposed_basis: seasonal
+    evidence_label: uc_ipm_season
+    team_numbers_remaining: true
+    proposals:
+      - tier: 0
+        current: {level: low, when: "tmax5_f >= 90"}
+        class: {tmax5_f_90: b}
+        action: keep
+        team_number: true
+        cite: [ucipm_pn_earwigs, capinera_earwig]
+        reason: "Direction sourced (UC IPM: inactive in hot summers; Capinera/Chant and McLeod: higher maximum temperatures discourage activity); 90 F is still the team's."
+      - tier: 1
+        current: {level: high, when: "tmean5_f 55-75; rh5 >= 75"}
+        class: {tmean5_f_55_75: b, rh5_75: b}
+        action: no_rule
+        reason: "No source for the band; the RH part is contradicted (Capinera citing Chant and McLeod 1952: high relative humidity seems to suppress movement). UC IPM's 'moist' refers to daytime hiding places, not the air."
+      - tier: 2
+        current: {level: medium, when: "tmean5_f 50-80; rh5 >= 65"}
+        class: {tmean5_f_50_80: b, rh5_65: b}
+        action: demote
+        proposed: {level: medium, when: "month 4-7"}
+        cite: [ucipm_pmg_earwig]
+        reason: "Replace the unsourced weather band by UC IPM's strawberry season ('most destructive as nymphs approach maturity from April to July'): seasonal, capped at medium."
+      - modifier: nymph_season
+        current: {shift: 1, min_level: medium, when: "month 4-7"}
+        class: {month: a}
+        action: no_rule
+        reason: "Becomes tier 2 above (a seasonal tier, so no step up to high)."
+      - default: low
+        action: keep
+        reason: "Outside April-July. UC IPM also says that in mild climates some stay active all year: the page should say so."
+
+  garden_symphylans:
+    current_basis: none
+    proposed_basis: none
+    evidence_label: no_source
+    team_numbers_remaining: false
+    proposals:
+      - tier: none
+        action: no_rule
+        cite: [ucipm_pmg_symphylans, umble2006]
+        reason: "UC IPM ties symphylans to the field (moist organic soil, crop debris). ATTRA gives when they are in the surface soil (warm moist soil, March-November, peak May-June) but no damage link. Option for the agronomist: a seasonal medium in May-June (umble2006)."
+
+  hoplia_beetle:
+    current_basis: seasonal
+    proposed_basis: seasonal
+    evidence_label: uc_ipm_season
+    team_numbers_remaining: false
+    proposals:
+      - tier: 0
+        current: {level: medium, when: "month 3-5"}
+        class: {month: a}
+        action: keep
+        cite: [ucipm_pn_hoplia, molinar2003]
+        reason: "UC IPM: late March to May. UCCE Fresno strawberry flights mid-April to mid-May (1999-2002). No temperature trigger found."
+      - default: low
+        action: keep
+        reason: "Grub damage in fall depends on field history, not weather (molinar2003)."
+
+  loopers:
+    current_basis: none
+    proposed_basis: none
+    evidence_label: no_source
+    team_numbers_remaining: false
+    proposals:
+      - tier: none
+        action: no_rule
+        cite: [ucipm_pmg_looper, capinera_cl, franklin2010]
+        reason: "Development thresholds exist (UC IPM model 50/90 F, lab) but no source ties weather to looper damage in strawberry; UC IPM: a pest mainly next to lettuce fields. Only a qualitative rain -> virus -> fewer loopers effect (Virginia, crucifers)."
+
+  lygus_bugs:
+    current_basis: weather
+    proposed_basis: weather
+    evidence_label: uc_ipm_number
+    team_numbers_remaining: true
+    proposals:
+      - defaults: lygus_biofix_adult
+        current: "04-15"
+        class: b
+        action: keep
+        team_number: true
+        reason: "Fallback only: UC IPM's mid-April is when to START monitoring, not the biofix (first adult found). Label it 'assumed biofix'; field dates replace it (the API already takes them)."
+      - defaults: lygus_biofix_nymph
+        current: "03-01"
+        class: b
+        action: keep
+        team_number: true
+        reason: "Fallback: UC IPM 'eggs laid in January hatch in March'; 1 March is the earliest reading."
+      - tier: 0
+        current: {level: high, when: "lygus_dd_adult 200-330"}
+        class: {dd_252: a, window_200_330: c}
+        action: replace
+        proposed: {level: high, when: "lygus_dd_adult >= 252 and reached at most 7 days ago"}
+        cite: [ucipm_pmg_lygus, ucipm_lygus_model]
+        reason: "252 DD is UC IPM's spray date; no source gives a window around it. The only tolerance on the model page is 'TREAT 5-7 DAYS LATER' (after 799 DD), used here by analogy (class b). Show the days before 252 DD as a dated outlook, not as high."
+        needs_feature: "days since lygus_dd_adult first reached 252"
+      - tier: 1
+        current: {level: high, when: "lygus_dd_nymph 700-900"}
+        class: {dd_799: a, window_700_900: c}
+        action: replace
+        proposed: {level: high, when: "lygus_dd_nymph >= 799 and reached at most 7 days ago"}
+        cite: [ucipm_lygus_model]
+        reason: "Model page: pretreat interval 799 DD from the nymph biofix, then 'TREAT 5-7 DAYS LATER'. The 700-799 part has no source."
+        needs_feature: "days since lygus_dd_nymph first reached 799"
+      - tier: 2
+        current: {level: high, when: "lygus_dd_third 700-900"}
+        class: {dd_799_after_first_spray: a, window_700_900: c}
+        action: replace
+        proposed: {level: high, when: "lygus_dd_adult >= 1051 and reached at most 7 days ago"}
+        cite: [ucipm_lygus_model, ucipm_pmg_lygus]
+        reason: "Model page 'Next time to treat: 1051' DD from the adult biofix (= 252 + 799, same as the PMG third period); computing it directly removes the separate counter."
+        needs_feature: "days since lygus_dd_adult first reached 1051"
+      - tier: 3
+        current: {level: medium, when: "month 3-9"}
+        class: {month: b}
+        action: keep
+        team_number: true
+        cite: [ucipm_pn_lygus, ucipm_pmg_lygus]
+        reason: "Seasonal, already capped at medium; UC IPM: 6-10 overlapping generations, treatments into August."
+      - modifier: wet_winter
+        current: {shift: 1, min_level: medium, when: "month 3-9; winter_rain_pct >= 125"}
+        class: {winter_rain_pct_125: b}
+        action: demote
+        proposed: "note only: 'UC IPM: lygus are most abundant after wetter winters (this winter X% of normal)'"
+        cite: [ucipm_pn_lygus]
+        reason: "Mechanism is UC IPM's (more rain, lusher weeds, more lygus); no study gives a rainfall number (searched L. hesperus rainfall / weed hosts / abundance)."
+      - modifier: south_and_valley
+        current: {shift: -1, min_level: medium, when: "region in [southern_california, central_valley]"}
+        class: {region: a}
+        action: keep
+        cite: [ucipm_pmg_lygus]
+        reason: "UC IPM: rarely a pest in Southern California and the Central Valley."
+      - default: low
+        action: keep
+        reason: "Off-season."
+    not_adopted: "Upper threshold: the strawberry model uses none; Cooper and Spurgeon 2012 (lab) see slower nymph development above 32.2 C (90 F). Not proposed: coastal fields rarely reach it."
+
+  nematodes:
+    current_basis: weather
+    proposed_basis: weather
+    evidence_label: literature
+    team_numbers_remaining: false
+    proposals:
+      - tier: 0
+        current: {level: high, when: "soil_t7_f >= 75"}
+        class: {soil_75: b}
+        action: replace
+        proposed: {level: high, when: "soil_t7_f 68-80"}
+        cite: [desaeger_mhapla, ploeg1999]
+        reason: "M. hapla (UC IPM: the main root-knot nematode of California strawberry) has its optimum for invasion and development at 20-25 C (68-77 F) and a 27 C (80.6 F) mean may prevent development (UF/IFAS strawberry). Above 80 F falls back to medium (M. incognita still completes its life cycle up to 30 C)."
+      - tier: 1
+        current: {level: medium, when: "soil_t7_f >= 64"}
+        class: {soil_64: a}
+        action: keep
+        cite: [ucipm_pn_nematodes, goodell1989, vrain1978, lamondia2002]
+        reason: "UC IPM 64 F; matches the 18 C activity threshold cited by Goodell and Ferris 1989. Question for the agronomist: M. hapla invades roots at 12 C/54 F (vrain1978)."
+      - default: low
+        action: keep
+        reason: "UC IPM: cannot penetrate roots below 64 F (most species)."
+
+  pillbugs_and_sowbugs:
+    current_basis: weather
+    proposed_basis: weather
+    evidence_label: no_source
+    team_numbers_remaining: true
+    proposals:
+      - tier: 0
+        current: {level: high, when: "rain3_mm >= 5"}
+        class: {rain3_5: b}
+        action: demote
+        proposed: {level: medium, when: "rain3_mm >= 5"}
+        team_number: true
+        cite: [ucipm_pn_pillbugs, franklin_pillbug]
+        reason: "Damp soil is UC IPM's mechanism, but no study gives a rain amount (searched isopod activity vs rainfall/soil moisture, strawberry fruit damage); irrigation and mulch decide soil-surface wetness."
+      - tier: 1
+        current: {level: medium, when: "rain7_mm >= 2.5"}
+        class: {rain7_2_5: b}
+        action: no_rule
+        reason: "Unsourced and weaker duplicate of tier 0."
+      - tier: 2
+        current: {level: medium, when: "rh5 >= 85"}
+        class: {rh5_85: b}
+        action: no_rule
+        cite: [smigel2008]
+        reason: "Air RH is a weak proxy for the soil surface; the only number found (water-loss physiology up to 53% RH) is not an activity threshold."
+      - default: low
+        action: keep
+        reason: "Dry weather; irrigation and mulch still decide."
+
+  snails_and_slugs:
+    current_basis: weather
+    proposed_basis: weather
+    evidence_label: literature
+    team_numbers_remaining: true
+    proposals:
+      - tier: 0
+        current: {level: low, when: "tmax5_f < 50"}
+        class: {tmax5_f_50: b}
+        action: replace
+        proposed: {level: low, when: "tmean5_f < 41"}
+        cite: [ahdb_slugs, dekle_cornu, kozlowski2011]
+        reason: "AHDB: active between 5 C and 20 C, gray field slug near freezing; Kozlowski: still feeding and damaging at +1 C. A 50 F daily high is too warm a cut-off."
+      - tier: 1
+        current: {level: high, when: "rain3_mm >= 2.5; tmax5_f < 80"}
+        class: {rain3_2_5: b, tmax5_f_80: b}
+        action: demote
+        proposed: {level: medium, when: "rain3_mm >= 2.5; tmean5_f 41-68"}
+        team_number: true
+        cite: [ahdb_slugs, willis2006, willis2008, price2024]
+        reason: "Temperature replaced by AHDB 5-20 C; the 2.5 mm rain is the team's (no source; Price 2024 found no single weather predictor significant), so not high."
+      - tier: 2
+        current: {level: high, when: "month in [3,4,5,9,10,11]; cloud5 >= 55; rh5 >= 75; tmax5_f < 78"}
+        class: {month: a, cloud5_55: b, rh5_75: b, tmax5_f_78: b}
+        action: no_rule
+        reason: "Cloud and RH numbers unsourced; the literature drives activity by temperature and soil moisture, not cloud. Covered by tier 3 once that tier uses the sourced temperature band."
+      - tier: 3
+        current: {level: medium, when: "month in [3,4,5,9,10,11]; rh5 >= 65; tmax5_f < 85"}
+        class: {month: a, rh5_65: b, tmax5_f_85: b}
+        action: replace
+        proposed: {level: medium, when: "month in [3,4,5,9,10,11]; tmean5_f 41-70"}
+        cite: [ucipm_pmg_slugs, ahdb_slugs, dekle_cornu]
+        reason: "UC IPM: most mobile in fall and spring; snails feed only at 5-21 C (41-70 F, UF/IFAS citing Capinera 2001). The unsourced RH 65% is dropped."
+      - tier: 4
+        current: {level: medium, when: "rh5 >= 80; tmax5_f < 78"}
+        class: {rh5_80: b, tmax5_f_78: b}
+        action: replace
+        proposed: {level: medium, when: "rh5 >= 80; tmean5_f 41-68"}
+        team_number: true
+        cite: [ahdb_slugs]
+        reason: "Temperature now sourced; RH 80% stays a team number (UC IPM: cloudy or foggy days, humid environment under mulch)."
+      - default: low
+        action: keep
+        reason: "UC IPM: estivate in hot, dry periods."
+    note: "Willis et al. 2006: activity 'strongly driven by ambient temperature and soil moisture' (abstract). Choi et al. 2004 (daily temperature and rainfall slug model) could not be opened: not used."
+
+  spider_mites:
+    current_basis: weather
+    proposed_basis: weather
+    evidence_label: uc_ipm_number
+    team_numbers_remaining: false
+    proposals:
+      - tier: 0
+        current: {level: high, when: "mite_gen_days <= 7"}
+        class: {base_53_1: a, dd_216_9: a, days_7: b}
+        action: keep
+        cite: [ucipm_tssm_model, ucipm_pn_spider_mites, bayu2017]
+        reason: "UC IPM model (53.1 F, 216.9 DD egg to egg, lab, cotton); Bayu 2017 confirms 11.6 C at constant temperatures. 7 days = 'less than a week'. Optional: add an 86 F horizontal upper cutoff to the DD sum (praslicka2004: no faster development above 30 C; fecundity drops at 35 C)."
+      - tier: 1
+        current: {level: high, when: "mite_gen_days <= 10; days_since_rain >= 14"}
+        class: {days_10: b, days_since_rain_14: b}
+        action: replace
+        proposed: {level: high, when: "mite_gen_days <= 10; rh5 <= 55"}
+        cite: [ucipm_pmg_lewis_mite, messelink2020, shibuya2016]
+        reason: "'Hot and dry' expressed as dry air: densities up to 3x higher at about 55% than about 80% RH (greenhouse cucumber); oviposition up at VPD 1.9-3.0 kPa (lab). 14 rain-free days ('dusty') has no source. The 10 days is a Lewis mite figure."
+      - tier: 2
+        current: {level: medium, when: "mite_gen_days <= 14"}
+        class: {days_14: b}
+        action: keep
+        cite: [ucipm_pmg_lewis_mite, praslicka2004, dara2017]
+        reason: "Keep the cut-off, fix the reason text: 'about 14 days at 77 F' is Lewis mite egg-to-adult; for twospotted mite the model gives about 9 days at 77 F, and 14 days corresponds to a mean near 69 F (Praslicka: 12 days egg-to-adult at 20 C)."
+      - tier: 3
+        current: {level: medium, when: "et0_7_mm >= 35; tmax5_f >= 72"}
+        class: {et0_35: b, tmax5_f_72: b}
+        action: no_rule
+        cite: [ximenez2017]
+        reason: "Water stress raises mite performance (tomato, lab), but in drip-irrigated strawberry ET0 does not measure plant stress and no source links an ET0 value to it."
+      - modifier: after_rain
+        current: {shift: -1, min_level: medium, when: "rain3_mm >= 5"}
+        class: {rain3_5: b}
+        action: demote
+        proposed: "note only: 'rain can wash mites and eggs off leaves (UC IPM: decline following rain)'"
+        cite: [ucipm_pn_spider_mites, okada2021, ubara2015]
+        reason: "Direction sourced (wash-off), amount not; Tetranychus eggs survive wetting (ubara2015), so the effect may be small."
+      - default: low
+        action: keep
+        reason: "Slow build-up at this week's temperatures."
+    note: "Weather predicts build-up speed only. Damage = counts versus UC IPM thresholds (5 mites per mid-tier leaflet for fall plantings, 10 for summer plantings, 15-20 after harvest starts): monitoring, not weather."
+
+  spittlebugs:
+    current_basis: weather
+    proposed_basis: weather
+    evidence_label: no_source
+    team_numbers_remaining: true
+    proposals:
+      - tier: 0
+        current: {level: high, when: "tmax5_f < 70; rh5 >= 80"}
+        class: {tmax5_f_70: b, rh5_80: b}
+        action: demote
+        proposed: {level: medium, when: "month 2-5; tmax5_f < 70; rh5 >= 80"}
+        team_number: true
+        cite: [ucipm_pn_spittlebugs, beal2021, chartois2023]
+        reason: "'Cool, humid' is supported in direction (Chartois 2023: larger populations in cooler, moister plots) but no source gives a temperature or RH value. Months from California spittle-mass timing (Feb-March masses, adults April-May; North Coast vineyards)."
+      - tier: 1
+        current: {level: medium, when: "tmax5_f < 75; rh5 >= 72"}
+        class: {tmax5_f_75: b, rh5_72: b}
+        action: no_rule
+        reason: "Unsourced and a looser duplicate of tier 0."
+      - default: low
+        action: keep
+        reason: "Warm or dry, or outside the nymph season."
+
+  spotted_wing_drosophila:
+    current_basis: weather
+    proposed_basis: weather
+    evidence_label: uc_ipm_number
+    team_numbers_remaining: false
+    proposals:
+      - tier: 0
+        current: {level: low, when: "tmax5_f >= 91"}
+        class: {tmax5_f_91: a}
+        action: keep
+        cite: [ucipm_pmg_swd, ryan2016, uspest_swd]
+        reason: "UC IPM: egg laying stops at about 91 F; lab/model upper limits 87.6-88 F are constant/mean temperatures, so 91 F as a daily high is consistent."
+      - tier: 1
+        current: {level: high, when: "tmax5_f 60-80; rh5 >= 80; rain7_mm >= 2.5"}
+        class: {tmax5_f_60_80: a, rh5_80: b, rain7_2_5: b}
+        action: replace
+        proposed: {level: high, when: "tmax5_f 60-80; rh5 >= 80"}
+        cite: [ucipm_pn_swd, tochen2016]
+        reason: "RH 80% now sourced (Tochen 2016: more mature eggs at 82 and 94% than at 71% RH, lab at 69 F); the 2.5 mm rain has no source and is dropped."
+      - tier: 2
+        current: {level: high, when: "month in [3,4,5,9,10,11]; tmax5_f 60-80; rh5 >= 70"}
+        class: {month: a, tmax5_f_60_80: a, rh5_70: b}
+        action: keep
+        cite: [ucipm_pn_swd, tochen2016, tochen2014]
+        reason: "RH 70% now sourced (females live 20+ days from 71% RH, under 3 days at 20-33%). Note: UC IPM ties 60-80 F and spring/fall to inland valleys; on the coast flies are trapped most of the year."
+      - tier: 3
+        current: {level: medium, when: "tmax5_f 60-86; rh5 >= 60"}
+        class: {tmax5_f_86: a, rh5_60: b}
+        action: replace
+        proposed: {level: medium, when: "tmax5_f 60-86; rh5 >= 70"}
+        cite: [ucipm_pmg_swd, tochen2016]
+        reason: "No data between 33% and 71% RH; 70% is the lowest humidity with normal survival in Tochen 2016."
+      - default: low
+        action: keep
+        reason: "Too hot, too cool or dry."
+
+  strawberry_crown_moth:
+    current_basis: seasonal
+    proposed_basis: seasonal
+    evidence_label: uc_ipm_season
+    team_numbers_remaining: false
+    proposals:
+      - tier: 0
+        current: {level: medium, when: "month 3-5"}
+        class: {month: b}
+        action: keep
+        cite: [ucipm_pn_crown_moth, pnw_crown_moth]
+        reason: "UC IPM: overwintered larvae feed a few more weeks in spring; Oregon handbook: larvae active April-May. No degree-day model exists."
+      - default: low
+        action: keep
+        reason: "Outside the spring larval period."
+
+  strawberry_leafrollers:
+    current_basis: seasonal
+    proposed_basis: seasonal
+    evidence_label: uc_ipm_season
+    team_numbers_remaining: false
+    proposals:
+      - tier: 0
+        current: {level: medium, when: "month 6-7"}
+        class: {month: a}
+        action: keep
+        cite: [ucipm_pmg_leafrollers]
+        reason: "UC IPM: late June and July contamination (South Coast)."
+      - tier: 1
+        current: {level: medium, when: "month 5-7"}
+        class: {month: b}
+        action: keep
+        cite: [ucipm_pmg_leafrollers]
+        reason: "UC IPM: numbers increase in late spring or early summer."
+      - default: low
+        action: keep
+        cite: [ucipm_pmg_leafrollers, varela2008, coop2019_lbam]
+        reason: "Degree-day models (orange tortrix, omnivorous leafroller) need a trap biofix; LBAM does worse in hot, dry weather (varela2008) but no daily number."
+
+  thrips:
+    current_basis: weather
+    proposed_basis: weather
+    evidence_label: literature
+    team_numbers_remaining: true
+    proposals:
+      - tier: 0
+        current: {level: high, when: "month 5-7; tmax5_f >= 80"}
+        class: {month: a, tmax5_f_80: b}
+        action: no_rule
+        cite: [ucipm_pmg_wft, schneeberger2026]
+        reason: "Its own UC IPM quote says the severe whole-fruit bronzing with hot May-July weather 'is believed to have a physiological cause' (not thrips), and UC IPM says thrips rarely cause economic damage in strawberry. Show it, if at all, as a separate heat-bronzing (disorder) note. 80 F has no source."
+      - tier: 1
+        current: {level: medium, when: "month 3-6; days_since_rain >= 14"}
+        class: {month: b, days_since_rain_14: b}
+        action: keep
+        team_number: true
+        cite: [ucipm_pmg_wft, ucipm_pn_thrips]
+        reason: "UC IPM mechanism (thrips move in when weeds dry up in spring); 14 days is the team's (no source found)."
+      - tier: 2
+        current: {level: medium, when: "month 4-9; tmax5_f >= 70"}
+        class: {month: c, tmax5_f_70: b}
+        action: replace
+        proposed: {level: medium, when: "month 4-9; tmean5_f >= 50"}
+        cite: [nondillo2008, mcdonald1998]
+        reason: "Lower development threshold on strawberry 9.9 C (49.8 F), 211.9 DD C per generation, fastest at 25-28 C (Nondillo 2008). Meaning: development active, not damage."
+      - default: low
+        action: keep
+        reason: "Cool or off-season."
+
+  weevils:
+    current_basis: seasonal
+    proposed_basis: seasonal
+    evidence_label: uc_ipm_season
+    team_numbers_remaining: false
+    proposals:
+      - tier: 0
+        current: {level: medium, when: "month 3-8"}
+        class: {month: b}
+        action: replace
+        proposed: {level: medium, when: "month 3-9"}
+        cite: [ucipm_pn_weevils, ucipm_pn_bvw, pnw_root_weevil]
+        reason: "UC IPM weevils: adult peak spring and summer; UC IPM black vine weevil: peak adults and leaf chewing in summer and early fall; strawberry emergence April-June (PNW)."
+      - default: low
+        action: keep
+        reason: "Low adult activity. Larvae feed on roots in winter (PNW), which weather does not capture."
+
+  wireworms:
+    current_basis: none
+    proposed_basis: weather
+    evidence_label: literature
+    team_numbers_remaining: false
+    proposals:
+      - tier: new
+        action: add
+        proposed: {level: medium, when: "soil_t7_f 50-77"}
+        cite: [brouwer2021, barsics2013, ucipm_pn_wireworms]
+        reason: "WSU: most active at soil temperatures between 50 and 77 F; review: larvae in the upper 20 cm above 10 C with suitable moisture. Means larvae near the roots, not damage (field history after sod or pasture decides); capped at medium. Needs JH approval; otherwise keep no_rule."
+      - default: low
+        action: add
+        proposed: {level: low}
+        reason: "Soil below 50 F or above 77 F: larvae deeper in the soil."

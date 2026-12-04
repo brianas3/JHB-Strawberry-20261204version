@@ -1,0 +1,52 @@
+# HELD-OUT retrieval queries. Written 2026-10-24 before any result was seen and never
+# used for tuning. Use them only to confirm a change chosen on eval/queries.yaml (dev set).
+queries:
+  - q: tiny red dots moving on the underside of strawberry leaves with fine silk
+    expect_pest_groups: [spider_mites]
+  - q: bugs piercing the seeds and making lumpy misshapen berries
+    expect_pest_groups: [lygus_bugs]
+  - q: sticky leaves and a black sooty film on strawberry foliage
+    expect_pest_groups: [aphids, whiteflies]
+  - q: clouds of tiny white flying insects rise when I shake the plants
+    expect_pest_groups: [whiteflies]
+  - q: ripe berries collapse and have small white larvae inside
+    expect_pest_groups: [spotted_wing_drosophila, vinegar_fly]
+  - q: holes eaten in fruit lying on the ground overnight with a shiny residue
+    expect_pest_groups: [snails_and_slugs]
+  - q: young leaves in the crown are crinkled and dwarfed and the plant is stunted
+    expect_pest_groups: [cyclamen_and_broad_mites]
+  - q: green caterpillars that arch their bodies in a loop when they crawl
+    expect_pest_groups: [loopers]
+  - q: caterpillars hiding inside rolled leaves tied together with webbing
+    expect_pest_groups: [leafrollers]
+  - q: fat gray caterpillars curled up in the soil that chew through stems at night
+    expect_pest_groups: [cutworms]
+  - q: brown insects with forceps-like tails found inside the berries
+    expect_pest_groups: [earwigs]
+  - q: plants wilting because legless white grubs ate the roots
+    expect_pest_groups: [root_weevils_and_beetles]
+  - q: slender yellowish insects in the blossoms and bronzed fruit
+    expect_pest_groups: [thrips]
+  - q: microscopic worms causing knots on the roots and poor growth
+    expect_pest_groups: [nematodes]
+  - q: small white soil animals with many legs feeding on the roots
+    expect_pest_groups: [garden_symphylans]
+  - q: hairy caterpillars marching into the field from a neighbouring crop
+    expect_pest_groups: [saltmarsh_caterpillar]
+  - q: a large caterpillar boring into the strawberry fruit
+    expect_pest_groups: [corn_earworm, armyworms]
+  - q: leaves skeletonized by groups of small caterpillars
+    expect_pest_groups: [armyworms, loopers]
+  - q: using pheromone traps to follow moth flights in strawberries
+    expect_pest_groups: [corn_earworm, leafrollers]
+  - q: shaking plants over a tray to count plant bug nymphs and decide when to spray
+    expect_pest_groups: [lygus_bugs]
+    expect_category: monitoring
+  - q: is azadirachtin effective against thrips in strawberries
+    expect_pest_groups: [thrips]
+  - q: woodlice eating strawberries that touch the soil
+    expect_pest_groups: [pillbugs_and_sowbugs]
+  - q: foam on the stems with small green insects inside it
+    expect_pest_groups: [spittlebugs]
+  - q: click beetle larvae tunneling in strawberry beds
+    expect_pest_groups: [wireworms]

@@ -1,0 +1,126 @@
+# Demo scenarios: exactly the sample photos of the test page (kb/static/demo/demo.json) and the two example questions
+# shown live. Run: python -m kb e2e --scenarios eval/demo_scenarios.yaml (scripts/demo_check.sh runs it before a demo).
+# Written 2026-10-25 for production model 20261025-004148_bioclip2_k2_bioclip_ft_large (τ 0.1981).
+#
+# The photos are real test-split images of the vision block (ids and licenses in demo.json), except blurred.jpg, a
+# GaussianBlur(4) copy of spider-mite.jpg made for the photo check. These scenarios check that the demo shows what the
+# presenter expects; accuracy is in strawberry-vision/runs/production/report.md and reports/photo_eval_final_k2_*.md.
+
+api: http://127.0.0.1:8010
+
+scenarios:
+  - id: D1
+    title: Spider mites on a leaf
+    call: analyze
+    photo: kb/static/demo/spider-mite.jpg
+    photo_id: inat-101851797
+    photo_label: strawberry_spider_mite
+    county: Ventura
+    expect: &answered
+      status: answered
+      steps_cited: true
+      risk_status: [ok, not_connected, unavailable]
+      products_pending: true
+      cited_pest_group_any: [spider_mites]
+
+  - id: D2
+    title: Lygus bug
+    call: analyze
+    photo: kb/static/demo/lygus.jpg
+    photo_id: inat-140078001
+    photo_label: strawberry_lygus_damage
+    county: Ventura
+    expect: {<<: *answered, cited_pest_group_any: [lygus_bugs]}
+
+  - id: D3
+    title: Spittle foam on a strawberry stem
+    call: analyze
+    photo: kb/static/demo/spittlebug-foam.jpg
+    photo_id: inat-450715424
+    photo_label: strawberry_spittlebugs
+    county: Ventura
+    expect: {<<: *answered, cited_pest_group_any: [spittlebugs]}
+
+  - id: D4
+    title: Caterpillar in strawberry fruit
+    call: analyze
+    photo: kb/static/demo/corn-earworm.jpg
+    photo_id: inat-2981165
+    photo_label: strawberry_corn_earworm
+    county: Ventura
+    expect: {<<: *answered, cited_pest_group_any: [corn_earworm]}
+
+  - id: D5
+    title: Aphids on a strawberry leaf
+    call: analyze
+    photo: kb/static/demo/aphids.jpg
+    photo_id: inat-102578559
+    photo_label: strawberry_aphids
+    county: Ventura
+    expect: {<<: *answered, cited_pest_group_any: [aphids]}
+
+  - id: D6
+    title: Leaf spot (a disease) → out of scope
+    call: analyze
+    photo: kb/static/demo/leaf-spot.jpg
+    photo_id: afzaal-test-angular_leafspot354
+    photo_label: strawberry_not_invertebrate
+    county: Ventura
+    expect: {status: unknown_label, no_steps: true, expert: true}
+
+  - id: D7
+    title: Strawberry plant, no pest visible
+    call: analyze
+    photo: kb/static/demo/healthy.jpg
+    photo_id: inat-387874623
+    photo_label: strawberry_healthy
+    county: Ventura
+    expect: {status: healthy, message_contains: ["does not confirm the plant is healthy"], no_steps: true}
+
+  - id: D8
+    title: Whitefly (not on the 21-pest list)
+    call: analyze
+    photo: kb/static/demo/whitefly.jpg
+    photo_id: inat-107472233
+    photo_label: strawberry_whiteflies
+    county: Ventura
+    expect: {status: unknown_label, message_contains: [whiteflies], no_steps: true, expert: true}
+
+  - id: D9
+    title: Possible beneficial insect
+    call: analyze
+    photo: kb/static/demo/beneficial.jpg
+    photo_id: inat-720187939
+    photo_label: strawberry_other_invertebrate
+    county: Ventura
+    expect: {status: unknown_label, no_steps: true, expert: true}
+
+  - id: D10
+    title: Unusual photo → familiarity gate → expert
+    call: analyze
+    photo: kb/static/demo/unfamiliar.jpg
+    photo_id: inat-573280294
+    photo_label: strawberry_aphids
+    county: Ventura
+    expect: {status: low_confidence, message_contains: [expert], no_steps: true, expert: true}
+
+  - id: D11
+    title: Blurred photo → new photo needed
+    call: analyze
+    photo: kb/static/demo/blurred.jpg
+    photo_id: synthetic-blur-of-inat-101851797
+    photo_label: strawberry_spider_mite
+    county: Ventura
+    expect: {status: retake_photo, no_steps: true}
+
+  - id: D12
+    title: "Question: control wireworms"
+    call: ask
+    question: How do I control wireworms in strawberries?
+    expect: {status: answered, steps_cited: true, cited_pest_group_any: [wireworms]}
+
+  - id: D13
+    title: "Question: a disease (out of scope)"
+    call: ask
+    question: How do I treat gray mold?
+    expect: {status: not_found, no_steps: true}

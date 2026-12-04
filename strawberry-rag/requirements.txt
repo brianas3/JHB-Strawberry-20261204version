@@ -1,0 +1,17 @@
+# Exact tested versions are in requirements.lock.txt.
+# For a CPU-only install (smaller), install torch first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+PyYAML>=6.0
+chromadb>=1.0,<2
+sentence-transformers>=3.0
+numpy>=1.26
+pytest>=8.0
+jsonschema>=4.20      # tests: contracts/*.schema.json
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+mcp>=2.3,<3
+ruff>=0.6          # lint: .venv/bin/ruff check kb tests scripts

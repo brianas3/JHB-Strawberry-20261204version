@@ -1,0 +1,152 @@
+{
+  "doc_id": "pestnotes__pillbugs-and-sowbugs",
+  "url": "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/",
+  "final_url": "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Notes (Home and Landscape)",
+  "source_tier": "primary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pestnotes",
+  "discovered_from": "https://ipm.ucanr.edu/home-and-landscape/strawberry/",
+  "link_text": "Pillbugs and Sowbugs",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Pillbugs and Sowbugs",
+  "pest_group": "pillbugs_and_sowbugs",
+  "strawberry_specific": false,
+  "fetched_at": "2026-10-23T10:22:55+00:00",
+  "raw_path": "data/raw/html/pestnotes__pillbugs-and-sowbugs.html",
+  "raw_sha256": "dc8c08c9cfb07fa288616076679986a1a3201d44102076f42072689980f9d1a3",
+  "title": "Pillbugs and Sowbugs",
+  "template": "pest_notes",
+  "scientific_name": null,
+  "dates": {},
+  "publication": null,
+  "authors": [],
+  "acknowledgements": [],
+  "sections": [
+    {
+      "heading_path": [],
+      "category": "overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pillbugs (family Armadillididae) and sowbugs (family Porcellionidae) are not insects or true bugs. They are soil-dwelling crustaceans in the order Isopoda (called isopods). They feed primarily on decaying plant material and occur mostly hidden under organic litter or other debris on the ground and beneath low-growing plant parts. They also chew fruit, succulent plant parts, seedlings, and vegetables that touch damp soil."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Identification"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pillbugs and sowbugs are distinguished from insects and other many-legged creatures by the adults having seven pairs of legs. Adult pillbugs and sowbugs have a small head and six small abdominal segments. They have seven relatively large thoracic segments, each having a pair of legs. Adult insects (and often immatures) on the other hand have three pairs of legs, while centipedes and millipedes have many more pairs of legs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pillbugs and sowbugs have a hard, shell-like covering that is made up of a series of segmented plates, a significant difference from the body segments of insects. The body of pillbugs and sowbugs are oblong to oval shaped with an arched or half-domed (convex) back. The top of sowbugs is more flattened in comparison with pillbugs. The adult body of both isopod types is about 1/3 to 3/4 inch long with antennae that are about one-quarter the body length."
+        },
+        {
+          "type": "paragraph",
+          "text": "The young (immatures) are pale yellow to whitish and about 1/12 inch long when they emerge from their mother's brood sac. Older individuals are brown to dark gray but may be blue or purplish if recently molted."
+        },
+        {
+          "type": "paragraph",
+          "text": "Males and females can be distinguished by examining their underside. Males have copulatory organs on the front underside of the thorax. Females lack these appendages and have a pouch on their underside through which when pregnant can be seen eggs or internally hatched young."
+        },
+        {
+          "type": "paragraph",
+          "text": "When disturbed, pillbugs commonly curl into a ball resembling a pill, hence their common name. Sowbugs cannot roll into a ball and commonly scurry away when disturbed. Pillbugs have a smooth rounded rear end. In comparison, sowbugs have distinct appendages protruding from their rear."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Life Cycle"
+      ],
+      "category": "life_cycle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Eggs are retained in a brood sac on the underside of females. Eggs hatch about 1 month after being produced and the young remain in the brood sac for about 2 weeks before they emerge. The young pillbugs and sowbugs molt (shed their covering and grow a newer, larger covering) about every 1 to 2 weeks over a several month period as they grow into adults. Adults can live for 2 to 5 years."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sowbugs and pillbugs feed primarily on decaying plant material and are important decomposers of organic matter. However, they occasionally feed on seedlings, new roots, lower leaves, and fruits or vegetables touching the soil. They sometimes come indoors, which can be nuisance."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Solutions"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If pillbugs or sowbugs are a problem, reduce the amount of decaying organic matter on soil and minimize wetness of the soil surface. Reduce the frequency of irrigation to the extent compatible with healthy plant growth. Irrigate early in the day so surfaces are drier by evening. Keep compost and mulch back from plants and building foundations. Using raised beds or planting boxes, plastic mulch instead of organic material, and drip or furrow irrigation instead of sprinklers usually keeps pillbugs and sowbugs from becoming serious problems. Black plastic mulch may be more effective at discouraging them than white or clear plastic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ways to stop pillbugs and sowbugs from coming inside:"
+        },
+        {
+          "type": "list",
+          "text": "- Install weather stripping and door sweeps (bottom barriers).\n- Keep irrigation water back from foundations especially near entranceways.\n- Modify or reduce habitat around buildings that favors invaders, such as keep plants, mulch and other debris, and other hiding places at least several inches back from foundations and even further back from entranceways.\n- Reduce outside lights’ attraction of invertebrates. For example, reduce brightness, switch to motion-activated security lights instead of always-on lights at night, and experiment with yellow or other-colored lighting.\n- Seal or screen gaps and openings in buildings."
+        },
+        {
+          "type": "paragraph",
+          "text": "For more tips on stopping invertebrates from coming indoors see Integrated Pest Management Checklist for Early Care and Education Programs (PDF) from UC San Francisco."
+        }
+      ]
+    }
+  ],
+  "treatments": [],
+  "references": [
+    "For more information see Colorado Insects of Interest: Pillbug and Common Name: Pillbug, Roly-poly, Woodlouse, Scientific Name: Armadillidium vulgare (Latreille) (Malacostraca: Isopoda: Armadillidiidae).",
+    "Adapted from the publications above and Pests of Landscape Trees and Shrubs: An Integrated Pest Management Guide, University of California Statewide Integrated Pest Management Program (UC IPM)."
+  ],
+  "notices": [
+    "The pesticide information on this page may become out of date as products and active ingredients change or become unavailable. Some of the pesticides listed are only available for use by licensed pesticide applicators. No endorsements of named products are intended, nor is criticism implied of products not mentioned."
+  ],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7472.html",
+      "text": "centipedes and millipedes"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/3.0/us/",
+      "text": "Creative Commons Attribution 3.0 License"
+    },
+    {
+      "url": "https://cchp.ucsf.edu/sites/g/files/tkssra181/f/IPM_Checklist_ECEP_2018.pdf",
+      "text": "Integrated Pest Management Checklist for Early Care and Education Programs"
+    },
+    {
+      "url": "https://wiki.bugwood.org/HPIPM:Pillbug",
+      "text": "Colorado Insects of Interest: Pillbug"
+    },
+    {
+      "url": "http://entnemdept.ufl.edu/creatures/MISC/Armadillidium_vulgare.htm",
+      "text": "Common Name: Pillbug, Roly-poly, Woodlouse, Scientific Name: Armadillidium vulgare (Latreille) (Malacostraca: Isopoda: Armadillidiidae)"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/IPMPROJECT/ADS/manual_landscape.html",
+      "text": "Pests of Landscape Trees and Shrubs: An Integrated Pest Management Guide"
+    }
+  ],
+  "content_sha256": "5c8d7a04f1d3401258ed3548d400fc2070c4f409945efde005e52a7d35041dd1",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

@@ -1,0 +1,111 @@
+{
+  "doc_id": "pestnotes__cutworms",
+  "url": "https://ipm.ucanr.edu/home-and-landscape/cutworms/",
+  "final_url": "https://ipm.ucanr.edu/home-and-landscape/cutworms/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Notes (Home and Landscape)",
+  "source_tier": "primary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pestnotes",
+  "discovered_from": "https://ipm.ucanr.edu/home-and-landscape/strawberry/",
+  "link_text": "Cutworms",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Cutworms",
+  "pest_group": "cutworms",
+  "strawberry_specific": false,
+  "fetched_at": "2026-10-23T10:22:34+00:00",
+  "raw_path": "data/raw/html/pestnotes__cutworms.html",
+  "raw_sha256": "b6db4cdd4d6e96cd6e8f444906c213c19ba312eb8343de59cbe20e9938d63f79",
+  "title": "Cutworms",
+  "template": "pest_notes",
+  "scientific_name": null,
+  "dates": {},
+  "publication": null,
+  "authors": [],
+  "acknowledgements": [],
+  "sections": [
+    {
+      "heading_path": [
+        "Identification"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cutworms are dull brown caterpillars ranging in length from 1 to 2 inches when fully grown. They curl into a C-shape when disturbed. Normally they are found on or just below the soil surface or on lower parts of plants and are commonly active at night. They are smooth skinned and have various markings that blend well with the soil."
+        },
+        {
+          "type": "paragraph",
+          "text": "Black cutworm. The black cutworm is greasy gray with several black bumps or tubercles on each segment. This species may tunnel beneath the soil, dragging parts of plants with it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Variegated cutworm. Mature larvae are 1.5 to 2.0 inch (3.8–5 cm) long with smooth skin. Body color varies from pale gray to dark mottled brown intermixed with red and yellow dots along the dorsum."
+        },
+        {
+          "type": "paragraph",
+          "text": "Granulate cutworm. The granulate cutworm may vary in color but is lighter than the black cutworm and does not tunnel into the soil."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cutworms feed on blossoms and leaves of many ornamental plants and attack most garden crops. They clip off seedling stems near or just below the soil level. A few species chew holes into leaves or bore into heads of lettuce or cole crops. Holes may be chewed in young fruit or vegetables, and fruiting stems wilt and fall. New shoots may be eaten partway through."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Solutions"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cutworms are pests mainly in the spring. Destroy crop residues; keep garden weed-free in winter. Hand-picking at night with a flashlight is very effective. Clip and dispose of infested foliage and blossoms. In vegetable gardens, protect seedlings with cardboard collars, screen, or protective cloth. Always plant a greater stand than desired to allow for some losses by seedling pests. Some damage can be avoided by planting hardy transplants. Climbing cutworms can be kept out of perennial crops such as berries with sticky collars. Larger garden plants may be protected with Bacillus thuringiensis or spinosad sprays. Pesticides are not very effective and not recommended on ornamentals. Provide proper fertilization and water, protect roots and trunks from damage, and prune trees properly when needed."
+        }
+      ]
+    }
+  ],
+  "treatments": [],
+  "references": [],
+  "notices": [
+    "The pesticide information on this page may become out of date as products and active ingredients change or become unavailable. Some of the pesticides listed are only available for use by licensed pesticide applicators. No endorsements of named products are intended, nor is criticism implied of products not mentioned."
+  ],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/A/I-LP-AIPS-LV.004.html",
+      "text": "Black cutworm."
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/I-LP-PSAU-LV.014.html",
+      "text": "Variegated cutworm"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/F/I-LP-FSUB-LV.001.html",
+      "text": "Granulate cutworm"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/protectivecov.html",
+      "text": "protective cloth"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=95",
+      "text": "Bacillus thuringiensis"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=64",
+      "text": "spinosad"
+    }
+  ],
+  "content_sha256": "f57b8713be5b65fb353b66f26f7d11dc844d6633d5ce919b7e548457fec26de1",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

@@ -1,0 +1,1192 @@
+{
+  "run": "20261025-004148_bioclip2_k2_bioclip_ft_large",
+  "baseline": {
+    "val": {
+      "photos": 2456,
+      "coverage": 0.9491,
+      "accepted_accuracy": 0.9674,
+      "accepted_correct_macro_recall": 0.9185,
+      "accepted_correct_pest_macro_recall": 0.9109,
+      "rescued": 0,
+      "rescued_correct": 0,
+      "rescued_from_confident": 0
+    },
+    "test": {
+      "photos": 3226,
+      "coverage": 0.9544,
+      "accepted_accuracy": 0.989,
+      "accepted_correct_macro_recall": 0.9464,
+      "accepted_correct_pest_macro_recall": 0.9419,
+      "rescued": 0,
+      "rescued_correct": 0,
+      "rescued_from_confident": 0
+    },
+    "test_context": {
+      "photos": 206,
+      "coverage": 0.932,
+      "accepted_accuracy": 0.901,
+      "accepted_correct_macro_recall": 0.8451,
+      "accepted_correct_pest_macro_recall": 0.8451,
+      "rescued": 0,
+      "rescued_correct": 0,
+      "rescued_from_confident": 0
+    },
+    "ood_A_unsupported_pest_cyclamen_broad_mite": {
+      "photos": 40,
+      "confident_rate": 0.65,
+      "confident_pest_rate": 0.375,
+      "rescued": 0
+    },
+    "ood_B_off_topic_reed_gall_mite": {
+      "photos": 179,
+      "confident_rate": 0.0503,
+      "confident_pest_rate": 0.0503,
+      "rescued": 0
+    },
+    "ood_C_lookalike_non_target_caterpillars": {
+      "photos": 31,
+      "confident_rate": 0.5806,
+      "confident_pest_rate": 0.5806,
+      "rescued": 0
+    }
+  },
+  "rules": {
+    "selected": null,
+    "plan_criterion_overall_95": {
+      "rule": {
+        "scales": [
+          0.7
+        ],
+        "trigger_conf": null,
+        "trigger_labels": [],
+        "crop_conf": 0.9,
+        "crop_familiarity": 0.6,
+        "min_agree": 1
+      },
+      "val_rescued_precision": 0.6753,
+      "sets": {
+        "val": {
+          "photos": 2456,
+          "coverage": 0.9805,
+          "accepted_accuracy": 0.9581,
+          "accepted_correct_macro_recall": 0.9424,
+          "accepted_correct_pest_macro_recall": 0.9393,
+          "rescued": 77,
+          "rescued_correct": 52,
+          "rescued_from_confident": 0,
+          "crops_per_photo": 6.2,
+          "rescued_examples": [
+            {
+              "id": "inat-725198601",
+              "true": "strawberry_spider_mite",
+              "whole": "strawberry_spider_mite",
+              "rescued_as": "strawberry_spider_mite"
+            },
+            {
+              "id": "inat-550810864",
+              "true": "strawberry_spider_mite",
+              "whole": "strawberry_spider_mite",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-167835723",
+              "true": "strawberry_spider_mite",
+              "whole": "strawberry_spider_mite",
+              "rescued_as": "strawberry_spider_mite"
+            },
+            {
+              "id": "inat-38648421",
+              "true": "strawberry_spider_mite",
+              "whole": "strawberry_spider_mite",
+              "rescued_as": "strawberry_spider_mite"
+            },
+            {
+              "id": "inat-735480611",
+              "true": "strawberry_lygus_damage",
+              "whole": "strawberry_lygus_damage",
+              "rescued_as": "strawberry_lygus_damage"
+            },
+            {
+              "id": "inat-753733992",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_whiteflies",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-665231693",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-665217913",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-665218103",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-559838592",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-339943509",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-277300560",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-385741858",
+              "true": "strawberry_thrips",
+              "whole": "strawberry_thrips",
+              "rescued_as": "strawberry_thrips"
+            },
+            {
+              "id": "inat-262422779",
+              "true": "strawberry_thrips",
+              "whole": "strawberry_thrips",
+              "rescued_as": "strawberry_thrips"
+            },
+            {
+              "id": "inat-725900647",
+              "true": "strawberry_thrips",
+              "whole": "strawberry_thrips",
+              "rescued_as": "strawberry_thrips"
+            },
+            {
+              "id": "inat-627318287",
+              "true": "strawberry_thrips",
+              "whole": "strawberry_other_invertebrate",
+              "rescued_as": "strawberry_thrips"
+            },
+            {
+              "id": "inat-602129375",
+              "true": "strawberry_thrips",
+              "whole": "strawberry_thrips",
+              "rescued_as": "strawberry_thrips"
+            },
+            {
+              "id": "inat-699230540",
+              "true": "strawberry_whiteflies",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-693783829",
+              "true": "strawberry_whiteflies",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_whiteflies"
+            },
+            {
+              "id": "inat-751416100",
+              "true": "strawberry_earwig_damage",
+              "whole": "strawberry_lygus_damage",
+              "rescued_as": "strawberry_earwig_damage"
+            },
+            {
+              "id": "inat-117325561",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_armyworms",
+              "rescued_as": "strawberry_corn_earworm"
+            },
+            {
+              "id": "inat-26036397",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_armyworms",
+              "rescued_as": "strawberry_armyworms"
+            },
+            {
+              "id": "inat-749538457",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_cutworms",
+              "rescued_as": "strawberry_cutworms"
+            },
+            {
+              "id": "inat-743158661",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-743158520",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-743157416",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_whiteflies",
+              "rescued_as": "strawberry_loopers"
+            },
+            {
+              "id": "inat-743157359",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-743155028",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-743154170",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_whiteflies",
+              "rescued_as": "strawberry_loopers"
+            },
+            {
+              "id": "inat-743153080",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_whiteflies"
+            },
+            {
+              "id": "inat-743151788",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-743151739",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-743151645",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-743151627",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-743151440",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-743151191",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_loopers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-743150444",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_loopers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-743150404",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-683900450",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_corn_earworm",
+              "rescued_as": "strawberry_armyworms"
+            },
+            {
+              "id": "inat-265840224",
+              "true": "strawberry_cutworms",
+              "whole": "strawberry_cutworms",
+              "rescued_as": "strawberry_leafrollers"
+            }
+          ]
+        },
+        "test": {
+          "photos": 3226,
+          "coverage": 0.9774,
+          "accepted_accuracy": 0.9848,
+          "accepted_correct_macro_recall": 0.9647,
+          "accepted_correct_pest_macro_recall": 0.9636,
+          "rescued": 74,
+          "rescued_correct": 60,
+          "rescued_from_confident": 0,
+          "crops_per_photo": 6.3,
+          "rescued_examples": [
+            {
+              "id": "inat-484294281",
+              "true": "strawberry_spider_mite",
+              "whole": "strawberry_spider_mite",
+              "rescued_as": "strawberry_spider_mite"
+            },
+            {
+              "id": "inat-484294275",
+              "true": "strawberry_spider_mite",
+              "whole": "strawberry_spider_mite",
+              "rescued_as": "strawberry_spider_mite"
+            },
+            {
+              "id": "inat-210418752",
+              "true": "strawberry_spider_mite",
+              "whole": "strawberry_spider_mite",
+              "rescued_as": "strawberry_spider_mite"
+            },
+            {
+              "id": "inat-630757421",
+              "true": "strawberry_lygus_damage",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-737952213",
+              "true": "strawberry_lygus_damage",
+              "whole": "strawberry_root_weevils",
+              "rescued_as": "strawberry_lygus_damage"
+            },
+            {
+              "id": "inat-733829126",
+              "true": "strawberry_lygus_damage",
+              "whole": "strawberry_other_invertebrate",
+              "rescued_as": "strawberry_lygus_damage"
+            },
+            {
+              "id": "inat-412775850",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-412775895",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-370306088",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-18054641",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-1851616",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_spider_mite",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-1851617",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_thrips",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-676811548",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-392921811",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-392921672",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_corn_earworm",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-333756309",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_spider_mite",
+              "rescued_as": "strawberry_spider_mite"
+            },
+            {
+              "id": "inat-444014549",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-32630265",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-738842575",
+              "true": "strawberry_thrips",
+              "whole": "strawberry_thrips",
+              "rescued_as": "strawberry_thrips"
+            },
+            {
+              "id": "inat-598007336",
+              "true": "strawberry_thrips",
+              "whole": "strawberry_thrips",
+              "rescued_as": "strawberry_thrips"
+            },
+            {
+              "id": "inat-538186309",
+              "true": "strawberry_thrips",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_thrips"
+            },
+            {
+              "id": "inat-538186330",
+              "true": "strawberry_thrips",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-480077595",
+              "true": "strawberry_thrips",
+              "whole": "strawberry_thrips",
+              "rescued_as": "strawberry_thrips"
+            },
+            {
+              "id": "inat-28849188",
+              "true": "strawberry_whiteflies",
+              "whole": "strawberry_whiteflies",
+              "rescued_as": "strawberry_whiteflies"
+            },
+            {
+              "id": "inat-658597249",
+              "true": "strawberry_whiteflies",
+              "whole": "strawberry_whiteflies",
+              "rescued_as": "strawberry_whiteflies"
+            },
+            {
+              "id": "inat-725408568",
+              "true": "strawberry_whiteflies",
+              "whole": "strawberry_whiteflies",
+              "rescued_as": "strawberry_whiteflies"
+            },
+            {
+              "id": "inat-581811257",
+              "true": "strawberry_spotted_wing_drosophila",
+              "whole": "strawberry_spotted_wing_drosophila",
+              "rescued_as": "strawberry_spotted_wing_drosophila"
+            },
+            {
+              "id": "inat-581082733",
+              "true": "strawberry_spotted_wing_drosophila",
+              "whole": "strawberry_corn_earworm",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-724957460",
+              "true": "strawberry_slug_snail_damage",
+              "whole": "strawberry_armyworms",
+              "rescued_as": "strawberry_armyworms"
+            },
+            {
+              "id": "inat-753481052",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_armyworms",
+              "rescued_as": "strawberry_armyworms"
+            },
+            {
+              "id": "inat-565406406",
+              "true": "strawberry_cutworms",
+              "whole": "strawberry_cutworms",
+              "rescued_as": "strawberry_cutworms"
+            },
+            {
+              "id": "inat-626783492",
+              "true": "strawberry_cutworms",
+              "whole": "strawberry_cutworms",
+              "rescued_as": "strawberry_cutworms"
+            },
+            {
+              "id": "inat-292616912",
+              "true": "strawberry_cutworms",
+              "whole": "strawberry_cutworms",
+              "rescued_as": "strawberry_cutworms"
+            },
+            {
+              "id": "inat-471878900",
+              "true": "strawberry_corn_earworm",
+              "whole": "strawberry_loopers",
+              "rescued_as": "strawberry_loopers"
+            },
+            {
+              "id": "inat-572517087",
+              "true": "strawberry_loopers",
+              "whole": "strawberry_loopers",
+              "rescued_as": "strawberry_loopers"
+            },
+            {
+              "id": "inat-288996676",
+              "true": "strawberry_loopers",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_loopers"
+            },
+            {
+              "id": "inat-241893334",
+              "true": "strawberry_loopers",
+              "whole": "strawberry_loopers",
+              "rescued_as": "strawberry_loopers"
+            },
+            {
+              "id": "inat-459595424",
+              "true": "strawberry_root_weevils",
+              "whole": "strawberry_pillbugs_sowbugs",
+              "rescued_as": "strawberry_root_weevils"
+            },
+            {
+              "id": "inat-446793583",
+              "true": "strawberry_root_weevils",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-447145452",
+              "true": "strawberry_root_weevils",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            }
+          ]
+        },
+        "test_context": {
+          "photos": 206,
+          "coverage": 0.966,
+          "accepted_accuracy": 0.8995,
+          "accepted_correct_macro_recall": 0.888,
+          "accepted_correct_pest_macro_recall": 0.888,
+          "rescued": 7,
+          "rescued_correct": 6,
+          "rescued_from_confident": 0,
+          "crops_per_photo": 6.5,
+          "rescued_examples": [
+            {
+              "id": "inat-523430119",
+              "true": "strawberry_spider_mite",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-127882301",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_not_invertebrate",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-276199911",
+              "true": "strawberry_leafrollers",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-421254013",
+              "true": "strawberry_root_weevils",
+              "whole": "strawberry_slug_snail_damage",
+              "rescued_as": "strawberry_root_weevils"
+            },
+            {
+              "id": "inat-506778107",
+              "true": "strawberry_spittlebugs",
+              "whole": "strawberry_spittlebugs",
+              "rescued_as": "strawberry_spittlebugs"
+            },
+            {
+              "id": "inat-698427",
+              "true": "strawberry_pillbugs_sowbugs",
+              "whole": "strawberry_pillbugs_sowbugs",
+              "rescued_as": "strawberry_pillbugs_sowbugs"
+            },
+            {
+              "id": "inat-77435932",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            }
+          ]
+        },
+        "ood_A_unsupported_pest_cyclamen_broad_mite": {
+          "photos": 40,
+          "confident_rate": 0.8,
+          "confident_pest_rate": 0.475,
+          "rescued": 6,
+          "crops_per_photo": 6.0
+        },
+        "ood_B_off_topic_reed_gall_mite": {
+          "photos": 179,
+          "confident_rate": 0.1899,
+          "confident_pest_rate": 0.1899,
+          "rescued": 25,
+          "crops_per_photo": 6.7
+        },
+        "ood_C_lookalike_non_target_caterpillars": {
+          "photos": 31,
+          "confident_rate": 0.7419,
+          "confident_pest_rate": 0.7419,
+          "rescued": 5,
+          "crops_per_photo": 7.4
+        }
+      },
+      "ood_gate": {
+        "confident_before": 53,
+        "confident_after": 89,
+        "pest_before": 42,
+        "pest_after": 76,
+        "passes": false
+      }
+    },
+    "most_precise_rescues": {
+      "rule": {
+        "scales": [
+          0.7
+        ],
+        "trigger_conf": null,
+        "trigger_labels": [],
+        "crop_conf": 0.9,
+        "crop_familiarity": 0.65,
+        "min_agree": 3
+      },
+      "val_rescued_precision": 0.8421,
+      "sets": {
+        "val": {
+          "photos": 2456,
+          "coverage": 0.9646,
+          "accepted_accuracy": 0.9654,
+          "accepted_correct_macro_recall": 0.9327,
+          "accepted_correct_pest_macro_recall": 0.9278,
+          "rescued": 38,
+          "rescued_correct": 32,
+          "rescued_from_confident": 0,
+          "crops_per_photo": 6.2,
+          "rescued_examples": [
+            {
+              "id": "inat-167835723",
+              "true": "strawberry_spider_mite",
+              "whole": "strawberry_spider_mite",
+              "rescued_as": "strawberry_spider_mite"
+            },
+            {
+              "id": "inat-38648421",
+              "true": "strawberry_spider_mite",
+              "whole": "strawberry_spider_mite",
+              "rescued_as": "strawberry_spider_mite"
+            },
+            {
+              "id": "inat-735480611",
+              "true": "strawberry_lygus_damage",
+              "whole": "strawberry_lygus_damage",
+              "rescued_as": "strawberry_lygus_damage"
+            },
+            {
+              "id": "inat-753733992",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_whiteflies",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-665217913",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-559838592",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-339943509",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-277300560",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-627318287",
+              "true": "strawberry_thrips",
+              "whole": "strawberry_other_invertebrate",
+              "rescued_as": "strawberry_thrips"
+            },
+            {
+              "id": "inat-26036397",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_armyworms",
+              "rescued_as": "strawberry_armyworms"
+            },
+            {
+              "id": "inat-749538457",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_cutworms",
+              "rescued_as": "strawberry_cutworms"
+            },
+            {
+              "id": "inat-743157359",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-743155028",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-743151645",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-743151627",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-743151191",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_loopers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-683900450",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_corn_earworm",
+              "rescued_as": "strawberry_armyworms"
+            },
+            {
+              "id": "inat-375165851",
+              "true": "strawberry_cutworms",
+              "whole": "strawberry_cutworms",
+              "rescued_as": "strawberry_cutworms"
+            },
+            {
+              "id": "inat-570936897",
+              "true": "strawberry_loopers",
+              "whole": "strawberry_loopers",
+              "rescued_as": "strawberry_loopers"
+            },
+            {
+              "id": "inat-536004856",
+              "true": "strawberry_loopers",
+              "whole": "strawberry_loopers",
+              "rescued_as": "strawberry_loopers"
+            },
+            {
+              "id": "inat-211983424",
+              "true": "strawberry_loopers",
+              "whole": "strawberry_loopers",
+              "rescued_as": "strawberry_loopers"
+            },
+            {
+              "id": "inat-207082265",
+              "true": "strawberry_loopers",
+              "whole": "strawberry_loopers",
+              "rescued_as": "strawberry_loopers"
+            },
+            {
+              "id": "inat-670071648",
+              "true": "strawberry_root_weevils",
+              "whole": "strawberry_root_weevils",
+              "rescued_as": "strawberry_root_weevils"
+            },
+            {
+              "id": "inat-746933538",
+              "true": "strawberry_spittlebugs",
+              "whole": "strawberry_spittlebugs",
+              "rescued_as": "strawberry_spittlebugs"
+            },
+            {
+              "id": "inat-717770989",
+              "true": "strawberry_spittlebugs",
+              "whole": "strawberry_other_invertebrate",
+              "rescued_as": "strawberry_spittlebugs"
+            },
+            {
+              "id": "inat-566930852",
+              "true": "strawberry_leafrollers",
+              "whole": "strawberry_spittlebugs",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-447355463",
+              "true": "strawberry_leafrollers",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-421684756",
+              "true": "strawberry_leafrollers",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-395809660",
+              "true": "strawberry_leafrollers",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-387061405",
+              "true": "strawberry_leafrollers",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-384428029",
+              "true": "strawberry_leafrollers",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-294111832",
+              "true": "strawberry_leafrollers",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-751409907",
+              "true": "strawberry_corn_earworm",
+              "whole": "strawberry_corn_earworm",
+              "rescued_as": "strawberry_corn_earworm"
+            },
+            {
+              "id": "inat-584684545",
+              "true": "strawberry_corn_earworm",
+              "whole": "strawberry_corn_earworm",
+              "rescued_as": "strawberry_corn_earworm"
+            },
+            {
+              "id": "inat-753831315",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-608168456",
+              "true": "strawberry_whiteflies",
+              "whole": "strawberry_whiteflies",
+              "rescued_as": "strawberry_whiteflies"
+            },
+            {
+              "id": "inat-322052070",
+              "true": "strawberry_whiteflies",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_whiteflies"
+            },
+            {
+              "id": "inat-13997645",
+              "true": "strawberry_whiteflies",
+              "whole": "strawberry_whiteflies",
+              "rescued_as": "strawberry_whiteflies"
+            }
+          ]
+        },
+        "test": {
+          "photos": 3226,
+          "coverage": 0.965,
+          "accepted_accuracy": 0.9872,
+          "accepted_correct_macro_recall": 0.9555,
+          "accepted_correct_pest_macro_recall": 0.9527,
+          "rescued": 34,
+          "rescued_correct": 28,
+          "rescued_from_confident": 0,
+          "crops_per_photo": 6.3,
+          "rescued_examples": [
+            {
+              "id": "inat-484294281",
+              "true": "strawberry_spider_mite",
+              "whole": "strawberry_spider_mite",
+              "rescued_as": "strawberry_spider_mite"
+            },
+            {
+              "id": "inat-210418752",
+              "true": "strawberry_spider_mite",
+              "whole": "strawberry_spider_mite",
+              "rescued_as": "strawberry_spider_mite"
+            },
+            {
+              "id": "inat-733829126",
+              "true": "strawberry_lygus_damage",
+              "whole": "strawberry_other_invertebrate",
+              "rescued_as": "strawberry_lygus_damage"
+            },
+            {
+              "id": "inat-412775850",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-412775895",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-392921811",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-392921672",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_corn_earworm",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-444014549",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            },
+            {
+              "id": "inat-538186309",
+              "true": "strawberry_thrips",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_thrips"
+            },
+            {
+              "id": "inat-480077595",
+              "true": "strawberry_thrips",
+              "whole": "strawberry_thrips",
+              "rescued_as": "strawberry_thrips"
+            },
+            {
+              "id": "inat-581811257",
+              "true": "strawberry_spotted_wing_drosophila",
+              "whole": "strawberry_spotted_wing_drosophila",
+              "rescued_as": "strawberry_spotted_wing_drosophila"
+            },
+            {
+              "id": "inat-724957460",
+              "true": "strawberry_slug_snail_damage",
+              "whole": "strawberry_armyworms",
+              "rescued_as": "strawberry_armyworms"
+            },
+            {
+              "id": "inat-753481052",
+              "true": "strawberry_armyworms",
+              "whole": "strawberry_armyworms",
+              "rescued_as": "strawberry_armyworms"
+            },
+            {
+              "id": "inat-565406406",
+              "true": "strawberry_cutworms",
+              "whole": "strawberry_cutworms",
+              "rescued_as": "strawberry_cutworms"
+            },
+            {
+              "id": "inat-288996676",
+              "true": "strawberry_loopers",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_loopers"
+            },
+            {
+              "id": "inat-241893334",
+              "true": "strawberry_loopers",
+              "whole": "strawberry_loopers",
+              "rescued_as": "strawberry_loopers"
+            },
+            {
+              "id": "inat-446793583",
+              "true": "strawberry_root_weevils",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-447145452",
+              "true": "strawberry_root_weevils",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-177597011",
+              "true": "strawberry_root_weevils",
+              "whole": "strawberry_root_weevils",
+              "rescued_as": "strawberry_root_weevils"
+            },
+            {
+              "id": "inat-728024327",
+              "true": "strawberry_spittlebugs",
+              "whole": "strawberry_other_invertebrate",
+              "rescued_as": "strawberry_spittlebugs"
+            },
+            {
+              "id": "inat-481012465",
+              "true": "strawberry_pillbugs_sowbugs",
+              "whole": "strawberry_armyworms",
+              "rescued_as": "strawberry_pillbugs_sowbugs"
+            },
+            {
+              "id": "inat-481012503",
+              "true": "strawberry_pillbugs_sowbugs",
+              "whole": "strawberry_armyworms",
+              "rescued_as": "strawberry_pillbugs_sowbugs"
+            },
+            {
+              "id": "inat-262174",
+              "true": "strawberry_pillbugs_sowbugs",
+              "whole": "strawberry_pillbugs_sowbugs",
+              "rescued_as": "strawberry_pillbugs_sowbugs"
+            },
+            {
+              "id": "inat-751246477",
+              "true": "strawberry_pillbugs_sowbugs",
+              "whole": "strawberry_slug_snail_damage",
+              "rescued_as": "strawberry_slug_snail_damage"
+            },
+            {
+              "id": "inat-536305698",
+              "true": "strawberry_leafrollers",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-525315917",
+              "true": "strawberry_leafrollers",
+              "whole": "strawberry_corn_earworm",
+              "rescued_as": "strawberry_corn_earworm"
+            },
+            {
+              "id": "inat-427054110",
+              "true": "strawberry_leafrollers",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-407742752",
+              "true": "strawberry_leafrollers",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-397935585",
+              "true": "strawberry_leafrollers",
+              "whole": "strawberry_cutworms",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-395892757",
+              "true": "strawberry_leafrollers",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-333695974",
+              "true": "strawberry_leafrollers",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-291879413",
+              "true": "strawberry_leafrollers",
+              "whole": "strawberry_leafrollers",
+              "rescued_as": "strawberry_leafrollers"
+            },
+            {
+              "id": "inat-578344540",
+              "true": "strawberry_corn_earworm",
+              "whole": "strawberry_corn_earworm",
+              "rescued_as": "strawberry_corn_earworm"
+            },
+            {
+              "id": "inat-163795312",
+              "true": "strawberry_other_invertebrate",
+              "whole": "strawberry_spider_mite",
+              "rescued_as": "strawberry_spider_mite"
+            }
+          ]
+        },
+        "test_context": {
+          "photos": 206,
+          "coverage": 0.9466,
+          "accepted_accuracy": 0.9026,
+          "accepted_correct_macro_recall": 0.8677,
+          "accepted_correct_pest_macro_recall": 0.8677,
+          "rescued": 3,
+          "rescued_correct": 3,
+          "rescued_from_confident": 0,
+          "crops_per_photo": 6.5,
+          "rescued_examples": [
+            {
+              "id": "inat-506778107",
+              "true": "strawberry_spittlebugs",
+              "whole": "strawberry_spittlebugs",
+              "rescued_as": "strawberry_spittlebugs"
+            },
+            {
+              "id": "inat-698427",
+              "true": "strawberry_pillbugs_sowbugs",
+              "whole": "strawberry_pillbugs_sowbugs",
+              "rescued_as": "strawberry_pillbugs_sowbugs"
+            },
+            {
+              "id": "inat-77435932",
+              "true": "strawberry_aphids",
+              "whole": "strawberry_aphids",
+              "rescued_as": "strawberry_aphids"
+            }
+          ]
+        },
+        "ood_A_unsupported_pest_cyclamen_broad_mite": {
+          "photos": 40,
+          "confident_rate": 0.675,
+          "confident_pest_rate": 0.375,
+          "rescued": 1,
+          "crops_per_photo": 6.0
+        },
+        "ood_B_off_topic_reed_gall_mite": {
+          "photos": 179,
+          "confident_rate": 0.0782,
+          "confident_pest_rate": 0.0782,
+          "rescued": 5,
+          "crops_per_photo": 6.7
+        },
+        "ood_C_lookalike_non_target_caterpillars": {
+          "photos": 31,
+          "confident_rate": 0.5806,
+          "confident_pest_rate": 0.5806,
+          "rescued": 0,
+          "crops_per_photo": 7.4
+        }
+      },
+      "ood_gate": {
+        "confident_before": 53,
+        "confident_after": 59,
+        "pest_before": 42,
+        "pest_after": 47,
+        "passes": false
+      }
+    }
+  }
+}

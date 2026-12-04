@@ -1,0 +1,1356 @@
+{
+  "summary": {
+    "evaluated_at": "2026-10-24T12:09:34+00:00",
+    "model": "BAAI/bge-base-en-v1.5",
+    "mode": "hybrid",
+    "query_file": "eval/queries_heldout.yaml",
+    "reranker": "BAAI/bge-reranker-base",
+    "k": 5,
+    "queries": 24,
+    "pest_hit@1": 0.667,
+    "pest_hit@5": 0.875,
+    "pest_mrr": 0.74,
+    "category_hit@5": 1.0,
+    "in_scope": {
+      "queries": 22,
+      "pest_hit@1": 0.727,
+      "pest_hit@5": 0.955,
+      "pest_mrr": 0.807
+    },
+    "off_list_queries": [
+      "clouds of tiny white flying insects rise when I shake the plants",
+      "hairy caterpillars marching into the field from a neighbouring crop"
+    ],
+    "misses": [
+      "clouds of tiny white flying insects rise when I shake the plants",
+      "hairy caterpillars marching into the field from a neighbouring crop",
+      "click beetle larvae tunneling in strawberry beds"
+    ]
+  },
+  "results": [
+    {
+      "query": "tiny red dots moving on the underside of strawberry leaves with fine silk",
+      "expect_pest_groups": [
+        "spider_mites"
+      ],
+      "expect_category": null,
+      "pest_rank": 1,
+      "category_rank": null,
+      "expect_in_scope": [
+        "spider_mites"
+      ],
+      "in_scope_rank": 1,
+      "top": [
+        {
+          "rank": 1,
+          "score": null,
+          "pest_group": "spider_mites",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+          "section": "Identification"
+        },
+        {
+          "rank": 2,
+          "score": 0.6216,
+          "pest_group": "spider_mites",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 3,
+          "score": null,
+          "pest_group": "spider_mites",
+          "category": "overview",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+          "section": "Quick Tips"
+        },
+        {
+          "rank": 4,
+          "score": 0.6001,
+          "pest_group": "spider_mites",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/",
+          "section": "Description of the Pest > Twospotted spider mite"
+        },
+        {
+          "rank": 5,
+          "score": 0.6309,
+          "pest_group": "lygus_bugs",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "section": "Description of the Pest"
+        }
+      ]
+    },
+    {
+      "query": "bugs piercing the seeds and making lumpy misshapen berries",
+      "expect_pest_groups": [
+        "lygus_bugs"
+      ],
+      "expect_category": null,
+      "pest_rank": 1,
+      "category_rank": null,
+      "expect_in_scope": [
+        "lygus_bugs"
+      ],
+      "in_scope_rank": 1,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.6488,
+          "pest_group": "lygus_bugs",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "section": "Damage"
+        },
+        {
+          "rank": 2,
+          "score": 0.5929,
+          "pest_group": "lygus_bugs",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 3,
+          "score": 0.5949,
+          "pest_group": "lygus_bugs",
+          "category": "cultural_control",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "section": "Management > Cultural Control"
+        },
+        {
+          "rank": 4,
+          "score": 0.5994,
+          "pest_group": "lygus_bugs",
+          "category": "monitoring",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "section": "Management > Monitoring and Treatment Decisions"
+        },
+        {
+          "rank": 5,
+          "score": 0.5643,
+          "pest_group": "lygus_bugs",
+          "category": "organic_control",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "section": "Management > Organically Acceptable Methods"
+        }
+      ]
+    },
+    {
+      "query": "sticky leaves and a black sooty film on strawberry foliage",
+      "expect_pest_groups": [
+        "aphids",
+        "whiteflies"
+      ],
+      "expect_category": null,
+      "pest_rank": 1,
+      "category_rank": null,
+      "expect_in_scope": [
+        "aphids"
+      ],
+      "in_scope_rank": 1,
+      "top": [
+        {
+          "rank": 1,
+          "score": null,
+          "pest_group": "aphids",
+          "category": "overview",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+          "section": "Quick Tips"
+        },
+        {
+          "rank": 2,
+          "score": null,
+          "pest_group": "aphids",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+          "section": "Damage"
+        },
+        {
+          "rank": 3,
+          "score": 0.5597,
+          "pest_group": "root_weevils_and_beetles",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 4,
+          "score": 0.5954,
+          "pest_group": "leafrollers",
+          "category": "organic_control",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/",
+          "section": "Management > Organically Acceptable Methods"
+        },
+        {
+          "rank": 5,
+          "score": 0.6027,
+          "pest_group": "leafrollers",
+          "category": "monitoring",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/",
+          "section": "Management > Monitoring and Treatment Decisions"
+        }
+      ]
+    },
+    {
+      "query": "clouds of tiny white flying insects rise when I shake the plants",
+      "expect_pest_groups": [
+        "whiteflies"
+      ],
+      "expect_category": null,
+      "pest_rank": null,
+      "category_rank": null,
+      "expect_in_scope": [],
+      "in_scope_rank": null,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.5139,
+          "pest_group": "thrips",
+          "category": "overview",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/",
+          "section": "Quick Tips"
+        },
+        {
+          "rank": 2,
+          "score": null,
+          "pest_group": "spider_mites",
+          "category": "monitoring",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+          "section": "Management > Monitoring"
+        },
+        {
+          "rank": 3,
+          "score": 0.515,
+          "pest_group": "thrips",
+          "category": "cultural_control",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/",
+          "section": "Management > Cultural Control > Reflective Mulch"
+        },
+        {
+          "rank": 4,
+          "score": 0.5215,
+          "pest_group": "thrips",
+          "category": "overview",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/",
+          "section": "Pest Notes: Introduction"
+        },
+        {
+          "rank": 5,
+          "score": 0.507,
+          "pest_group": "spittlebugs",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spittlebugs/",
+          "section": "Identification"
+        }
+      ]
+    },
+    {
+      "query": "ripe berries collapse and have small white larvae inside",
+      "expect_pest_groups": [
+        "spotted_wing_drosophila",
+        "vinegar_fly"
+      ],
+      "expect_category": null,
+      "pest_rank": 1,
+      "category_rank": null,
+      "expect_in_scope": [
+        "spotted_wing_drosophila"
+      ],
+      "in_scope_rank": 1,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.5657,
+          "pest_group": "spotted_wing_drosophila",
+          "category": "monitoring",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spotted-wing-drosophila/",
+          "section": "Management > Monitoring for SWD"
+        },
+        {
+          "rank": 2,
+          "score": 0.6071,
+          "pest_group": "leafrollers",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/",
+          "section": "Damage"
+        },
+        {
+          "rank": 3,
+          "score": 0.6234,
+          "pest_group": "root_weevils_and_beetles",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 4,
+          "score": 0.5695,
+          "pest_group": "spotted_wing_drosophila",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/spotted-wing-drosophila/",
+          "section": "Damage"
+        },
+        {
+          "rank": 5,
+          "score": 0.5671,
+          "pest_group": "spotted_wing_drosophila",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spotted-wing-drosophila/",
+          "section": "Damage"
+        }
+      ]
+    },
+    {
+      "query": "holes eaten in fruit lying on the ground overnight with a shiny residue",
+      "expect_pest_groups": [
+        "snails_and_slugs"
+      ],
+      "expect_category": null,
+      "pest_rank": 1,
+      "category_rank": null,
+      "expect_in_scope": [
+        "snails_and_slugs"
+      ],
+      "in_scope_rank": 1,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.5486,
+          "pest_group": "snails_and_slugs",
+          "category": "overview",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/",
+          "section": "Quick Tips"
+        },
+        {
+          "rank": 2,
+          "score": 0.5788,
+          "pest_group": "earwigs",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/earwigs/",
+          "section": "Damage"
+        },
+        {
+          "rank": 3,
+          "score": 0.5539,
+          "pest_group": "spotted_wing_drosophila",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/spotted-wing-drosophila/",
+          "section": "Damage"
+        },
+        {
+          "rank": 4,
+          "score": null,
+          "pest_group": "earwigs",
+          "category": "overview",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/earwigs/",
+          "section": "Quick Tips"
+        },
+        {
+          "rank": 5,
+          "score": 0.5738,
+          "pest_group": "cutworms",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/cutworms/",
+          "section": "Damage"
+        }
+      ]
+    },
+    {
+      "query": "young leaves in the crown are crinkled and dwarfed and the plant is stunted",
+      "expect_pest_groups": [
+        "cyclamen_and_broad_mites"
+      ],
+      "expect_category": null,
+      "pest_rank": 1,
+      "category_rank": null,
+      "expect_in_scope": [
+        "cyclamen_and_broad_mites"
+      ],
+      "in_scope_rank": 1,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.5184,
+          "pest_group": "cyclamen_and_broad_mites",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/broad-mite-and-cyclamen-mite/",
+          "section": "Damage"
+        },
+        {
+          "rank": 2,
+          "score": 0.5709,
+          "pest_group": "cyclamen_and_broad_mites",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/cyclamen-mite/",
+          "section": "Damage"
+        },
+        {
+          "rank": 3,
+          "score": 0.6041,
+          "pest_group": "nematodes",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/nematodes/",
+          "section": "Symptoms and Signs > Foliar Nematode"
+        },
+        {
+          "rank": 4,
+          "score": 0.5897,
+          "pest_group": "strawberry_crown_moth",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/strawberry-crown-moth/",
+          "section": "Damage"
+        },
+        {
+          "rank": 5,
+          "score": 0.543,
+          "pest_group": "thrips",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/",
+          "section": "Damage"
+        }
+      ]
+    },
+    {
+      "query": "green caterpillars that arch their bodies in a loop when they crawl",
+      "expect_pest_groups": [
+        "loopers"
+      ],
+      "expect_category": null,
+      "pest_rank": 1,
+      "category_rank": null,
+      "expect_in_scope": [
+        "loopers"
+      ],
+      "in_scope_rank": 1,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.7028,
+          "pest_group": "loopers",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/loopers/",
+          "section": "Identification"
+        },
+        {
+          "rank": 2,
+          "score": 0.6622,
+          "pest_group": "loopers",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/cabbage-looper/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 3,
+          "score": 0.5364,
+          "pest_group": "loopers",
+          "category": "management",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/loopers/",
+          "section": "Solutions"
+        },
+        {
+          "rank": 4,
+          "score": null,
+          "pest_group": "leafrollers",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/",
+          "section": "Description of the Pest > Orange Tortrix and Apple Pandemis"
+        },
+        {
+          "rank": 5,
+          "score": null,
+          "pest_group": "leafrollers",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/",
+          "section": "Description of the Pest > Garden Tortrix"
+        }
+      ]
+    },
+    {
+      "query": "caterpillars hiding inside rolled leaves tied together with webbing",
+      "expect_pest_groups": [
+        "leafrollers"
+      ],
+      "expect_category": null,
+      "pest_rank": 1,
+      "category_rank": null,
+      "expect_in_scope": [
+        "leafrollers"
+      ],
+      "in_scope_rank": 1,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.5379,
+          "pest_group": "leafrollers",
+          "category": "monitoring",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/",
+          "section": "Management > Monitoring and Treatment Decisions"
+        },
+        {
+          "rank": 2,
+          "score": 0.5006,
+          "pest_group": "leafrollers",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/",
+          "section": "Damage"
+        },
+        {
+          "rank": 3,
+          "score": 0.5367,
+          "pest_group": "leafrollers",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/strawberry-leafrollers/",
+          "section": "Damage"
+        },
+        {
+          "rank": 4,
+          "score": null,
+          "pest_group": "earwigs",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/earwigs/",
+          "section": "Damage"
+        },
+        {
+          "rank": 5,
+          "score": null,
+          "pest_group": "earwigs",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/earwigs/",
+          "section": "Damage"
+        }
+      ]
+    },
+    {
+      "query": "fat gray caterpillars curled up in the soil that chew through stems at night",
+      "expect_pest_groups": [
+        "cutworms"
+      ],
+      "expect_category": null,
+      "pest_rank": 1,
+      "category_rank": null,
+      "expect_in_scope": [
+        "cutworms"
+      ],
+      "in_scope_rank": 1,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.6704,
+          "pest_group": "cutworms",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/cutworms/",
+          "section": "Identification"
+        },
+        {
+          "rank": 2,
+          "score": 0.6184,
+          "pest_group": "root_weevils_and_beetles",
+          "category": "management",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/weevils/",
+          "section": "Solutions"
+        },
+        {
+          "rank": 3,
+          "score": 0.5722,
+          "pest_group": "earwigs",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/earwigs/",
+          "section": "Damage"
+        },
+        {
+          "rank": 4,
+          "score": 0.5623,
+          "pest_group": "aphids",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+          "section": "Identification"
+        },
+        {
+          "rank": 5,
+          "score": 0.6029,
+          "pest_group": "root_weevils_and_beetles",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/weevils/",
+          "section": "Identification"
+        }
+      ]
+    },
+    {
+      "query": "brown insects with forceps-like tails found inside the berries",
+      "expect_pest_groups": [
+        "earwigs"
+      ],
+      "expect_category": null,
+      "pest_rank": 3,
+      "category_rank": null,
+      "expect_in_scope": [
+        "earwigs"
+      ],
+      "in_scope_rank": 3,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.598,
+          "pest_group": "lygus_bugs",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 2,
+          "score": 0.6121,
+          "pest_group": "cutworms",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/cutworms/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 3,
+          "score": 0.6184,
+          "pest_group": "earwigs",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/european-earwig/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 4,
+          "score": 0.578,
+          "pest_group": "spittlebugs",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spittlebugs/",
+          "section": "Identification"
+        },
+        {
+          "rank": 5,
+          "score": null,
+          "pest_group": "spider_mites",
+          "category": "overview",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+          "section": "Quick Tips"
+        }
+      ]
+    },
+    {
+      "query": "plants wilting because legless white grubs ate the roots",
+      "expect_pest_groups": [
+        "root_weevils_and_beetles"
+      ],
+      "expect_category": null,
+      "pest_rank": 2,
+      "category_rank": null,
+      "expect_in_scope": [
+        "root_weevils_and_beetles"
+      ],
+      "in_scope_rank": 2,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.6131,
+          "pest_group": "nematodes",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/nematodes/",
+          "section": "Damage"
+        },
+        {
+          "rank": 2,
+          "score": 0.6035,
+          "pest_group": "root_weevils_and_beetles",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/",
+          "section": "Damage"
+        },
+        {
+          "rank": 3,
+          "score": 0.628,
+          "pest_group": "root_weevils_and_beetles",
+          "category": "monitoring",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/",
+          "section": "Management > Monitoring and Treatment Decisions"
+        },
+        {
+          "rank": 4,
+          "score": 0.5864,
+          "pest_group": "root_weevils_and_beetles",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/weevils/",
+          "section": "Damage"
+        },
+        {
+          "rank": 5,
+          "score": null,
+          "pest_group": "strawberry_crown_moth",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/strawberry-crown-moth/",
+          "section": "Damage"
+        }
+      ]
+    },
+    {
+      "query": "slender yellowish insects in the blossoms and bronzed fruit",
+      "expect_pest_groups": [
+        "thrips"
+      ],
+      "expect_category": null,
+      "pest_rank": 1,
+      "category_rank": null,
+      "expect_in_scope": [
+        "thrips"
+      ],
+      "in_scope_rank": 1,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.5977,
+          "pest_group": "thrips",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/western-flower-thrips/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 2,
+          "score": null,
+          "pest_group": "wireworms",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/wireworms/",
+          "section": "Identification"
+        },
+        {
+          "rank": 3,
+          "score": null,
+          "pest_group": "thrips",
+          "category": "overview",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/",
+          "section": "Quick Tips"
+        },
+        {
+          "rank": 4,
+          "score": 0.5442,
+          "pest_group": "cyclamen_and_broad_mites",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/broad-mite-and-cyclamen-mite/",
+          "section": "Damage"
+        },
+        {
+          "rank": 5,
+          "score": 0.5457,
+          "pest_group": "earwigs",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/european-earwig/",
+          "section": "Description of the Pest"
+        }
+      ]
+    },
+    {
+      "query": "microscopic worms causing knots on the roots and poor growth",
+      "expect_pest_groups": [
+        "nematodes"
+      ],
+      "expect_category": null,
+      "pest_rank": 1,
+      "category_rank": null,
+      "expect_in_scope": [
+        "nematodes"
+      ],
+      "in_scope_rank": 1,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.6414,
+          "pest_group": "nematodes",
+          "category": "overview",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/nematodes/",
+          "section": "In Brief"
+        },
+        {
+          "rank": 2,
+          "score": 0.6308,
+          "pest_group": "nematodes",
+          "category": "overview",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/nematodes/",
+          "section": "Pest Notes: Introduction"
+        },
+        {
+          "rank": 3,
+          "score": 0.6,
+          "pest_group": "nematodes",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/nematodes/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 4,
+          "score": 0.6034,
+          "pest_group": "nematodes",
+          "category": "life_cycle",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/nematodes/",
+          "section": "Life Cycle"
+        },
+        {
+          "rank": 5,
+          "score": 0.68,
+          "pest_group": "nematodes",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/nematodes/",
+          "section": "Damage"
+        }
+      ]
+    },
+    {
+      "query": "small white soil animals with many legs feeding on the roots",
+      "expect_pest_groups": [
+        "garden_symphylans"
+      ],
+      "expect_category": null,
+      "pest_rank": 3,
+      "category_rank": null,
+      "expect_in_scope": [
+        "garden_symphylans"
+      ],
+      "in_scope_rank": 3,
+      "top": [
+        {
+          "rank": 1,
+          "score": null,
+          "pest_group": "pillbugs_and_sowbugs",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/",
+          "section": "Identification"
+        },
+        {
+          "rank": 2,
+          "score": 0.5641,
+          "pest_group": "nematodes",
+          "category": "overview",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/nematodes/",
+          "section": "Pest Notes: Introduction"
+        },
+        {
+          "rank": 3,
+          "score": 0.6082,
+          "pest_group": "garden_symphylans",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/garden-symphylans/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 4,
+          "score": 0.5603,
+          "pest_group": "root_weevils_and_beetles",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 5,
+          "score": 0.5766,
+          "pest_group": "nematodes",
+          "category": "life_cycle",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/nematodes/",
+          "section": "Life Cycle"
+        }
+      ]
+    },
+    {
+      "query": "hairy caterpillars marching into the field from a neighbouring crop",
+      "expect_pest_groups": [
+        "saltmarsh_caterpillar"
+      ],
+      "expect_category": null,
+      "pest_rank": null,
+      "category_rank": null,
+      "expect_in_scope": [],
+      "in_scope_rank": null,
+      "top": [
+        {
+          "rank": 1,
+          "score": null,
+          "pest_group": "lygus_bugs",
+          "category": "cultural_control",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "section": "Management > Cultural Control"
+        },
+        {
+          "rank": 2,
+          "score": null,
+          "pest_group": "lygus_bugs",
+          "category": "monitoring",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "section": "Management > Monitoring and Treatment Decisions"
+        },
+        {
+          "rank": 3,
+          "score": null,
+          "pest_group": "nematodes",
+          "category": "monitoring",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/nematodes/",
+          "section": "Field Evaluation"
+        },
+        {
+          "rank": 4,
+          "score": 0.5806,
+          "pest_group": "cutworms",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/cutworms/",
+          "section": "Identification"
+        },
+        {
+          "rank": 5,
+          "score": 0.5854,
+          "pest_group": "loopers",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/cabbage-looper/",
+          "section": "Description of the Pest"
+        }
+      ]
+    },
+    {
+      "query": "a large caterpillar boring into the strawberry fruit",
+      "expect_pest_groups": [
+        "corn_earworm",
+        "armyworms"
+      ],
+      "expect_category": null,
+      "pest_rank": 4,
+      "category_rank": null,
+      "expect_in_scope": [
+        "corn_earworm",
+        "armyworms"
+      ],
+      "in_scope_rank": 4,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.5836,
+          "pest_group": "leafrollers",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 2,
+          "score": null,
+          "pest_group": "earwigs",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/earwigs/",
+          "section": "Damage"
+        },
+        {
+          "rank": 3,
+          "score": 0.5957,
+          "pest_group": "lygus_bugs",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "section": "Damage"
+        },
+        {
+          "rank": 4,
+          "score": null,
+          "pest_group": "armyworms",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/armyworms/",
+          "section": "Damage"
+        },
+        {
+          "rank": 5,
+          "score": 0.6385,
+          "pest_group": "corn_earworm",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/",
+          "section": "Damage"
+        }
+      ]
+    },
+    {
+      "query": "leaves skeletonized by groups of small caterpillars",
+      "expect_pest_groups": [
+        "armyworms",
+        "loopers"
+      ],
+      "expect_category": null,
+      "pest_rank": 1,
+      "category_rank": null,
+      "expect_in_scope": [
+        "armyworms",
+        "loopers"
+      ],
+      "in_scope_rank": 1,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.5514,
+          "pest_group": "armyworms",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/armyworms/",
+          "section": "Damage"
+        },
+        {
+          "rank": 2,
+          "score": 0.5525,
+          "pest_group": "loopers",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/cabbage-looper/",
+          "section": "Damage"
+        },
+        {
+          "rank": 3,
+          "score": null,
+          "pest_group": "loopers",
+          "category": "management",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/loopers/",
+          "section": "Solutions"
+        },
+        {
+          "rank": 4,
+          "score": 0.5802,
+          "pest_group": "cutworms",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/cutworms/",
+          "section": "Identification"
+        },
+        {
+          "rank": 5,
+          "score": null,
+          "pest_group": "general",
+          "category": "chemical_control",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/relative-toxicities-of-insecticides-and-miticides-used-in-strawberry-to-natural-enemies-and-honey-bees/",
+          "section": ""
+        }
+      ]
+    },
+    {
+      "query": "using pheromone traps to follow moth flights in strawberries",
+      "expect_pest_groups": [
+        "corn_earworm",
+        "leafrollers"
+      ],
+      "expect_category": null,
+      "pest_rank": 1,
+      "category_rank": null,
+      "expect_in_scope": [
+        "corn_earworm",
+        "leafrollers"
+      ],
+      "in_scope_rank": 1,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.757,
+          "pest_group": "corn_earworm",
+          "category": "monitoring",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/",
+          "section": "Management > Monitoring and Treatment Decisions"
+        },
+        {
+          "rank": 2,
+          "score": 0.6603,
+          "pest_group": "armyworms",
+          "category": "monitoring",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/beet-armyworm/",
+          "section": "Management > Monitoring and Treatment Decisions"
+        },
+        {
+          "rank": 3,
+          "score": 0.6979,
+          "pest_group": "leafrollers",
+          "category": "organic_control",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/",
+          "section": "Management > Organically Acceptable Methods"
+        },
+        {
+          "rank": 4,
+          "score": 0.6441,
+          "pest_group": "spotted_wing_drosophila",
+          "category": "monitoring",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spotted-wing-drosophila/",
+          "section": "Management > Monitoring for SWD"
+        },
+        {
+          "rank": 5,
+          "score": 0.6603,
+          "pest_group": "spotted_wing_drosophila",
+          "category": "management",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/spotted-wing-drosophila/",
+          "section": "Management"
+        }
+      ]
+    },
+    {
+      "query": "shaking plants over a tray to count plant bug nymphs and decide when to spray",
+      "expect_pest_groups": [
+        "lygus_bugs"
+      ],
+      "expect_category": "monitoring",
+      "pest_rank": 1,
+      "category_rank": 1,
+      "expect_in_scope": [
+        "lygus_bugs"
+      ],
+      "in_scope_rank": 1,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.6056,
+          "pest_group": "lygus_bugs",
+          "category": "monitoring",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "section": "Management > Monitoring and Treatment Decisions"
+        },
+        {
+          "rank": 2,
+          "score": null,
+          "pest_group": "lygus_bugs",
+          "category": "monitoring",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "section": "Management > Monitoring and Treatment Decisions"
+        },
+        {
+          "rank": 3,
+          "score": 0.6442,
+          "pest_group": "thrips",
+          "category": "monitoring",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/western-flower-thrips/",
+          "section": "Management > Monitoring and Treatment Decisions"
+        },
+        {
+          "rank": 4,
+          "score": 0.5703,
+          "pest_group": "lygus_bugs",
+          "category": "chemical_control",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "section": "Management > Monitoring and Treatment Decisions"
+        },
+        {
+          "rank": 5,
+          "score": 0.5693,
+          "pest_group": "lygus_bugs",
+          "category": "management",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "section": "Management"
+        }
+      ]
+    },
+    {
+      "query": "is azadirachtin effective against thrips in strawberries",
+      "expect_pest_groups": [
+        "thrips"
+      ],
+      "expect_category": null,
+      "pest_rank": 1,
+      "category_rank": null,
+      "expect_in_scope": [
+        "thrips"
+      ],
+      "in_scope_rank": 1,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.7426,
+          "pest_group": "thrips",
+          "category": "organic_control",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/western-flower-thrips/",
+          "section": "Management > Organically Acceptable Methods"
+        },
+        {
+          "rank": 2,
+          "score": 0.7066,
+          "pest_group": "aphids",
+          "category": "organic_control",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/aphids/",
+          "section": "Management > Organically Acceptable Methods"
+        },
+        {
+          "rank": 3,
+          "score": 0.7072,
+          "pest_group": "thrips",
+          "category": "chemical_control",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/western-flower-thrips/",
+          "section": "Management > Monitoring and Treatment Decisions"
+        },
+        {
+          "rank": 4,
+          "score": 0.6584,
+          "pest_group": "thrips",
+          "category": "chemical_control",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/",
+          "section": "Management > Chemical Control > Insecticides Most Compatible with IPM"
+        },
+        {
+          "rank": 5,
+          "score": 0.6781,
+          "pest_group": "thrips",
+          "category": "chemical_control",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/western-flower-thrips/",
+          "section": "Management > Monitoring and Treatment Decisions"
+        }
+      ]
+    },
+    {
+      "query": "woodlice eating strawberries that touch the soil",
+      "expect_pest_groups": [
+        "pillbugs_and_sowbugs"
+      ],
+      "expect_category": null,
+      "pest_rank": 3,
+      "category_rank": null,
+      "expect_in_scope": [
+        "pillbugs_and_sowbugs"
+      ],
+      "in_scope_rank": 3,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.6993,
+          "pest_group": "root_weevils_and_beetles",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 2,
+          "score": 0.6637,
+          "pest_group": "cutworms",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/cutworms/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 3,
+          "score": null,
+          "pest_group": "pillbugs_and_sowbugs",
+          "category": "overview",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/",
+          "section": ""
+        },
+        {
+          "rank": 4,
+          "score": 0.6902,
+          "pest_group": "root_weevils_and_beetles",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 5,
+          "score": 0.6516,
+          "pest_group": "nematodes",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/nematodes/",
+          "section": "Description of the Pest"
+        }
+      ]
+    },
+    {
+      "query": "foam on the stems with small green insects inside it",
+      "expect_pest_groups": [
+        "spittlebugs"
+      ],
+      "expect_category": null,
+      "pest_rank": 1,
+      "category_rank": null,
+      "expect_in_scope": [
+        "spittlebugs"
+      ],
+      "in_scope_rank": 1,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.5729,
+          "pest_group": "spittlebugs",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spittlebugs/",
+          "section": "Damage"
+        },
+        {
+          "rank": 2,
+          "score": null,
+          "pest_group": "aphids",
+          "category": "overview",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+          "section": "Pest Notes: Introduction"
+        },
+        {
+          "rank": 3,
+          "score": 0.6145,
+          "pest_group": "aphids",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+          "section": "Identification"
+        },
+        {
+          "rank": 4,
+          "score": 0.5673,
+          "pest_group": "spittlebugs",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spittlebugs/",
+          "section": "Identification"
+        },
+        {
+          "rank": 5,
+          "score": 0.5828,
+          "pest_group": "spittlebugs",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spittlebugs/",
+          "section": "Identification"
+        }
+      ]
+    },
+    {
+      "query": "click beetle larvae tunneling in strawberry beds",
+      "expect_pest_groups": [
+        "wireworms"
+      ],
+      "expect_category": null,
+      "pest_rank": null,
+      "category_rank": null,
+      "expect_in_scope": [
+        "wireworms"
+      ],
+      "in_scope_rank": null,
+      "top": [
+        {
+          "rank": 1,
+          "score": 0.6592,
+          "pest_group": "root_weevils_and_beetles",
+          "category": "damage",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/",
+          "section": "Damage"
+        },
+        {
+          "rank": 2,
+          "score": 0.7166,
+          "pest_group": "root_weevils_and_beetles",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 3,
+          "score": 0.7047,
+          "pest_group": "root_weevils_and_beetles",
+          "category": "identification",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/",
+          "section": "Description of the Pest"
+        },
+        {
+          "rank": 4,
+          "score": 0.671,
+          "pest_group": "root_weevils_and_beetles",
+          "category": "monitoring",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/",
+          "section": "Management > Monitoring and Treatment Decisions"
+        },
+        {
+          "rank": 5,
+          "score": 0.6697,
+          "pest_group": "root_weevils_and_beetles",
+          "category": "biological_control",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/",
+          "section": "Management > Biological Control"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "doc_id": "pestnotes__broad-mite-and-cyclamen-mite",
+  "url": "https://ipm.ucanr.edu/home-and-landscape/broad-mite-and-cyclamen-mite/",
+  "final_url": "https://ipm.ucanr.edu/home-and-landscape/broad-mite-and-cyclamen-mite/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Notes (Home and Landscape)",
+  "source_tier": "primary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pestnotes",
+  "discovered_from": "https://ipm.ucanr.edu/home-and-landscape/strawberry/",
+  "link_text": "Broad Mite and Cyclamen Mite",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Broad Mite and Cyclamen Mite",
+  "pest_group": "cyclamen_and_broad_mites",
+  "strawberry_specific": false,
+  "fetched_at": "2026-10-23T10:22:28+00:00",
+  "raw_path": "data/raw/html/pestnotes__broad-mite-and-cyclamen-mite.html",
+  "raw_sha256": "96411d4a9fa4969d9a59ec558e8020d06353ebc5a60394d83d3d32108a71d9e8",
+  "title": "Broad Mite and Cyclamen Mite",
+  "template": "pest_notes",
+  "scientific_name": "Broad mite—Polyphagotarsonemus latus; Cyclamen mite—Phytonemus pallidus",
+  "dates": {},
+  "publication": null,
+  "authors": [],
+  "acknowledgements": [],
+  "sections": [
+    {
+      "heading_path": [],
+      "category": "overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Broad mite and cyclamen mite are types of thread-footed mites (family Tarsonemidae) so named because of the long, thin appendage on the adults' rear legs."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Identification"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Because of their tiny size, their damage symptoms as described below are generally the first and only obvious clue that thread-footed mites are present. Note that similar damage symptoms can be caused by adverse growing conditions, certain nutrient deficiencies (e.g., boron or zinc deficiency), and injury from herbicides including 2,4,-D, other broadleaf herbicides, and glyphosate."
+        },
+        {
+          "type": "paragraph",
+          "text": "Broad mite and cyclamen mite adult females are about 1/100 inch (0.25 mm) long, about one-fourth the size of spider mites. Males are about one-half the length of females. Thread-footed mites cannot be seen without a microscope or at least a 20× hand lens. Adults have 4 pairs of legs and immatures have 3 pairs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Broad mites are oval shaped and commonly translucent to amber, greenish, or yellowish. Adult females have a white stripe down the center of their back. Broad mites have a tapered body that is widest between their second pair of legs and narrower toward the rear. Broad mite eggs have rows of tiny pale pegs protruding from the upper surface."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cyclamen mite adults can be pale yellow, pinkish orange, or translucent white. The sides of their body are nearly parallel, not sharply tapered as with broad mite. Cyclamen mite eggs are pale, smooth ovals about one-half the length of adults."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Life Cycle"
+      ],
+      "category": "life_cycle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cyclamen and broad mites develop through 4 life stages: egg, larva, nymph, and adult. An adult female broad mite lays about 20 eggs during her lifetime. Broad mite is most abundant under warm, humid conditions. Egg to adult development time is about 6 to 10 days when temperatures are warm."
+        },
+        {
+          "type": "paragraph",
+          "text": "An adult female cyclamen mite lays about 12 to 20 eggs during her lifetime. Cyclamen mite does best under cool, humid or moist conditions. Egg to adult development time is 5 to 21 days, the shorter at warmer temperatures."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Broad mites and cyclamen mites in California primarily infest and damage herbaceous ornamentals. While feeding they inject plant parts with a toxic saliva. Infested leaves become cupped, curled, dwarfed, and thickened. Leaves or flowers may become bronzed or otherwise discolored and stiff. Infested buds deform, discolor, or drop. Internodes may be short, giving plants a stunted or tufted appearance. Damage does not become apparent until sometime after the mite feeding when plant tissues expand and grow."
+        },
+        {
+          "type": "paragraph",
+          "text": "Broad mite in California is primarily a pest in greenhouses and ornamental nurseries. Hosts of broad mites include African violet, azalea, begonia, chrysanthemum, dahlia, Exacum, gerbera, impatiens, ivy, peppers, rhododendron, and zinnia. Lemons grown near the coast and sporadically caneberries are also hosts. On coastal lemons broad mites can be abundant from late July through early October, especially on trees with Argentine ants. Broad mites on lemons often occur with citrus rust mites. The citrus rust mite (family Eriophyidae) is usually the more abundant species. Feeding of both of these mites discolors lemon rinds causing fruit to discolor and appear scabby with shallow cracks."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cyclamen mite hosts include African violet, alyssum, azalea, begonia, bouvardia, carnation, chrysanthemum, cyclamen, dahlia, Exacum, fuchsia, geranium, gerbera, gloxinia, impatiens, ivy, ixia, kalanchoe, larkspur, Marguerite daisy, peppers, petunia, pouch flower, rhododendron, schefflera, snapdragon, strawberry, and verbena."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Solutions"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Amblyseius and Neoseiulus species predatory mites and sixspotted thrips provide biological control of broad mites in some situations. That naturally occurring predators can sometimes be important is indicated by the pest mites being more common when Argentine ants that disrupt biological control are present. These predaceous mites are commercially available and sometimes released in greenhouses. To allow natural enemies to be potentially effective, control ants, minimize dustiness (e.g., periodically hose-off plants), and avoid the application of miticides and broad-spectrum, persistent insecticides. See Natural Enemy Releases for Biological Control of Crop Pests and Protecting Natural Enemies and Pollinators for more information."
+        },
+        {
+          "type": "paragraph",
+          "text": "Establish new plantings from mite-free stock. Avoid planting uninfested hosts near infested plants. Regularly inspect plants and disinfest or dispose of them if their appearance or growth is unacceptable."
+        },
+        {
+          "type": "paragraph",
+          "text": "Broad and cyclamen mites are difficult to control with pesticides. They are protected from sprays by their habit of feeding in buds or within distorted tissue. By the time tissue grows and damage becomes apparent, the mites may no longer be present or causing damage. Where broad mites or cyclamen mites have been problems and pesticides will be applied, it may be best to delay application until the next growing season and spray terminals as new growth develops. Potentially effective miticides available to home gardeners include horticultural oil, insecticidal soap, neem oil, and wettable sulfur. Effective products available only to professional pesticide applicators include abamectin and fenpyroximate."
+        }
+      ]
+    }
+  ],
+  "treatments": [],
+  "references": [
+    "For more information see Common Name: Broad Mite Scientific Name: Polyphagotarsonemus latus (Banks) (Arachnida: Acari: Tarsonemidae) and Common Name: Cyclamen Mite Scientific Name: Phytonemus pallidus (Banks) (Arachnida: Acari: Tarsonemidae) from the University of Florida.",
+    "Adapted from the publications above and Integrated Pest Management for Citrus, Pests of the Garden and Small Farm: A Grower's Guide to Using Less Pesticide, and Pests of Landscape Trees and Shrubs: An Integrated Pest Management Guide, University of California Statewide Integrated Pest Management Program (UC IPM)."
+  ],
+  "notices": [
+    "The pesticide information on this page may become out of date as products and active ingredients change or become unavailable. Some of the pesticides listed are only available for use by licensed pesticide applicators. No endorsements of named products are intended, nor is criticism implied of products not mentioned."
+  ],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/zincdeficiency.html",
+      "text": "zinc deficiency"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/GARDEN/ENVIRON/herbicide.html",
+      "text": "injury from herbicides"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=84",
+      "text": "2,4,-D"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/A-AP-PTOX-FO.002.html",
+      "text": "glyphosate"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/I-AC-PLAT-EG.001.html",
+      "text": "eggs"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/I-AC-PLAT-LC.001.html",
+      "text": "Cyclamen and broad mites develop through 4 life stages"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/I-AC-PLAT-CD.009.html",
+      "text": "peppers"
+    },
+    {
+      "url": "https://ucanr.edu/blogs/blogcore/postdetail.cfm?postnum=19254",
+      "text": "caneberries"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/I-AC-POLE-AD.004.html",
+      "text": "citrus rust mites"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/INVERT/gallblistermites.html",
+      "text": "Eriophyidae"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/I-AC-PLAT-CD.006.html",
+      "text": "discolor and appear scabby"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/S/I-AC-SPAL-FO.006.html",
+      "text": "kalanchoe"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/S/I-AC-SPAL-CD.009.html",
+      "text": "strawberry"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/A/I-AC-ACAL-AD.010.html",
+      "text": "Neoseiulus"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/sixspotted-thrips/",
+      "text": "sixspotted thrips"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/GARDEN/CONTROLS/antmanagement.html",
+      "text": "control ants"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/agriculture/natural-enemy-releases-for-biological-control-of-crop-pests/",
+      "text": "Natural Enemy Releases for Biological Control of Crop Pests"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/mitigation/protect_beneficials.html",
+      "text": "Protecting Natural Enemies and Pollinators"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=142",
+      "text": "horticultural oil"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=50",
+      "text": "insecticidal soap"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=38",
+      "text": "neem oil"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=70",
+      "text": "sulfur"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=85",
+      "text": "abamectin"
+    },
+    {
+      "url": "http://entnemdept.ufl.edu/creatures/orn/broad_mite.htm",
+      "text": "Common Name: Broad Mite Scientific Name: Polyphagotarsonemus latus (Banks) (Arachnida: Acari: Tarsonemidae)"
+    },
+    {
+      "url": "http://entnemdept.ufl.edu/creatures/orn/cyclamen_mite.htm",
+      "text": "Common Name: Cyclamen Mite Scientific Name: Phytonemus pallidus (Banks) (Arachnida: Acari: Tarsonemidae)"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/IPMPROJECT/ADS/manual_citrus.html",
+      "text": "Integrated Pest Management for Citrus"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/IPMPROJECT/ADS/manual_gardenfarms.html",
+      "text": "Pests of the Garden and Small Farm: A Grower's Guide to Using Less Pesticide"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/IPMPROJECT/ADS/manual_landscape.html",
+      "text": "Pests of Landscape Trees and Shrubs: An Integrated Pest Management Guide"
+    }
+  ],
+  "content_sha256": "06a7850c2238cad4b167fb5abb411d02f109f397756ebfca3701eeebe577d053",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

@@ -1,0 +1,79 @@
+{
+    "county": "Ventura",
+    "pest_group": "spider_mites",
+    "date": "2026-11-09",
+    "name": "Spider Mites",
+    "basis": "weather",
+    "rules_review": "team draft, pending JH agronomist review",
+    "data_source": "Open-Meteo forecast model for Oxnard (strawberry area) (34.20, -119.18); data CC BY 4.0",
+    "uc_ipm_pages": [
+        "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+        "https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/",
+        "https://ipm.ucanr.edu/weather/phenology-models-description/twospotted-spider-mite/"
+    ],
+    "risk_status": "rated",
+    "level": "low",
+    "reason": "a mite generation would take about 14.9 days at this week's temperatures: slow build-up",
+    "rule_source": "UC IPM, Phenology model: Twospotted Spider Mite (Carey and Bradley 1982): \"Lower developmental threshold: 53.1\u00b0F (11.7\u00b0C)\"",
+    "inputs": {},
+    "weather": {
+        "tmax_f": 84.8,
+        "tmin_f": 58.1,
+        "rh_mean": 46.0,
+        "precip_mm": 0.0,
+        "tmax5_f": 84.3,
+        "tmean5_f": 69.9,
+        "rh5": 44.4,
+        "vpd5": 3.2,
+        "cloud5": 7.8,
+        "leafwet5": 10.2,
+        "soil_t7_f": 63.9,
+        "rain7_mm": 0.0,
+        "rain30_mm": 43.2,
+        "days_since_rain": 8,
+        "et0_7_mm": 25.7,
+        "tmax5_anom_f": 15.5,
+        "winter_rain_pct": null,
+        "kind": "forecast",
+        "normal_tmax_f": 68.8,
+        "normal_tmin_f": 54.2
+    },
+    "outlook": [
+        {
+            "date": "2026-11-10",
+            "level": "medium",
+            "reason": "a mite generation takes about 13.2 days at this week's temperatures (about 14 days at 77\u00b0F)"
+        },
+        {
+            "date": "2026-11-11",
+            "level": "medium",
+            "reason": "a mite generation takes about 12.5 days at this week's temperatures (about 14 days at 77\u00b0F)"
+        },
+        {
+            "date": "2026-11-12",
+            "level": "medium",
+            "reason": "a mite generation takes about 11.9 days at this week's temperatures (about 14 days at 77\u00b0F)"
+        },
+        {
+            "date": "2026-11-13",
+            "level": "medium",
+            "reason": "a mite generation takes about 11.8 days at this week's temperatures (about 14 days at 77\u00b0F)"
+        },
+        {
+            "date": "2026-11-14",
+            "level": "medium",
+            "reason": "a mite generation takes about 11.8 days at this week's temperatures (about 14 days at 77\u00b0F)"
+        },
+        {
+            "date": "2026-11-15",
+            "level": "medium",
+            "reason": "a mite generation takes about 12.3 days at this week's temperatures (about 14 days at 77\u00b0F)"
+        },
+        {
+            "date": "2026-11-16",
+            "level": "medium",
+            "reason": "a mite generation takes about 12.8 days at this week's temperatures (about 14 days at 77\u00b0F)"
+        }
+    ],
+    "outlook_summary": "Rising: MEDIUM from 2026-11-10 (forecast, next 7 days)."
+}

@@ -1,0 +1,549 @@
+{
+  "doc_id": "pestnotes__snails-and-slugs",
+  "url": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/",
+  "final_url": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Notes (Home and Landscape)",
+  "source_tier": "primary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pestnotes",
+  "discovered_from": "https://ipm.ucanr.edu/home-and-landscape/strawberry/",
+  "link_text": "Snails and Slugs",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Snails and Slugs",
+  "pest_group": "snails_and_slugs",
+  "strawberry_specific": false,
+  "fetched_at": "2026-10-23T10:22:58+00:00",
+  "raw_path": "data/raw/html/pestnotes__snails-and-slugs.html",
+  "raw_sha256": "d5b956ead14bb92978149a5b19852f83ae38fb53975c706a159c23b8860770e4",
+  "title": "Snails and Slugs",
+  "template": "pest_notes",
+  "scientific_name": null,
+  "dates": {
+    "updated_raw": "Updated: 03/2018",
+    "updated": "2018-03"
+  },
+  "publication": "Pest Notes: Snails and Slugs; UC ANR Publication 7427",
+  "authors": [
+    "C.A. Wilen (emeritus), UC IPM and UC Cooperative Extension San Diego County",
+    "M.L. Flint (emeritus), UC IPM and Entomology, UC Davis",
+    "Technical Editor",
+    "K. Windbiel-Rojas, UC Statewide IPM Program",
+    "ANR Associate Editor",
+    "A.M. Sutherland, UC IPM and UC Cooperative Extension, San Francisco Bay Area",
+    "Editor",
+    "B. Messenger-Sikes, UC IPM"
+  ],
+  "acknowledgements": [],
+  "sections": [
+    {
+      "heading_path": [
+        "Quick Tips"
+      ],
+      "category": "overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Snails and slugs are among the most despised garden pests. These slimy mollusks emerge from hiding at night and chew holes in leaves and flowers of many garden plants and fruit. Snails and slugs are similar in structure and biology, except slugs lack an external spiral shell. Management requires vigilance and a combination of practices that includes eliminating moisture and hiding spots, trapping, exclusion, and handpicking. Baits can be helpful but by themselves don't provide adequate control in areas that contain plenty of shelter, food, and moisture."
+        },
+        {
+          "type": "paragraph",
+          "text": "How do you know snails and slugs are causing damage?"
+        },
+        {
+          "type": "list",
+          "text": "- Because they feed at night and hide during the day, you might not observe these pests at first. Go out at night or in the early morning to view them in action.\n- Other pests can cause holes in leaves, flowers, and fruit. Look for the shiny slime trails snails and slugs leave behind."
+        },
+        {
+          "type": "paragraph",
+          "text": "What can be done to reduce snails and slugs?"
+        },
+        {
+          "type": "list",
+          "text": "- Remove shady, cool places where they may hide during the daytime such as weeds, wooden boards, stones, or flowerpots.\n- Plant your garden in the sunniest spot possible.\n- Reduce moisture by switching to drip irrigation or by running sprinklers in the morning rather than later in the day.\n- Install a copper barrier around gardens. Use a 4- to 6- inch-wide band of copper, buried an inch below the soil or attached around the edge of a raised bed.\n- Consider plants with stiff leaves and highly scented foliage since they may be less appetizing to snails. Examples include impatiens, geraniums, lantana, nasturtiums, sage, rosemary, and lavender."
+        },
+        {
+          "type": "paragraph",
+          "text": "How do I manage snails and slugs?"
+        },
+        {
+          "type": "list",
+          "text": "- Handpick from plants at night or from fence ledges, undersides of decks, and meter boxes.\n- Build a trap using a board raised off the ground by 1-inch runners. As mollusks collect under the board, scrape them off and destroy daily.\n- Bury beer traps at ground level in your garden to catch snails and slugs. Check traps daily."
+        },
+        {
+          "type": "paragraph",
+          "text": "What about pesticides?"
+        },
+        {
+          "type": "list",
+          "text": "- Baits containing pesticides will not provide long term control. You must also remove sources of shelter, food, and moisture.\n- Iron phosphate baits are safer for use around dogs, children, and wildlife.\n- Ferric sodium EDTA works similarly to iron phosphate and can kill snails and slugs faster.\n- Metaldehyde baits are available, but they can be poisonous to dogs and birds. Metaldehyde loses its effectiveness rapidly in sunlight and after rain or irrigation.\n- Irrigate before applying bait and apply in the evening on warm days when mollusks are active.\n- Scatter, don't pile, bait around sprinklers and in moist, protected areas where mollusks travel. Always read pesticide labels before applying the product."
+        },
+        {
+          "type": "paragraph",
+          "text": "Download a PDF of this Quick Tips. Descargue un PDF de estos Notas Breves."
+        },
+        {
+          "type": "paragraph",
+          "text": "Read more Quick Tips for this pest"
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Pest Notes: Introduction"
+      ],
+      "category": "overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Snails and slugs are among the most destructive pests found in gardens and landscapes. The brown garden snail, Cornu aspersum (formerly Helix aspersa), is the most common snail causing problems in California gardens. It was introduced from France during the 1850s for use as food."
+        },
+        {
+          "type": "paragraph",
+          "text": "Another damaging snail is the white garden snail, Theba pisana. It is currently an established pest only in San Diego County but has been found in Los Angeles and Orange counties as well."
+        },
+        {
+          "type": "paragraph",
+          "text": "Common species of slugs that injure landscape plants include: the gray garden slug, Deroceras reticulatum (formerly Agriolimax reticulatus); the banded slug, Lehmannia poirieri; the three-band garden slug, L. valentiana; the tawny slug, Limacus flavus; and the greenhouse slug, Milax gagates."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Identification and Biology"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Both snails and slugs are members of the mollusk phylum and are similar in structure and biology, except that slugs lack the snail's external spiral shell. These mollusks move by gliding along on a muscular “foot.” This muscle constantly secretes mucus, which facilitates their movement and later dries to form the silvery slime trail that signals the recent presence of either pest."
+        },
+        {
+          "type": "paragraph",
+          "text": "All land slugs and snails are hermaphrodites, so all are able to lay eggs after mating with another individual. Adult brown garden snails lay an average of 80 spherical, pearly white eggs at a time into a hole in the soil. They can lay eggs up to 6 times a year. Darker colored eggs are close to hatching. It takes about 2 years for snails to mature."
+        },
+        {
+          "type": "paragraph",
+          "text": "Slugs reach maturity after about 3 to 6 months, depending on the species, and lay translucent oval to round eggs in batches of 3 to 40 beneath leaves, in soil cracks, and in other protected areas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Snails and slugs are most active at night and on cloudy or foggy days. On sunny days, they seek hiding places out of the heat and bright light. Often the only clues to their presence are their silvery trails and plant damage."
+        },
+        {
+          "type": "paragraph",
+          "text": "During cold weather, snails and slugs hibernate in the topsoil. In areas with mild winters, such as southern coastal locations, snails and slugs can be active throughout the year. During hot, dry periods snails estivate (hibernation during hot weather) by sealing themselves off with a parchment-like membrane. They often attach themselves to tree trunks, fences, or walls."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Snails and slugs feed on a variety of living plants and on decaying plant matter. They create irregular holes with smooth edges on leaves and flowers by scraping with their rasp-like tongues. Small succulent plant parts are easily clipped by snail and slug feeding."
+        },
+        {
+          "type": "paragraph",
+          "text": "Because they prefer succulent foliage or flowers, snails and slugs are primarily pests of seedlings and herbaceous plants. They are also serious pests of turfgrass seedlings and ripening fruits that are close to the ground, such as strawberries and tomatoes. Snails and slugs will also feed on the young plant bark and foliage and fruit of some trees. Citrus are especially susceptible to damage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Snail and slug damage can be confused with feeding by other pests such as earwigs, caterpillars, or other chewing insects. Look for silvery mucous trails to confirm that slugs or snails caused the damage, rather than other pests."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A good snail and slug management program relies on a combination of methods. The first step is to eliminate, as much as possible, all places where they can hide during the day. Boards, stones, debris, weedy areas around tree trunks, leafy branches growing close to the ground, and dense ground covers, such as ivy, are ideal sheltering spots."
+        },
+        {
+          "type": "paragraph",
+          "text": "Though baits can be part of a management program, it is best to use them in conjunction with habitat modification, especially in gardens that contain plenty of shelter, food, and moisture."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Cultural Control"
+      ],
+      "category": "cultural_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "It will not be possible to eliminate some shelters, such as low ledges on fences, the undersides of wooden decks, and water meter boxes, so make a regular practice of trapping and removing snails and slugs from these areas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Place vegetable gardens or susceptible plants as far away from snail and slug hiding areas as possible. Reducing hiding places allows fewer snails and slugs to survive. The survivors congregate in the remaining shelters, where you can more easily locate and remove them."
+        },
+        {
+          "type": "paragraph",
+          "text": "Switching from sprinkler irrigation to drip irrigation will reduce humidity and moist surfaces, making the habitat less favorable for these pests. Irrigating near sunrise will reduce the amount of time that foliage and ground are moist."
+        },
+        {
+          "type": "paragraph",
+          "text": "Solarizing the soil—a technique that uses a clear plastic tarp and the sun's heat—is a good way to kill eggs in raised beds. See the Pest Notes: Soil Solarization for Gardens and Landscapes for more information. Eggs will also rapidly dry if on the soil surface. If snail eggs are detected in the bed or garden, shallow cultivation will bring them to the soil surface to dry out."
+        },
+        {
+          "type": "paragraph",
+          "text": "Susceptible and resistant plants. Plant selection can greatly affect how difficult your battle with snails and slugs will be. Because snails and slugs favor seedlings and plants with succulent foliage, you will need to vigilantly protect them. Some plants these pests will seriously damage include basil, beans, cabbage, dahlia, delphinium, hosta, lettuce, marigolds, strawberries, and many other vegetable plants."
+        },
+        {
+          "type": "paragraph",
+          "text": "Choose plants that are not attractive to snails and slugs for areas where they are dense. Examples are plants with highly scented foliage, such as lavender, rosemary, and sage and some commonly grown plants including ferns, cyclamen, hydrangea, California poppy, nasturtium, and lantana."
+        },
+        {
+          "type": "paragraph",
+          "text": "Most ornamental woody plants and ornamental grasses are also not seriously damaged by snails and slugs but can be a hiding place for them during the day. Nevertheless, if you design your landscape using snail- and slug-resistant plants, you are likely to have very limited damage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hand-picking. Hand-picking can be very effective if done thoroughly on a regular basis. At first you should look for snails and slugs daily, paying careful attention to potential hiding places. After the population has noticeably declined, weekly hand-picking can be sufficient."
+        },
+        {
+          "type": "paragraph",
+          "text": "To draw out snails and slugs, water the infested area in the late afternoon. After dark, search them out using a flashlight, pick them up (rubber or latex gloves are recommended), place them in a plastic bag, and seal and dispose of them in the trash. You also can put them in a bucket with soapy water or diluted ammonia (5 to 10% solution) and dispose of them after they are dead. Alternatively, crush captured snails and leave them in the garden."
+        },
+        {
+          "type": "paragraph",
+          "text": "Traps. You can trap snails and slugs beneath boards or flower pots that you position throughout the garden and landscape. Inverted melon rinds also make good traps. Construct wooden traps using 12- by 15-inch boards (or any easy-to-handle size) raised off the ground by 1-inch runners. The runners make it easy for the pests to crawl underneath."
+        },
+        {
+          "type": "paragraph",
+          "text": "Scrape off the accumulated snails and slugs daily and destroy them (see hand-picking). Do not use salt to destroy snails and slugs, as it will increase soil salinity."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some people use beer-baited traps buried at ground level to catch and drown slugs and snails that fall into them. Because it is the fermented part of the product that attracts these pests, you can also use a sugar-water and yeast mixture instead of beer (see Cranshaw, 1997)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Beer/yeast traps attract slugs and snails within an area of only a few feet, and you must replenish the bait every few days to keep the level deep enough to drown the mollusks. Traps must have deep vertical sides to keep the snails and slugs from crawling out and a top to reduce evaporation. These types of traps are available at garden supply stores, or you can make your own by burying a coffee can, margarine container, or plastic bottle with the top at ground level and placing a lid with holes cut into it over the container."
+        },
+        {
+          "type": "paragraph",
+          "text": "Barriers. Several types of barriers will keep snails and slugs out of planting beds. The easiest to maintain are those made with copper flashing and screen. It is believed that copper barriers are effective because the copper reacts with the slime that snails and slugs secrete, causing a disruption in their nervous system similar to an electric shock."
+        },
+        {
+          "type": "paragraph",
+          "text": "When erecting vertical copper screens, it is best to use a strip that is at least 2 inches tall so you can bury a portion of it 1 to 2 inches below the soil to prevent slugs from crawling beneath the barrier."
+        },
+        {
+          "type": "paragraph",
+          "text": "Copper foil or tape wrapped around planting boxes, headers, or trunks will repel snails until it becomes tarnished. If the bands do tarnish, you can clean them with a vinegar solution."
+        },
+        {
+          "type": "paragraph",
+          "text": "When banding tree trunks, wrap the copper foil around the trunk and cut it to allow an 8-inch overlap. Attach one end or the middle of the band to the trunk with one staple oriented parallel to the trunk. Overlap and fasten the ends with one or two large paper clips to allow the copper band to slide as the trunk grows."
+        },
+        {
+          "type": "paragraph",
+          "text": "When using copper bands on planter boxes, be sure the soil within the boxes is snail-free before applying them. If this is not the case, hand-pick and remove any snails and slugs that are present after applying the band (but before planting new plants) until the box is free of these pests."
+        },
+        {
+          "type": "paragraph",
+          "text": "Barriers of dry diatomaceous earth, heaped in a band 1 inch high and 3 inches wide around the garden, can also be effective. However, these barriers lose their effectiveness after becoming damp, making them difficult to maintain and not very useful in most garden situations. Crushed egg shells or coffee grounds have not been shown to be effective deterrents."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Biological Control"
+      ],
+      "category": "biological_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Snails and slugs have many natural enemies, including ground beetles, rats, pathogens, snakes, toads, turtles, and both domestic and wild birds. Most are rarely effective enough to provide satisfactory control in the garden."
+        },
+        {
+          "type": "paragraph",
+          "text": "One predator found in some California gardens is a large Staphylinid beetle called the devil's coach horse, Ocypus olens. However, this beetle, which is more than an inch long, will also feed on ripening or decaying fruits and vegetables."
+        },
+        {
+          "type": "paragraph",
+          "text": "Domesticated fowl (such as ducks, geese, or chickens) kept penned in infested areas can be effective snail predators that significantly reduce problems. Seedlings must be protected from feeding damage from these birds."
+        },
+        {
+          "type": "paragraph",
+          "text": "The predatory decollate snail, Rumina decollata, is used in Southern California citrus groves and other crops, gardens, and landscapes to control young brown garden snails and can provide very effective biological control. Decollate snails can also feed on seedlings, small plants, and flowers, although they are less problematic than brown snails. Snail baits will kill decollate snails. You should not use baits where these predators are active."
+        },
+        {
+          "type": "paragraph",
+          "text": "Because of the potential impact of the decollate snail on certain endangered mollusk species, it legally cannot be released in California outside of Fresno, Imperial, Kern, Los Angeles, Madera, Orange, Riverside, Santa Barbara, San Bernardino, San Diego, Ventura, and Tulare counties. Even in counties where decollate snails are permitted, they should not be introduced in or near natural areas because of the potential danger to endangered native snails."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Chemical Control"
+      ],
+      "category": "chemical_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Several types of snail and slug bait products (molluscicides) are available. Snail and slug baits can be effective when used properly and in conjunction with a cultural program that incorporates the other methods discussed above. Baits alone will not effectively control snails or slugs in the long term. Baits are also toxic to all snails and slugs, including the predatory decollate snail and native species."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iron phosphate baits—available under many trade names, including Sluggo and Slug Magic, have the advantage of being safer for use around children, domestic animals, birds, fish, and other wildlife. Some formulations are listed as acceptable for use for organic systems. They are a good choice for an integrated pest management (IPM) program in your garden."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ingesting even small amounts of the bait will cause snails and slugs to stop feeding, although it can take several days to a week for the snails to die. Snails and slugs tend to hide under plants or in other dark areas before they die, so you will not see scattered empty shells or dead snails and slugs as you would if treating them with metaldehyde."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some formulations of iron phosphate include the insecticide spinosad to increase the spectrum of pests controlled (e.g. Sluggo Plus). Spinosad is an insecticide that will control earwigs and cutworms. These products can also be used in organic systems."
+        },
+        {
+          "type": "paragraph",
+          "text": "Products that contain ferric sodium EDTA (e.g. Eliminator Snail and Slug Killer or newer boxes of Corry’s Snail and Slug Killer), work in a similar manner to iron phosphate but are somewhat faster, killing snails in three days instead of seven. EDTA is used to make the ferric (which is also iron) more available and, therefore, kills the mollusks faster. Products containing ferric sodium EDTA are not labeled for organic use."
+        },
+        {
+          "type": "paragraph",
+          "text": "Molluscicides that have sulfur as the active ingredient (e.g. Bug-Geta Snail & Slug Killer 2) also reduce feeding damage caused by snails and slugs, but to a lesser extent than the iron-based products."
+        },
+        {
+          "type": "paragraph",
+          "text": "Baits containing the active ingredient metaldehyde are common. However, metaldehyde baits are particularly poisonous to dogs and cats, and the pelleted form can be attractive to dogs. Do not use metaldehyde snail baits where children and pets could encounter them. Avoid getting metaldehyde bait on plants, especially vegetables. Metaldehyde baits containing 4% active ingredient are more effective than those containing only 2%."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some metaldehyde products are formulated with carbaryl, partly to increase the spectrum of pests controlled, such as soil- and debris-dwelling insects, spiders, and sowbugs. Carbaryl is toxic to earthworms and to soil-inhabiting beneficial insects, such as ground beetles; therefore, it is better to avoid using snail baits containing this active ingredient."
+        },
+        {
+          "type": "paragraph",
+          "text": "Baits containing only metaldehyde are most reliable when temperatures are warm or during periods of lower humidity. The pests usually die within one day of ingesting the chemical or getting it on their foot. If cool, wet weather follows the baiting, they can recover if they ingest a sublethal dose."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some metaldehyde baits break down rapidly when exposed to sunlight and high moisture from rain or irrigation. If high rainfall or irrigation is unavoidable, look for products that say they are rainfast or resistant to moisture breakdown on the label."
+        },
+        {
+          "type": "paragraph",
+          "text": "Placement of baits. For any of the baits, sprinkle them on the soil in areas that snails and slugs regularly frequent, near but not on plants that are attractive to the pests or near pest hiding places such as irrigation boxes. Applying baits repeatedly in the same areas maximizes control, because mollusks tend to return to food source sites."
+        },
+        {
+          "type": "paragraph",
+          "text": "Never pile bait in mounds or clumps, especially those products that are more hazardous. Piling makes bait attractive to pets and children and is not as effective as sprinkling. Piles also tend to clump when wetted, making them less effective."
+        },
+        {
+          "type": "paragraph",
+          "text": "The timing of any baiting is critical. Baiting is less effective during very hot, very dry, or cold times of the year because snails and slugs are less active during these periods. Applying the bait in the late afternoon or evening when snails and slugs are active will take advantage of the nighttime feeding habits of these pests and will improve the success of baiting."
+        },
+        {
+          "type": "paragraph",
+          "text": "Light irrigation will improve the success of baiting because it encourages snails and slugs to forage. However, do not water heavily after bait placement, as high moisture often makes the pellets moldy and less attractive to the pests."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sprinkle bait close to walls and fences, or in other moist and protected locations, or scatter it along areas that snails and slugs cross to get from sheltered areas to the garden."
+        }
+      ]
+    }
+  ],
+  "treatments": [],
+  "references": [
+    "Dreistadt SH, Clark JK, Martin TA, Flint ML. 2016. Pests of Landscape Trees and Shrubs: An Integrated Pest Management Guide, 3rd ed. UC ANR Pub 3359, Oakland, CA.",
+    "Flint ML. 2018. Pests of the Garden and Small Farm, 3rd ed. UC ANR Pub 3332, Oakland, CA.",
+    "Hata T, Hara AH, Hu BK-S. 1997. Molluscicides and mechanical barriers against slugs, Vaginula plebeia Fischer and Veronicella cubensis Pfeiffer (Stylommatophora: Veronicellidae). Crop Protection 16(6):501–506.",
+    "Koehler C, Barclay W. 1983. Snail Barriers. California Agriculture 37(9-10):15.",
+    "McDonnell R, Paine T, Gormally MJ. 2009. Slugs: A Guide to the Invasive and Native Fauna of California. UC ANR Pub 8336, Oakland, CA.",
+    "Sakovich NJ, Bailey JB, Fisher TW. 1984. Decollate Snails for Control of Brown Garden Snails in Southern California Citrus Groves. UC ANR Pub 21384, Oakland, CA."
+  ],
+  "notices": [
+    "The pesticide information on this page may become out of date as products and active ingredients change or become unavailable. Some of the pesticides listed are only available for use by licensed pesticide applicators. No endorsements of named products are intended, nor is criticism implied of products not mentioned."
+  ],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PDF/QT/qtsnailsslugs.pdf",
+      "text": "PDF of this Quick Tips"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PDF/QTSP/qtspsnailslugs.pdf",
+      "text": "PDF de estos Notas Breves"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-AD.016.html",
+      "text": "brown garden snail"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/A/I-SM-ARET-AD.022.html",
+      "text": "gray garden slug"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-EG.004.html",
+      "text": "eggs"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-EG.009.html",
+      "text": "pearly white eggs"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-AD.032.html",
+      "text": "hiding places"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-AD.004.html",
+      "text": "tree trunks"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-AD.006.html",
+      "text": "irregular holes"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/A/I-SM-ARET-IM.007.html",
+      "text": "strawberries"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-AD.040.html",
+      "text": "plant bark"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-CD.002.html",
+      "text": "Citrus"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/soil-solarization-for-gardens-landscapes/",
+      "text": "Pest Notes: Soil Solarization for Gardens and Landscapes"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/A/I-SM-ARET-TR.031.html",
+      "text": "melon rinds"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-TR.006.html",
+      "text": "wooden traps"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-TR.011.html",
+      "text": "Scrape off"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/A/I-SM-ARET-TR.022.html",
+      "text": "beer-baited traps"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/A/I-SM-ARET-TR.014.html",
+      "text": "ground level"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/A/I-SM-ARET-TR.027.html",
+      "text": "drown"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-MC.008.html",
+      "text": "Copper foil"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-TR.002.html",
+      "text": "banding tree trunks"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=134&uaiStatusKey=9",
+      "text": "diatomaceous earth"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/O/I-CO-OOLE-AD.015.html",
+      "text": "devil's coach horse"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/decollate-snail/",
+      "text": "decollate snail"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/R/I-SM-RDEC-BH.009.html",
+      "text": "control"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=24&uaiStatusKey=9",
+      "text": "Iron phosphate"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=64",
+      "text": "spinosad"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=8&uaiStatusKey=9",
+      "text": "ferric sodium EDTA"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=70",
+      "text": "sulfur"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=33&uaiStatusKey=9",
+      "text": "metaldehyde"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=111&uaiStatusKey=9",
+      "text": "carbaryl"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/IPMPROJECT/ADS/manual_landscape.html",
+      "text": "Pests of Landscape Trees and Shrubs: An Integrated Pest Management Guide, 3rd ed"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/IPMPROJECT/ADS/manual_gardenfarms.html",
+      "text": "Pests of the Garden and Small Farm, 3rd ed."
+    },
+    {
+      "url": "http://calag.ucanr.edu/archive/?type=pdf&article=ca.v037n09p15",
+      "text": "Snail Barriers. California Agriculture"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/IPMPROJECT/about_urban.html",
+      "text": "About Pest Notes"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/glossary.html",
+      "text": "Glossary"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/compare-active-ingredients/?conKey=4548",
+      "text": "Compare Risks from Pesticides Mentioned"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/warning.html",
+      "text": "WARNING ON THE USE OF PESTICIDES"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/index.html",
+      "text": "List of other Pest Notes"
+    },
+    {
+      "url": "https://ucanr.edu/people/cheryl-wilen",
+      "text": "C.A. Wilen"
+    },
+    {
+      "url": "https://ucanr.edu/people/karey-windbiel",
+      "text": "K. Windbiel-Rojas"
+    },
+    {
+      "url": "https://ucanr.edu/people/andrew-m-sutherland",
+      "text": "A.M. Sutherland"
+    },
+    {
+      "url": "https://ucanr.edu/people/belinda-messenger-sikes",
+      "text": "B. Messenger-Sikes"
+    }
+  ],
+  "content_sha256": "6c92030285608c9710e7c9da26a7025084d46a4e68f15b61b66e280a23b34da3",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

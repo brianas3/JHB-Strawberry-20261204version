@@ -1,0 +1,308 @@
+{
+ "request_id": "281a122723d3",
+ "received_at": "2026-11-09T19:21:47+00:00",
+ "county": "Ventura",
+ "status": "answered",
+ "diagnosis": {
+  "label": "strawberry_corn_earworm",
+  "confidence": 0.9643,
+  "pest_group": "corn_earworm",
+  "display_name": "Corn earworm",
+  "source": "vision_service"
+ },
+ "advice": {
+  "type": "diagnosis",
+  "diagnosis": {
+   "label": "strawberry_corn_earworm",
+   "confidence": 0.9643,
+   "pest_group": "corn_earworm",
+   "display_name": "Corn earworm"
+  },
+  "status": "answered",
+  "message": "Possible corn earworm: an AI photo prediction, not a confirmed diagnosis. The photo model suggests the possibility of corn earworm in the strawberry plants. To confirm this, the grower should monitor for adult moths using pheromone traps and look for eggs and larvae on the plants. If confirmed, management options include cultural and biological controls, as well as organic and chemical treatments.",
+  "summary": "The photo model suggests the possibility of corn earworm in the strawberry plants. To confirm this, the grower should monitor for adult moths using pheromone traps and look for eggs and larvae on the plants. If confirmed, management options include cultural and biological controls, as well as organic and chemical treatments.",
+  "steps": [
+   {
+    "category": "identification",
+    "text": "Corn earworms are grayish-brown moths with a wingspan of about 1.5 inches, and their larvae vary in color from green, pink, or brown to nearly black.",
+    "citations": [
+     "S1"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "damage",
+    "text": "Corn earworms damage strawberries by burrowing into the fruit, causing entrance holes that are not visible until the fruit is cut open.",
+    "citations": [
+     "S2"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "monitoring",
+    "text": "Use Texas-style Heliothis pheromone traps to monitor for adult corn earworms starting in late February and early March.",
+    "citations": [
+     "S3"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "cultural_control",
+    "text": "Plant early maturing sweet corn cultivars at the edges of strawberry fields as trap crops to reduce strawberry contamination.",
+    "citations": [
+     "S4"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "biological_control",
+    "text": "Consider releasing Trichogramma wasps to parasitize corn earworm eggs, though the effectiveness and release rates have not been determined for strawberries.",
+    "citations": [
+     "S5"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "organic_control",
+    "text": "Organic control methods include biological and cultural controls, and sprays of the Entrust formulation of spinosad and Bacillus thuringiensis.",
+    "citations": [
+     "S6"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "chemical_control",
+    "text": "Chemical control options include spinosad products such as Entrust at 1.25–2 oz per acre and spinetoram products such as Radiant SC at 6–10 fl oz per acre.",
+    "citations": [
+     "S7",
+     "S8"
+    ],
+    "support": "supported"
+   }
+  ],
+  "confirm_in_field": "To confirm the presence of corn earworms, monitor for adult moths using pheromone traps and look for eggs and larvae on the plants (S3).",
+  "warnings": [
+   "Pesticide details come from UC IPM tables last updated 2018-07. Always follow the current product label and local regulations."
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/",
+    "title": "Corn Earworm",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Description of the Pest",
+    "category": "identification",
+    "pest_group": "corn_earworm",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.7027,
+    "excerpt": "Adult corn earworms are grayish-brown moths with a wingspan of about 1.5 inches. The corn earworm can be found in all strawberry-growing areas but is primarily a problem in coastal Southern California. There, adults emerge from overwintering pupae in large numbers each spring, often early March to mid-April. Each female can produce 500 to 3000 spherical eggs with rows of ridges along the sides.\n\nT"
+   },
+   {
+    "id": "S2",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/",
+    "title": "Corn Earworm",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Damage",
+    "category": "damage",
+    "pest_group": "corn_earworm",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.8172,
+    "excerpt": "Corn earworms damage strawberries by burrowing into fruit. Although there are several generations each season, only larvae of the overwintering generation attack Southern California strawberries in spring. Entrance holes made by early instar larvae are not visible, and the fruit must be cut to determine their presence. Larvae typically feed in the air pocket at the fruit's center; mature fruit con"
+   },
+   {
+    "id": "S3",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/",
+    "title": "Corn Earworm",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Monitoring and Treatment Decisions",
+    "category": "monitoring",
+    "pest_group": "corn_earworm",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.6427,
+    "excerpt": "Monitor the first generation of this pest in South Coast strawberries.\n\n- Use Texas-style Heliothis pheromone traps to monitor emergence and flight activity of moths beginning in late February and early March.\n- Begin surveying strawberries or trap crops for eggs when 10 or more adults are trapped in a period of 1 week.\n- If unparasitized eggs are found in the strawberry field, consider spraying.\n"
+   },
+   {
+    "id": "S4",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/",
+    "title": "Corn Earworm",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Cultural Control",
+    "category": "cultural_control",
+    "pest_group": "corn_earworm",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.7153,
+    "excerpt": "Planting early maturing sweet corn cultivars at the edges of strawberry fields as \"trap crops\" may reduce strawberry contamination by the corn earworm. Female moths strongly prefer to lay eggs on corn silk, so silking must coincide with the period of strawberry fruit susceptibility. Planting corn at different times may be necessary to extend the period when the corn is silking, and the corn must b"
+   },
+   {
+    "id": "S5",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/",
+    "title": "Corn Earworm",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Biological Control",
+    "category": "biological_control",
+    "pest_group": "corn_earworm",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.7839,
+    "excerpt": "A number of predaceous insects and parasites will feed on corn earworm eggs. A tiny parasitic wasp, Trichogramma pretiosum, has been found developing in Helicoverpa eggs on strawberries, but the percent parasitization from natural populations appears to be low. Trichogramma can be purchased from commercial sources for augmentative release. The frequency of release and release rates to effect contr"
+   },
+   {
+    "id": "S6",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/",
+    "title": "Corn Earworm",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Organically Acceptable Methods",
+    "category": "organic_control",
+    "pest_group": "corn_earworm",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.7303,
+    "excerpt": "Use biological and cultural control methods and sprays of the Entrust formulation of spinosad and Bacillus thuringiensis on organically certified strawberries."
+   },
+   {
+    "id": "S7",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/",
+    "title": "Corn Earworm",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Monitoring and Treatment Decisions",
+    "category": "chemical_control",
+    "pest_group": "corn_earworm",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.736,
+    "excerpt": "Treatment option C: SPINOSAD\n- Example trade name: Entrust)#; Amount per acre: 1.25–2 oz; REI‡ (hours): 4; PHI‡ (days): 1\n- Example trade name: Success; Amount per acre: 4–6 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5\nComments: Most effective against younger larvae. Rotate to an insecticide with a different mode of action after two successive applications. Maintaining proper pH "
+   },
+   {
+    "id": "S8",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/",
+    "title": "Corn Earworm",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Monitoring and Treatment Decisions",
+    "category": "chemical_control",
+    "pest_group": "corn_earworm",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.7275,
+    "excerpt": "Treatment option B: SPINETORAM\n- Example trade name: Radiant SC; Amount per acre: 6–10 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5\nComments: Rotate to an insecticide with a different mode of action after two successive applications of either spinetoram or spinosad to help delay the development of resistance to group 5 insecticides. The use of this insecticide may best be reserve"
+   }
+  ],
+  "llm": {
+   "provider": "local-ollama",
+   "model": "qwen2.5:14b",
+   "latency_s": 25.5
+  },
+  "validation": {
+   "ok": true,
+   "issues": [],
+   "claims": {
+    "status": "checked",
+    "judge_model": "qwen2.5:14b",
+    "verdicts": {
+     "supported": 9
+    },
+    "dropped": [],
+    "summary_removed": false
+   }
+  },
+  "talk_to_expert": {
+   "recommended": true,
+   "reason": "Confirm with a licensed PCA before applying any pesticide.",
+   "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+  },
+  "cached": true,
+  "jh_products": [],
+  "jh_products_note": "JH Biotech product recommendations are pending JH review.",
+  "generated_at": "2026-11-09T19:21:48+00:00"
+ },
+ "talk_to_expert": {
+  "recommended": true,
+  "reason": "Confirm with a licensed PCA before applying any pesticide.",
+  "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+ },
+ "risk": {
+  "status": "ok",
+  "county": "Ventura",
+  "pest_group": "corn_earworm",
+  "date": "2026-11-10",
+  "name": "Corn Earworm or Tomato Fruitworm",
+  "basis": "weather",
+  "rules_review": "team draft, pending JH agronomist review",
+  "data_source": "Open-Meteo forecast model for Oxnard (strawberry area) (34.20, -119.18); data CC BY 4.0",
+  "uc_ipm_pages": [
+   "https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/"
+  ],
+  "risk_status": "rated",
+  "level": "low",
+  "reason": "outside the spring flight of the overwintering generation",
+  "rule_source": "UC IPM, Pest Management Guidelines: Corn Earworm: \"There, adults emerge from overwintering pupae in large numbers each spring, often early March to mid-April.\"",
+  "inputs": {},
+  "weather": {
+   "tmax_f": 88.3,
+   "tmin_f": 58.8,
+   "rh_mean": 42.0,
+   "precip_mm": 0.0,
+   "tmax5_f": 86.6,
+   "tmean5_f": 71.6,
+   "rh5": 40.6,
+   "vpd5": 3.6,
+   "cloud5": 8.0,
+   "leafwet5": 8.0,
+   "soil_t7_f": 63.9,
+   "rain7_mm": 0.0,
+   "rain30_mm": 43.1,
+   "days_since_rain": 9,
+   "et0_7_mm": 27.1,
+   "tmax5_anom_f": 17.9,
+   "winter_rain_pct": null,
+   "kind": "forecast",
+   "normal_tmax_f": 68.8,
+   "normal_tmin_f": 54.1
+  },
+  "missing_data": [
+   "winter_tmean_anom_f"
+  ],
+  "outlook": [
+   {
+    "date": "2026-11-11",
+    "level": "low",
+    "reason": "outside the spring flight of the overwintering generation"
+   },
+   {
+    "date": "2026-11-12",
+    "level": "low",
+    "reason": "outside the spring flight of the overwintering generation"
+   },
+   {
+    "date": "2026-11-13",
+    "level": "low",
+    "reason": "outside the spring flight of the overwintering generation"
+   },
+   {
+    "date": "2026-11-14",
+    "level": "low",
+    "reason": "outside the spring flight of the overwintering generation"
+   },
+   {
+    "date": "2026-11-15",
+    "level": "low",
+    "reason": "outside the spring flight of the overwintering generation"
+   },
+   {
+    "date": "2026-11-16",
+    "level": "low",
+    "reason": "outside the spring flight of the overwintering generation"
+   },
+   {
+    "date": "2026-11-17",
+    "level": "low",
+    "reason": "outside the spring flight of the overwintering generation"
+   }
+  ],
+  "outlook_summary": "Steady: about LOW for the next 7 days (forecast)."
+ },
+ "message": "Possible corn earworm: an AI photo prediction, not a confirmed diagnosis. The photo model suggests the possibility of corn earworm in the strawberry plants. To confirm this, the grower should monitor for adult moths using pheromone traps and look for eggs and larvae on the plants. If confirmed, management options include cultural and biological controls, as well as organic and chemical treatments. Today's Corn earworm risk in Ventura: LOW — outside the spring flight of the overwintering generation."
+}

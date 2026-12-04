@@ -1,0 +1,157 @@
+# End-to-end acceptance scenarios (docs/GOALS.md → "Acceptance scenarios"). Run: python -m kb e2e
+# Written 2026-10-24; photos re-selected 2026-10-25 for the BioCLIP 2 models (K3, then K2: all kept).
+#
+# Photos are real images from the vision block's TEST split (../strawberry-vision/data/manifest.csv, split=test), never
+# generated ones. Selection rule, applied to the production model's test predictions (2026-10-25: model
+# 20261025-004148_bioclip2_k2_bioclip_ft_large, τ 0.1981, familiarity gate on): the first test image (by image_id)
+# of the label that the model predicts correctly with confidence ≥ τ + 0.1 and does not abstain; a photo that still met
+# the rule from the earlier selection was kept. E5 was chosen as the first test image of a pest class whose top
+# prediction was a pest class with confidence < τ (for K3). With K2 (τ 0.1981) no test or validation pest photo falls
+# below τ, so E5 now exercises the expert referral through the familiarity gate (`unfamiliar`), the path that now
+# catches unsure photos. These
+# scenarios check the flow, not accuracy; accuracy is in strawberry-vision/runs/production/report.md.
+#
+# Scenarios with `risk:` run against a separate API instance started by the runner (never the public API).
+
+api: http://127.0.0.1:8010
+mock_port: 8020
+instances:
+  unreachable: {port: 8013, risk_url: "http://127.0.0.1:9/risk"}
+  mock: {port: 8014, risk_url: "http://127.0.0.1:8020/risk", needs_mock: true}
+
+scenarios:
+  - id: E1
+    title: Spider-mite photo + county
+    call: analyze
+    photo: ../strawberry-vision/data/raw/inat/101851797.jpg
+    photo_id: inat-101851797
+    photo_label: strawberry_spider_mite
+    county: Ventura
+    expect: &answered_photo
+      status: answered
+      message_starts: "Possible spider mites: an AI photo prediction, not a confirmed diagnosis"
+      steps_cited: true
+      risk_status: [ok, not_connected, unavailable]
+      products_pending: true
+      cited_pest_group_any: [spider_mites]
+
+  - id: E2
+    title: Lygus-bug photo + county
+    call: analyze
+    photo: ../strawberry-vision/data/raw/inat/140078001.jpg
+    photo_id: inat-140078001
+    photo_label: strawberry_lygus_damage
+    county: Monterey
+    expect:
+      <<: *answered_photo
+      message_starts: "Possible lygus bugs: an AI photo prediction, not a confirmed diagnosis"
+      cited_pest_group_any: [lygus_bugs]
+
+  - id: E3
+    title: Strawberry disease photo (not-invertebrate class)
+    call: analyze
+    photo: ../strawberry-vision/data/raw/afzaal/test__angular_leafspot354.jpg
+    photo_id: afzaal-test-angular_leafspot354
+    photo_label: strawberry_not_invertebrate
+    county: Ventura
+    expect: {status: unknown_label, message_contains: [disease, ask an expert], no_steps: true, expert: true}
+
+  - id: E4
+    title: Healthy strawberry photo
+    call: analyze
+    photo: ../strawberry-vision/data/raw/inat/387874623.jpg
+    photo_id: inat-387874623
+    photo_label: strawberry_healthy
+    county: Ventura
+    expect:
+      status: healthy
+      message_contains: ["No supported pest was recognised", "does not confirm the plant is healthy"]
+      no_steps: true
+
+  - id: E5
+    title: Unsure / unfamiliar photo → expert (was "confidence below τ")
+    call: analyze
+    photo: ../strawberry-vision/data/raw/inat/573280294.jpg
+    photo_id: inat-573280294
+    photo_label: strawberry_aphids
+    county: Ventura
+    expect: {status: low_confidence, message_contains: [expert], no_steps: true, expert: true}
+
+  - id: E6
+    title: Whitefly photo (out of scope, decision D1)
+    call: analyze
+    photo: ../strawberry-vision/data/raw/inat/107472233.jpg
+    photo_id: inat-107472233
+    photo_label: strawberry_whiteflies
+    county: Ventura
+    expect: {status: unknown_label, message_contains: [whiteflies, not one of the strawberry pests], no_steps: true,
+             expert: true}
+
+  - id: E7
+    title: "Text: control wireworms (soil pest, text only)"
+    call: ask
+    question: How do I control wireworms in strawberries?
+    expect: {status: answered, steps_cited: true, cited_pest_group_any: [wireworms]}
+
+  - id: E8
+    title: "Text: prevent slugs"
+    call: ask
+    question: How can I prevent slugs?
+    expect: {status: answered, steps_cited: true, cited_pest_group_any: [snails_and_slugs, general]}
+
+  - id: E9
+    title: "Text: a disease (out of scope)"
+    call: ask
+    question: How do I treat gray mold?
+    expect: {status: not_found, no_steps: true}
+
+  - id: E10
+    title: E1 with the risk service unreachable
+    call: analyze
+    photo: ../strawberry-vision/data/raw/inat/101851797.jpg
+    photo_id: inat-101851797
+    photo_label: strawberry_spider_mite
+    county: Ventura
+    risk: unreachable
+    expect:
+      <<: *answered_photo
+      risk_status: [unavailable]
+      message_contains: [Regional risk is unavailable]
+
+  - id: E11
+    title: E1 with the mock risk service
+    call: analyze
+    photo: ../strawberry-vision/data/raw/inat/101851797.jpg
+    photo_id: inat-101851797
+    photo_label: strawberry_spider_mite
+    county: Ventura
+    risk: mock
+    expect:
+      <<: *answered_photo
+      risk_status: [ok]
+      risk_equals: {level: medium, reason: "MOCK value for integration testing, not a forecast", mock: true}
+      message_contains: ["risk in Ventura: MEDIUM — MOCK value for integration testing, not a forecast [test data]"]
+
+  - id: E12
+    title: Corrupt / non-image file
+    call: analyze
+    file_name: corrupt.jpg
+    file_text: "this is not an image"
+    county: Ventura
+    expect: {http_status: [200, 400, 415, 422], status: retake_photo, no_steps: true}
+
+  - id: E12b
+    title: Truncated JPEG (first 2 KB of the E1 photo)
+    call: analyze
+    photo: ../strawberry-vision/data/raw/inat/101851797.jpg
+    photo_id: inat-101851797
+    photo_label: strawberry_spider_mite
+    truncate_bytes: 2048
+    county: Ventura
+    expect: {http_status: [200, 400, 415, 422], status: retake_photo, no_steps: true}
+
+  - id: E13
+    title: "Text: whiteflies (off-list pest, decision D2)"
+    call: ask
+    question: How do I control whiteflies on strawberries?
+    expect: {status: not_found, no_steps: true}

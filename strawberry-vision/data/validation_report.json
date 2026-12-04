@@ -1,0 +1,35 @@
+{
+  "validated_at": "2026-11-10T03:06:18.328997",
+  "images": 20714,
+  "errors": 0,
+  "error_examples": [],
+  "warnings": [
+    "strawberry_cyclamen_mite: only 3 test images",
+    "photographer overlap: held-out photos whose group also has training photos {'test_context': 4}; they stay where they are (stable splits) and `sv evaluate` reports scores without them"
+  ],
+  "target_types": {
+    "pest_observed": 13890,
+    "healthy_unverified": 901,
+    "other_observed": 3464,
+    "non_target": 2459
+  },
+  "label_statuses": {
+    "needs_id": 1318,
+    "research": 16937,
+    "dataset": 2459
+  },
+  "crops": {
+    "strawberry": 3566,
+    "unknown": 17148
+  },
+  "splits": {
+    "test_context": 206,
+    "test": 3536,
+    "train": 12652,
+    "val": 2716,
+    "unreviewed": 1604
+  },
+  "held_out_photographer_overlap": {
+    "test_context": 4
+  }
+}

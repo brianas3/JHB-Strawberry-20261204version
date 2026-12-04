@@ -1,0 +1,70 @@
+# Representative retrieval checks. Written before looking at results.
+# expect_pest_groups: a hit counts if its pest_group (or any of pest_groups for
+#   shared chunks) is in this list. Omit to skip the pest check.
+# expect_category: optional — checked separately (any of top-k).
+queries:
+  - q: small soft-bodied insects sucking sap on strawberry leaves and leaving sticky honeydew
+    expect_pest_groups: [aphids]
+  - q: cat-faced deformed strawberry fruit with hollow straw-colored seeds
+    expect_pest_groups: [lygus_bugs]
+    expect_category: damage
+  - q: how to sample lygus bug nymphs with a beat sheet and what is the treatment threshold
+    expect_pest_groups: [lygus_bugs]
+    expect_category: monitoring
+  - q: fine webbing and yellow stippling on strawberry leaves
+    expect_pest_groups: [spider_mites]
+  - q: releasing predatory mites Phytoseiulus persimilis against twospotted spider mite
+    expect_pest_groups: [spider_mites]
+    expect_category: biological_control
+  - q: small fruit fly laying eggs in ripening strawberries, larvae inside the fruit
+    expect_pest_groups: [spotted_wing_drosophila, vinegar_fly]
+  - q: new leaves in the crown are crinkled and stunted from tiny mites
+    expect_pest_groups: [cyclamen_and_broad_mites]
+  - q: slimy trails and holes chewed in ripe berries at night
+    expect_pest_groups: [snails_and_slugs]
+  - q: iron phosphate bait for slugs in organic strawberries
+    expect_pest_groups: [snails_and_slugs]
+  - q: caterpillars rolling and tying strawberry leaves together with silk
+    expect_pest_groups: [leafrollers]
+  - q: larvae tunneling in strawberry crowns, plants wilt and come off at the crown when pulled
+    expect_pest_groups: [strawberry_crown_moth, root_weevils_and_beetles]
+  - q: root galls caused by root-knot nematodes and preplant soil fumigation
+    expect_pest_groups: [nematodes]
+  - q: tiny white centipede-like soil arthropods feeding on strawberry roots
+    expect_pest_groups: [garden_symphylans]
+  - q: insects with pincers on the abdomen hiding in strawberry fruit
+    expect_pest_groups: [earwigs]
+  - q: caterpillars cutting off young plants at the soil line at night
+    expect_pest_groups: [cutworms]
+  - q: Bacillus thuringiensis sprays for armyworm caterpillars feeding on strawberry foliage
+    expect_pest_groups: [armyworms, loopers, corn_earworm, leafrollers, saltmarsh_caterpillar]
+    expect_category: chemical_control
+  - q: which insecticides are least harmful to honey bees and natural enemies in strawberries
+    expect_pest_groups: [general]
+  - q: what do restricted entry interval and preharvest interval mean
+    expect_category: chemical_control
+  - q: western flower thrips bronzing on strawberry fruit
+    expect_pest_groups: [thrips]
+  - q: whitefly nymphs on the underside of strawberry leaves
+    expect_pest_groups: [whiteflies]
+  - q: legless white grubs of root weevils feeding on strawberry roots and crowns
+    expect_pest_groups: [root_weevils_and_beetles]
+  - q: pillbugs and sowbugs eating ripe fruit touching the soil
+    expect_pest_groups: [pillbugs_and_sowbugs]
+  - q: frothy foam masses on strawberry stems
+    expect_pest_groups: [spittlebugs]
+  - q: wireworm larvae damaging roots
+    expect_pest_groups: [wireworms]
+  - q: hairy caterpillars migrating into strawberry fields from nearby crops
+    expect_pest_groups: [saltmarsh_caterpillar]
+  - q: how to identify cabbage looper caterpillars
+    expect_pest_groups: [loopers]
+    expect_category: identification
+  - q: corn earworm larvae feeding on strawberry fruit
+    expect_pest_groups: [corn_earworm]
+  - q: degree-day model to time insecticide sprays for lygus
+    expect_pest_groups: [lygus_bugs]
+  - q: Lewis spider mite on strawberries in Ventura County
+    expect_pest_groups: [spider_mites]
+  - q: knocking aphids off plants with a strong spray of water and conserving lady beetles
+    expect_pest_groups: [aphids]

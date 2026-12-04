@@ -1,0 +1,112 @@
+{
+  "verified_at": "2026-10-24T12:01:39+00:00",
+  "all_ok": true,
+  "passed": 14,
+  "total": 14,
+  "checks": [
+    {
+      "check": "seed-section links all fetched",
+      "ok": true,
+      "detail": {
+        "expected": 42,
+        "missing": []
+      }
+    },
+    {
+      "check": "raw HTML saved",
+      "ok": true,
+      "detail": {
+        "documents": 43,
+        "missing": []
+      }
+    },
+    {
+      "check": "cleaned JSON saved",
+      "ok": true,
+      "detail": {
+        "documents": 43,
+        "missing": []
+      }
+    },
+    {
+      "check": "no empty cleaned documents",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "chunks have required metadata",
+      "ok": true,
+      "detail": {
+        "chunks": 481,
+        "bad": []
+      }
+    },
+    {
+      "check": "chunk source URLs trace to fetched pages",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "chunk bodies ≤ 345 words",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "no duplicate chunk bodies",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "every in-scope document produced chunks",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "no chunks from excluded pest groups",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "collection ids == chunk ids",
+      "ok": true,
+      "detail": {
+        "collection": 481,
+        "chunks": 481
+      }
+    },
+    {
+      "check": "embeddings present and normalised",
+      "ok": true,
+      "detail": {
+        "dims": [
+          768
+        ],
+        "sample_norm_range": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "check": "re-ingest plan is a no-op",
+      "ok": true,
+      "detail": {
+        "collection": "strawberry_invertebrates__baai-bge-base-en-v1-5",
+        "existing": 481,
+        "target": 481,
+        "embed_new_or_changed": 0,
+        "metadata_updates": 0,
+        "delete_stale": 0,
+        "unchanged": 481
+      }
+    },
+    {
+      "check": "persisted collection readable from a new process",
+      "ok": true,
+      "detail": {
+        "count": 481,
+        "stderr": ""
+      }
+    }
+  ]
+}

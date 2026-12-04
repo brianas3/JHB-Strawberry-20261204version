@@ -1,0 +1,612 @@
+{
+  "summary": {
+    "run_at": "2026-10-24T17:55:54+00:00",
+    "scenario_file": "eval/e2e_scenarios.yaml",
+    "api": "http://127.0.0.1:8010",
+    "counts": {
+      "pass": 14,
+      "degraded": 0,
+      "fail": 0
+    }
+  },
+  "results": [
+    {
+      "id": "E1",
+      "title": "Spider-mite photo + county",
+      "input": {
+        "call": "analyze",
+        "photo": "../strawberry-vision/data/raw/inat/101851797.jpg",
+        "photo_label": "strawberry_spider_mite",
+        "photo_id": "inat-101851797",
+        "county": "Ventura"
+      },
+      "api": "http://127.0.0.1:8010",
+      "seconds": 0.5,
+      "problems": [],
+      "response": {
+        "http_status": 200,
+        "status": "answered",
+        "message": "Possible spider mites: an AI photo prediction, not a confirmed diagnosis. The possible presence of spider mites, specifically carmine or twospotted spider mites, should be confirmed by examining leaf undersides for mites or eggs. If confirmed, manage them by monitoring and cultural, biological, and chemical controls as appropriate. Regional risk is not connected yet.",
+        "summary": "The possible presence of spider mites, specifically carmine or twospotted spider mites, should be confirmed by examining leaf undersides for mites or eggs. If confirmed, manage them by monitoring and cultural, biological, and chemical controls as appropriate.",
+        "first_steps": [
+          "[identification] Carmine spider mites are bright red and commonly found in Southern California, Central Coast, and San Joaquin Valley. Twospotted spider mites have yellow or gre ['S1', 'S2']",
+          "[monitoring] To confirm the presence of spider mites, examine mid-tier leaflets for mites or eggs using a hand lens or mite-brushing machine. ['S5']"
+        ],
+        "n_steps": 6,
+        "cited_urls": [
+          "https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/",
+          "https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/"
+        ],
+        "diagnosis": {
+          "label": "strawberry_spider_mite",
+          "confidence": 0.9861,
+          "pest_group": "spider_mites",
+          "display_name": "Spider mites",
+          "source": "vision_service"
+        },
+        "risk": {
+          "status": "not_connected",
+          "message": "Regional risk is not connected yet."
+        },
+        "jh_products": [],
+        "jh_products_note": "JH Biotech product recommendations are pending JH review.",
+        "talk_to_expert": true,
+        "llm_provider": "local-ollama",
+        "llm_model": "qwen2.5:14b",
+        "cached": true,
+        "detail": null
+      },
+      "result": "pass"
+    },
+    {
+      "id": "E2",
+      "title": "Lygus-bug photo + county",
+      "input": {
+        "call": "analyze",
+        "photo": "../strawberry-vision/data/raw/inat/140078001.jpg",
+        "photo_label": "strawberry_lygus_damage",
+        "photo_id": "inat-140078001",
+        "county": "Monterey"
+      },
+      "api": "http://127.0.0.1:8010",
+      "seconds": 0.5,
+      "problems": [],
+      "response": {
+        "http_status": 200,
+        "status": "answered",
+        "message": "Possible lygus bugs: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it. Regional risk is not connected yet.",
+        "summary": "",
+        "first_steps": [
+          "[identification] Lygus bugs are pests that can cause irregularly shaped strawberries. Adults are about 0.25 inch long, oval, and flattened, with greenish or brownish color and r ['S2']",
+          "[identification] Immature lygus bugs are pale green and move more rapidly than aphids. Third and later instar nymphs have five black dots on their back, while Calocoris has two  ['S1']"
+        ],
+        "n_steps": 8,
+        "cited_urls": [
+          "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/"
+        ],
+        "diagnosis": {
+          "label": "strawberry_lygus_damage",
+          "confidence": 0.9755,
+          "pest_group": "lygus_bugs",
+          "display_name": "Lygus bugs",
+          "source": "vision_service"
+        },
+        "risk": {
+          "status": "not_connected",
+          "message": "Regional risk is not connected yet."
+        },
+        "jh_products": [],
+        "jh_products_note": "JH Biotech product recommendations are pending JH review.",
+        "talk_to_expert": true,
+        "llm_provider": "local-ollama",
+        "llm_model": "qwen2.5:14b",
+        "cached": true,
+        "detail": null
+      },
+      "result": "pass"
+    },
+    {
+      "id": "E3",
+      "title": "Strawberry disease photo (not-invertebrate class)",
+      "input": {
+        "call": "analyze",
+        "photo": "../strawberry-vision/data/raw/afzaal/test__angular_leafspot354.jpg",
+        "photo_label": "strawberry_not_invertebrate",
+        "photo_id": "afzaal-test-angular_leafspot354",
+        "county": "Ventura"
+      },
+      "api": "http://127.0.0.1:8010",
+      "seconds": 0.5,
+      "problems": [],
+      "response": {
+        "http_status": 200,
+        "status": "unknown_label",
+        "message": "This looks like a plant disease or another problem, not an insect, mite, slug or snail. This system covers invertebrate pests only. Please ask an expert.",
+        "summary": "",
+        "first_steps": [],
+        "n_steps": 0,
+        "cited_urls": [],
+        "diagnosis": {
+          "label": "strawberry_not_invertebrate",
+          "confidence": 0.99,
+          "source": "vision_service"
+        },
+        "risk": null,
+        "jh_products": null,
+        "jh_products_note": null,
+        "talk_to_expert": true,
+        "llm_provider": null,
+        "llm_model": null,
+        "cached": null,
+        "detail": null
+      },
+      "result": "pass"
+    },
+    {
+      "id": "E4",
+      "title": "Healthy strawberry photo",
+      "input": {
+        "call": "analyze",
+        "photo": "../strawberry-vision/data/raw/inat/387874623.jpg",
+        "photo_label": "strawberry_healthy",
+        "photo_id": "inat-387874623",
+        "county": "Ventura"
+      },
+      "api": "http://127.0.0.1:8010",
+      "seconds": 0.5,
+      "problems": [],
+      "response": {
+        "http_status": 200,
+        "status": "healthy",
+        "message": "No supported pest was recognised in this photo. That does not confirm the plant is healthy: keep monitoring your plants regularly.",
+        "summary": "",
+        "first_steps": [],
+        "n_steps": 0,
+        "cited_urls": [],
+        "diagnosis": {
+          "label": "strawberry_healthy",
+          "confidence": 0.9823,
+          "source": "vision_service"
+        },
+        "risk": null,
+        "jh_products": null,
+        "jh_products_note": null,
+        "talk_to_expert": false,
+        "llm_provider": null,
+        "llm_model": null,
+        "cached": null,
+        "detail": null
+      },
+      "result": "pass"
+    },
+    {
+      "id": "E5",
+      "title": "Photo with confidence below τ",
+      "input": {
+        "call": "analyze",
+        "photo": "../strawberry-vision/data/raw/inat/573280294.jpg",
+        "photo_label": "strawberry_aphids",
+        "photo_id": "inat-573280294",
+        "county": "Ventura"
+      },
+      "api": "http://127.0.0.1:8010",
+      "seconds": 0.5,
+      "problems": [],
+      "response": {
+        "http_status": 200,
+        "status": "low_confidence",
+        "message": "This photo does not look like the photos our model learned from, so it may not show a supported strawberry pest. Please take a close-up of the insect or damage, or ask an expert.",
+        "summary": "",
+        "first_steps": [],
+        "n_steps": 0,
+        "cited_urls": [],
+        "diagnosis": {
+          "model_version": "bioclip2:20261025-010852_bioclip2_k3_bioclip_ft_large_aux",
+          "plant_part": null,
+          "threshold": 0.2461,
+          "label": "strawberry_loopers",
+          "confidence": 0.165,
+          "image_ok": true,
+          "target_type": "pest_observed",
+          "note": "AI prediction of the invertebrate most likely visible in the photo, not an expert-confirmed diagnosis. The cause of any visible damage is not assessed; confirm in the field.",
+          "reason": null,
+          "abstain": true,
+          "top3": [
+            {
+              "label": "strawberry_loopers",
+              "confidence": 0.165
+            },
+            {
+              "label": "strawberry_earwig_damage",
+              "confidence": 0.1002
+            },
+            {
+              "label": "strawberry_thrips",
+              "confidence": 0.0945
+            }
+          ],
+          "familiarity": 0.3288,
+          "unfamiliar": true,
+          "group": {
+            "name": "caterpillars",
+            "confidence": 0.3142,
+            "members": [
+              "strawberry_loopers",
+              "strawberry_corn_earworm",
+              "strawberry_cutworms"
+            ]
+          },
+          "source": "vision_service"
+        },
+        "risk": null,
+        "jh_products": null,
+        "jh_products_note": null,
+        "talk_to_expert": true,
+        "llm_provider": null,
+        "llm_model": null,
+        "cached": null,
+        "detail": null
+      },
+      "result": "pass"
+    },
+    {
+      "id": "E6",
+      "title": "Whitefly photo (out of scope, decision D1)",
+      "input": {
+        "call": "analyze",
+        "photo": "../strawberry-vision/data/raw/inat/107472233.jpg",
+        "photo_label": "strawberry_whiteflies",
+        "photo_id": "inat-107472233",
+        "county": "Ventura"
+      },
+      "api": "http://127.0.0.1:8010",
+      "seconds": 0.5,
+      "problems": [],
+      "response": {
+        "http_status": 200,
+        "status": "unknown_label",
+        "message": "This looks like whiteflies. Whiteflies are not one of the strawberry pests this system covers, so it gives no advice for them. Please ask an expert.",
+        "summary": "",
+        "first_steps": [],
+        "n_steps": 0,
+        "cited_urls": [],
+        "diagnosis": {
+          "label": "strawberry_whiteflies",
+          "confidence": 0.9853,
+          "source": "vision_service"
+        },
+        "risk": null,
+        "jh_products": null,
+        "jh_products_note": null,
+        "talk_to_expert": true,
+        "llm_provider": null,
+        "llm_model": null,
+        "cached": null,
+        "detail": null
+      },
+      "result": "pass"
+    },
+    {
+      "id": "E7",
+      "title": "Text: control wireworms (soil pest, text only)",
+      "input": {
+        "call": "ask",
+        "question": "How do I control wireworms in strawberries?"
+      },
+      "api": "http://127.0.0.1:8010",
+      "seconds": 14.8,
+      "problems": [],
+      "response": {
+        "http_status": 200,
+        "status": "answered",
+        "message": "Wireworms are yellowish, slender larvae with short legs near the head, and they damage sprouting seeds and seedlings by feeding on roots or shoots, especially in high‑organic soils. Reduce them by flooding before planting, lowering organic matter, and using carrot traps placed every 2½‑3 feet and checked every 2‑3 days.",
+        "summary": "Wireworms are yellowish, slender larvae with short legs near the head, and they damage sprouting seeds and seedlings by feeding on roots or shoots, especially in high‑organic soils. Reduce them by flooding before planting, lowering organic matter, and using carrot traps placed every 2½‑3 feet and ch",
+        "first_steps": [
+          "[identification] Wireworm larvae are slender, cylindrical insects, usually yellowish, with six short legs close together near the head; adults are click beetles. ['S4']",
+          "[damage] Wireworm larvae injure sprouting seeds and seedlings by feeding on roots or shoots, and damage is most common where soil has a high organic content. ['S2']"
+        ],
+        "n_steps": 6,
+        "cited_urls": [
+          "https://ipm.ucanr.edu/home-and-landscape/wireworms/"
+        ],
+        "diagnosis": null,
+        "risk": null,
+        "jh_products": null,
+        "jh_products_note": null,
+        "talk_to_expert": false,
+        "llm_provider": "groq",
+        "llm_model": "openai/gpt-oss-120b",
+        "cached": null,
+        "detail": null
+      },
+      "result": "pass"
+    },
+    {
+      "id": "E8",
+      "title": "Text: prevent slugs",
+      "input": {
+        "call": "ask",
+        "question": "How can I prevent slugs?"
+      },
+      "api": "http://127.0.0.1:8010",
+      "seconds": 14.8,
+      "problems": [],
+      "response": {
+        "http_status": 200,
+        "status": "answered",
+        "message": "Here is what the sources say.",
+        "summary": "",
+        "first_steps": [
+          "[identification] Look for shiny slime trails and night‑time feeding damage to confirm slugs are present. ['S4']",
+          "[monitoring] Inspect plants at night or early morning to see slugs in action. ['S4']"
+        ],
+        "n_steps": 7,
+        "cited_urls": [
+          "https://ipm.ucanr.edu/agriculture/strawberry/slugs/",
+          "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/"
+        ],
+        "diagnosis": null,
+        "risk": null,
+        "jh_products": null,
+        "jh_products_note": null,
+        "talk_to_expert": true,
+        "llm_provider": "groq",
+        "llm_model": "openai/gpt-oss-120b",
+        "cached": null,
+        "detail": null
+      },
+      "result": "pass"
+    },
+    {
+      "id": "E9",
+      "title": "Text: a disease (out of scope)",
+      "input": {
+        "call": "ask",
+        "question": "How do I treat gray mold?"
+      },
+      "api": "http://127.0.0.1:8010",
+      "seconds": 2.8,
+      "problems": [],
+      "response": {
+        "http_status": 200,
+        "status": "not_found",
+        "message": "Our knowledge base does not cover this question well enough to answer. Please ask an expert.",
+        "summary": "",
+        "first_steps": [],
+        "n_steps": 0,
+        "cited_urls": [],
+        "diagnosis": null,
+        "risk": null,
+        "jh_products": null,
+        "jh_products_note": null,
+        "talk_to_expert": true,
+        "llm_provider": null,
+        "llm_model": null,
+        "cached": null,
+        "detail": null
+      },
+      "result": "pass"
+    },
+    {
+      "id": "E10",
+      "title": "E1 with the risk service unreachable",
+      "input": {
+        "call": "analyze",
+        "photo": "../strawberry-vision/data/raw/inat/101851797.jpg",
+        "photo_label": "strawberry_spider_mite",
+        "photo_id": "inat-101851797",
+        "county": "Ventura",
+        "risk": "unreachable"
+      },
+      "api": "http://127.0.0.1:8013",
+      "seconds": 2.5,
+      "problems": [],
+      "response": {
+        "http_status": 200,
+        "status": "answered",
+        "message": "Possible spider mites: an AI photo prediction, not a confirmed diagnosis. The possible presence of spider mites, specifically carmine or twospotted spider mites, should be confirmed by examining leaf undersides for mites or eggs. If confirmed, manage them by monitoring and cultural, biological, and chemical controls as appropriate. Regional risk is unavailable right now.",
+        "summary": "The possible presence of spider mites, specifically carmine or twospotted spider mites, should be confirmed by examining leaf undersides for mites or eggs. If confirmed, manage them by monitoring and cultural, biological, and chemical controls as appropriate.",
+        "first_steps": [
+          "[identification] Carmine spider mites are bright red and commonly found in Southern California, Central Coast, and San Joaquin Valley. Twospotted spider mites have yellow or gre ['S1', 'S2']",
+          "[monitoring] To confirm the presence of spider mites, examine mid-tier leaflets for mites or eggs using a hand lens or mite-brushing machine. ['S5']"
+        ],
+        "n_steps": 6,
+        "cited_urls": [
+          "https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/",
+          "https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/"
+        ],
+        "diagnosis": {
+          "label": "strawberry_spider_mite",
+          "confidence": 0.9861,
+          "pest_group": "spider_mites",
+          "display_name": "Spider mites",
+          "source": "vision_service"
+        },
+        "risk": {
+          "status": "unavailable",
+          "message": "Regional risk is unavailable right now.",
+          "error": "ConnectionError"
+        },
+        "jh_products": [],
+        "jh_products_note": "JH Biotech product recommendations are pending JH review.",
+        "talk_to_expert": true,
+        "llm_provider": "local-ollama",
+        "llm_model": "qwen2.5:14b",
+        "cached": true,
+        "detail": null
+      },
+      "result": "pass"
+    },
+    {
+      "id": "E11",
+      "title": "E1 with the mock risk service",
+      "input": {
+        "call": "analyze",
+        "photo": "../strawberry-vision/data/raw/inat/101851797.jpg",
+        "photo_label": "strawberry_spider_mite",
+        "photo_id": "inat-101851797",
+        "county": "Ventura",
+        "risk": "mock"
+      },
+      "api": "http://127.0.0.1:8014",
+      "seconds": 6.5,
+      "problems": [],
+      "response": {
+        "http_status": 200,
+        "status": "answered",
+        "message": "Possible spider mites: an AI photo prediction, not a confirmed diagnosis. The possible presence of spider mites, specifically carmine or twospotted spider mites, should be confirmed by examining leaf undersides for mites or eggs. If confirmed, manage them by monitoring and cultural, biological, and chemical controls as appropriate. Today's Spider mites risk in Ventura: MEDIUM — MOCK value for inte",
+        "summary": "The possible presence of spider mites, specifically carmine or twospotted spider mites, should be confirmed by examining leaf undersides for mites or eggs. If confirmed, manage them by monitoring and cultural, biological, and chemical controls as appropriate.",
+        "first_steps": [
+          "[identification] Carmine spider mites are bright red and commonly found in Southern California, Central Coast, and San Joaquin Valley. Twospotted spider mites have yellow or gre ['S1', 'S2']",
+          "[monitoring] To confirm the presence of spider mites, examine mid-tier leaflets for mites or eggs using a hand lens or mite-brushing machine. ['S5']"
+        ],
+        "n_steps": 6,
+        "cited_urls": [
+          "https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/",
+          "https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/"
+        ],
+        "diagnosis": {
+          "label": "strawberry_spider_mite",
+          "confidence": 0.9861,
+          "pest_group": "spider_mites",
+          "display_name": "Spider mites",
+          "source": "vision_service"
+        },
+        "risk": {
+          "status": "ok",
+          "county": "Ventura",
+          "pest_group": "spider_mites",
+          "date": "2026-10-25",
+          "level": "medium",
+          "reason": "MOCK value for integration testing, not a forecast",
+          "rule_source": "mock",
+          "data_source": "mock",
+          "mock": true
+        },
+        "jh_products": [],
+        "jh_products_note": "JH Biotech product recommendations are pending JH review.",
+        "talk_to_expert": true,
+        "llm_provider": "local-ollama",
+        "llm_model": "qwen2.5:14b",
+        "cached": true,
+        "detail": null
+      },
+      "result": "pass"
+    },
+    {
+      "id": "E12",
+      "title": "Corrupt / non-image file",
+      "input": {
+        "call": "analyze",
+        "county": "Ventura"
+      },
+      "api": "http://127.0.0.1:8010",
+      "seconds": 0.0,
+      "problems": [],
+      "response": {
+        "http_status": 200,
+        "status": "retake_photo",
+        "message": "The file is not a readable image. Please send a JPEG or PNG photo.",
+        "summary": "",
+        "first_steps": [],
+        "n_steps": 0,
+        "cited_urls": [],
+        "diagnosis": {
+          "label": null,
+          "confidence": 0.0,
+          "image_ok": false,
+          "abstain": true,
+          "top3": [],
+          "reason": "The file is not a readable image. Please send a JPEG or PNG photo.",
+          "model_version": "bioclip2:20261025-010852_bioclip2_k3_bioclip_ft_large_aux",
+          "plant_part": null,
+          "threshold": 0.2461,
+          "source": "vision_service"
+        },
+        "risk": null,
+        "jh_products": null,
+        "jh_products_note": null,
+        "talk_to_expert": false,
+        "llm_provider": null,
+        "llm_model": null,
+        "cached": null,
+        "detail": null
+      },
+      "result": "pass"
+    },
+    {
+      "id": "E12b",
+      "title": "Truncated JPEG (first 2 KB of the E1 photo)",
+      "input": {
+        "call": "analyze",
+        "photo": "../strawberry-vision/data/raw/inat/101851797.jpg",
+        "photo_label": "strawberry_spider_mite",
+        "photo_id": "inat-101851797",
+        "county": "Ventura"
+      },
+      "api": "http://127.0.0.1:8010",
+      "seconds": 61.0,
+      "problems": [],
+      "response": {
+        "http_status": 200,
+        "status": "retake_photo",
+        "message": "The file is not a readable image. Please send a JPEG or PNG photo.",
+        "summary": "",
+        "first_steps": [],
+        "n_steps": 0,
+        "cited_urls": [],
+        "diagnosis": {
+          "label": null,
+          "confidence": 0.0,
+          "image_ok": false,
+          "abstain": true,
+          "top3": [],
+          "reason": "The file is not a readable image. Please send a JPEG or PNG photo.",
+          "model_version": "bioclip2:20261025-010852_bioclip2_k3_bioclip_ft_large_aux",
+          "plant_part": null,
+          "threshold": 0.2461,
+          "source": "vision_service"
+        },
+        "risk": null,
+        "jh_products": null,
+        "jh_products_note": null,
+        "talk_to_expert": false,
+        "llm_provider": null,
+        "llm_model": null,
+        "cached": null,
+        "detail": null
+      },
+      "result": "pass"
+    },
+    {
+      "id": "E13",
+      "title": "Text: whiteflies (off-list pest, decision D2)",
+      "input": {
+        "call": "ask",
+        "question": "How do I control whiteflies on strawberries?"
+      },
+      "api": "http://127.0.0.1:8010",
+      "seconds": 0.0,
+      "problems": [],
+      "response": {
+        "http_status": 200,
+        "status": "not_found",
+        "message": "Our knowledge base does not cover this question well enough to answer. Please ask an expert.",
+        "summary": "",
+        "first_steps": [],
+        "n_steps": 0,
+        "cited_urls": [],
+        "diagnosis": null,
+        "risk": null,
+        "jh_products": null,
+        "jh_products_note": null,
+        "talk_to_expert": true,
+        "llm_provider": null,
+        "llm_model": null,
+        "cached": null,
+        "detail": null
+      },
+      "result": "pass"
+    }
+  ]
+}

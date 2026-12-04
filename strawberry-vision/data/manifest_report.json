@@ -1,0 +1,59 @@
+{
+  "images": 20714,
+  "checks": {
+    "excluded_taxon": 179,
+    "excluded_casual_grade": 10,
+    "excluded_genus_outside_class": 115,
+    "exact_duplicates_removed": 53,
+    "dropped_conflicting_duplicates": 8,
+    "near_duplicate_pairs": 607,
+    "dropped_cross_label_near_duplicates": 69
+  },
+  "per_label": {
+    "strawberry_aphids": 1139,
+    "strawberry_armyworms": 729,
+    "strawberry_corn_earworm": 735,
+    "strawberry_cutworms": 718,
+    "strawberry_cyclamen_mite": 40,
+    "strawberry_earwig_damage": 820,
+    "strawberry_healthy": 901,
+    "strawberry_leafrollers": 714,
+    "strawberry_loopers": 710,
+    "strawberry_lygus_damage": 863,
+    "strawberry_not_invertebrate": 2459,
+    "strawberry_other_invertebrate": 3464,
+    "strawberry_pillbugs_sowbugs": 918,
+    "strawberry_root_weevils": 942,
+    "strawberry_slug_snail_damage": 922,
+    "strawberry_spider_mite": 721,
+    "strawberry_spittlebugs": 942,
+    "strawberry_spotted_wing_drosophila": 704,
+    "strawberry_thrips": 718,
+    "strawberry_whiteflies": 1555
+  },
+  "context_per_label": {
+    "strawberry_aphids": 74,
+    "strawberry_corn_earworm": 12,
+    "strawberry_cutworms": 8,
+    "strawberry_earwig_damage": 1,
+    "strawberry_leafrollers": 4,
+    "strawberry_loopers": 8,
+    "strawberry_lygus_damage": 15,
+    "strawberry_pillbugs_sowbugs": 4,
+    "strawberry_root_weevils": 25,
+    "strawberry_slug_snail_damage": 4,
+    "strawberry_spider_mite": 15,
+    "strawberry_spittlebugs": 13,
+    "strawberry_spotted_wing_drosophila": 3,
+    "strawberry_thrips": 3,
+    "strawberry_whiteflies": 17
+  },
+  "per_license": {
+    "cc-by-nc": 14924,
+    "cc-by": 2221,
+    "cc0": 1110,
+    "afzaal-kaggle-permission": 2459
+  },
+  "commercial_ok": 3331,
+  "groups": 10985
+}

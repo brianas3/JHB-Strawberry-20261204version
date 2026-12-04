@@ -1,0 +1,104 @@
+provider,question,status,summary,steps (category: text [citations]),cited sources,reviewer_faithful (Y/N),reviewer_useful (1-5),reviewer_notes
+local-ollama,How many lygus nymphs in how many sampled plants should trigger a spray?,answered,A spray should be triggered when one lygus nymph is found in 20 sampled plants using a beat sheet method. Monitoring should continue weekly as long as fruit are being harvested.,"monitoring: Use a beat sheet to sample four 200-foot lengths of row in each block. ['S1']
+monitoring: Sample one plant every 20 feet of row by placing the beating tray under the plant and beating it with your hand. ['S1']
+monitoring: Apply sprays when one lygus nymph is found in 20 plants sampled. ['S1']
+monitoring: Continue weekly monitoring as long as fruit are being harvested for fresh market or freezer pack. ['S1']",S1 https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/ — Management > Monitoring and Treatment Decisions,,,
+local-ollama,Which natural enemies attack spider mites in strawberry fields?,answered,"Natural enemies of spider mites in strawberry fields include predatory mites such as Phytoseiulus persimilis, Neoseiulus californicus, and Phytoseiulus macropilus, as well as minute pirate bugs, small black lady beetles, and other insects.","identification: Predatory mites such as Phytoseiulus persimilis, Neoseiulus californicus, and Phytoseiulus macropilus are natural enemies of spider mites. ['S1']
+identification: Minute pirate bugs (Orius tristicolor), small black lady beetles (spider mite destroyer, Stethorus spp.), small black rove beetles (Oligota oviformis), bigeyed bugs (Geocoris spp.), brown lacewings (Hemerobius spp.), green lacewings (Chrysopa spp.), sixspotted thrips (Scolothrips sexmaculatus), damsel bugs (Nabis spp.), and predaceous midge larvae (Feltiella sp.) are also natural enemies of spider mites. ['S1']
+biological_control: Neoseiulus californicus and Phytoseiulus persimilis are effective in controlling spider mites, with Neoseiulus californicus being more compatible with cool temperatures. ['S1', 'S3']
+biological_control: Phytoseiulus macropilus occasionally occurs in strawberry fields early in spring and can help control spider mites. ['S1']
+biological_control: Releasing predatory mites early in the season can help maintain natural enemy populations. ['S2']","S1 https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/ — Management > Biological Control > Predatory Mite Releases
+S2 https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/ — Management
+S3 https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/ — Management > Biological Control",,,
+local-ollama,How do I tell aphid damage apart from other problems on strawberry leaves?,answered,"To distinguish aphid damage, monitor for the presence of aphids on leaves, especially in late March in Southern California. Check for honeydew and sooty mold on fruit, and consider applying insecticidal soap if aphid numbers reach 10 per leaf. Aphids can transmit viruses, but rarely cause damaging levels in California strawberries.","identification: Monitor for aphids by checking the underside of leaves, especially in late March in Southern California. ['S1', 'S4']
+damage: Look for honeydew and sooty mold on fruit, which are signs of aphid activity. ['S1', 'S2']
+monitoring: Randomly sample 40 trifoliate leaves per acre and calculate the percent of leaves that have aphids. Apply insecticidal soap if the infestation level reaches 30%. ['S1']
+identification: Check for aphid species such as strawberry aphid, melon aphid, green peach aphid, and potato aphid, which can be identified by their distinct characteristics. ['S4']
+damage: Aphids can transmit viruses, but rarely cause damaging levels in California strawberries. ['S2']","S1 https://ipm.ucanr.edu/agriculture/strawberry/aphids/ — Management > Monitoring and Treatment Decisions
+S2 https://ipm.ucanr.edu/agriculture/strawberry/aphids/ — Damage
+S4 https://ipm.ucanr.edu/agriculture/strawberry/aphids/ — Description of the Pest",,,
+local-ollama,What should organic growers use against slugs?,answered,"Organic growers can use Sluggo or Sluggo Plus baits, which contain iron phosphate and are acceptable for organic systems. Cultural controls like removing debris and using inverted melon rinds or beer traps can also be effective.","organic_control: Use Sluggo or Sluggo Plus baits, which contain iron phosphate and are acceptable for organic systems. ['S3', 'S1', 'S2']
+cultural_control: Remove hiding places such as rocks, weeds, logs, and boards to reduce slug habitat. ['S1']
+cultural_control: Plant away from areas with lots of debris, such as leaves and ground covers. ['S1']
+cultural_control: Use inverted melon rinds as traps to catch and destroy slugs daily. ['S5']
+organic_control: Use beer-baited traps buried at ground level to catch and drown slugs and snails. ['S5']","S1 https://ipm.ucanr.edu/agriculture/strawberry/slugs/ — Management > Cultural Control
+S2 https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/ — Management > Chemical Control
+S3 https://ipm.ucanr.edu/agriculture/strawberry/slugs/ — Management > Organically Acceptable Methods
+S5 https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/ — Management > Cultural Control",,,
+local-ollama,How do I trap spotted-wing drosophila to monitor it?,answered,"To monitor spotted-wing drosophila, use traps with apple cider vinegar or a yeast-sugar-water mix. Check traps weekly for the presence of the pest.","identification: Use 1-quart plastic yogurt containers with 10 to 16 3/16-inch holes drilled around the upper side for trapping. ['S1']
+identification: Bait the trap with 1 to 2 inches of pure apple cider vinegar and a drop of unscented liquid dishwashing soap to break the surface tension. ['S1']
+identification: Alternatively, use a 500-ml Nalgene bottle with four 7/16-inch holes drilled into the lid and bait with a yeast-sugar-water mix. ['S2']
+monitoring: Hang the traps in the shade in cherry trees or near berries in early May or before fruit ripens. ['S1']
+monitoring: Check the traps weekly for small flies with dark spots at the tip of their wings, which are male spotted-wing drosophila. ['S1']
+management: Replace the bait weekly with fresh apple cider vinegar and a drop of soap, or 3 to 4 fl oz of the yeast-sugar-water mix. ['S1', 'S2']","S1 https://ipm.ucanr.edu/home-and-landscape/spotted-wing-drosophila/ — Management > Monitoring for SWD
+S2 https://ipm.ucanr.edu/agriculture/strawberry/spotted-wing-drosophila/ — Management",,,
+local-ollama,What cultural practices reduce whitefly problems in strawberries?,answered,"Cultural practices such as topping, pruning, and removing old plant material can reduce whitefly populations in strawberries. Monitoring adjacent fields and using sanitation practices are also important.","cultural_control: Topping (cutting of old leaves, stems, runners, and old fruit spurs) in spring helps to reduce overwintering immature populations. ['S1']
+cultural_control: Monitor whiteflies on adjacent hosts and initiate control there, if possible, before these crops are harvested to prevent the whiteflies from moving to strawberries. ['S1']
+cultural_control: Minimizing dust by keeping field roads watered or oiled allows biological control to work effectively. ['S1']
+cultural_control: Early pruning may be beneficial to reduce source populations. ['S1']
+cultural_control: When berries are pruned, it is important that the discarded plant material is removed from the field. ['S1']",S1 https://ipm.ucanr.edu/agriculture/strawberry/whiteflies/ — Management > Cultural Control,,,
+local-ollama,How do cyclamen mites spread between strawberry plants?,answered,"Cyclamen mites spread between strawberry plants via pickers, bees, birds, and equipment. They can also be introduced through infested nursery stock. Monitoring and timely treatment are crucial to manage their spread.","identification: Cyclamen mites are not visible to the naked eye and are only 0.01 inch (0.25 mm) long. They are pinkish orange and shiny, with thread-like or grasping hind legs. ['S3']
+damage: Leaves heavily infested with cyclamen mites become severely stunted and crinkled, resulting in a compact leaf mass in the center of the plant. Flowers and fruit are also damaged. ['S1']
+monitoring: Monitor newly unfolding leaves for signs of infestation. Spray the area of the field where infestation is expected when densities of one cyclamen mite in 10 leaves are found. ['S6']
+cultural_control: Avoid second-year plantings in problem areas. Rogue infested plants as soon as symptoms appear. Dip transplants in a hot water bath for 7 minutes before planting to prevent infestation. ['S2']
+biological_control: Early season releases of the commercially available predatory mite, Amblyseius californicus, may be able to control cyclamen mites. Sixspotted thrips, minute pirate bugs, and western predatory mite (Galendromus occidentalis) also feed on cyclamen mites. ['S5']
+chemical_control: Spray the area of the field where infestation is expected when densities of one cyclamen mite in 10 leaves are found. Use a high volume of water per acre (300–500 gal) to soak folded leaves and immature flower buds. ['S6']
+management: Management requires carefully timed sprays of miticides that do not harm natural enemies. Propagating nursery stock free of cyclamen mites is essential to prevent their introduction to fruit-producing fields. ['S4']","S1 https://ipm.ucanr.edu/agriculture/strawberry/cyclamen-mite/ — Damage
+S2 https://ipm.ucanr.edu/agriculture/strawberry/cyclamen-mite/ — Management > Cultural Control
+S3 https://ipm.ucanr.edu/agriculture/strawberry/cyclamen-mite/ — Description of the Pest
+S4 https://ipm.ucanr.edu/agriculture/strawberry/cyclamen-mite/ — Management
+S5 https://ipm.ucanr.edu/agriculture/strawberry/cyclamen-mite/ — Management > Biological Control
+S6 https://ipm.ucanr.edu/agriculture/strawberry/cyclamen-mite/ — Management > Monitoring and Treatment Decisions",,,
+local-ollama,What does garden symphylan damage look like on strawberries?,answered,"Garden symphylans damage strawberries by feeding on roots, causing slow growth and retarding plant development. Damage can be confirmed by bait trapping with carrots or potatoes and observing the pests in action.","damage: Garden symphylans damage plants by feeding on roots, thus retarding plant growth. ['S1', 'S3']
+monitoring: Use bait trapping with carrots or potatoes to detect symphylans. Cut the bait in half, scratch the cut surface, and place it in shallow holes on the soil. Cover with a pot and check after 2 to 5 days. ['S4']","S1 https://ipm.ucanr.edu/agriculture/strawberry/garden-symphylans/ — Damage
+S3 https://ipm.ucanr.edu/home-and-landscape/garden-symphylans/ — Damage
+S4 https://ipm.ucanr.edu/agriculture/strawberry/garden-symphylans/ — Management",,,
+local-ollama,Are there biological controls for armyworms in strawberries?,answered,"There are biological controls available for armyworms in strawberries, including the parasitic wasp Hyposoter exiguae and naturally occurring viruses that can reduce armyworm populations.","biological_control: Monitor young beet armyworms for parasitization by the ichneumonid parasitic wasp, Hyposoter exiguae, by pulling them apart and looking for the parasite larva inside. ['S2']
+biological_control: Look for armyworms that have turned black due to viral infection, which can cause high mortality. ['S2']",S2 https://ipm.ucanr.edu/agriculture/strawberry/beet-armyworm/ — Management > Biological Control,,,
+local-ollama,When should I check strawberries for corn earworm eggs?,answered,"You should start monitoring for corn earworm eggs in strawberries in late February and early March, using pheromone traps, and begin checking for eggs when 10 or more adults are trapped in a week. If unparasitized eggs are found, consider applying insecticides.","identification: Monitor the first generation of this pest in South Coast strawberries. ['S6']
+monitoring: Use Texas-style Heliothis pheromone traps to monitor emergence and flight activity of moths beginning in late February and early March. ['S6']
+monitoring: Begin surveying strawberries or trap crops for eggs when 10 or more adults are trapped in a period of 1 week. ['S6']
+management: If unparasitized eggs are found in the strawberry field, consider spraying. ['S6']",S6 https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/ — Management > Monitoring and Treatment Decisions,,,
+local-ollama,How can I reduce earwig numbers around my strawberries?,answered,"To reduce earwig numbers around strawberries, remove hiding places and use traps. Monitor for earwigs and apply organic methods if necessary.","cultural_control: Remove dense undergrowth, weeds, and debris around strawberry plants to reduce hiding places. ['S1', 'S4']
+cultural_control: Prune fruit tree suckers and move flowerpots and other garden objects to disrupt earwig habitats. ['S1']
+chemical_control: Use rolled newspaper, bamboo tubes, or short pieces of hose as traps, placing them near plants just before dark and shaking accumulated earwigs into a container of soapy water in the morning. ['S1', 'S2']
+chemical_control: Fill low-sided cans with vegetable oil containing a drop of bacon grease or fish oil to attract and trap earwigs. ['S2']
+monitoring: Use inverted containers filled with shredded paper and examine them by removing the paper to check for earwigs. ['S4']
+organic_control: Apply bait to the tops of beds and between plants if significant numbers of earwigs are present. ['S4']","S1 https://ipm.ucanr.edu/home-and-landscape/earwigs/ — Quick Tips
+S2 https://ipm.ucanr.edu/home-and-landscape/earwigs/ — Quick Tips
+S4 https://ipm.ucanr.edu/agriculture/strawberry/european-earwig/ — Management",,,
+local-ollama,What insecticides control leafrollers in strawberries?,answered,"For controlling leafrollers in strawberries, Bacillus thuringiensis and spinosad are recommended. Monitoring should be done by checking for leaf rolls and larvae in the foliage and fruit. Cultural controls like removing dead vegetation can also help.","identification: Identify garden tortrix, strawberry leafroller, and orange tortrix by their distinct physical characteristics. ['S3']
+monitoring: Monitor for leafrollers by examining plants for larvae and leaf rolls, especially before harvest. ['S2']
+cultural_control: Remove dead vegetation from strawberry fields to reduce overwintering populations. ['S1']
+biological_control: Parasitic wasps may naturally keep caterpillars under control. ['S5']
+organic_control: Use sprays of Bacillus thuringiensis and the Entrust formulation of spinosad on organically certified strawberries. ['S1']
+chemical_control: Apply Bacillus thuringiensis multiple times at close intervals for better efficacy. ['S1']","S1 https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/ — Management > Organically Acceptable Methods
+S2 https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/ — Management > Monitoring and Treatment Decisions
+S3 https://ipm.ucanr.edu/home-and-landscape/strawberry-leafrollers/ — Identification
+S5 https://ipm.ucanr.edu/home-and-landscape/strawberry-leafrollers/ — Solutions",,,
+local-ollama,How do thrips cause bronzing on strawberry fruit?,answered,"Western flower thrips cause bronzing on strawberry fruit by feeding on the fruit surface, leading to a russeting effect around the cap. This injury is usually not economically significant.","identification: Western flower thrips are tiny, slender insects with fringed wings. ['S6']
+damage: Thrips feeding on strawberry blossoms causes the stigmas and anthers to turn brown and wither prematurely. ['S1']
+damage: As fruit develops, thrips feeding may cause a russeting (Type I bronzing) of the fruit around the cap. ['S1']
+monitoring: Monitor for thrips presence by checking for stippling, discolored flecking, or silvering of the leaf surface. ['S6']
+management: Control is usually not necessary because western flower thrips rarely cause economic damage at densities that typically occur in strawberry fields. ['S3']","S1 https://ipm.ucanr.edu/agriculture/strawberry/western-flower-thrips/ — Damage
+S3 https://ipm.ucanr.edu/agriculture/strawberry/western-flower-thrips/ — Management
+S6 https://ipm.ucanr.edu/home-and-landscape/thrips/ — Pest Notes: Introduction",,,
+local-ollama,How do I prevent nematode problems before planting strawberries?,answered,"To prevent nematode problems, use certified nematode-free planting stock from fumigated fields and avoid moving infested soil or plants. Monitor soil temperatures and plant during cooler periods to reduce nematode activity.","cultural_control: Use certified planting stock produced in fumigated fields. ['S1']
+cultural_control: Avoid moving plants and soil from infested parts of the garden. ['S4']
+cultural_control: Monitor soil temperatures and plant during cooler periods to reduce nematode activity, especially below 64°F. ['S6']","S1 https://ipm.ucanr.edu/agriculture/strawberry/nematodes/ — Management Techniques
+S4 https://ipm.ucanr.edu/home-and-landscape/nematodes/ — Management > Sanitation
+S6 https://ipm.ucanr.edu/home-and-landscape/nematodes/ — Management > Planting and Harvesting Dates",,,
+local-ollama,What do root weevil adults look like?,answered,"Root weevil adults are nearly all female, emerge in late spring or summer, and feed on strawberry foliage. They are difficult to distinguish from other weevils without specific characteristics.","identification: Root weevil adults are nearly all female and emerge in late spring or summer. ['S1', 'S5']
+identification: Adults of many weevil species have snout-like structures and club-tipped antennae held bent near the tip of the snout. ['S5']
+identification: The Fuller rose beetle can be distinguished by an oblique, white band on the side of each wing cover. ['S1']
+identification: The black vine weevil is the largest and has a distinct black color, while the woods weevil is the smallest of the group. ['S1', 'S3']","S1 https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/ — Description of the Pest
+S3 https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/ — Description of the Pest
+S5 https://ipm.ucanr.edu/home-and-landscape/weevils/ — Identification",,,
+local-ollama,How do I control anthracnose on strawberries?,not_found,Our knowledge base does not cover this question well enough to answer. Please ask an expert.,,,,,
+local-ollama,What causes purple spots on strawberry leaves from common leaf spot disease?,not_found,Our knowledge base does not cover this question well enough to answer. Please ask an expert.,,,,,
+local-ollama,How often should I irrigate strawberries in summer?,not_found,Our knowledge base does not cover this question well enough to answer. Please ask an expert.,,,,,
+local-ollama,What is the price of strawberries this week?,not_found,Our knowledge base does not cover this question well enough to answer. Please ask an expert.,,,,,
+local-ollama,How do I control vine mealybug in grapes?,not_found,Our knowledge base does not cover this question well enough to answer. Please ask an expert.,,,,,
+local-ollama,Which fungicide controls Botrytis fruit rot?,not_found,Our knowledge base does not cover this question well enough to answer. Please ask an expert.,,,,,
+local-ollama,How do I get my strawberry plants to produce more runners?,not_found,Our knowledge base does not cover this question well enough to answer. Please ask an expert.,,,,,
+local-ollama,Which weed killer is safe to use in strawberry beds?,not_found,Our knowledge base does not cover this question well enough to answer. Please ask an expert.,,,,,

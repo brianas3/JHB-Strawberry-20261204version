@@ -1,0 +1,200 @@
+label,pest_group,status,model,summary,steps,confirm_in_field,sources,reviewer_approved (Y/N),reviewer_name,reviewer_notes
+strawberry_spider_mite,spider_mites,answered,qwen2.5:14b,"The possible presence of spider mites, specifically carmine or twospotted spider mites, should be confirmed by examining leaf undersides for mites or eggs. If confirmed, manage them by monitoring and cultural, biological, and chemical controls as appropriate.","identification: Carmine spider mites are bright red and commonly found in Southern California, Central Coast, and San Joaquin Valley. Twospotted spider mites have yellow or greenish bodies with dark spots on each side. ['S1', 'S2']
+monitoring: To confirm the presence of spider mites, examine mid-tier leaflets for mites or eggs using a hand lens or mite-brushing machine. ['S5']
+cultural_control: Roguing heavily infested plants and controlling dust can help reduce mite numbers. ['S8']
+biological_control: Release predatory mites such as Neoseiulus californicus at a rate of 10,000 to 20,000 per acre in conventional fields and 40,000 or more per acre in organic fields. ['S9']
+organic_control: Organic options include releases of predatory mites and sprays containing plant-derived oils or organic stylet oil. ['S11', 'S12']
+chemical_control: If necessary, use miticides like etoxazole (Zeal Miticide) at 2–3 oz per acre, but alternate miticides to avoid resistance. ['S14']",Confirm the presence of spider mites by examining mid-tier leaflets for mites or eggs using a hand lens or mite-brushing machine (S5).,"S1 https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/ — Description of the Pest > Carmine spider mite
+S2 https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/ — Description of the Pest > Twospotted spider mite
+S5 https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/ — Management > Monitoring and Treatment Decisions
+S8 https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/ — Management > Cultural Control
+S9 https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/ — Management > Biological Control
+S11 https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/ — Management > Organically Acceptable Methods
+S12 https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/ — Management > Organically Acceptable Methods
+S14 https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/ — Management > Monitoring and Treatment Decisions",,,
+strawberry_lygus_damage,lygus_bugs,answered,qwen2.5:14b,"Possible lygus bugs: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it.","identification: Lygus bugs are pests that can cause irregularly shaped strawberries. Adults are about 0.25 inch long, oval, and flattened, with greenish or brownish color and reddish-brown markings on their wings. They have a distinct yellow or pale green triangle in the center of their back. ['S2']
+identification: Immature lygus bugs are pale green and move more rapidly than aphids. Third and later instar nymphs have five black dots on their back, while Calocoris has two prominent black dots and dark wing tips. ['S1']
+damage: Lygus bugs damage strawberries by puncturing individual seeds, leading to irregularly shaped, cat-faced strawberries with straw-colored, large, hollow seeds. ['S3']
+monitoring: Use a beat sheet to sample four 200-foot lengths of row in each block, sampling one plant every 20 feet. Apply sprays when one lygus nymph is found in 20 plants sampled. ['S4']
+cultural_control: Control weeds along roadways, ditches, and field borders to prevent spring buildup of lygus bug numbers. Mow or disc under cover crops before they flower and while lygus bugs are still in the nymphal stages. ['S6']
+biological_control: Naturally occurring predators that feed on the nymphal stages of lygus bug include bigeyed bugs, damsel bugs, minute pirate bugs, and several species of spiders. ['S8']
+organic_control: Use biological and cultural controls and insecticidal soap sprays on organically certified strawberries. ['S9']
+chemical_control: If chemical control is necessary, use Bifenthrin or Fenpropathrin, but limit to two applications per year to reduce resistance development. ['S10', 'S11']",Use a beat sheet to sample plants and look for the characteristic yellow or pale green triangle on the back of adults (S2).,"S1 https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/ — Description of the Pest
+S2 https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/ — Description of the Pest
+S3 https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/ — Damage
+S4 https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/ — Management > Monitoring and Treatment Decisions
+S6 https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/ — Management > Cultural Control
+S8 https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/ — Management > Biological Control
+S9 https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/ — Management > Organically Acceptable Methods
+S10 https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/ — Management > Monitoring and Treatment Decisions
+S11 https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/ — Management > Monitoring and Treatment Decisions",,,
+strawberry_aphids,aphids,answered,qwen2.5:14b,"Possible aphids: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it.","identification: Strawberry aphids are pale green to yellow with transverse striations and knobbed hairs on the abdomen. ['S1']
+identification: Melon aphids are small, globular, and vary in color from yellowish green to greenish black. ['S1']
+identification: Green peach aphids are green to greenish yellow and have a black spot on the top of the abdomen. ['S1']
+identification: Potato aphids are larger, have both pink and green forms, and have long legs giving them a spiderlike appearance. ['S1']
+monitoring: In Southern California, start monitoring when the first leaf is fully expanded and sample 40 trifoliate leaves per acre. ['S3']
+cultural_control: Control dust to facilitate parasite and predator activity. ['S4']
+biological_control: Consider parasite and predator numbers before making treatment decisions. ['S5']
+organic_control: Use insecticidal soap, azadirachtin, neem oil, and pyrethrin on organically certified strawberries. ['S6']
+chemical_control: Apply insecticidal soap if aphid numbers reach 10 per leaf in the Central Coast. ['S3', 'S7']",Use a hand lens to check for the characteristic striations and hairs on the abdomen of the aphids (S1).,"S1 https://ipm.ucanr.edu/agriculture/strawberry/aphids/ — Description of the Pest
+S3 https://ipm.ucanr.edu/agriculture/strawberry/aphids/ — Management > Monitoring and Treatment Decisions
+S4 https://ipm.ucanr.edu/agriculture/strawberry/aphids/ — Management > Cultural Control
+S5 https://ipm.ucanr.edu/agriculture/strawberry/aphids/ — Management > Biological Control
+S6 https://ipm.ucanr.edu/agriculture/strawberry/aphids/ — Management > Organically Acceptable Methods
+S7 https://ipm.ucanr.edu/agriculture/strawberry/aphids/ — Management > Monitoring and Treatment Decisions",,,
+strawberry_thrips,thrips,answered,qwen2.5:14b,"Possible thrips: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it.","identification: Western flower thrips are slender insects, about 0.03 inch long, with feathery wings and vary from yellow to dark brown. ['S1']
+damage: Thrips feeding on strawberry blossoms can cause stigmas and anthers to turn brown and wither prematurely, but not before fertilization occurs. ['S2']
+monitoring: Shake flowers onto a dark surface and count the thrips to confirm their presence. Consider spraying only if 10 thrips per blossom are found. ['S3']
+cultural_control: Avoid planting strawberries next to weedy areas or grasslands, and control nearby weeds that are alternate hosts of pest thrips. ['S4']
+biological_control: Naturally occurring minute pirate bugs (Orius spp.) feed on thrips. ['S6']
+organic_control: Use sprays of the Entrust formulation of spinosad, azadirachtin (Neemix), Isaria fumosorosea (PFR-97), Beauveria bassiana (Botanigard), or combinations of these products on organically certified strawberries. ['S7']
+chemical_control: For chemical control, tank mix IRAC group 5 or 1B with insecticides containing pyrethrins (group 3A) for increased efficacy. ['S8']",Shake flowers onto a dark surface and count the thrips to confirm their presence (S3).,"S1 https://ipm.ucanr.edu/agriculture/strawberry/western-flower-thrips/ — Description of the Pest
+S2 https://ipm.ucanr.edu/agriculture/strawberry/western-flower-thrips/ — Damage
+S3 https://ipm.ucanr.edu/agriculture/strawberry/western-flower-thrips/ — Management > Monitoring and Treatment Decisions
+S4 https://ipm.ucanr.edu/home-and-landscape/thrips/ — Management > Cultural Control
+S6 https://ipm.ucanr.edu/agriculture/strawberry/western-flower-thrips/ — Management > Biological Control
+S7 https://ipm.ucanr.edu/agriculture/strawberry/western-flower-thrips/ — Management > Organically Acceptable Methods
+S8 https://ipm.ucanr.edu/agriculture/strawberry/western-flower-thrips/ — Management > Monitoring and Treatment Decisions",,,
+strawberry_cyclamen_mite,cyclamen_and_broad_mites,answered,qwen2.5:14b,"The grower's plant may have cyclamen mites, which are microscopic pests that cause stunted and crinkled leaves, withered flowers, and dwarfed fruit. To confirm, the grower should monitor newly unfolding leaves and consult a specialist for microscopic examination. If confirmed, cultural and biological controls are preferred, but chemical options are available if necessary.","identification: Cyclamen mites are microscopic pests that are pinkish orange and shiny, with thread- or whiplike hind legs in females and pincerlike legs in males. ['S1']
+damage: Cyclamen mites cause stunted and crinkled leaves, withered flowers, and dwarfed fruit with seeds standing out on the flesh. ['S2']
+monitoring: Monitor newly unfolding leaves and flower buds for signs of cyclamen mites. ['S3']
+cultural_control: Avoid second-year plantings in problem areas and rogue infested plants as soon as symptoms appear. ['S4']
+biological_control: Early season releases of the predatory mite Amblyseius californicus may control cyclamen mites. ['S5']
+organic_control: Use biological and cultural control methods on organically certified strawberries. ['S6']
+chemical_control: If necessary, use abamectin or fenpyroximate, but follow the specific application rates and intervals provided. ['S7', 'S8']","To confirm the presence of cyclamen mites, monitor newly unfolding leaves and consult a specialist for microscopic examination (S1).","S1 https://ipm.ucanr.edu/agriculture/strawberry/cyclamen-mite/ — Description of the Pest
+S2 https://ipm.ucanr.edu/agriculture/strawberry/cyclamen-mite/ — Damage
+S3 https://ipm.ucanr.edu/agriculture/strawberry/cyclamen-mite/ — Management > Monitoring and Treatment Decisions
+S4 https://ipm.ucanr.edu/agriculture/strawberry/cyclamen-mite/ — Management > Cultural Control
+S5 https://ipm.ucanr.edu/agriculture/strawberry/cyclamen-mite/ — Management > Biological Control
+S6 https://ipm.ucanr.edu/agriculture/strawberry/cyclamen-mite/ — Management > Organically Acceptable Methods
+S7 https://ipm.ucanr.edu/agriculture/strawberry/cyclamen-mite/ — Management > Monitoring and Treatment Decisions
+S8 https://ipm.ucanr.edu/agriculture/strawberry/cyclamen-mite/ — Management > Monitoring and Treatment Decisions",,,
+strawberry_slug_snail_damage,snails_and_slugs,answered,qwen2.5:14b,"Possible slugs or snails: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it.","identification: Slugs are shell-less, slimy pests that glide on a muscular foot, leaving silvery slime trails. ['S1']
+identification: The garden slug is larger (1 to 1.5 inches) and gray to dark brown, while the gray garden slug is mottled gray and smaller (0.5 to 0.75 inches). ['S1', 'S2']
+monitoring: Check for slugs under mulch or plastic during the day and on plants at night. ['S1']
+cultural_control: Eliminate hiding places such as rocks, weeds, logs, and boards to reduce slug numbers. ['S5']
+biological_control: Consider using domesticated fowl like ducks or geese to control slugs, but protect seedlings from damage. ['S6']
+organic_control: Use Sluggo bait for organic control, which is acceptable for organically certified strawberries. ['S8']
+chemical_control: Apply metaldehyde baits at 10–25 lb per acre during fall and spring, but avoid contact with fruit. ['S9']",Check for slugs under mulch or plastic during the day and on plants at night (S1).,"S1 https://ipm.ucanr.edu/agriculture/strawberry/slugs/ — Description of the Pest
+S2 https://ipm.ucanr.edu/agriculture/strawberry/slugs/ — Description of the Pest
+S5 https://ipm.ucanr.edu/agriculture/strawberry/slugs/ — Management > Cultural Control
+S6 https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/ — Management > Biological Control
+S8 https://ipm.ucanr.edu/agriculture/strawberry/slugs/ — Management > Organically Acceptable Methods
+S9 https://ipm.ucanr.edu/agriculture/strawberry/slugs/ — Management > Treatment Decisions",,,
+strawberry_spotted_wing_drosophila,spotted_wing_drosophila,answered,qwen2.5:14b,"The photo model suggests the possibility of spotted-wing drosophila, a pest that attacks undamaged ripening fruit. Confirm its presence by checking for adult flies with black spots on their wings or larvae inside the fruit. If confirmed, manage the pest by monitoring, sanitation, and chemical control if necessary.","identification: Spotted-wing drosophila is a small fly with red eyes and a pale brown thorax and abdomen with black stripes. Males have a black spot towards the tip of each wing. ['S1']
+identification: Females have a large, serrated ovipositor and lay eggs under the skin of soft-skinned fruit, creating small punctures or 'stings'. ['S1']
+identification: Larvae are small, white maggots that feed inside the fruit, causing it to turn brown and soft. ['S1', 'S2']
+monitoring: Monitor for adult flies using traps baited with apple cider vinegar and a drop of unscented liquid dishwashing soap. ['S5']
+monitoring: Check fruit regularly for punctures or 'stings' and break open suspect fruit to look for larvae. ['S4']
+cultural_control: Remove and destroy infested fruit to prevent further infestation. ['S5', 'S7']
+chemical_control: Apply malathion at a rate of 1.5–2 pt per acre if monitoring indicates high numbers of spotted-wing drosophila. ['S8', 'S9']","Confirm the presence of spotted-wing drosophila by checking for adult flies with black spots on their wings or larvae inside the fruit (S1, S2, S4, S5).","S1 https://ipm.ucanr.edu/agriculture/strawberry/spotted-wing-drosophila/ — Description of the Pest
+S2 https://ipm.ucanr.edu/agriculture/strawberry/spotted-wing-drosophila/ — Description of the Pest
+S4 https://ipm.ucanr.edu/home-and-landscape/spotted-wing-drosophila/ — Management > Monitoring for SWD
+S5 https://ipm.ucanr.edu/home-and-landscape/spotted-wing-drosophila/ — Management > Monitoring for SWD
+S7 https://ipm.ucanr.edu/agriculture/strawberry/spotted-wing-drosophila/ — Management > Sanitation
+S8 https://ipm.ucanr.edu/agriculture/strawberry/spotted-wing-drosophila/ — Management > Pesticides
+S9 https://ipm.ucanr.edu/agriculture/strawberry/spotted-wing-drosophila/ — Management > Pesticides",,,
+strawberry_earwig_damage,earwigs,answered,qwen2.5:14b,"The photo model suggests the plant may have earwigs, which are slender brown insects with pincers. Confirm their presence by setting traps and checking for small deep holes in the fruit. Manage earwigs through trapping, sanitation, and organic methods before considering chemical control if necessary.","identification: Earwigs are slender brown insects, about 0.5 to 0.75 inch long, with a pair of pincers at the back end. ['S1']
+damage: Earwigs cause small deep holes in fruit, distinguishable from slug damage by the absence of slime. ['S2']
+monitoring: Set traps such as cans with oil or rolled newspapers to capture earwigs and confirm their presence. ['S3']
+cultural_control: Remove refuge sites like ivy, weeds, and piles of rubbish to reduce earwig populations. ['S4']
+organic_control: Keep strawberry fields clear of rubbish and plant debris for organic management. ['S5']
+chemical_control: Use spinosad baits or sprays as the most effective and environmentally sound chemical control. ['S6']",Set traps such as cans with oil or rolled newspapers to capture earwigs and confirm their presence (S3).,"S1 https://ipm.ucanr.edu/agriculture/strawberry/european-earwig/ — Description of the Pest
+S2 https://ipm.ucanr.edu/agriculture/strawberry/european-earwig/ — Damage
+S3 https://ipm.ucanr.edu/home-and-landscape/earwigs/ — Management > Trapping
+S4 https://ipm.ucanr.edu/home-and-landscape/earwigs/ — Management > Sanitation and Other Controls
+S5 https://ipm.ucanr.edu/agriculture/strawberry/european-earwig/ — Management > Organically Acceptable Methods
+S6 https://ipm.ucanr.edu/home-and-landscape/earwigs/ — Management > Chemical Control",,,
+strawberry_leafrollers,leafrollers,answered,qwen2.5:14b,"Possible leafrollers: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it.","identification: The possible leafroller species include the garden tortrix, strawberry leafroller, and light brown apple moth, each with distinct adult moth and larva characteristics. ['S1', 'S2']
+monitoring: To confirm leafrollers, look for webbed leaves or larvae in the plant canopy, especially under the calyx of the fruit. ['S5']
+cultural_control: Remove dead vegetation from strawberry fields to reduce overwintering leafroller populations. ['S6']
+biological_control: Use Bacillus thuringiensis and Entrust formulation of spinosad on organically certified strawberries. ['S6']
+organic_control: Apply mating disruption pheromone dispensers (Isomate LBAM Plus) evenly at the rate of 200 to 300 dispensers per acre above the canopy. ['S6']
+chemical_control: Apply Spinosad at 1.25–2 oz per acre with a 4-hour re-entry interval (REI) and 1-day pre-harvest interval (PHI). ['S7']
+chemical_control: Apply Bacillus thuringiensis at label rates with a 4-hour re-entry interval (REI) and 0-day pre-harvest interval (PHI). ['S8']","Look for webbed leaves or larvae in the plant canopy, especially under the calyx of the fruit (S5).","S1 https://ipm.ucanr.edu/home-and-landscape/strawberry-leafrollers/ — Identification
+S2 https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/ — Description of the Pest > Light Brown Apple Moth
+S5 https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/ — Management > Monitoring and Treatment Decisions
+S6 https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/ — Management > Organically Acceptable Methods
+S7 https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/ — Management > Monitoring and Treatment Decisions
+S8 https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/ — Management > Monitoring and Treatment Decisions",,,
+strawberry_armyworms,armyworms,answered,qwen2.5:14b,"Possible armyworms: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it.","identification: The adult beet armyworm is a gray and brown moth that lays masses of round, pale-colored eggs beneath a covering of hairlike fluff collected from their wings. ['S1']
+damage: Young larvae feed on foliage and crowns, potentially killing young transplants. Larger larvae feed directly into the berries, while smaller larvae often feed on the shoulder of the berry beneath the calyx sepals. ['S2']
+monitoring: Monitor beet armyworm flights with pheromone traps just before and after transplanting to detect egg masses and time treatments to egg hatch. ['S3']
+cultural_control: Maintain good weed control to minimize adult moth egg-laying sites. ['S4']
+biological_control: Young beet armyworms can be parasitized by the ichneumonid parasitic wasp, Hyposoter exiguae, and can become diseased with a virus that causes high mortality. ['S5']
+organic_control: Use cultural and naturally occurring biological controls, and sprays of Bacillus thuringiensis ssp. aizawai or the Entrust formulation of spinosad on organically certified strawberries. ['S6']
+chemical_control: Spray Bacillus thuringiensis when armyworms are still small, no later than the second instar stage. ['S7', 'S8']","Check for the presence of egg masses and larvae on the undersides of leaves and around the crowns of strawberry plants (S1, S3).","S1 https://ipm.ucanr.edu/agriculture/strawberry/beet-armyworm/ — Description of the Pest
+S2 https://ipm.ucanr.edu/agriculture/strawberry/beet-armyworm/ — Damage
+S3 https://ipm.ucanr.edu/agriculture/strawberry/beet-armyworm/ — Management > Monitoring and Treatment Decisions
+S4 https://ipm.ucanr.edu/agriculture/strawberry/beet-armyworm/ — Management > Cultural Control
+S5 https://ipm.ucanr.edu/agriculture/strawberry/beet-armyworm/ — Management > Biological Control
+S6 https://ipm.ucanr.edu/agriculture/strawberry/beet-armyworm/ — Management > Organically Acceptable Methods
+S7 https://ipm.ucanr.edu/agriculture/strawberry/beet-armyworm/ — Management > Monitoring and Treatment Decisions
+S8 https://ipm.ucanr.edu/agriculture/strawberry/beet-armyworm/ — Management > Monitoring and Treatment Decisions",,,
+strawberry_cutworms,cutworms,answered,qwen2.5:14b,"Possible cutworms: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it.","identification: Cutworms are robust larvae, about 1.5 inches long, with mottled brown or gray skin. They curl into a C-shape when disturbed. ['S1']
+damage: Cutworms cause small perforations in young leaves and larger irregular holes in foliage. They can also damage plant crowns and fruit. ['S2']
+cultural_control: Maintain good weed control to prevent moths from laying eggs in the field. ['S4']
+organic_control: Use Bacillus thuringiensis or Entrust formulation of spinosad for organic control. ['S6']
+chemical_control: If necessary, use Malathion or Diazinon as foliar sprays, following label instructions. ['S7', 'S8']","Check for larvae or feeding damage during the day by looking at the base of the plants and in the soil (S1, S3).","S1 https://ipm.ucanr.edu/agriculture/strawberry/cutworms/ — Description of the Pest
+S2 https://ipm.ucanr.edu/agriculture/strawberry/cutworms/ — Damage
+S4 https://ipm.ucanr.edu/agriculture/strawberry/cutworms/ — Management > Cultural Control
+S6 https://ipm.ucanr.edu/agriculture/strawberry/cutworms/ — Management > Organically Acceptable Methods
+S7 https://ipm.ucanr.edu/agriculture/strawberry/cutworms/ — Management > Monitoring and Treatment Decisions
+S8 https://ipm.ucanr.edu/agriculture/strawberry/cutworms/ — Management > Monitoring and Treatment Decisions",,,
+strawberry_corn_earworm,corn_earworm,answered,qwen2.5:14b,"The photo model suggests the possibility of corn earworm in the strawberry plants. To confirm this, the grower should monitor for adult moths using pheromone traps and look for eggs and larvae on the plants. If confirmed, management options include cultural and biological controls, as well as organic and chemical treatments.","identification: Corn earworms are grayish-brown moths with a wingspan of about 1.5 inches, and their larvae vary in color from green, pink, or brown to nearly black. ['S1']
+damage: Corn earworms damage strawberries by burrowing into the fruit, causing entrance holes that are not visible until the fruit is cut open. ['S2']
+monitoring: Use Texas-style Heliothis pheromone traps to monitor for adult corn earworms starting in late February and early March. ['S3']
+cultural_control: Plant early maturing sweet corn cultivars at the edges of strawberry fields as trap crops to reduce strawberry contamination. ['S4']
+biological_control: Consider releasing Trichogramma wasps to parasitize corn earworm eggs, though the effectiveness and release rates have not been determined for strawberries. ['S5']
+organic_control: Organic control methods include biological and cultural controls, and sprays of the Entrust formulation of spinosad and Bacillus thuringiensis. ['S6']
+chemical_control: Chemical control options include spinosad products such as Entrust at 1.25–2 oz per acre and spinetoram products such as Radiant SC at 6–10 fl oz per acre. ['S7', 'S8']","To confirm the presence of corn earworms, monitor for adult moths using pheromone traps and look for eggs and larvae on the plants (S3).","S1 https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/ — Description of the Pest
+S2 https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/ — Damage
+S3 https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/ — Management > Monitoring and Treatment Decisions
+S4 https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/ — Management > Cultural Control
+S5 https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/ — Management > Biological Control
+S6 https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/ — Management > Organically Acceptable Methods
+S7 https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/ — Management > Monitoring and Treatment Decisions
+S8 https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/ — Management > Monitoring and Treatment Decisions",,,
+strawberry_loopers,loopers,answered,qwen2.5:14b,"Possible loopers: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it.","identification: Cabbage loopers are green caterpillars with a narrow white stripe along each side and several narrow lines down the back. They move in a characteristic looping motion. ['S1']
+identification: Eggs are flat and laid singly on the undersides of leaves, similar to corn earworm eggs but flatter. ['S1']
+monitoring: Monitor for loopers by looking for their characteristic looping motion, eggs, and signs of feeding damage such as holes in leaves. ['S3']
+biological_control: Parasitic wasps Hyposoter exiguae, Copidosoma truncatellum, and Trichogramma spp., and outbreaks of nuclear polyhedrosis virus commonly control loopers. ['S4']
+organic_control: Organic control methods include biological controls and sprays of Bacillus thuringiensis or the Entrust formulation of spinosad. ['S5']
+chemical_control: If chemical control is necessary, apply Bacillus thuringiensis just after egg hatch when loopers are in the first or second instar stage. ['S6']
+chemical_control: Spinosad can be used as an alternative, with the Entrust formulation at 1.25–2 oz per acre or Success at 4–6 fl oz per acre, rotating to a different mode of action after two applications. ['S7']",Look for the characteristic looping motion of the caterpillars and the presence of eggs on the underside of leaves (S1).,"S1 https://ipm.ucanr.edu/agriculture/strawberry/cabbage-looper/ — Description of the Pest
+S3 https://ipm.ucanr.edu/agriculture/strawberry/cabbage-looper/ — Management > Monitoring and Treatment Decisions
+S4 https://ipm.ucanr.edu/agriculture/strawberry/cabbage-looper/ — Management > Biological Control
+S5 https://ipm.ucanr.edu/agriculture/strawberry/cabbage-looper/ — Management > Organically Acceptable Methods
+S6 https://ipm.ucanr.edu/agriculture/strawberry/cabbage-looper/ — Management > Monitoring and Treatment Decisions
+S7 https://ipm.ucanr.edu/agriculture/strawberry/cabbage-looper/ — Management > Monitoring and Treatment Decisions",,,
+strawberry_root_weevils,root_weevils_and_beetles,answered,qwen2.5:14b,"Possible root weevils and beetles: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it.","identification: Root weevils and beetles are occasional problems in California strawberries, especially in non-fumigated and second-year plantings. ['S1']
+identification: Root weevil larvae are curved, white or pink, about 0.38 inch long with distinct brown heads and no legs. ['S1']
+damage: Larvae feed on roots, causing wilting and stunting of plants. Adults feed on foliage, creating large scallops on leaves. ['S3']
+monitoring: Check for larvae in the crown or roots; even one hoplia grub can cause significant damage. ['S4']
+cultural_control: Annual plantings and crop rotation to nonhost crops like lettuce or cole crops can reduce beetle numbers. ['S5']
+organic_control: Organic methods include cultural controls and crop rotation. ['S7']
+chemical_control: Chemigation with diazinon can be effective, but it is highly toxic to bees. ['S8']",Check for larvae in the crown or roots; even one hoplia grub can cause significant damage (S4).,"S1 https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/ — Description of the Pest
+S3 https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/ — Damage
+S4 https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/ — Management > Monitoring and Treatment Decisions
+S5 https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/ — Management > Cultural Control
+S7 https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/ — Management > Organically Acceptable Methods
+S8 https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/ — Management > Monitoring and Treatment Decisions",,,
+strawberry_spittlebugs,spittlebugs,answered,qwen2.5:14b,"Possible spittlebugs: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it.","identification: Spittlebug nymphs surround themselves with frothy white excrement and are pale green, orange, or yellow. Adults are stout and brownish, gray, or tan, about 1/3 inch long. ['S1']
+identification: Adult spittlebugs have two stout, thornlike spines along the outer length of the hind tibia and a whorl of many spines at the end of the tibia near the tarsi. ['S1']
+identification: Refer to Sharpshooters/Spittlebug (PDF) for illustrations comparing the leg spines of leafhoppers versus spittlebugs. ['S2']
+damage: Feeding by spittlebugs can distort host tissue and slow plant growth, but this is primarily a problem on herbaceous species. Established woody plants are generally not seriously harmed. ['S3']
+monitoring: Check for frothy white masses on foliage and stems to confirm the presence of spittlebugs. ['S1']",Check for frothy white masses on foliage and stems to confirm the presence of spittlebugs (S1).,"S1 https://ipm.ucanr.edu/home-and-landscape/spittlebugs/ — Identification
+S2 https://ipm.ucanr.edu/home-and-landscape/spittlebugs/ — Identification
+S3 https://ipm.ucanr.edu/home-and-landscape/spittlebugs/ — Damage",,,
+strawberry_pillbugs_sowbugs,pillbugs_and_sowbugs,answered,qwen2.5:14b,"Possible pillbugs and sowbugs: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it.","identification: Pillbugs and sowbugs have seven pairs of legs and a hard, segmented body, distinguishing them from insects and other many-legged creatures. ['S1']
+identification: Adult pillbugs and sowbugs are oblong to oval shaped with an arched back, and their body length ranges from 1/3 to 3/4 inch. ['S1']
+identification: Young pillbugs and sowbugs are pale yellow to whitish and about 1/12 inch long when they emerge from their mother's brood sac. ['S2']
+identification: Males have copulatory organs on the front underside of the thorax, while females have a brood pouch. ['S2']
+identification: Pillbugs roll into a ball when disturbed, while sowbugs scurry away and cannot roll into a ball. ['S2']
+damage: Pillbugs and sowbugs primarily feed on decaying plant material but may occasionally damage seedlings, new roots, lower leaves, and fruits or vegetables touching the soil. ['S3']
+management: Manage pillbugs and sowbugs by addressing conditions that attract them, such as excess moisture and decaying plant material. ['S3']","Check for the distinctive features of pillbugs and sowbugs, such as their segmented body and behavior when disturbed (S1, S2).","S1 https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/ — Identification
+S2 https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/ — Identification
+S3 https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/ — Damage",,,
+strawberry_not_invertebrate,,unknown_label,,"This looks like a plant disease or another problem, not an insect, mite, slug or snail. This system covers invertebrate pests only. Please ask an expert.",,,,,,
+strawberry_whiteflies,,unknown_label,,"This looks like whiteflies. Whiteflies are not one of the strawberry pests this system covers, so it gives no advice for them. Please ask an expert.",,,,,,
+strawberry_other_invertebrate,,unknown_label,,"This looks like an invertebrate that is not one of the strawberry pests this system covers. It may be a beneficial insect or mite (for example a predatory mite, lady beetle or pollinator). Do not spray on the basis of this photo; ask an expert if you are unsure.",,,,,,

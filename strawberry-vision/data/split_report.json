@@ -1,0 +1,134 @@
+{
+  "per_label": {
+    "strawberry_aphids": {
+      "test_context": 74,
+      "test": 253,
+      "val": 176,
+      "train": 636
+    },
+    "strawberry_armyworms": {
+      "unreviewed": 23,
+      "train": 459,
+      "test": 92,
+      "val": 155
+    },
+    "strawberry_corn_earworm": {
+      "test_context": 12,
+      "train": 505,
+      "val": 107,
+      "test": 111
+    },
+    "strawberry_cutworms": {
+      "test": 105,
+      "test_context": 8,
+      "train": 498,
+      "val": 107
+    },
+    "strawberry_cyclamen_mite": {
+      "train": 28,
+      "val": 9,
+      "test": 3
+    },
+    "strawberry_earwig_damage": {
+      "test_context": 1,
+      "train": 579,
+      "test": 126,
+      "val": 114
+    },
+    "strawberry_healthy": {
+      "train": 671,
+      "test": 118,
+      "val": 112
+    },
+    "strawberry_leafrollers": {
+      "test": 172,
+      "test_context": 4,
+      "train": 437,
+      "val": 101
+    },
+    "strawberry_loopers": {
+      "test_context": 8,
+      "test": 130,
+      "train": 479,
+      "val": 93
+    },
+    "strawberry_lygus_damage": {
+      "test": 161,
+      "test_context": 15,
+      "train": 562,
+      "val": 125
+    },
+    "strawberry_not_invertebrate": {
+      "val": 383,
+      "train": 1727,
+      "test": 349
+    },
+    "strawberry_other_invertebrate": {
+      "unreviewed": 1517,
+      "train": 1365,
+      "test": 323,
+      "val": 259
+    },
+    "strawberry_pillbugs_sowbugs": {
+      "test": 225,
+      "test_context": 4,
+      "val": 101,
+      "train": 588
+    },
+    "strawberry_root_weevils": {
+      "test": 274,
+      "test_context": 25,
+      "train": 532,
+      "val": 111
+    },
+    "strawberry_slug_snail_damage": {
+      "test": 154,
+      "test_context": 4,
+      "train": 643,
+      "val": 121
+    },
+    "strawberry_spider_mite": {
+      "test_context": 15,
+      "test": 148,
+      "train": 411,
+      "val": 147
+    },
+    "strawberry_spittlebugs": {
+      "test_context": 13,
+      "test": 160,
+      "train": 631,
+      "val": 138
+    },
+    "strawberry_spotted_wing_drosophila": {
+      "test_context": 3,
+      "train": 478,
+      "val": 81,
+      "test": 142
+    },
+    "strawberry_thrips": {
+      "test": 205,
+      "test_context": 3,
+      "train": 436,
+      "val": 74
+    },
+    "strawberry_whiteflies": {
+      "test": 285,
+      "test_context": 17,
+      "train": 987,
+      "val": 202,
+      "unreviewed": 64
+    }
+  },
+  "totals": {
+    "test_context": 206,
+    "test": 3536,
+    "train": 12652,
+    "val": 2716,
+    "unreviewed": 1604
+  },
+  "groups_spanning_splits": 0,
+  "context_groups_with_training_photos_of_other_observations": 49,
+  "labels_with_fewer_than_10_test_images": [
+    "strawberry_cyclamen_mite"
+  ]
+}

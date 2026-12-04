@@ -1,0 +1,229 @@
+{
+ "request_id": "442704e31c81",
+ "received_at": "2026-11-09T19:21:39+00:00",
+ "county": "Ventura",
+ "status": "answered",
+ "diagnosis": {
+  "label": "strawberry_spittlebugs",
+  "confidence": 0.9755,
+  "pest_group": "spittlebugs",
+  "display_name": "Spittlebugs",
+  "source": "vision_service"
+ },
+ "advice": {
+  "type": "diagnosis",
+  "diagnosis": {
+   "label": "strawberry_spittlebugs",
+   "confidence": 0.9755,
+   "pest_group": "spittlebugs",
+   "display_name": "Spittlebugs"
+  },
+  "status": "answered",
+  "message": "Possible spittlebugs: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it.",
+  "summary": "",
+  "steps": [
+   {
+    "category": "identification",
+    "text": "Spittlebug nymphs surround themselves with frothy white excrement and are pale green, orange, or yellow. Adults are stout and brownish, gray, or tan, about 1/3 inch long.",
+    "citations": [
+     "S1"
+    ],
+    "support": "partial",
+    "support_note": "The text describes nymphs' colors and adults' colors and size, but does not mention adults' ability to fly or jump."
+   },
+   {
+    "category": "identification",
+    "text": "Adult spittlebugs have two stout, thornlike spines along the outer length of the hind tibia and a whorl of many spines at the end of the tibia near the tarsi.",
+    "citations": [
+     "S1"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "identification",
+    "text": "Refer to Sharpshooters/Spittlebug (PDF) for illustrations comparing the leg spines of leafhoppers versus spittlebugs.",
+    "citations": [
+     "S2"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "damage",
+    "text": "Feeding by spittlebugs can distort host tissue and slow plant growth, but this is primarily a problem on herbaceous species. Established woody plants are generally not seriously harmed.",
+    "citations": [
+     "S3"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "monitoring",
+    "text": "Check for frothy white masses on foliage and stems to confirm the presence of spittlebugs.",
+    "citations": [
+     "S1"
+    ],
+    "support": "supported"
+   }
+  ],
+  "confirm_in_field": "Check for frothy white masses on foliage and stems to confirm the presence of spittlebugs (S1).",
+  "warnings": [],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://ipm.ucanr.edu/home-and-landscape/spittlebugs/",
+    "title": "Spittlebugs",
+    "source_name": "UC IPM Pest Notes (Home and Landscape)",
+    "section": "Identification",
+    "category": "identification",
+    "pest_group": "spittlebugs",
+    "tier": "primary",
+    "updated": "",
+    "score": 0.7144,
+    "excerpt": "Where spittlebug nymphs suck and feed on plant tissue (xylem fluid), they surround themselves with frothy white excrement beginning during the second instar. One or more nymphs can occur in a single spittle mass. Nymphs are stout and commonly pale green, orange, or yellow.\n\nAdult spittlebugs readily fly or jump when disturbed. They are stout and commonly brownish, gray, or tan insects about 1/3 in"
+   },
+   {
+    "id": "S2",
+    "url": "https://ipm.ucanr.edu/home-and-landscape/spittlebugs/",
+    "title": "Spittlebugs",
+    "source_name": "UC IPM Pest Notes (Home and Landscape)",
+    "section": "Identification",
+    "category": "identification",
+    "pest_group": "spittlebugs",
+    "tier": "primary",
+    "updated": "",
+    "score": 0.6655,
+    "excerpt": "See Sharpshooters/Spittlebug (PDF) for an illustration comparing the leg spines of leafhoppers versus spittlebugs. To help you discriminate between these and other types (families) of insects with similar-looking adults see Distinguishing Among Sucking Insects That Resemble Each Other.\n\nMeadow spittlebug. Philaenus spumarius feeds primarily on broadleaved herbaceous plants, but it also occurs on w"
+   },
+   {
+    "id": "S3",
+    "url": "https://ipm.ucanr.edu/home-and-landscape/spittlebugs/",
+    "title": "Spittlebugs",
+    "source_name": "UC IPM Pest Notes (Home and Landscape)",
+    "section": "Damage",
+    "category": "damage",
+    "pest_group": "spittlebugs",
+    "tier": "primary",
+    "updated": "",
+    "score": 0.7283,
+    "excerpt": "Feeding by abundant spittlebugs can distort host tissue and slow plant growth, but this is primarily a problem on herbaceous species. On hosts such as pines the egg laying wounds of adult females when abundant can cause shoot tips to die back. Spittlebugs’ obvious and occasionally abundant masses of white foam on foliage and stems may be annoying, but they do not seriously harm established woody p"
+   }
+  ],
+  "llm": {
+   "provider": "local-ollama",
+   "model": "qwen2.5:14b",
+   "latency_s": 20.22
+  },
+  "validation": {
+   "ok": true,
+   "issues": [],
+   "claims": {
+    "status": "checked",
+    "judge_model": "qwen2.5:14b",
+    "verdicts": {
+     "partial": 2,
+     "supported": 5,
+     "unsupported": 1
+    },
+    "dropped": [
+     {
+      "text": "Manage spittlebugs by removing weeds and debris around plants to reduce habitat.",
+      "reason": "The cited text does not mention removing weeds and debris as a management strategy."
+     }
+    ],
+    "summary_removed": true
+   }
+  },
+  "talk_to_expert": {
+   "recommended": false,
+   "reason": "",
+   "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+  },
+  "cached": true,
+  "jh_products": [],
+  "jh_products_note": "JH Biotech product recommendations are pending JH review.",
+  "generated_at": "2026-11-09T19:21:40+00:00"
+ },
+ "talk_to_expert": {
+  "recommended": false,
+  "reason": "",
+  "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+ },
+ "risk": {
+  "status": "ok",
+  "county": "Ventura",
+  "pest_group": "spittlebugs",
+  "date": "2026-11-10",
+  "name": "Spittlebugs",
+  "basis": "weather",
+  "rules_review": "team draft, pending JH agronomist review",
+  "data_source": "Open-Meteo forecast model for Oxnard (strawberry area) (34.20, -119.18); data CC BY 4.0",
+  "uc_ipm_pages": [
+   "https://ipm.ucanr.edu/home-and-landscape/spittlebugs/"
+  ],
+  "risk_status": "rated",
+  "level": "low",
+  "reason": "warm or dry weather: the meadow spittlebug needs cool, humid conditions",
+  "rule_source": "UC IPM, Pest Notes: Spittlebugs: \"Meadow spittlebug requires cool, humid or moist conditions so it historically has been common in coastal areas.\"",
+  "inputs": {},
+  "weather": {
+   "tmax_f": 88.3,
+   "tmin_f": 58.8,
+   "rh_mean": 42.0,
+   "precip_mm": 0.0,
+   "tmax5_f": 86.6,
+   "tmean5_f": 71.6,
+   "rh5": 40.6,
+   "vpd5": 3.6,
+   "cloud5": 8.0,
+   "leafwet5": 8.0,
+   "soil_t7_f": 63.9,
+   "rain7_mm": 0.0,
+   "rain30_mm": 43.1,
+   "days_since_rain": 9,
+   "et0_7_mm": 27.1,
+   "tmax5_anom_f": 17.9,
+   "winter_rain_pct": null,
+   "kind": "forecast",
+   "normal_tmax_f": 68.8,
+   "normal_tmin_f": 54.1
+  },
+  "outlook": [
+   {
+    "date": "2026-11-11",
+    "level": "low",
+    "reason": "warm or dry weather: the meadow spittlebug needs cool, humid conditions"
+   },
+   {
+    "date": "2026-11-12",
+    "level": "low",
+    "reason": "warm or dry weather: the meadow spittlebug needs cool, humid conditions"
+   },
+   {
+    "date": "2026-11-13",
+    "level": "low",
+    "reason": "warm or dry weather: the meadow spittlebug needs cool, humid conditions"
+   },
+   {
+    "date": "2026-11-14",
+    "level": "low",
+    "reason": "warm or dry weather: the meadow spittlebug needs cool, humid conditions"
+   },
+   {
+    "date": "2026-11-15",
+    "level": "low",
+    "reason": "warm or dry weather: the meadow spittlebug needs cool, humid conditions"
+   },
+   {
+    "date": "2026-11-16",
+    "level": "low",
+    "reason": "warm or dry weather: the meadow spittlebug needs cool, humid conditions"
+   },
+   {
+    "date": "2026-11-17",
+    "level": "low",
+    "reason": "warm or dry weather: the meadow spittlebug needs cool, humid conditions"
+   }
+  ],
+  "outlook_summary": "Steady: about LOW for the next 7 days (forecast)."
+ },
+ "message": "Possible spittlebugs: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it. Today's Spittlebugs risk in Ventura: LOW — warm or dry weather: the meadow spittlebug needs cool, humid conditions."
+}

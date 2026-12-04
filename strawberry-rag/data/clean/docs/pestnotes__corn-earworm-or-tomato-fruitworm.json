@@ -1,0 +1,139 @@
+{
+  "doc_id": "pestnotes__corn-earworm-or-tomato-fruitworm",
+  "url": "https://ipm.ucanr.edu/home-and-landscape/corn-earworm-or-tomato-fruitworm/",
+  "final_url": "https://ipm.ucanr.edu/home-and-landscape/corn-earworm-or-tomato-fruitworm/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Notes (Home and Landscape)",
+  "source_tier": "primary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pestnotes",
+  "discovered_from": "https://ipm.ucanr.edu/home-and-landscape/strawberry/",
+  "link_text": "Corn Earworm or Tomato Fruitworm",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Corn Earworm or Tomato Fruitworm",
+  "pest_group": "corn_earworm",
+  "strawberry_specific": false,
+  "fetched_at": "2026-10-23T10:22:31+00:00",
+  "raw_path": "data/raw/html/pestnotes__corn-earworm-or-tomato-fruitworm.html",
+  "raw_sha256": "10100d408f0c6aeef10691b84f32dbfc2baadc568ceb7ce41d555210d88eb5a0",
+  "title": "Corn Earworm or Tomato Fruitworm",
+  "template": "pest_notes",
+  "scientific_name": "Helicoverpa zea",
+  "dates": {},
+  "publication": null,
+  "authors": [],
+  "acknowledgements": [],
+  "sections": [
+    {
+      "heading_path": [
+        "Identification"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The corn earworm or tomato fruitworm is a common caterpillar pest of many vegetables and flowers. Newly hatched larvae have several rows of dark bristles on their backs. Older larvae are striped but their body color varies from green or yellow to brown and is not reliable for identification. Many short, whiskerlike spines cover the body surface. View similar looking caterpillars."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Life Cycle"
+      ],
+      "category": "life_cycle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Early plants are not as seriously damaged by earworms as are those planted for a later harvest. Female moths are attracted to plants in flowering and fruiting stages. They place eggs in a specific position. When available, corn silks are one of the earworm's preferred egg-laying sites; fresh silks are favored over older ones. On tomatoes, eggs are laid on terminal leaflets; in lettuce, a preferred site is the crowns of young seedlings. Eggs are spherical and are laid singly. Newly laid eggs are white, but they develop a reddish brown ring after about 24 hours. Larvae feed on fruit and leaves and drop to the soil to pupate. There are three or four generations per year."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Earworms feed on leaves, buds, and flowers of many vegetable crops. They destroy seedlings, bore into lettuce heads and bean pods, make deep watery cavities in fruit, and leave frass. On corn, larvae eat through kernels of ears and feed on the developing tassels in the whorls of the plant. Damage is usually limited to the first 2 to 3 inches of the ear."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Solutions"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On corn: Early planted corn is not as seriously affected as is late corn. Consider not treating, and simply cutting off damaged ends of corn at harvest. Applying a few drops of mineral oil with a medicine dropper to silks just inside each ear 3 to 5 days after silks first appear may be effective. Applications of insecticides, such as spinosad must be applied on silks within 3 days after first silks appear and at 3-day intervals until silks turn brown. Bacillus thuringiensis, a biological insecticide, may be dusted on silks every 3 days after 5 to 10% silk formation for partial control. Destroy culls and plants immediately after harvest."
+        },
+        {
+          "type": "paragraph",
+          "text": "On other vegetable crops and fruit: Handpick. Avoid spraying with insecticides. Bacillus thuringiensis, may kill 40 to 60% of the population but must be applied just after eggs hatch and before caterpillars enter fruit. Spinosad may also be effective. Plant early and harvest before late August. Disc or rototill plants immediately after harvest to reduce overwintering populations and prevent migration to neighboring crops."
+        },
+        {
+          "type": "paragraph",
+          "text": "Important natural enemies of the earworms include Hyposoter and Trichogramma parasites. General predators also feed on eggs and larvae."
+        }
+      ]
+    }
+  ],
+  "treatments": [],
+  "references": [],
+  "notices": [
+    "The pesticide information on this page may become out of date as products and active ingredients change or become unavailable. Some of the pesticides listed are only available for use by licensed pesticide applicators. No endorsements of named products are intended, nor is criticism implied of products not mentioned."
+  ],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/PESTS/ID/idcaterpillar.html",
+      "text": "View similar looking caterpillars"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-LP-HZEA-AD.003.html",
+      "text": "moths"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-LP-HZEA-EG.018.html",
+      "text": "eggs"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-LP-HZEA-LV.049.html",
+      "text": "Larvae"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-LP-HZEA-PU.001.html",
+      "text": "pupate"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=142",
+      "text": "mineral oil"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=64",
+      "text": "spinosad"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=95",
+      "text": "Bacillus thuringiensis"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/caterpillar-hyposoter-parasitoid/",
+      "text": "Hyposoter"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/trichogramma-parasitoids/",
+      "text": "Trichogramma"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/GARDEN/CONTROLS/genpredators.html",
+      "text": "General predators"
+    }
+  ],
+  "content_sha256": "782a588775a0db44a0536936b2d006f4a29d2d02a916b6bbb393df9a0fad464b",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

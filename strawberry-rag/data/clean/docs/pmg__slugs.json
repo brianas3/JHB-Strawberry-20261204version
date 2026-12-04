@@ -1,0 +1,219 @@
+{
+  "doc_id": "pmg__slugs",
+  "url": "https://ipm.ucanr.edu/agriculture/strawberry/slugs/",
+  "final_url": "https://ipm.ucanr.edu/agriculture/strawberry/slugs/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+  "source_tier": "supplementary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pmg",
+  "discovered_from": "https://ipm.ucanr.edu/agriculture/strawberry/",
+  "link_text": "Slugs",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Slugs",
+  "pest_group": "snails_and_slugs",
+  "strawberry_specific": true,
+  "fetched_at": "2026-10-23T10:24:10+00:00",
+  "raw_path": "data/raw/html/pmg__slugs.html",
+  "raw_sha256": "b28ab33642d2eace5706af9b72a5675eb1f093e1641821171a38b6bbc4b97dd6",
+  "title": "Slugs",
+  "template": "pmg",
+  "scientific_name": null,
+  "dates": {
+    "text_updated_raw": "Text Updated: 07/18",
+    "text_updated": "2018-07",
+    "treatment_table_updated_raw": "Treatment Table Updated: 07/18",
+    "treatment_table_updated": "2018-07",
+    "updated": "2018-07"
+  },
+  "publication": "UC IPM Pest Management Guidelines: Strawberry UC ANR Publication 3468",
+  "authors": [
+    "F.G. Zalom (emeritus), Entomology, UC Davis",
+    "M.P. Bolda, UC Cooperative Extension Santa Cruz County",
+    "S.K. Dara, UC Cooperative Extension Santa Barbara County",
+    "S.V. Joseph, Entomology, University of Georgia"
+  ],
+  "acknowledgements": [
+    "A.D. Howell, UC Cooperative Extension Ventura County (Lewis mite)",
+    "P.A. Phillips (emeritus), UC Cooperative Extension Ventura County",
+    "N.C. Toscano, Entomology, UC Riverside"
+  ],
+  "sections": [
+    {
+      "heading_path": [
+        "Description of the Pest"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Slugs have no shell, are slimy and have bodies that are flexible in shape. They move by gliding along on a muscular \"foot.\" This muscle constantly secretes mucus, which later dries to form the silvery slime trail that signals the presence of these pests. Slugs can be found on the plant at night and in the early morning, and under the plastic or other mulch during the day. They are sensitive to dryness, and will seek out moisture, making the humid environment under the mulch of strawberries attractive to them."
+        },
+        {
+          "type": "paragraph",
+          "text": "The garden slug is larger than the gray garden slug. It measures about 1 to 1.5 inch in length and is gray to dark brown. Living for about one year, the garden slug is sexually mature in about 3 weeks. This slug is sensitive to cold and many will not survive a cold winter."
+        },
+        {
+          "type": "paragraph",
+          "text": "The gray garden slug is mottled gray and about 0.5 to 0.75 inch (12–19 mm) long. It takes from 3 to 4 months for the gray garden slug to reach maturity. This slug is less sensitive to cold than the garden slug and is better able to survive mild winters in high numbers."
+        },
+        {
+          "type": "paragraph",
+          "text": "Peak egg-laying for both slugs occurs from late September through early November. Most eggs deposited before late October hatch during fall; those deposited in November hatch from late February through spring."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Slugs feed on ripe fruit and produce rough holes that render the fruit unmarketable. These holes may be invaded by secondary pests such as sowbugs, earwigs, and small beetles. Slugs also feed on the leaves of strawberries, and the effects of the rasping feeding are ragged holes in the leaves."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cleaning up debris in fields to make them less hospitable to slugs can help prevent large numbers of slugs from developing. If damaging numbers of slugs are present, baits can be applied."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Cultural Control"
+      ],
+      "category": "cultural_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The elimination of hiding places such as rocks, weeds, logs and boards will assist in reducing the numbers of slugs, because of the removal of habitat. Furthermore, growers can seek to plant away from areas with lots of debris, such as leaves and ground covers."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Organically Acceptable Methods"
+      ],
+      "category": "organic_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use cultural controls and Sluggo bait on organically certified strawberries."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Treatment Decisions"
+      ],
+      "category": "monitoring",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Apply baits during fall and spring when slugs are most mobile on the ground surface in search of food and mates. Adverse weather conditions keep the slugs, especially the juveniles, inactive and they do not consume enough bait. The efficacy of metaldehyde baits may also be reduced by cool, wet weather because slugs produce less mucus during these periods."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Treatment Decisions"
+      ],
+      "category": "chemical_control",
+      "blocks": [
+        {
+          "type": "table_note",
+          "text": "Not all registered pesticides are listed. The following are ranked with the pesticides having the greatest IPM value listed first—the most effective and least harmful to natural enemies, honey bees, and the environment are at the top of the table. When choosing a pesticide, consider information relating to air and water quality, resistance management, and the pesticide's properties and application timing. Always read the label of the product being used."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option A: METALDEHYDE\n- Example trade name: Deadline M-PS; Amount per acre: 10–25 lb; REI‡ (hours): 12; PHI‡ (days): 0\nComments: Use higher rate for heavy infestation. This bait has minimal impact on other organisms in the field. Avoid contacting the fruit with bait."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option B: IRON PHOSPHATE#\n- Example trade name: Sluggo G; Amount per acre: 20–44 lb; REI‡ (hours): 0; PHI‡ (days): 0\nComments: Apply using standard fertilizer granular spreader. If ground is dry, wet it before applying bait. Reapply as bait is consumed or at least every 2 weeks."
+        },
+        {
+          "type": "table_note",
+          "text": "‡\nRestricted entry interval (REI) is the number of hours (unless otherwise noted) from treatment until the treated area can be safely entered without protective clothing. Preharvest interval (PHI) is the number of days from treatment to harvest. In some cases, the REI exceeds the PHI. The longer of two intervals is the minimum time that must elapse before harvest.\n[1]\nRotate insecticides with a different mode-of-action group number, and do not use products with the same mode-of-action group number more than twice per season to help prevent the development of resistance. For example, the organophosphates have a group number of 1B; insecticides with a 1B group number should be alternated with insecticides that have a group number other than 1B. Mode-of-action group numbers for insecticides and miticides (un=unknown or uncertain mode of action) are assigned by IRAC (Insecticide Resistance Action Committee).\n#\nAcceptable for use on organically grown produce."
+        }
+      ]
+    }
+  ],
+  "treatments": [
+    {
+      "label": "A",
+      "group": "",
+      "active_ingredient": "METALDEHYDE",
+      "products": [
+        {
+          "trade_name": "Deadline M-PS",
+          "Amount per acre": "10–25 lb",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "",
+      "comments": "Use higher rate for heavy infestation. This bait has minimal impact on other organisms in the field. Avoid contacting the fruit with bait.",
+      "notes": [],
+      "text": "Treatment option A: METALDEHYDE\n- Example trade name: Deadline M-PS; Amount per acre: 10–25 lb; REI‡ (hours): 12; PHI‡ (days): 0\nComments: Use higher rate for heavy infestation. This bait has minimal impact on other organisms in the field. Avoid contacting the fruit with bait."
+    },
+    {
+      "label": "B",
+      "group": "",
+      "active_ingredient": "IRON PHOSPHATE#",
+      "products": [
+        {
+          "trade_name": "Sluggo G",
+          "Amount per acre": "20–44 lb",
+          "REI‡ (hours)": "0",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "",
+      "comments": "Apply using standard fertilizer granular spreader. If ground is dry, wet it before applying bait. Reapply as bait is consumed or at least every 2 weeks.",
+      "notes": [],
+      "text": "Treatment option B: IRON PHOSPHATE#\n- Example trade name: Sluggo G; Amount per acre: 20–44 lb; REI‡ (hours): 0; PHI‡ (days): 0\nComments: Apply using standard fertilizer granular spreader. If ground is dry, wet it before applying bait. Reapply as bait is consumed or at least every 2 weeks."
+    }
+  ],
+  "references": [],
+  "notices": [],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/A/I-SM-ARET-AD.015.html",
+      "text": "mottled gray"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/A/I-SM-ARET-AD.059.html",
+      "text": "rough holes"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/agriculture/strawberry/Relative-Toxicities-of-Insecticides-and-Miticides-Used-in-Strawberry-to-Natural-Enemies-and-Honey-Bees/",
+      "text": "least harmful to natural enemies, honey bees"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/mitigation/",
+      "text": "environment"
+    },
+    {
+      "url": "http://irac-online.org/",
+      "text": "IRAC (Insecticide Resistance Action Committee)"
+    }
+  ],
+  "content_sha256": "de12697019c6af15b197b294d1619584b30ca6cb4491b1195ea79f5f24a39e3f",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

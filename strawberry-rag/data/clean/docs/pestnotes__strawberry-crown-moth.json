@@ -1,0 +1,86 @@
+{
+  "doc_id": "pestnotes__strawberry-crown-moth",
+  "url": "https://ipm.ucanr.edu/home-and-landscape/strawberry-crown-moth/",
+  "final_url": "https://ipm.ucanr.edu/home-and-landscape/strawberry-crown-moth/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Notes (Home and Landscape)",
+  "source_tier": "primary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pestnotes",
+  "discovered_from": "https://ipm.ucanr.edu/home-and-landscape/strawberry/",
+  "link_text": "Strawberry Crown Moth",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Strawberry Crown Moth",
+  "pest_group": "strawberry_crown_moth",
+  "strawberry_specific": true,
+  "fetched_at": "2026-10-23T10:23:10+00:00",
+  "raw_path": "data/raw/html/pestnotes__strawberry-crown-moth.html",
+  "raw_sha256": "76a99429e8833de1db0f06b07cbe92137cdc013e4b33a39de47a7ffa06affab9",
+  "title": "Strawberry Crown Moth",
+  "template": "pest_notes",
+  "scientific_name": "Synanthedon bibionipennis",
+  "dates": {},
+  "publication": null,
+  "authors": [],
+  "acknowledgements": [],
+  "sections": [
+    {
+      "heading_path": [
+        "Identification"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Larvae are white with a brown head. Adult moths have a black body with two or three bright yellow marks on its thorax and abdomen. Its wings are transparent."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Life Cycle"
+      ],
+      "category": "life_cycle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The strawberry crown moth overwinters as larvae in the crown of plants. In the spring, larvae emerge and feed for a few more weeks before pupating in the late spring. Adults emerge approximately 3 weeks later, mate, and then lay eggs on leaves or on the crown. Eggs hatch 2 weeks later and young larvae feed on roots and the crown until they overwinter and the cycle begins again."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Larvae feed on the crown and root tissue of plants. Plants wilt and become stunted. Foliage turns red. In strawberries, plants separate from the root at the crown line when pulled."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Solutions"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Remove damaged plants or prune out infestations. Clean up any debris underneath plants. Insecticides are usually not effective."
+        }
+      ]
+    }
+  ],
+  "treatments": [],
+  "references": [],
+  "notices": [
+    "The pesticide information on this page may become out of date as products and active ingredients change or become unavailable. Some of the pesticides listed are only available for use by licensed pesticide applicators. No endorsements of named products are intended, nor is criticism implied of products not mentioned."
+  ],
+  "outbound_links": [],
+  "content_sha256": "9d90dfa0076faf412146071e481dbb6c8bf9b14539f77ceb9fd9bf032e4847f5",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

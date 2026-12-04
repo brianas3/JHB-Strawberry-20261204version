@@ -1,0 +1,106 @@
+[
+  {
+    "run": "20261024-231534_convnext_small_288_c0",
+    "cpu_ms_per_photo": 131.4,
+    "params_millions": 49.47,
+    "weights_mb": 198.0,
+    "image_size": 288,
+    "cuda_ms_per_photo": 20.0
+  },
+  {
+    "run": "20261025-104644_convnext_small_288_e1a_pad",
+    "cpu_ms_per_photo": 136.8,
+    "params_millions": 49.47,
+    "weights_mb": 198.0,
+    "image_size": 288,
+    "cuda_ms_per_photo": 22.8
+  },
+  {
+    "run": "20261024-232944_convnext_small_288_e1a_pad06",
+    "cpu_ms_per_photo": 137.3,
+    "params_millions": 49.47,
+    "weights_mb": 198.0,
+    "image_size": 288,
+    "cuda_ms_per_photo": 21.3
+  },
+  {
+    "run": "20261024-232621_convnext_small_288_e1b_scale06",
+    "cpu_ms_per_photo": 136.4,
+    "params_millions": 49.47,
+    "weights_mb": 198.0,
+    "image_size": 288,
+    "cuda_ms_per_photo": 20.3
+  },
+  {
+    "run": "20261024-234512_convnext_small_384_e2_large384",
+    "cpu_ms_per_photo": 200.2,
+    "params_millions": 49.47,
+    "weights_mb": 198.0,
+    "image_size": 384,
+    "cuda_ms_per_photo": 19.7
+  },
+  {
+    "run": "20261024-234312_convnext_small_mt_288_e3_aux",
+    "cpu_ms_per_photo": 134.1,
+    "params_millions": 49.61,
+    "weights_mb": 198.6,
+    "image_size": 288,
+    "cuda_ms_per_photo": 21.1
+  },
+  {
+    "run": "20261025-001055_convnext_small_22k_288_e5_22k",
+    "cpu_ms_per_photo": 137.0,
+    "params_millions": 49.47,
+    "weights_mb": 198.0,
+    "image_size": 288,
+    "cuda_ms_per_photo": 22.0
+  },
+  {
+    "run": "20261025-004145_convnext_small_22k_384_k1_22k_large384",
+    "cpu_ms_per_photo": 205.1,
+    "params_millions": 49.47,
+    "weights_mb": 198.0,
+    "image_size": 384,
+    "cuda_ms_per_photo": 21.9
+  },
+  {
+    "run": "20261025-110525_convnext_small_22k_384_k4_22k_large384_aux",
+    "cpu_ms_per_photo": 208.4,
+    "params_millions": 49.61,
+    "weights_mb": 198.6,
+    "image_size": 384,
+    "cuda_ms_per_photo": 21.8
+  },
+  {
+    "run": "20261025-002508_bioclip2_e6a_bioclip_probe",
+    "cpu_ms_per_photo": 516.0,
+    "params_millions": 303.98,
+    "weights_mb": 1216.0,
+    "image_size": 224,
+    "cuda_ms_per_photo": 24.0
+  },
+  {
+    "run": "20261025-001444_bioclip2_e6b_bioclip_ft",
+    "cpu_ms_per_photo": 492.3,
+    "params_millions": 303.98,
+    "weights_mb": 1216.0,
+    "image_size": 224,
+    "cuda_ms_per_photo": 24.7
+  },
+  {
+    "run": "20261025-004148_bioclip2_k2_bioclip_ft_large",
+    "cpu_ms_per_photo": 499.4,
+    "params_millions": 303.98,
+    "weights_mb": 1216.0,
+    "image_size": 224,
+    "cuda_ms_per_photo": 24.5
+  },
+  {
+    "run": "20261025-010852_bioclip2_k3_bioclip_ft_large_aux",
+    "cpu_ms_per_photo": 511.4,
+    "params_millions": 304.12,
+    "weights_mb": 1216.6,
+    "image_size": 224,
+    "cuda_ms_per_photo": 24.4
+  }
+]

@@ -1,0 +1,383 @@
+{
+  "doc_id": "pmg__lewis-spider-mite",
+  "url": "https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/",
+  "final_url": "https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+  "source_tier": "supplementary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pmg",
+  "discovered_from": "https://ipm.ucanr.edu/agriculture/strawberry/",
+  "link_text": "Lewis Spider Mite",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Lewis Spider Mite",
+  "pest_group": "spider_mites",
+  "strawberry_specific": true,
+  "fetched_at": "2026-10-23T10:23:58+00:00",
+  "raw_path": "data/raw/html/pmg__lewis-spider-mite.html",
+  "raw_sha256": "0905812306bb30b124058f6bc3a117fff45f76bdb544b867e84f702e5051d3ed",
+  "title": "Lewis Spider Mite",
+  "template": "pmg",
+  "scientific_name": null,
+  "dates": {
+    "text_updated_raw": "Text Updated: 07/18",
+    "text_updated": "2018-07",
+    "treatment_table_updated_raw": "Treatment Table Updated: 07/18",
+    "treatment_table_updated": "2018-07",
+    "updated": "2018-07"
+  },
+  "publication": "UC IPM Pest Management Guidelines: Strawberry UC ANR Publication 3468",
+  "authors": [
+    "F.G. Zalom (emeritus), Entomology, UC Davis",
+    "M.P. Bolda, UC Cooperative Extension Santa Cruz County",
+    "S.K. Dara, UC Cooperative Extension Santa Barbara County",
+    "S.V. Joseph, Entomology, University of Georgia"
+  ],
+  "acknowledgements": [
+    "A.D. Howell, UC Cooperative Extension Ventura County (Lewis mite)",
+    "P.A. Phillips (emeritus), UC Cooperative Extension Ventura County",
+    "N.C. Toscano, Entomology, UC Riverside"
+  ],
+  "sections": [
+    {
+      "heading_path": [
+        "Description of the Pest"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Lewis mite has emerged as an occasional pest of strawberries, primarily in Oxnard, Salinas, and other coastal production regions. Lewis spider mite, or Lewis mite, infests the undersides of strawberry leaves, where they may form colonies and produce light webbing when abundant. Lewis spider mites are very small (about 0.01–0.014 inch in length) and are barely visible to the naked eye. The Lewis spider mite undergoes one larval and two nymphal stages before becoming an adult. Mobile mites are green to a yellowish. Under a hand lens, multiple dark blotches can be seen on each side of the adult mite's body. Eyes appear as two red eyespots. Lewis spider mite eggs are laid on the undersides of leaves and are spherical, clear, and colorless when laid but become pearly white as hatch approaches. Lewis spider mite colonies often first appear near leaf edges or veins. Eggs emerge about 3 days after they are laid, and the lifecycle from egg to adult emergence occurs in about 14 days, at 77°F. Development time takes longer at lower temperatures."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lewis spider mite has a wide host range, including ornamentals such as poinsettia and roses. It can also be found on weeds, such as castor bean, in and around the field. With the onset of warm weather, these mites migrate to the foliage of the plant and begin to lay eggs. In the mild winter coastal growing regions of California, it is unusual for a large percentage of mites to become dormant; instead they continue to grow and lay eggs, although at a slower pace during the winter months than in summer. The Lewis spider mite undergoes one larval and two nymphal stages before becoming an adult. The life cycle, under ideal conditions of hot and dry weather, can take place in 10 days."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Spider mites, including the Lewis spider mite, feed on plant juices and cause a yellow stippling on the leaf surface. As the number of mites grows and feeding progresses, leaves turn yellowish brown before drying up and falling off. Feeding by Lewis spider mites on fruiting strawberries reduces plant vigor and fruit yield and size."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The key to successful management of Lewis spider mites is to monitor their numbers and to initiate insecticide applications in a timely manner. Once mite numbers are high, damage has already occurred, and the mite numbers are difficult to control."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Biological Control"
+      ],
+      "category": "biological_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The most effective biological control agent of Lewis spider mite are the predatory mites Neoseiulus californicus, N. fallacis, and Amblyseius andersoni, which are introduced species. N. californicus does best in temperatures of 50º to 91ºF, so it is compatible with both spider mite and strawberry plant development. Although they occur naturally in California strawberry production areas, they may be purchased and released in fields for additional control."
+        },
+        {
+          "type": "paragraph",
+          "text": "It is best to release predatory mites during cool mornings and avoid releasing them during high dry winds. Release the predatory mites early in the season, before spider mite populations build up. Apply predatory mites at the rate of 10,000 to 20,000 per acre in conventional fields and 40,000 or more per acre in organic fields."
+        },
+        {
+          "type": "paragraph",
+          "text": "Phytoseiulus persimilis is not an effective predator of Lewis spider mite."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Cultural Control"
+      ],
+      "category": "cultural_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Roguing (removing) heavily infested plants can reduce mite numbers. Controlling dust by watering or oiling surrounding roads and planting dust control barriers helps to reduce Lewis spider mite numbers."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Organically Acceptable Methods"
+      ],
+      "category": "organic_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use cultural and biological controls including the release of predatory mites, and narrow range oil sprays, such as Organic JMS Stylet oil, on organic strawberries."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Monitoring and Treatment Decisions"
+      ],
+      "category": "monitoring",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Learn to differentiate between Lewis and twospotted spider mites, since the control strategies for the two mites are different. No precise treatment thresholds have been established for Lewis spider mites in strawberries. Monitor to keep track of increasing pest mite numbers as well as predatory mite numbers to determine the risk that populations will continue to grow. A ratio of 1 predator to 10 Lewis spider mites is considered favorable for biological control. Good under-leaf coverage is essential when applying acaricides. This is especially important with non-residual products such as the spray oils, since mites that escape contact with the spray will survive."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Monitoring and Treatment Decisions"
+      ],
+      "category": "chemical_control",
+      "blocks": [
+        {
+          "type": "table_note",
+          "text": "Not all registered pesticides are listed. The following are ranked with the pesticides having the greatest IPM value listed first—the most effective and least harmful to natural enemies, honey bees, and the environment are at the top of the table. When choosing a pesticide, consider information relating to air and water quality, resistance management, and the pesticide's properties and application timing. Always read the label of the product being used."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option A: HORTICULTURAL OIL#\n- Example trade name: Organic JMS Stylet Oil; Amount per acre: 3 qt; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: Contact including smothering and barrier effects.\nComments: Amount is for 100 gal/acre; may use up to 150 gal/acre water carrier. Spray with ground equipment for optimum coverage of leaf surfaces. Oil sprays need to be applied frequently to achieve acceptable control, however, frequent applications of oils can damage the plant and compromise fruit yield. Heed label warnings about compatibility with other pesticides."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option B: BIFENAZATE\n- Example trade name: Acramite 50WS; Amount per acre: 0.75–1 lb; REI‡ (hours): 12; PHI‡ (days): 1\nMode-of-action group: 20D\nComments: Use permitted on bearing and non-bearing crops. PHI is for bearing canes. Use minimum of 50 gal water/acre."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option C: HEXYTHIAZOX\n- Example trade name: Savey 50 DF; Amount per acre: 4–6 oz; REI‡ (hours): 12; PHI‡ (days): 3\nMode-of-action group: 10A\nComments: Do not make more than one application per year."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option D: ABAMECTIN*\n- Example trade name: Agri-mek SC; Amount per acre: 3.5 fl oz; REI‡ (hours): 12; PHI‡ (days): 3\nMode-of-action group: 6\nComments: Toxic to predatory mites and relatively toxic to parasites, but fairly safe for general predators."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option E: CYFLUMETOFEN\n- Example trade name: Nealta; Amount per acre: 13.7 fl oz; REI‡ (hours): 12; PHI‡ (days): 1\nMode-of-action group: 25A\nComments: For resistance management, do not make more than one Nealta application before rotating to a miticide with a different mode of action."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option F: NEEM OIL#\n- Example trade name: Trilogy; Amount per acre: 1–2 gal/100 gal water; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: Unknown. A botanical insecticide.\nComments: Apply with sufficient water carrier to provide complete coverage. Most effective when applied before mites and eggs are present in large numbers. Repeat applications on 7- to 21-day intervals until mite numbers and damage reach acceptable levels. Oil sprays need to be applied frequently to achieve acceptable control, however, frequent applications of oils can damage the plant and compromise fruit yield."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option G: AZADIRACHTIN#\n- Example trade name: Neemix 4.5; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: un\nComments: An insect growth regulator."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option H: COTTONSEED/CLOVE/GARLIC OILS#\n- Example trade name: GC-Mite; Amount per acre: 1 gal/100 gal water; REI‡ (hours): 0; PHI‡ (days): 0\nComments: Good coverage is essential for control; the use of a spreader/sticker may improve contact and efficacy of treatment. Oil sprays need to be applied frequently to achieve acceptable control, however, frequent applications of oils can damage the plant and compromise fruit yield. Apply no more than once in a 7-day period."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option I: CINNAMALDEHYDE\n- Example trade name: Cinnacure A3005; Amount per acre: 1–2 gal; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: A botanical miticide.\nComments: Apply in 100 to 200 gal water/acre, apply every 10 days and check for phytotoxicity."
+        },
+        {
+          "type": "table_note",
+          "text": "‡\nRestricted entry interval (REI) is the number of hours (unless otherwise noted) from treatment until the treated area can be safely entered without protective clothing. Preharvest interval (PHI) is the number of days from treatment to harvest. In some cases, the REI exceeds the PHI. The longer of two intervals is the minimum time that must elapse before harvest.\n#\nAcceptable for use on organically grown produce.\n[1]\nRotate insecticides with a different mode-of-action group number, and do not use products with the same mode-of-action group number more than twice per season to help prevent development of resistance. For example, the organophosphates have a group number of 1B; insecticides with a 1B group number should be alternated with insecticides that have a group number other than 1B. Mode-of-action group numbers for insecticides and miticides (un=unknown or uncertain mode of action) are assigned by IRAC (Insecticide Resistance Action Committee).\n*\nPermit required from county agricultural commissioner for purchase or use.\nNA\nNot applicable."
+        }
+      ]
+    }
+  ],
+  "treatments": [
+    {
+      "label": "A",
+      "group": "",
+      "active_ingredient": "HORTICULTURAL OIL#",
+      "products": [
+        {
+          "trade_name": "Organic JMS Stylet Oil",
+          "Amount per acre": "3 qt",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "Contact including smothering and barrier effects.",
+      "comments": "Amount is for 100 gal/acre; may use up to 150 gal/acre water carrier. Spray with ground equipment for optimum coverage of leaf surfaces. Oil sprays need to be applied frequently to achieve acceptable control, however, frequent applications of oils can damage the plant and compromise fruit yield. Heed label warnings about compatibility with other pesticides.",
+      "notes": [],
+      "text": "Treatment option A: HORTICULTURAL OIL#\n- Example trade name: Organic JMS Stylet Oil; Amount per acre: 3 qt; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: Contact including smothering and barrier effects.\nComments: Amount is for 100 gal/acre; may use up to 150 gal/acre water carrier. Spray with ground equipment for optimum coverage of leaf surfaces. Oil sprays need to be applied frequently to achieve acceptable control, however, frequent applications of oils can damage the plant and compromise fruit yield. Heed label warnings about compatibility with other pesticides."
+    },
+    {
+      "label": "B",
+      "group": "",
+      "active_ingredient": "BIFENAZATE",
+      "products": [
+        {
+          "trade_name": "Acramite 50WS",
+          "Amount per acre": "0.75–1 lb",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "1"
+        }
+      ],
+      "mode_of_action": "20D",
+      "comments": "Use permitted on bearing and non-bearing crops. PHI is for bearing canes. Use minimum of 50 gal water/acre.",
+      "notes": [],
+      "text": "Treatment option B: BIFENAZATE\n- Example trade name: Acramite 50WS; Amount per acre: 0.75–1 lb; REI‡ (hours): 12; PHI‡ (days): 1\nMode-of-action group: 20D\nComments: Use permitted on bearing and non-bearing crops. PHI is for bearing canes. Use minimum of 50 gal water/acre."
+    },
+    {
+      "label": "C",
+      "group": "",
+      "active_ingredient": "HEXYTHIAZOX",
+      "products": [
+        {
+          "trade_name": "Savey 50 DF",
+          "Amount per acre": "4–6 oz",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "3"
+        }
+      ],
+      "mode_of_action": "10A",
+      "comments": "Do not make more than one application per year.",
+      "notes": [],
+      "text": "Treatment option C: HEXYTHIAZOX\n- Example trade name: Savey 50 DF; Amount per acre: 4–6 oz; REI‡ (hours): 12; PHI‡ (days): 3\nMode-of-action group: 10A\nComments: Do not make more than one application per year."
+    },
+    {
+      "label": "D",
+      "group": "",
+      "active_ingredient": "ABAMECTIN*",
+      "products": [
+        {
+          "trade_name": "Agri-mek SC",
+          "Amount per acre": "3.5 fl oz",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "3"
+        }
+      ],
+      "mode_of_action": "6",
+      "comments": "Toxic to predatory mites and relatively toxic to parasites, but fairly safe for general predators.",
+      "notes": [],
+      "text": "Treatment option D: ABAMECTIN*\n- Example trade name: Agri-mek SC; Amount per acre: 3.5 fl oz; REI‡ (hours): 12; PHI‡ (days): 3\nMode-of-action group: 6\nComments: Toxic to predatory mites and relatively toxic to parasites, but fairly safe for general predators."
+    },
+    {
+      "label": "E",
+      "group": "",
+      "active_ingredient": "CYFLUMETOFEN",
+      "products": [
+        {
+          "trade_name": "Nealta",
+          "Amount per acre": "13.7 fl oz",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "1"
+        }
+      ],
+      "mode_of_action": "25A",
+      "comments": "For resistance management, do not make more than one Nealta application before rotating to a miticide with a different mode of action.",
+      "notes": [],
+      "text": "Treatment option E: CYFLUMETOFEN\n- Example trade name: Nealta; Amount per acre: 13.7 fl oz; REI‡ (hours): 12; PHI‡ (days): 1\nMode-of-action group: 25A\nComments: For resistance management, do not make more than one Nealta application before rotating to a miticide with a different mode of action."
+    },
+    {
+      "label": "F",
+      "group": "",
+      "active_ingredient": "NEEM OIL#",
+      "products": [
+        {
+          "trade_name": "Trilogy",
+          "Amount per acre": "1–2 gal/100 gal water",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "Unknown. A botanical insecticide.",
+      "comments": "Apply with sufficient water carrier to provide complete coverage. Most effective when applied before mites and eggs are present in large numbers. Repeat applications on 7- to 21-day intervals until mite numbers and damage reach acceptable levels. Oil sprays need to be applied frequently to achieve acceptable control, however, frequent applications of oils can damage the plant and compromise fruit yield.",
+      "notes": [],
+      "text": "Treatment option F: NEEM OIL#\n- Example trade name: Trilogy; Amount per acre: 1–2 gal/100 gal water; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: Unknown. A botanical insecticide.\nComments: Apply with sufficient water carrier to provide complete coverage. Most effective when applied before mites and eggs are present in large numbers. Repeat applications on 7- to 21-day intervals until mite numbers and damage reach acceptable levels. Oil sprays need to be applied frequently to achieve acceptable control, however, frequent applications of oils can damage the plant and compromise fruit yield."
+    },
+    {
+      "label": "G",
+      "group": "",
+      "active_ingredient": "AZADIRACHTIN#",
+      "products": [
+        {
+          "trade_name": "Neemix 4.5",
+          "Amount per acre": "Label rates",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "un",
+      "comments": "An insect growth regulator.",
+      "notes": [],
+      "text": "Treatment option G: AZADIRACHTIN#\n- Example trade name: Neemix 4.5; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: un\nComments: An insect growth regulator."
+    },
+    {
+      "label": "H",
+      "group": "",
+      "active_ingredient": "COTTONSEED/CLOVE/GARLIC OILS#",
+      "products": [
+        {
+          "trade_name": "GC-Mite",
+          "Amount per acre": "1 gal/100 gal water",
+          "REI‡ (hours)": "0",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "",
+      "comments": "Good coverage is essential for control; the use of a spreader/sticker may improve contact and efficacy of treatment. Oil sprays need to be applied frequently to achieve acceptable control, however, frequent applications of oils can damage the plant and compromise fruit yield. Apply no more than once in a 7-day period.",
+      "notes": [],
+      "text": "Treatment option H: COTTONSEED/CLOVE/GARLIC OILS#\n- Example trade name: GC-Mite; Amount per acre: 1 gal/100 gal water; REI‡ (hours): 0; PHI‡ (days): 0\nComments: Good coverage is essential for control; the use of a spreader/sticker may improve contact and efficacy of treatment. Oil sprays need to be applied frequently to achieve acceptable control, however, frequent applications of oils can damage the plant and compromise fruit yield. Apply no more than once in a 7-day period."
+    },
+    {
+      "label": "I",
+      "group": "",
+      "active_ingredient": "CINNAMALDEHYDE",
+      "products": [
+        {
+          "trade_name": "Cinnacure A3005",
+          "Amount per acre": "1–2 gal",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "A botanical miticide.",
+      "comments": "Apply in 100 to 200 gal water/acre, apply every 10 days and check for phytotoxicity.",
+      "notes": [],
+      "text": "Treatment option I: CINNAMALDEHYDE\n- Example trade name: Cinnacure A3005; Amount per acre: 1–2 gal; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: A botanical miticide.\nComments: Apply in 100 to 200 gal water/acre, apply every 10 days and check for phytotoxicity."
+    }
+  ],
+  "references": [],
+  "notices": [],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/E/I-AC-ELEW-AD.001.html",
+      "text": "Lewis mite"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-MC.016.html",
+      "text": "Learn to differentiate"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/E/I-AC-ELEW-AD.002.html",
+      "text": "Lewis and twospotted spider mites"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/agriculture/strawberry/Relative-Toxicities-of-Insecticides-and-Miticides-Used-in-Strawberry-to-Natural-Enemies-and-Honey-Bees/",
+      "text": "least harmful to natural enemies, honey bees"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/mitigation/",
+      "text": "environment"
+    },
+    {
+      "url": "http://irac-online.org/",
+      "text": "IRAC (Insecticide Resistance Action Committee)"
+    }
+  ],
+  "content_sha256": "879e4103e7ec911535f5f0b3a1643ec56add61e2b7daf2ece87cbf67b3f095dc",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

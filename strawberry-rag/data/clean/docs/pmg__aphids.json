@@ -1,0 +1,433 @@
+{
+  "doc_id": "pmg__aphids",
+  "url": "https://ipm.ucanr.edu/agriculture/strawberry/aphids/",
+  "final_url": "https://ipm.ucanr.edu/agriculture/strawberry/aphids/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+  "source_tier": "supplementary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pmg",
+  "discovered_from": "https://ipm.ucanr.edu/agriculture/strawberry/",
+  "link_text": "Aphids",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Aphids",
+  "pest_group": "aphids",
+  "strawberry_specific": true,
+  "fetched_at": "2026-10-23T10:23:31+00:00",
+  "raw_path": "data/raw/html/pmg__aphids.html",
+  "raw_sha256": "1ee068ad86ad0e984df71e71a2ce6cb05ca2affe5f86b6060e312c3f1cf07102",
+  "title": "Aphids",
+  "template": "pmg",
+  "scientific_name": null,
+  "dates": {
+    "text_updated_raw": "Text Updated: 04/24",
+    "text_updated": "2024-04",
+    "treatment_table_updated_raw": "Treatment Table Updated: 04/24",
+    "treatment_table_updated": "2024-04",
+    "updated": "2024-04"
+  },
+  "publication": "UC IPM Pest Management Guidelines: Strawberry UC ANR Publication 3468",
+  "authors": [
+    "F.G. Zalom (emeritus), Entomology, UC Davis",
+    "M.P. Bolda, UC Cooperative Extension Santa Cruz County",
+    "S.K. Dara, UC Cooperative Extension Santa Barbara County",
+    "S.V. Joseph, Entomology, University of Georgia"
+  ],
+  "acknowledgements": [
+    "A.D. Howell, UC Cooperative Extension Ventura County (Lewis mite)",
+    "P.A. Phillips (emeritus), UC Cooperative Extension Ventura County",
+    "N.C. Toscano, Entomology, UC Riverside"
+  ],
+  "sections": [
+    {
+      "heading_path": [
+        "Description of the Pest"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Strawberry aphid is pale green to yellow. Both adults and nymphs have transverse striations (horizontal lines) across the abdomen and are covered with knobbed hairs that are readily seen with a hand lens. These striations and hairs are not found on any of the other aphid species infesting strawberry."
+        },
+        {
+          "type": "paragraph",
+          "text": "Melon aphid is small, globular, and color varies from yellowish green to greenish black. This species is often the first to migrate into the strawberry fields each season and is the most difficult aphid species to control with insecticides."
+        },
+        {
+          "type": "paragraph",
+          "text": "Green peach aphid and potato aphid are less common in strawberries than the other species. The green peach aphid is green to greenish yellow and is more streamlined than the rounded melon aphid. Winged adults typically have a black spot on the top of the abdomen that is easy to see with a hand lens."
+        },
+        {
+          "type": "paragraph",
+          "text": "The potato aphid is much larger than the other species and has both a pink form and a green form in California. The long legs on this species give it a characteristic spiderlike appearance."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Aphid numbers usually peak during late March in Central and Southern California and undergo a natural decline to economically insignificant levels during May and June. In high-elevation nurseries, numbers peak in mid- to late summer. Numbers may continue to increase to damaging levels when spring temperatures are moderate and humidity is high."
+        },
+        {
+          "type": "paragraph",
+          "text": "In California strawberry production fields, aphids rarely reach damaging levels but occasionally cause yield losses because of honeydew contamination. Honeydew deposition on fruit causes sooty molds to develop and the white skins shed by aphid nymphs to stick to the fruit. This contamination renders the fruit unmarketable as fresh fruit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Aphids transmit several viruses that can cause significant economic losses in strawberries if the planting remains in the field for several years. While not a serious problem in annual production plantings, aphid transmission of viruses is a major concern for nursery production."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "While biological control can help to keep aphid numbers low, insecticide applications may be necessary in Southern California, and occasionally in Central Coast fields, if spring weather is conducive to their development. Insecticides are also applied in strawberry nurseries to prevent aphid buildup and virus spread. In other strawberry fruit production areas, aphids rarely reach damaging numbers and are not treated."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Biological Control"
+      ],
+      "category": "biological_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A complex of at least seven species of primary parasites have been reared from aphids infesting strawberry plants. However, the parasites themselves are attacked by a large number of hyperparasite species (parasites of the parasites) that limit the buildup of primary parasites."
+        },
+        {
+          "type": "paragraph",
+          "text": "Generalist predators such as syrphid fly or green lacewing larvae often provide a greater level of control. Lacewings can be purchased and released to help control aphids, but research is lacking on the efficacy of augmentative releases against aphids. Naturally occurring biological controls can keep aphid numbers below economically damaging levels, such as with the case of the melon aphid in Southern California strawberry-growing regions, so consider parasite and predator numbers before any treatment decision is made."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Cultural Control"
+      ],
+      "category": "cultural_control",
+      "blocks": [
+        {
+          "type": "list",
+          "text": "- Control dust (e.g., with water sprays on driveways or with cereal crops at ends of beds) to facilitate parasite and predator activity.\n- Avoid excess nitrogen fertilizer, as aphid numbers tend to be especially high in plants that receive too much nitrogen.\n- Some row covers (plastic tunnels or Remay-type enclosures) reduce aphid numbers to below economic levels, but the costs can be a limiting factor for large- or even small-scale plantings."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Organically Acceptable Methods"
+      ],
+      "category": "organic_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use cultural and biological controls and sprays of insecticidal soap, azadirachtin (Neemix), neem oil (Trilogy), and pyrethrin (PyGanic) on organically certified strawberries."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Monitoring and Treatment Decisions"
+      ],
+      "category": "monitoring",
+      "blocks": [
+        {
+          "type": "list",
+          "text": "- In strawberry nurseries, consider controlling aphids as soon as they appear on the plants, to reduce the spread of viruses, especially for the earliest generations.\n- In Southern California, start taking weekly samples when the first leaf is fully expanded. Remove the oldest trifoliate leaf and record if any aphids are present. It is not necessary to count the aphid numbers. Randomly sample 40 trifoliate leaves per acre and calculate the percent of leaves that have aphids. Apply insecticide if the infestation level reaches 30%.\n- In the Central Coast, aphids rarely reach damaging levels. If aphid numbers appear to be increasing, an insecticidal soap spray will help reduce the aphid numbers with minimal damage to natural enemies. Take a newly unfolded leaf from each plant sampled for mites and count the number of aphids. If numbers reach an average of 10 per leaf, apply insecticidal soap."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Monitoring and Treatment Decisions"
+      ],
+      "category": "chemical_control",
+      "blocks": [
+        {
+          "type": "table_note",
+          "text": "Not all registered pesticides are listed. The following are ranked with the pesticides having the greatest IPM value listed first—the most effective and least harmful to natural enemies, honey bees, and the environment are at the top of the table. When choosing a pesticide, consider information relating to air and water quality, resistance management, and the pesticide's properties and application timing. Always read the label of the product being used."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option A: FLUPYRADIFURONE\n- Example trade name: Sivanto prime; Amount per acre: 7–14 fl oz; REI‡ (hours): 12; PHI‡ (days): 0\nMode-of-action group: 4D"
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option B: IMIDACLOPRID\n- Example trade name: Admire Pro, soil; Amount per acre: 10.5–14 fl oz; REI‡ (hours): 12; PHI‡ (days): 14\n- Example trade name: Admire Pro, foliar; Amount per acre: 1.3 fl oz; REI‡ (hours): 12; PHI‡ (days): 7\nMode-of-action group: 4A / 4A\nComments: For resistance management an application of Admire (soil or foliar) or Actara to the same crop is not recommended. Do not make foliar treatments when bees are actively foraging, or up to 10 days before bloom. Review and follow the California neonicotinoid regulations effective January 1, 2024. Permissible application rates of this insecticide may be lower than label rates if applying more than one neonicotinoid active ingredient or using more than one application method in the same season."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option C: THIAMETHOXAM\n- Example trade name: Actara; Amount per acre: 1.5–3 oz; REI‡ (hours): 12; PHI‡ (days): 3\nMode-of-action group: 4A\nComments: For resistance management an application of Admire (soil or foliar) or Actara to the same crop is not recommended. Do not make foliar treatments when bees are actively foraging or up to 10 days before bloom. Review and follow the California neonicotinoid regulations effective January 1, 2024. Permissible application rates of this insecticide may be lower than label rates if applying more than one neonicotinoid active ingredient or using more than one application method in the same season."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option D: ACETAMIPRID\n- Example trade name: Assail 70WP; Amount per acre: 0.8–1.7 oz; REI‡ (hours): 12; PHI‡ (days): 1\nMode-of-action group: 4A\nComments: Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option A: AZADIRACHTIN [ORGANIC OPTIONS (Efficacy research may be lacking on these products)]\n- Example trade name: Neemix 4.5)#; Amount per acre: 10 –16 fl oz; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: UN"
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option B: MINERAL OIL [ORGANIC OPTIONS (Efficacy research may be lacking on these products)]\n- Example trade name: Organic JMS Stylet Oil)#; Amount per acre: 3 qt; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: Contact including smothering and barrier effects.\nComments: Amount is for 100 gal/acre; may use up to 150 gal/acre water carrier. Spray with ground equipment for optimum coverage of leaf surfaces. Oil sprays need to be applied frequently to achieve acceptable control; however, frequent applications of oils can damage the plant and compromise fruit yield. Heed label warnings about compatibility with other pesticides."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option C: NEEM OIL [ORGANIC OPTIONS (Efficacy research may be lacking on these products)]\n- Example trade name: Trilogy)#; Amount per acre: 1–2%; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: —\nComments: Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option D: PYRETHRINS [ORGANIC OPTIONS (Efficacy research may be lacking on these products)]\n- Example trade name: PyGanic Crop Protection 1.4 EC II)#; Amount per acre: 16–64 fl oz; REI‡ (hours): 12; PHI‡ (days): 0\nMode-of-action group: 3A\nComments: Buffer final spray to a pH of 5.5 to 7.0. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option E: INSECTICIDAL SOAP [ORGANIC OPTIONS (Efficacy research may be lacking on these products)]\n- Example trade name: M-Pede)#; Amount per acre: 2%; REI‡ (hours): 12; PHI‡ (days): 0\nMode-of-action group: A contact insecticide with smothering and barrier effects.\nComments: The potential for phytotoxicity has not been fully evaluated. Growers are encouraged to test product or product mixes for phytotoxicity before field applications to determine safety margins. In any case, do not make more than two applications per season. A single application should reduce aphid numbers about 50%. Also kills about 50% of predatory mite eggs, but it does not affect the motile stages so populations of these mites should recover."
+        },
+        {
+          "type": "table_note",
+          "text": "‡\nRestricted entry interval (REI) is the number of hours (unless otherwise noted) from treatment until the treated area can be safely entered without personal protective equipment. Preharvest interval (PHI) is the number of days from treatment to harvest. In some cases, the REI exceeds the PHI. The longer of the two intervals is the minimum time that must elapse before harvest.\n#\nAcceptable for use on certified organic crops.\n[1]\nGroup numbers for insecticides and miticides are assigned by the Insecticide Resistance Action Committee (IRAC). Rotate pesticides with a different mode-of-action group number, and do not use products with the same mode-of-action group number more than twice per season to help prevent the development of resistance. For example, the organophosphates have a group number of 1B; insecticides with a 1B group number should be alternated with insecticides that have a group number other than 1B. For more information, see irac-online.org."
+        }
+      ]
+    }
+  ],
+  "treatments": [
+    {
+      "label": "A",
+      "group": "",
+      "active_ingredient": "FLUPYRADIFURONE",
+      "products": [
+        {
+          "trade_name": "Sivanto prime",
+          "Amount per acre": "7–14 fl oz",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "4D",
+      "comments": "",
+      "notes": [],
+      "text": "Treatment option A: FLUPYRADIFURONE\n- Example trade name: Sivanto prime; Amount per acre: 7–14 fl oz; REI‡ (hours): 12; PHI‡ (days): 0\nMode-of-action group: 4D"
+    },
+    {
+      "label": "B",
+      "group": "",
+      "active_ingredient": "IMIDACLOPRID",
+      "products": [
+        {
+          "trade_name": "Admire Pro, soil",
+          "Amount per acre": "10.5–14 fl oz",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "14"
+        },
+        {
+          "trade_name": "Admire Pro, foliar",
+          "Amount per acre": "1.3 fl oz",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "7"
+        }
+      ],
+      "mode_of_action": "4A / 4A",
+      "comments": "For resistance management an application of Admire (soil or foliar) or Actara to the same crop is not recommended. Do not make foliar treatments when bees are actively foraging, or up to 10 days before bloom. Review and follow the California neonicotinoid regulations effective January 1, 2024. Permissible application rates of this insecticide may be lower than label rates if applying more than one neonicotinoid active ingredient or using more than one application method in the same season.",
+      "notes": [],
+      "text": "Treatment option B: IMIDACLOPRID\n- Example trade name: Admire Pro, soil; Amount per acre: 10.5–14 fl oz; REI‡ (hours): 12; PHI‡ (days): 14\n- Example trade name: Admire Pro, foliar; Amount per acre: 1.3 fl oz; REI‡ (hours): 12; PHI‡ (days): 7\nMode-of-action group: 4A / 4A\nComments: For resistance management an application of Admire (soil or foliar) or Actara to the same crop is not recommended. Do not make foliar treatments when bees are actively foraging, or up to 10 days before bloom. Review and follow the California neonicotinoid regulations effective January 1, 2024. Permissible application rates of this insecticide may be lower than label rates if applying more than one neonicotinoid active ingredient or using more than one application method in the same season."
+    },
+    {
+      "label": "C",
+      "group": "",
+      "active_ingredient": "THIAMETHOXAM",
+      "products": [
+        {
+          "trade_name": "Actara",
+          "Amount per acre": "1.5–3 oz",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "3"
+        }
+      ],
+      "mode_of_action": "4A",
+      "comments": "For resistance management an application of Admire (soil or foliar) or Actara to the same crop is not recommended. Do not make foliar treatments when bees are actively foraging or up to 10 days before bloom. Review and follow the California neonicotinoid regulations effective January 1, 2024. Permissible application rates of this insecticide may be lower than label rates if applying more than one neonicotinoid active ingredient or using more than one application method in the same season.",
+      "notes": [],
+      "text": "Treatment option C: THIAMETHOXAM\n- Example trade name: Actara; Amount per acre: 1.5–3 oz; REI‡ (hours): 12; PHI‡ (days): 3\nMode-of-action group: 4A\nComments: For resistance management an application of Admire (soil or foliar) or Actara to the same crop is not recommended. Do not make foliar treatments when bees are actively foraging or up to 10 days before bloom. Review and follow the California neonicotinoid regulations effective January 1, 2024. Permissible application rates of this insecticide may be lower than label rates if applying more than one neonicotinoid active ingredient or using more than one application method in the same season."
+    },
+    {
+      "label": "D",
+      "group": "",
+      "active_ingredient": "ACETAMIPRID",
+      "products": [
+        {
+          "trade_name": "Assail 70WP",
+          "Amount per acre": "0.8–1.7 oz",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "1"
+        }
+      ],
+      "mode_of_action": "4A",
+      "comments": "Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging.",
+      "notes": [],
+      "text": "Treatment option D: ACETAMIPRID\n- Example trade name: Assail 70WP; Amount per acre: 0.8–1.7 oz; REI‡ (hours): 12; PHI‡ (days): 1\nMode-of-action group: 4A\nComments: Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+    },
+    {
+      "label": "A",
+      "group": "ORGANIC OPTIONS (Efficacy research may be lacking on these products)",
+      "active_ingredient": "AZADIRACHTIN",
+      "products": [
+        {
+          "trade_name": "Neemix 4.5)#",
+          "Amount per acre": "10 –16 fl oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "UN",
+      "comments": "",
+      "notes": [],
+      "text": "Treatment option A: AZADIRACHTIN [ORGANIC OPTIONS (Efficacy research may be lacking on these products)]\n- Example trade name: Neemix 4.5)#; Amount per acre: 10 –16 fl oz; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: UN"
+    },
+    {
+      "label": "B",
+      "group": "ORGANIC OPTIONS (Efficacy research may be lacking on these products)",
+      "active_ingredient": "MINERAL OIL",
+      "products": [
+        {
+          "trade_name": "Organic JMS Stylet Oil)#",
+          "Amount per acre": "3 qt",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "Contact including smothering and barrier effects.",
+      "comments": "Amount is for 100 gal/acre; may use up to 150 gal/acre water carrier. Spray with ground equipment for optimum coverage of leaf surfaces. Oil sprays need to be applied frequently to achieve acceptable control; however, frequent applications of oils can damage the plant and compromise fruit yield. Heed label warnings about compatibility with other pesticides.",
+      "notes": [],
+      "text": "Treatment option B: MINERAL OIL [ORGANIC OPTIONS (Efficacy research may be lacking on these products)]\n- Example trade name: Organic JMS Stylet Oil)#; Amount per acre: 3 qt; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: Contact including smothering and barrier effects.\nComments: Amount is for 100 gal/acre; may use up to 150 gal/acre water carrier. Spray with ground equipment for optimum coverage of leaf surfaces. Oil sprays need to be applied frequently to achieve acceptable control; however, frequent applications of oils can damage the plant and compromise fruit yield. Heed label warnings about compatibility with other pesticides."
+    },
+    {
+      "label": "C",
+      "group": "ORGANIC OPTIONS (Efficacy research may be lacking on these products)",
+      "active_ingredient": "NEEM OIL",
+      "products": [
+        {
+          "trade_name": "Trilogy)#",
+          "Amount per acre": "1–2%",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "—",
+      "comments": "Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging.",
+      "notes": [],
+      "text": "Treatment option C: NEEM OIL [ORGANIC OPTIONS (Efficacy research may be lacking on these products)]\n- Example trade name: Trilogy)#; Amount per acre: 1–2%; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: —\nComments: Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+    },
+    {
+      "label": "D",
+      "group": "ORGANIC OPTIONS (Efficacy research may be lacking on these products)",
+      "active_ingredient": "PYRETHRINS",
+      "products": [
+        {
+          "trade_name": "PyGanic Crop Protection 1.4 EC II)#",
+          "Amount per acre": "16–64 fl oz",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "3A",
+      "comments": "Buffer final spray to a pH of 5.5 to 7.0. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging.",
+      "notes": [],
+      "text": "Treatment option D: PYRETHRINS [ORGANIC OPTIONS (Efficacy research may be lacking on these products)]\n- Example trade name: PyGanic Crop Protection 1.4 EC II)#; Amount per acre: 16–64 fl oz; REI‡ (hours): 12; PHI‡ (days): 0\nMode-of-action group: 3A\nComments: Buffer final spray to a pH of 5.5 to 7.0. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+    },
+    {
+      "label": "E",
+      "group": "ORGANIC OPTIONS (Efficacy research may be lacking on these products)",
+      "active_ingredient": "INSECTICIDAL SOAP",
+      "products": [
+        {
+          "trade_name": "M-Pede)#",
+          "Amount per acre": "2%",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "A contact insecticide with smothering and barrier effects.",
+      "comments": "The potential for phytotoxicity has not been fully evaluated. Growers are encouraged to test product or product mixes for phytotoxicity before field applications to determine safety margins. In any case, do not make more than two applications per season. A single application should reduce aphid numbers about 50%. Also kills about 50% of predatory mite eggs, but it does not affect the motile stages so populations of these mites should recover.",
+      "notes": [],
+      "text": "Treatment option E: INSECTICIDAL SOAP [ORGANIC OPTIONS (Efficacy research may be lacking on these products)]\n- Example trade name: M-Pede)#; Amount per acre: 2%; REI‡ (hours): 12; PHI‡ (days): 0\nMode-of-action group: A contact insecticide with smothering and barrier effects.\nComments: The potential for phytotoxicity has not been fully evaluated. Growers are encouraged to test product or product mixes for phytotoxicity before field applications to determine safety margins. In any case, do not make more than two applications per season. A single application should reduce aphid numbers about 50%. Also kills about 50% of predatory mite eggs, but it does not affect the motile stages so populations of these mites should recover."
+    }
+  ],
+  "references": [],
+  "notices": [],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/C/I-HO-CFRA-AD.001.html",
+      "text": "Strawberry aphid"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/C/I-HO-CFRA-CO.001.html",
+      "text": "transverse striations"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/A/I-HO-AGOS-UP.003.html",
+      "text": "Melon aphid"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/M/I-HO-MPER-NM.010.html",
+      "text": "Green peach aphid"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/M/I-HO-MEUP-AD.013.html",
+      "text": "potato aphid"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/M/I-HO-MPER-AD.005.html",
+      "text": "adults"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/M/I-HO-MEUP-NM.007.html",
+      "text": "a pink form and a green form"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/C/I-HO-CFRA-CD.001.html",
+      "text": "sooty molds"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/syrphids/",
+      "text": "syrphid fly"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/green-lacewings/",
+      "text": "green lacewing"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/agriculture/strawberry/Relative-Toxicities-of-Insecticides-and-Miticides-Used-in-Strawberry-to-Natural-Enemies-and-Honey-Bees/",
+      "text": "least harmful to natural enemies, honey bees"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/mitigation/",
+      "text": "environment"
+    },
+    {
+      "url": "https://www.cdpr.ca.gov/laws-and-regulations/california-code-of-regulations-title-3-food-and-agriculture-division-6-pesticides-and-pest-control-operations/chapter-4-environmental-protection/#article-2-neonicotinoid-pesticide-exposure-protection",
+      "text": "California neonicotinoid regulations"
+    },
+    {
+      "url": "https://irac-online.org/",
+      "text": "Insecticide Resistance Action Committee"
+    }
+  ],
+  "content_sha256": "77af6f93966ce0a9ec3cf13fa785af603778ee45999624af91a3e6394df264ac",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

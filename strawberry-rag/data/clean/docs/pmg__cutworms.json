@@ -1,0 +1,318 @@
+{
+  "doc_id": "pmg__cutworms",
+  "url": "https://ipm.ucanr.edu/agriculture/strawberry/cutworms/",
+  "final_url": "https://ipm.ucanr.edu/agriculture/strawberry/cutworms/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+  "source_tier": "supplementary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pmg",
+  "discovered_from": "https://ipm.ucanr.edu/agriculture/strawberry/",
+  "link_text": "Cutworms",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Cutworms",
+  "pest_group": "cutworms",
+  "strawberry_specific": true,
+  "fetched_at": "2026-10-23T10:23:43+00:00",
+  "raw_path": "data/raw/html/pmg__cutworms.html",
+  "raw_sha256": "f109702bfedbf37de5a59c392b8751cd714a5045f802858e2c7558237d8b7614",
+  "title": "Cutworms",
+  "template": "pmg",
+  "scientific_name": null,
+  "dates": {
+    "text_updated_raw": "Text Updated: 07/18",
+    "text_updated": "2018-07",
+    "treatment_table_updated_raw": "Treatment Table Updated: 07/18",
+    "treatment_table_updated": "2018-07",
+    "updated": "2018-07"
+  },
+  "publication": "UC IPM Pest Management Guidelines: Strawberry UC ANR Publication 3468",
+  "authors": [
+    "F.G. Zalom (emeritus), Entomology, UC Davis",
+    "M.P. Bolda, UC Cooperative Extension Santa Cruz County",
+    "S.K. Dara, UC Cooperative Extension Santa Barbara County",
+    "S.V. Joseph, Entomology, University of Georgia"
+  ],
+  "acknowledgements": [
+    "A.D. Howell, UC Cooperative Extension Ventura County (Lewis mite)",
+    "P.A. Phillips (emeritus), UC Cooperative Extension Ventura County",
+    "N.C. Toscano, Entomology, UC Riverside"
+  ],
+  "sections": [
+    {
+      "heading_path": [
+        "Description of the Pest"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The black cutworm, also called the greasy cutworm, is the primary cutworm pest of strawberries in most growing areas, but other species occur in damaging numbers on occasion. Cutworm adults are large moths, usually brown or gray, about 1.5 inches long. Mature larvae are robust, nearly 1.5 inches long, and their smooth skin is either mottled brown or gray. Larvae tend to fall to the ground and curl up into a C-shape when they are disturbed."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cutworms are active night feeders and can be found hidden in the soil at the base of the plant during the day. Most cutworms overwinter in strawberries as young larvae, maturing and pupating in spring. Since there are only a limited number of hosts in fall for adult moths to lay eggs on, they tend to move into newly planted strawberry fields. Migration of adult moths can also occur following harvest of other hosts, such as lettuce, in nearby fields."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Early season damage by newly hatched cutworms generally appears as small, webless perforations in the newly expanding crown leaves. As larvae grow, they begin their characteristic stem cutting along with chewing larger, irregular holes in the foliage. At times, serious damage can occur to the plant crown when the central growing point of young plants is eaten."
+        },
+        {
+          "type": "paragraph",
+          "text": "Damage often occurs along the edges of fields adjacent to residential areas or to more favored crops such as lettuce or beans. Most damage occurs in fall and spring, with the fall attack being more destructive. During harvest, cutworms can cause rather pronounced holes in the fruit. Damaged berries tend to be concentrated in localized areas of one to several plants around each active cutworm."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Watch edges of fields to detect cutworm invasions. Controlling weeds in and around the field is important to manage this pest. If damage is occurring, use insecticidal baits or make spot treatments."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Biological Control"
+      ],
+      "category": "biological_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Other than birds, there isn't much significant biological control known. The most important control is cultural."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Cultural Control"
+      ],
+      "category": "cultural_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Weed control is paramount to preventing a serious cutworm problem. Weedy fields tend to attract more moths to lay their eggs. Annual planting and thorough pruning of second-year plantings reduce survival of overwintering larvae."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Organically Acceptable Methods"
+      ],
+      "category": "organic_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use cultural controls and sprays of Bacillus thuringiensis or the Entrust formulation of spinosad on organically certified strawberries."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Monitoring and Treatment Decisions"
+      ],
+      "category": "monitoring",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "There is no specific threshold for treating cutworms. Damage tends to be localized, so spot treating is recommended if using foliar sprays. For best results when applying foliar sprays, spray late in the day or evening. When using insecticidal baits, make applications immediately after weeding when evidence of substantial leaf or stem cutting is noted in order to prevent migration to the crop plants."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Monitoring and Treatment Decisions"
+      ],
+      "category": "chemical_control",
+      "blocks": [
+        {
+          "type": "table_note",
+          "text": "Not all registered pesticides are listed. The following are ranked with the pesticides having the greatest IPM value listed first—the most effective and least harmful to natural enemies, honey bees, and the environment are at the top of the table. When choosing a pesticide, consider information relating to air and water quality, resistance management, and the pesticide's properties and application timing. Always read the label of the product being used."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option A: SPINOSAD [Baits]\n- Example trade name: Seduce; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5"
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option A: MALATHION [Foliar sprays]\n- Example trade name: Malathion 8E; Amount per acre: Label rates; REI‡ (hours): 12; PHI‡ (days): 3\nMode-of-action group: 1B\nComments: Some formulations can be applied through the drip lines, which allows application under the plastic where cutworms can hide. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option B: DIAZINON* [Foliar sprays]\n- Example trade name: Diazinon AG600 WBC; Amount per acre: 12.75 fl oz/100 gal water; REI‡ (hours): 72 (3 days); PHI‡ (days): 5\nMode-of-action group: 1B\nComments: Do not allow this insecticide to run off into surface waters. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option C: SPINOSAD [Foliar sprays]\n- Example trade name: Entrust)#; Amount per acre: 1.25–2 oz; REI‡ (hours): 4; PHI‡ (days): 1\n- Example trade name: Success; Amount per acre: 4–6 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5\nComments: Apply against younger larvae or when fruit feeding is observed. Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option D: BACILLUS THURINGIENSIS ssp. KURSTAKI# [Foliar sprays]\n- Example trade name: various products; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: 11A\nComments: Spray when young larvae present. Good coverage at relatively low dilution is essential."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option E: BACILLUS THURINGIENSIS ssp. AIZAWAI# [Foliar sprays]\n- Example trade name: Agree WG; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: 11A\nComments: Spray when young larvae present. Good coverage at relatively low dilution is essential."
+        },
+        {
+          "type": "table_note",
+          "text": "‡\nRestricted entry interval (REI) is the number of hours (unless otherwise noted) from treatment until the treated area can be safely entered without protective clothing. Preharvest interval (PHI) is the number of days from treatment to harvest. In some cases, the REI exceeds the PHI. The longer of two intervals is the minimum time that must elapse before harvest.\n*\nPermit required from county agricultural commissioner for purchase or use.\n#\nAcceptable for use on organically grown produce.\n[1]\nRotate insecticides with a different mode-of-action group number, and do not use products with the same mode-of-action group number more than twice per season to help prevent the development of resistance. For example, the organophosphates have a group number of 1B; insecticides with a 1B group number should be alternated with insecticides that have a group number other than 1B. Mode-of-action group numbers for insecticides and miticides (un=unknown or uncertain mode of action) are assigned by IRAC (Insecticide Resistance Action Committee)."
+        }
+      ]
+    }
+  ],
+  "treatments": [
+    {
+      "label": "A",
+      "group": "Baits",
+      "active_ingredient": "SPINOSAD",
+      "products": [
+        {
+          "trade_name": "Seduce",
+          "Amount per acre": "Label rates",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "1"
+        }
+      ],
+      "mode_of_action": "5",
+      "comments": "",
+      "notes": [],
+      "text": "Treatment option A: SPINOSAD [Baits]\n- Example trade name: Seduce; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5"
+    },
+    {
+      "label": "A",
+      "group": "Foliar sprays",
+      "active_ingredient": "MALATHION",
+      "products": [
+        {
+          "trade_name": "Malathion 8E",
+          "Amount per acre": "Label rates",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "3"
+        }
+      ],
+      "mode_of_action": "1B",
+      "comments": "Some formulations can be applied through the drip lines, which allows application under the plastic where cutworms can hide. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging.",
+      "notes": [],
+      "text": "Treatment option A: MALATHION [Foliar sprays]\n- Example trade name: Malathion 8E; Amount per acre: Label rates; REI‡ (hours): 12; PHI‡ (days): 3\nMode-of-action group: 1B\nComments: Some formulations can be applied through the drip lines, which allows application under the plastic where cutworms can hide. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+    },
+    {
+      "label": "B",
+      "group": "Foliar sprays",
+      "active_ingredient": "DIAZINON*",
+      "products": [
+        {
+          "trade_name": "Diazinon AG600 WBC",
+          "Amount per acre": "12.75 fl oz/100 gal water",
+          "REI‡ (hours)": "72 (3 days)",
+          "PHI‡ (days)": "5"
+        }
+      ],
+      "mode_of_action": "1B",
+      "comments": "Do not allow this insecticide to run off into surface waters. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging.",
+      "notes": [],
+      "text": "Treatment option B: DIAZINON* [Foliar sprays]\n- Example trade name: Diazinon AG600 WBC; Amount per acre: 12.75 fl oz/100 gal water; REI‡ (hours): 72 (3 days); PHI‡ (days): 5\nMode-of-action group: 1B\nComments: Do not allow this insecticide to run off into surface waters. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+    },
+    {
+      "label": "C",
+      "group": "Foliar sprays",
+      "active_ingredient": "SPINOSAD",
+      "products": [
+        {
+          "trade_name": "Entrust)#",
+          "Amount per acre": "1.25–2 oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "1"
+        },
+        {
+          "trade_name": "Success",
+          "Amount per acre": "4–6 fl oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "1"
+        }
+      ],
+      "mode_of_action": "5",
+      "comments": "Apply against younger larvae or when fruit feeding is observed. Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging.",
+      "notes": [],
+      "text": "Treatment option C: SPINOSAD [Foliar sprays]\n- Example trade name: Entrust)#; Amount per acre: 1.25–2 oz; REI‡ (hours): 4; PHI‡ (days): 1\n- Example trade name: Success; Amount per acre: 4–6 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5\nComments: Apply against younger larvae or when fruit feeding is observed. Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+    },
+    {
+      "label": "D",
+      "group": "Foliar sprays",
+      "active_ingredient": "BACILLUS THURINGIENSIS ssp. KURSTAKI#",
+      "products": [
+        {
+          "trade_name": "various products",
+          "Amount per acre": "Label rates",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "11A",
+      "comments": "Spray when young larvae present. Good coverage at relatively low dilution is essential.",
+      "notes": [],
+      "text": "Treatment option D: BACILLUS THURINGIENSIS ssp. KURSTAKI# [Foliar sprays]\n- Example trade name: various products; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: 11A\nComments: Spray when young larvae present. Good coverage at relatively low dilution is essential."
+    },
+    {
+      "label": "E",
+      "group": "Foliar sprays",
+      "active_ingredient": "BACILLUS THURINGIENSIS ssp. AIZAWAI#",
+      "products": [
+        {
+          "trade_name": "Agree WG",
+          "Amount per acre": "Label rates",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "11A",
+      "comments": "Spray when young larvae present. Good coverage at relatively low dilution is essential.",
+      "notes": [],
+      "text": "Treatment option E: BACILLUS THURINGIENSIS ssp. AIZAWAI# [Foliar sprays]\n- Example trade name: Agree WG; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: 11A\nComments: Spray when young larvae present. Good coverage at relatively low dilution is essential."
+    }
+  ],
+  "references": [],
+  "notices": [],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/A/I-LP-AIPS-LV.004.html",
+      "text": "The black cutworm"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/I-LP-PSAU-LV.014.html",
+      "text": "C-shape"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/agriculture/strawberry/Relative-Toxicities-of-Insecticides-and-Miticides-Used-in-Strawberry-to-Natural-Enemies-and-Honey-Bees/",
+      "text": "least harmful to natural enemies, honey bees"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/mitigation/",
+      "text": "environment"
+    },
+    {
+      "url": "http://irac-online.org/",
+      "text": "IRAC (Insecticide Resistance Action Committee)"
+    }
+  ],
+  "content_sha256": "c6a189a03929ec77b2edd2fa284a7dbc9af9ab99f7c5d19ea212e7712c0abcef",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

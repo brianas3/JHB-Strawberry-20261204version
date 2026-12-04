@@ -1,0 +1,238 @@
+# Strawberry invertebrate pest knowledge base — pipeline configuration.
+# Paths are relative to this file's directory.
+
+paths:
+  raw_dir: data/raw            # untouched HTML + fetch manifest/log
+  clean_dir: data/clean        # structured JSON + readable Markdown per document
+  chunks_file: data/chunks/chunks.jsonl
+  vectordb_dir: vectordb       # ChromaDB persistent storage
+  export_dir: data/export
+  reports_dir: reports
+
+crawl:
+  # Identify the crawler honestly. Add a contact address if you publish the data.
+  user_agent: "strawberry-ipm-kb/0.1 (educational research project; polite crawler)"
+  delay_seconds: 3.0           # pause between requests to the same host
+  timeout_seconds: 30
+  max_retries: 2
+  refetch_after_days: 7        # reuse raw pages younger than this unless --refresh
+  allowed_domains: [ipm.ucanr.edu]
+  # Seed pages. Only links inside the listed headings of a seed page are followed
+  # (depth 1); detail pages are stored but their own links are only recorded.
+  seeds:
+    - name: pestnotes
+      url: https://ipm.ucanr.edu/home-and-landscape/strawberry/
+      source_name: "UC IPM Pest Notes (Home and Landscape)"
+      tier: primary
+      sections: ["Invertebrates"]
+    - name: pmg
+      url: https://ipm.ucanr.edu/agriculture/strawberry/
+      source_name: "UC IPM Pest Management Guidelines: Strawberry"
+      tier: supplementary
+      sections: ["Invertebrates", "Nematodes"]
+  # Manually approved extra pages (e.g. a reference found in discovered_links.json).
+  # Each entry: {url, source_name, tier, pest_group (optional), title (optional)}
+  extra_urls:
+    # Approved 2026-10-24 (decision D3): general prevention practices for home strawberry growers.
+    # Its disease paragraphs are kept out of the index by scope.exclude_sections.
+    - url: https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-strawberry/
+      source_name: "UC IPM Pest Notes (Home and Landscape)"
+      tier: supplementary
+      pest_group: general
+      title: Cultural Tips for Growing Strawberry
+      # May support a pest answer, never answer alone (Advisor._only_supporting_cited): on its own it answered
+      # irrigation and runner questions, which are outside the pest scope (found 2026-10-25).
+      supporting_only: true
+
+# The system's scope: the 21 invertebrate pests on UC IPM's strawberry page (Home and Landscape →
+# Pests and Disorders → Invertebrates), as knowledge-base pest groups (Hoplia beetle and weevils share
+# root_weevils_and_beetles). See ../docs/GOALS.md.
+scope:
+  pest_groups: [aphids, armyworms, cyclamen_and_broad_mites, corn_earworm, cutworms, earwigs, garden_symphylans,
+                root_weevils_and_beetles, loopers, lygus_bugs, nematodes, pillbugs_and_sowbugs, snails_and_slugs,
+                spider_mites, spittlebugs, spotted_wing_drosophila, strawberry_crown_moth, leafrollers, thrips,
+                wireworms]
+  # Groups that are not pests: shared by several pests or general practice pages.
+  general_groups: [general, multiple]
+  # Decision D2 (2026-10-24): PMG pages for pests that are not on the 21-pest list stay in data/raw and
+  # data/clean (provenance) but are not chunked or indexed, so they are never retrieved or cited.
+  exclude_pest_groups: [whiteflies, saltmarsh_caterpillar, vinegar_fly]
+  # A question that names one of these (and no in-scope pest) is declined in code, before any LLM call: on
+  # 2026-10-24 a 14B model answered "How do I control whiteflies?" from thrips pages.
+  exclude_names: [whitefly, whiteflies, vinegar fly, vinegar flies, saltmarsh caterpillar, saltmarsh caterpillars]
+  # Sections left out of the index, per doc_id: heading-path substrings, case-insensitive (out-of-scope topics
+  # inside an in-scope page).
+  exclude_sections:
+    # Cultural tips (D3): keep site, bed, planting/rotation, watering and pruning advice (snails, slugs, sowbugs,
+    # pest carry-over); leave out weeds (soil preparation), fertilizing, planting dates and harvest/decay.
+    extra__cultural-tips-for-growing-strawberry: [Soil Improvement, Soil Preparation, Time to Plant, Fertilizing,
+                                                  Harvesting]
+
+# Cross-source pest grouping, keyed by doc_id. Pages not listed fall back to
+# their own slug. Groups only link pages about the same organism(s); the page's
+# own title is always kept as pest_name.
+pest_groups:
+  pestnotes__aphids: aphids
+  pmg__aphids: aphids
+  pestnotes__armyworms: armyworms
+  pmg__beet-armyworm: armyworms
+  pestnotes__loopers: loopers
+  pmg__cabbage-looper: loopers
+  pestnotes__corn-earworm-or-tomato-fruitworm: corn_earworm
+  pmg__corn-earworm: corn_earworm
+  pestnotes__cutworms: cutworms
+  pmg__cutworms: cutworms
+  pestnotes__broad-mite-and-cyclamen-mite: cyclamen_and_broad_mites
+  pmg__cyclamen-mite: cyclamen_and_broad_mites
+  pestnotes__earwigs: earwigs
+  pmg__european-earwig: earwigs
+  pestnotes__garden-symphylans: garden_symphylans
+  pmg__garden-symphylans: garden_symphylans
+  pestnotes__strawberry-leafrollers: leafrollers
+  pmg__leafrollers: leafrollers
+  pestnotes__spider-mites: spider_mites
+  pmg__spider-mites: spider_mites
+  pmg__lewis-spider-mite: spider_mites
+  pestnotes__lygus-bugs: lygus_bugs
+  pmg__lygus-bug: lygus_bugs
+  pestnotes__snails-and-slugs: snails_and_slugs
+  pmg__slugs: snails_and_slugs
+  pestnotes__spotted-wing-drosophila: spotted_wing_drosophila
+  pmg__spotted-wing-drosophila: spotted_wing_drosophila
+  pestnotes__thrips: thrips
+  pmg__western-flower-thrips: thrips
+  pestnotes__hoplia-beetle: root_weevils_and_beetles
+  pestnotes__weevils: root_weevils_and_beetles
+  pmg__root-beetles: root_weevils_and_beetles
+  pestnotes__nematodes: nematodes
+  pmg__nematodes: nematodes
+  pmg__relative-toxicities-of-insecticides-and-miticides-used-in-strawberry-to-natural-enemies-and-honey-bees: general
+
+chunking:
+  target_words: 220            # aim for chunks around this size
+  max_words: 320               # hard cap (~450 tokens, under the model's 512 limit)
+  min_words: 25                # smaller trailing pieces merge into the previous chunk
+  overlap_words: 40            # sentence overlap carried between split chunks
+
+embedding:
+  # Any sentence-transformers model works; changing it creates a new collection.
+  model: BAAI/bge-base-en-v1.5
+  # BGE v1.5 recommends this prefix for queries (not for documents).
+  query_instruction: "Represent this sentence for searching relevant passages: "
+  batch_size: 32
+  device: null                 # null = auto (cuda if available, else cpu)
+
+vectordb:
+  collection_prefix: strawberry_invertebrates
+
+# ---------------------------------------------------------------- answer layer
+llm:
+  # Providers are tried in order (cloud first, local last). Limits from the providers'
+  # docs, checked 2026-10-24:
+  #   OpenRouter free models: 20 req/min, 50 req/day (1000/day after $10 of credits ever bought)
+  #   Groq free (per model): 30 req/min, 1000 req/day, 8000 tokens/min, 200000 tokens/day
+  # The router reads these limits from the APIs and skips a provider that is out of quota
+  # (see kb/llm.py), so requests are not wasted on certain 429s.
+  providers:
+    - name: openrouter
+      base_url: https://openrouter.ai/api/v1
+      model: "google/gemma-4-31b-it:free"
+      # Sent as OpenRouter's `models` array: OpenRouter itself falls back between these
+      # in ONE request. Free (:free) models only, so nothing is ever billed.
+      fallback_models: ["google/gemma-4-26b-a4b-it:free", "nvidia/nemotron-3.5-super-vl:free"]
+      api_key_env: OPENROUTER_API_KEY
+      quota_check: openrouter          # read free_model_daily_requests from GET /key
+      # Reasoning off (allowed for all three: not "mandatory" in /api/v1/models). With it on,
+      # Nemotron spent all max_tokens thinking and returned empty content.
+      extra_body: {reasoning: {effort: none}}
+      timeout_seconds: 60
+      cooldown_seconds: 60
+    - name: groq
+      base_url: https://api.groq.com/openai/v1
+      model: openai/gpt-oss-120b
+      api_key_env: GROQ_API_KEY
+      # gpt-oss always reasons; keep it short and out of the response (saves daily tokens)
+      extra_body: {reasoning_effort: low, include_reasoning: false}
+      timeout_seconds: 60
+      cooldown_seconds: 20
+      # TPD/TPM of openai/gpt-oss-120b, console.groq.com/docs/rate-limits (checked 2026-11-10). TPD is not
+      # in Groq's headers, so kb/llm.py counts usage.total_tokens itself (rolling 24 h, data/logs/llm_tokens.json)
+      # and skips this provider when used + token_reserve (default 5000) would pass the limit.
+      daily_token_limit: 200000
+      tokens_per_minute: 8000          # kb eval-answers paces at >= 60 × 2500 / TPM ≈ 19 s per question
+    - name: groq-alt                   # Groq limits are per model: a second model has its own quota
+      base_url: https://api.groq.com/openai/v1
+      model: openai/gpt-oss-20b
+      api_key_env: GROQ_API_KEY
+      # gpt-oss always reasons; keep it short and out of the response (saves daily tokens)
+      extra_body: {reasoning_effort: low, include_reasoning: false}
+      timeout_seconds: 60
+      cooldown_seconds: 20
+      # Same limits for openai/gpt-oss-20b (console.groq.com/docs/rate-limits, checked 2026-11-10).
+      daily_token_limit: 200000
+      tokens_per_minute: 8000
+    - name: local-ollama               # own Ollama on this server (scripts/start_ollama.sh); no limits
+      base_url: http://127.0.0.1:11435/v1
+      model: qwen2.5:7b
+      api_key_env: null
+      timeout_seconds: 120
+      cooldown_seconds: 30
+  temperature: 0.1
+  max_tokens: 1200
+  cooldown_seconds: 300
+
+advisor:
+  labels_file: labels.yaml             # vision-model label → pest_group (shared with the vision team)
+  products_file: jh_products.yaml      # pest_group → JH products (filled and reviewed by JH)
+  # Below this the photo goes to a human expert. Set to the vision model's validation-chosen threshold τ
+  # (../strawberry-vision/runs/production/model_card.json: 95% of accepted validation predictions correct).
+  # Update it when a new vision model is promoted. Was a 0.6 placeholder before 2026-10-24; 0.7692 for the ConvNeXt
+  # model; 0.2461 for BioCLIP 2 run K3, 0.1981 for run K2 (2026-10-25); the familiarity gate (`unfamiliar`) catches odd photos.
+  diagnosis_min_confidence: 0.1981
+  per_category: 2                      # sources per information category for a diagnosis
+  ask_k: 6                             # sources for a free-text question
+  retrieval: hybrid                    # hybrid (BM25 + dense, RRF) or dense — for free-text questions
+  # BM25 weight in the fusion. 3.0 won on the dev queries (MRR 0.898 → 0.928) but lost hit@5 on the
+  # held-out queries (0.958 → 0.917), so the default stays 1.0 (checked 2026-10-24).
+  bm25_weight: 1.0
+  # Cross-encoder that re-orders the top rerank_pool fused hits (null = off; env KB_RERANKER=none).
+  # Dev hit@1 0.862 → 0.897; held-out hit@1 0.625 → 0.667, MRR 0.726 → 0.769, hit@5 unchanged
+  # (2026-10-24). ms-marco-MiniLM-L-6-v2 was faster (0.5 s) but weaker on dev. Costs ~1-3 s on CPU.
+  reranker: BAAI/bge-reranker-base
+  rerank_pool: 20
+  # Questions that name a pest by its UC IPM page title get that pest's passages first (kb/hybrid.py → routed_search;
+  # env KB_ROUTE_NAMED_PESTS overrides). Added 2026-10-24 after e2e E7 ("control wireworms" got no wireworm text).
+  route_named_pests: true
+  # Only filters clearly unrelated questions: similarity alone cannot separate in- from
+  # out-of-scope (e.g. "powdery mildew" scores 0.67, in-scope minimum is 0.58). The LLM's
+  # "answerable" check is the second gate.
+  min_score: 0.45
+  # Diagnosis: per_category (2) x 7 categories = 14. With 12, chemical_control (last) was always cut
+  # for pests that fill every category (found 2026-10-24: spider mite advice had no miticide).
+  max_sources: 14
+  # Second LLM pass that checks each step against its cited text and drops unsupported ones:
+  # "diagnosis" (cached advice + any live answer giving chemical/organic steps with numbers),
+  # "all" (every live answer too, ~2x latency), "off".
+  verify_claims: diagnosis
+  # Which LLM checks the claims. Local first: a different model family from the cloud
+  # generator (a real cross-check) and no cloud quota; groq-alt only where there is no
+  # local Ollama (e.g. the Option B cloud deployment).
+  # 14B, not 7B: on 2026-10-24 a 7B judge dropped 15 correct steps from the cached advice
+  # (e.g. it rejected a claim while its own reason quoted the source saying exactly that).
+  judge_providers: ["local-ollama@qwen2.5:14b", "groq-alt"]
+  cache_dir: data/cache/advice         # diagnosis advice is reused until KB/model/prompt change
+  log_file: data/logs/requests.jsonl   # one line per request (diagnosis log)
+  expert_contact: >-
+    a licensed Pest Control Adviser (PCA), a JH Biotech agronomist,
+    or your local UC Cooperative Extension office
+
+integration:
+  # Partner services (docs/INTEGRATION.md). null = not connected yet.
+  # vision: ../strawberry-vision (`scripts/start_vision.sh`, local only, port 8030), connected 2026-10-24.
+  # For local end-to-end testing with fakes: scripts/mock_partners.py → http://127.0.0.1:8020/vision and /risk
+  # Env overrides: KB_VISION_URL, KB_RISK_URL.
+  vision_url: http://127.0.0.1:8030/vision
+  # risk: ../strawberry-weather (`scripts/start_api.sh`, local only, port 8050), connected 2026-11-01.
+  risk_url: http://127.0.0.1:8050/risk
+  timeout_seconds: 20
+  diagnosis_log: data/logs/diagnoses.jsonl   # history for the grower dashboard

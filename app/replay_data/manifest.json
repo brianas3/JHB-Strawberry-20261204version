@@ -1,0 +1,95 @@
+{
+ "recorded_at": "2026-11-09T19:22:41+00:00",
+ "county": "Ventura",
+ "site": "http://127.0.0.1:8040",
+ "samples": [
+  {
+   "slug": "spider-mite",
+   "expect": "answered",
+   "status": "answered",
+   "request_id": "4b9fbcbc3d54",
+   "received_at": "2026-11-09T19:21:24+00:00",
+   "risk_status": "rated"
+  },
+  {
+   "slug": "lygus",
+   "expect": "answered",
+   "status": "answered",
+   "request_id": "e07d1eed1cca",
+   "received_at": "2026-11-09T19:21:32+00:00",
+   "risk_status": "rated"
+  },
+  {
+   "slug": "spittlebug-foam",
+   "expect": "answered",
+   "status": "answered",
+   "request_id": "442704e31c81",
+   "received_at": "2026-11-09T19:21:39+00:00",
+   "risk_status": "rated"
+  },
+  {
+   "slug": "corn-earworm",
+   "expect": "answered",
+   "status": "answered",
+   "request_id": "281a122723d3",
+   "received_at": "2026-11-09T19:21:47+00:00",
+   "risk_status": "rated"
+  },
+  {
+   "slug": "aphids",
+   "expect": "answered",
+   "status": "answered",
+   "request_id": "4a871f056503",
+   "received_at": "2026-11-09T19:21:55+00:00",
+   "risk_status": "rated"
+  },
+  {
+   "slug": "leaf-spot",
+   "expect": "unknown_label",
+   "status": "unknown_label",
+   "request_id": "ccb108531a44",
+   "received_at": "2026-11-09T19:22:03+00:00",
+   "risk_status": null
+  },
+  {
+   "slug": "healthy",
+   "expect": "healthy",
+   "status": "healthy",
+   "request_id": "61fbe3c66756",
+   "received_at": "2026-11-09T19:22:10+00:00",
+   "risk_status": null
+  },
+  {
+   "slug": "whitefly",
+   "expect": "unknown_label",
+   "status": "unknown_label",
+   "request_id": "d4ab6f53d5b3",
+   "received_at": "2026-11-09T19:22:18+00:00",
+   "risk_status": null
+  },
+  {
+   "slug": "beneficial",
+   "expect": "unknown_label",
+   "status": "unknown_label",
+   "request_id": "568ec1b83adf",
+   "received_at": "2026-11-09T19:22:26+00:00",
+   "risk_status": null
+  },
+  {
+   "slug": "unfamiliar",
+   "expect": "low_confidence",
+   "status": "low_confidence",
+   "request_id": "cd2fcaf9401b",
+   "received_at": "2026-11-09T19:22:34+00:00",
+   "risk_status": null
+  },
+  {
+   "slug": "blurred",
+   "expect": "retake_photo",
+   "status": "retake_photo",
+   "request_id": "a57ca0bb25f1",
+   "received_at": "2026-11-09T19:22:41+00:00",
+   "risk_status": null
+  }
+ ]
+}

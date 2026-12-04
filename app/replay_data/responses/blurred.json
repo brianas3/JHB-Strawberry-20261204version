@@ -1,0 +1,26 @@
+{
+ "request_id": "a57ca0bb25f1",
+ "received_at": "2026-11-09T19:22:41+00:00",
+ "county": "Ventura",
+ "status": "retake_photo",
+ "diagnosis": {
+  "model_version": "bioclip2:20261025-004148_bioclip2_k2_bioclip_ft_large",
+  "plant_part": null,
+  "threshold": 0.1981,
+  "label": null,
+  "confidence": 0.0,
+  "image_ok": false,
+  "reason": "The photo looks blurry. Please take a new photo in good light, holding the camera steady.",
+  "abstain": true,
+  "top3": [],
+  "target_type": null,
+  "note": "No prediction: the photo was not usable.",
+  "source": "vision_service"
+ },
+ "message": "The photo looks blurry. Please take a new photo in good light, holding the camera steady.",
+ "talk_to_expert": {
+  "recommended": false,
+  "reason": "",
+  "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+ }
+}

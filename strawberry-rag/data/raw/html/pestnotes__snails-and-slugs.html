@@ -1,0 +1,819 @@
+<!-- INF10\startRequest.cfm -->
+
+<!-- page-view-home-and-landscape\index.cfm -->
+
+<!-- ck:4548 --><!-- rp:/home-and-landscape/snails-and-slugs --><!-- isPA:false --> 
+
+<!-- // Debug: ~infVer:10.0.0~/home-and-landscape/snails-and-slugs~ck:4548~sk:9~v:0~pk:HLS~pv:01~tn:pn-qt-2x8~tv:2025~tk:1~ -->
+
+<!-- INF10\header-v5.cfm -->
+
+
+
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	
+	
+	
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap" />
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700&amp;subset=latin,latin-ext" type="text/css" />
+	
+	
+	
+	<link rel="stylesheet" href="/assets_v7/styles/bootstrap-1.css" type="text/css" />
+	<link rel="icon" type="image/png" href="/assets_v7/images/favicon.ico" />
+			
+	
+	
+	
+	
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+	
+		<script src="https://unpkg.com/htmx.org@1.6.1"></script>
+	
+		<link href="/assets_v7/fontawesome7_1_0/css/fontawesome.min.css" rel="stylesheet">
+  		<link href="/assets_v7/fontawesome7_1_0/css/brands.min.css" rel="stylesheet">
+  		<link href="/assets_v7/fontawesome7_1_0/css/solid.min.css" rel="stylesheet">
+		<link href="/assets_v7/fontawesome7_1_0/css/regular.min.css" rel="stylesheet">
+	
+		<!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NPR7B4');</script>
+		<!-- End Google Tag Manager -->
+	
+	
+	
+
+	<script async src="https://cse.google.com/cse.js?cx=005318318591192111806:oa2cd9kjx8k"></script>
+
+	<style>	
+		.icon-bar {
+		position: fixed;
+		z-index: 500;
+		top: calc(100vh - (100vh - 40%));
+		right: 0;
+		left: calc(100vw - 105px);
+		width: 140px;
+		-webkit-transform: translateY(-50%);
+		-ms-transform: translateY(-50%);
+		transform: translateY(-50%);
+		transform: rotate(-90deg);
+		}
+
+		.icon-bar a {
+		display: block;
+		text-align: center;
+		padding: 14px;
+		transition: all 0.3s ease;
+		color: white !important;
+		font-size: 14px;
+		border-bottom: none;
+		}
+		
+		.icon-bar a:hover {
+		background-color: #000;
+		}
+		
+		.pdf {
+		background: #bb0000;
+		color: white;
+		}
+
+		.print {
+		background: #008EAA;
+		color: white;
+		}
+		
+		.feedback {
+		background: #008EAA;
+		color: white;
+		}
+
+		@media print { 
+			.icon-bar {
+				display: none !important;
+			}
+		}
+	</style>
+	
+	
+		
+	<title>Snails and Slugs / Home and Landscape / UC Statewide IPM Program (UC IPM)</title>
+</head>
+
+<body>
+	
+		<!-- Google Tag Manager (noscript) -->
+		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NPR7B4" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- End Google Tag Manager (noscript) -->
+	<!-- WWW03\Templates\WWW_headerNav_3_2023.cfm -->
+
+<div class="modal fade" id="notificationsModal" tabindex="-1" aria-labelledby="notificationsModal" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content" >
+            <div class="modal-header flex-wrap">
+                <div class="modal-title" id="notificationsModalLabel">Notifications</div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="notificationsModalContent">
+                Loading...
+
+            </div>
+            <div class="modal-footer d-block">
+                <button type="button" class="btn btn-text float-start" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<nav class="navbar navbar-expand-lg navbar-light shadow megamenu-nav" id="nav"  >
+    <div class="container-fluid">
+        
+            <a class="navbar-brand" href="/" onclick="_sz.push(['event', 'Mega Menu', 'Logo', 'UC IPM']);"><img src="/assets_v7/images/logo/header-logo-ipm.png" width="150px" alt="UC IPM logo"></a>
+            
+        <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-content" aria-label="mobile menu" onclick="_sz.push(['event', 'Mega Menu', 'Manage Pests', 'Collapsed']);">
+            <div class="hamburger-toggle">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </button>
+        <div class="collapse navbar-collapse" id="navbar-content">
+            <ul class="navbar-nav mr-auto mb-2 mb-lg-0">
+                <li class="nav-item dropdown dropdown-mega position-static">
+                    <a class="nav-link dropdown-toggle toggle-animation" href="#" data-bs-toggle="dropdown" data-bs-auto-close="outside" onclick="_sz.push(['event', 'Mega Menu', 'Manage Pests', '/page-view-home-and-landscape/index.cfm?requestPage=/home-and-landscape/snails-and-slugs/']);">Manage
+                        Pests<i class="fas fa-chevron-down ms-1"></i></a>
+                    <div class="nav-dropdown dropdown-menu">
+                        <div class="mega-content">
+                            <div class="container-fluid">
+                                <div class="row">
+                                    <div class="col-lg-4 col-sm-12 col-md-12 mb-1 mt-1">
+                                        <p data-bs-toggle="collapse" href="#collapseExample-1" role="button" aria-expanded="false" aria-controls="collapseExample" class="toggle-animation mb-0 mt-3 mb-3 no-click">Home &amp; Landscape<i class="fas fa-chevron-down ms-1 d-inline d-lg-none"></i></p>
+                                        <div class="list-group collapse hidden-collapse" id="collapseExample-1">
+
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/" class="dropdown-item">Home, Garden, Turf and Landscape Pests</a>
+                                            <a href="https://ucanr.edu/blogs/UCIPMurbanpests/" class="dropdown-item">Blog</a>
+                                            <a href="https://ucanr.edu/site/urban-community-ipm-webinars" class="dropdown-item">Webinars</a>
+                                            <a href="https://ipm.ucanr.edu/IPMPROJECT/videolibrary.html" class="dropdown-item">Video</a>
+                                            
+                                            <a href="https://ipm.ucanr.edu/invasive-and-exotic-pests/" class="dropdown-item">Invasive and Exotic Pests</a>
+
+                                            <h6 class="dropdown-header mt-4">Tools</h6>
+                                            
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/" class="dropdown-item">Pesticide Active Ingredient Database</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/plant-problem-diagnostic-tool/" class="dropdown-item">Plant Problem Diagnostic Tool</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/seasonal-landscape-ipm-checklist/" class="dropdown-item">Seasonal Landscape IPM Checklist</a>
+                                            
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/wildlife-pest-identification/" class="dropdown-item">Wildlife Identification Tool</a>
+                                            <a href="https://ipm.ucanr.edu/natural-enemies/" class="dropdown-item">Natural Enemies Gallery</a>
+                                            <a href="https://ipm.ucanr.edu/PMG/weeds_intro.html" class="dropdown-item">Weed Gallery</a>
+                                            <h6 class="dropdown-header mt-4">Resources</h6>
+                                            
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/resources-for-landscape-professionals/" class="dropdown-item">Landscape Professionals</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/resources-for-multi-unit-housing-managers/" class="dropdown-item">Multi-unit Housing Managers</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/retail-nursery-and-garden-center-ipm-news/" class="dropdown-item">Retail Nurseries and Garden Centers</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/resources-for-schools-and-child-care-centers/" class="dropdown-item">Schools and Child Care Centers</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/resources-for-structural-pest-management-professionals/" class="dropdown-item">Structural Pest Management Professionals</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/master-gardeners/" class="dropdown-item">UC Master Gardeners</a>
+                                            
+                                            
+                                            
+                                            
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4 col-sm-12 col-md-12 mb-1 mt-1">
+                                        <p data-bs-toggle="collapse" href="#collapseExample-2" role="button" aria-expanded="false" aria-controls="collapseExample" class="toggle-animation mb-0 mt-3 mb-3 no-click">Agriculture<i class="fas fa-chevron-down ms-1 d-inline d-lg-none"></i></p>
+                                        <div class="list-group collapse hidden-collapse" id="collapseExample-2">
+                                            <a href="https://ipm.ucanr.edu/agriculture/" class="dropdown-item">Pest Management Guidelines</a>
+                                            <a href="https://ipm.ucanr.edu/invasive-and-exotic-pests/" class="dropdown-item">Invasive and Exotic Pests</a>
+                                            <a href="https://ipm.ucanr.edu/GENERAL/pesticides.html" class="dropdown-item">Pesticide Information</a>
+                                            <h6 class="dropdown-header mt-4">Tools</h6>
+                                            <a href="https://ipm.ucanr.edu/bee-precaution-pesticide-ratings/" class="dropdown-item">Bee Precaution Pesticide Ratings</a>
+                                            <a href="https://ipm.ucanr.edu/agriculture/pest-manage/" class="dropdown-item">PestManage Decision Support Tool</a>
+                                            <a href="https://ipm.ucanr.edu/WEATHER/" class="dropdown-item">Weather, Models and Degree Days</a>
+                                            <span class="border-top"></span>
+                                            <h6 class="dropdown-header mt-4 mb-2">Resources</h6>
+                                            <a href="https://ipm.ucanr.edu/PMG/glossary.html" class="dropdown-item">Glossary</a>
+                                            <a href="https://ipm.ucanr.edu/mitigation/" class="dropdown-item">Mitigating Pesticides</a>
+                                            <a href="https://ipm.ucanr.edu/natural-enemies/" class="dropdown-item">Natural Enemies Gallery</a>
+                                            <a href="https://ipm.ucanr.edu/GENERAL/links.html" class="dropdown-item">Pest Management Sites</a>
+                                            <a href="https://ipm.ucanr.edu/PMG/weeds_intro.html" class="dropdown-item">Weed Gallery</a>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4 col-sm-12 col-md-12 mb-1 mt-1">
+                                        <p data-bs-toggle="collapse" href="#collapseExample-3" role="button" aria-expanded="false" aria-controls="collapseExample" class="toggle-animation mb-0 mt-3 mb-3 no-click">Natural Areas<i class="fas fa-chevron-down ms-1 d-inline d-lg-none"></i></p>
+                                        <div class="list-group collapse hidden-collapse" id="collapseExample-3">
+                                            <a href="https://ipm.ucanr.edu/natural-area-pests/" class="dropdown-item">Natural Area Pests</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="https://ipm.ucanr.edu/events/" onclick="_sz.push(['event', 'Mega Menu', 'Events and Trainings', '/page-view-home-and-landscape/index.cfm?requestPage=/home-and-landscape/snails-and-slugs/']);">Events
+                        and Trainings</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="https://ipm.ucanr.edu/about/" aria-disabled="true" onclick="_sz.push(['event', 'Mega Menu', 'About', '/page-view-home-and-landscape/index.cfm?requestPage=/home-and-landscape/snails-and-slugs/']);">About</a>
+                </li>
+            </ul>
+            <ul class="navbar-nav d-flex ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#searchModal" aria-disabled="true" onclick="_sz.push(['event', 'Mega Menu', 'Search', '/page-view-home-and-landscape/index.cfm?requestPage=/home-and-landscape/snails-and-slugs/']);"><i class="fa-solid fa-magnifying-glass me-2"></i>Search</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="https://ipm.ucanr.edu/make-a-gift/" onclick="_sz.push(['event', 'Mega Menu', 'Donate', '/page-view-home-and-landscape/index.cfm?requestPage=/home-and-landscape/snails-and-slugs/']);">Donate</a>
+                </li>
+                
+                
+                
+                
+                
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Account Settings Modal -->
+<div class="modal fade" id="accountSettingsModal" tabindex="-1" aria-labelledby="accountSettingsModalLabel" aria-hidden="true">
+	<div class="modal-dialog">
+		<div class="modal-content" >
+            <div class="modal-header" >
+                <div class="modal-title" id="accountSettingsModalLabel">Account Settings</div>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="accountSettingsModalBody">
+
+            </div>
+            <div class="modal-footer d-block">
+                <button type="button" class="btn btn-text float-start" data-bs-dismiss="modal" aria-label="Close">Close</button>
+                <button type="button" class="btn btn-primary float-end" hx-trigger="click" hx-post="htmx-INF-10-htmx-accountSettingsModalContent.cfm?submit=submit" hx-target="#accountSettingsModalBody" name="submit" value="submit" hx-include="[name='firstName'],[name='lastName']">
+                    Save
+                </button>
+            </div>
+		</div>
+	</div>
+</div>
+
+<script>
+    document.addEventListener('click', function (e) {
+        // Hamburger menu
+        if (e.target.classList.contains('hamburger-toggle')) {
+            e.target.children[0].classList.toggle('active');
+        }
+    })
+    var dropDownToggle = document.querySelectorAll('.toggle-animation');
+    dropDownToggle.forEach((dropdown) => {
+        dropdown.addEventListener('click', function () {
+            var icon = this.querySelector('.fas');
+            icon.classList.toggle('fa-chevron-down');
+            icon.classList.toggle('fa-chevron-up');
+        });
+    });
+    //change for medium and below
+    var adjustIconFloat = () => {
+        var breakpoint = 992;
+        var icons = document.querySelectorAll('.fa-chevron-down');
+        if (window.innerWidth <= breakpoint) {
+            icons.forEach(icon => {
+                icon.style.float = 'right';
+            });
+        } else {
+            icons.forEach(icon => {
+                icon.style.float = '';
+            });
+        }
+    }
+    window.addEventListener('resize', adjustIconFloat);
+    adjustIconFloat();
+</script>
+
+
+
+
+
+
+
+
+	
+
+	
+
+	<!-- Search Modal -->
+	<div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+		<div class="modal-dialog modal-xl modal-dialog-scrollable">
+			<div class="modal-content">
+				<div class="modal-header">
+					<p class="h1 modal-title fs-5" id="searchModalLabel">Search</p>
+					<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" onclick="_sz.push(['event', 'Search Modal', 'Button', 'X']);"></button>
+				</div>
+				<div class="modal-body">
+					<form class="row g-3" onsubmit="location.href = '#gsc.tab=0&gsc.q=' + document.getElementById('searchInput').value + '&gsc.sort='; return false;">
+						<div class="col">
+							<label for="searchInput" class="visually-hidden">search</label>
+							<input type="search" class="form-control" id="searchInput" placeholder="What's your pest problem?">
+						</div>
+						<div class="col-auto">
+							<button type="button" class="btn btn-primary" onclick="location.href = '#gsc.tab=0&gsc.q=' + document.getElementById('searchInput').value + '&gsc.sort='; _sz.push(['event', 'Search Modal', 'Button', 'Search']);">Search</button>
+						</div>
+					</form>
+					<div class="gcse-searchresults-only"></div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	
+
+<!-- HLS01\Templates\HLS_pn-qt-2x8_1_2025.cfm -->
+
+<!-- INF10\inf_contents-v10.cfm -->
+
+
+
+ 
+<main>
+    <div class="content-header-wrap urban">
+       <!-- INF10\inf_breadcrumb-v10.cfm -->
+
+
+
+<div class="breadcrumb-wrapper">
+	<div class="container">
+		<div class="row justify-content-center">
+			<div class="col-md-10 col-sm-12">
+				<nav aria-label="breadcrumb">
+					<ol class="breadcrumb">
+						<li class="breadcrumb-item"><a href="/">UC IPM</a></li><li class="breadcrumb-item"><a href="/home-and-landscape/">Home and Landscape</a></li>
+					</ol>
+				</nav>
+			</div>
+		</div>
+	</div>
+</div>
+
+       
+        <header>
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-sm-12">
+                        <p class="eyebrow">Home and Landscape</p>
+                        <h1>Snails and Slugs</h1>
+                        <div class="info">
+                            
+                            
+                            
+                            <!--<div>Published on January 25, 2022</div>-->
+                            <div>Updated: 03/2018</div>
+                        </div>
+                        <div class="icons">
+                            <a href="https://ipm.ucanr.edu/PDF/PESTNOTES/pnsnailsslugs.pdf" aria-label="Open PDF document"><i class="fa-solid fa-file-pdf"></i></a> 
+            <a href="https://www.linkedin.com/shareArticle/?mini=true&url=https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/" target="_blank" aria-label="Share on LinkedIn"><i class="fab fa-linkedin"></i></a>
+        
+            <a href="https://bsky.app/intent/compose?text=Learn%20about%20Snails%20and%20Slugs%20at%20UC%20IPM%2E%20https%3A%2F%2Fipm%2Eucanr%2Eedu%2Fhome%2Dand%2Dlandscape%2Fsnails%2Dand%2Dslugs%2F" target="_blank"  aria-label="Share on Bluesky"><i class="fa-brands fa-square-bluesky"></i></a>
+        
+            <a href="https://www.facebook.com/sharer/sharer.php?u=https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/" target="_blank" aria-label="Share on Facebook"><i class="fab fa-facebook-square"></i></a>
+        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        
+            <div class="banner mb-5">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-md-10 col-sm-12">
+                            <img class="img-fluid" src='/PMG/IMAGES/H/I-SM-HASP-AD.055banner.jpg' width="100%" height="100%" border="0" alt='A tan snail with a brown striped shell on concrete sidewalk. Credit: Belinda Messenger-Sikes, UC IPM' title=' An adult brown garden snail, Cornu aspersum, on a sidewalk.  Credit: Belinda Messenger-Sikes, UC IPM'>
+                            
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-2 col-md-2 d-none d-md-block">
+                <div class="position-sticky sticky-top side-nav-wrap-scroll" style="top:30px; z-index:0;">
+                    <nav id="navbar-example3" class="side-nav">
+                        <div class="h3 mb-3">On this page</div>
+                            
+                                <a class="nav-link" href="#QUICK_233_1">Quick Tips</a>
+                                <a class="nav-link" href="#INTRODUCTION_65_1">Pest Notes: Introduction</a>
+                            
+                                <a class="nav-link" href="#IDENTIFICATION_347_1">Identification and Biology</a>
+                            
+                                <a class="nav-link" href="#DAMAGE_51_1">Damage</a>
+                            
+                                <a class="nav-link" href="#MANAGEMENT_52_1">Management</a>
+                            
+                                <a class="nav-link" href="#REFERENCES_266_1">References</a>
+                            
+                            <a class="nav-link" href="#RESOURCES">Resources</a>
+                            <a class="nav-link" href="#PUBLICATIONINFORMATION">Publication Information</a>
+                    </nav>
+                </div>
+            </div>
+            <div class="col-md-8 col-lg-8 col-sm-12 content-body">
+                <span class="in-nav-mobile d-block d-md-none">
+                    <a class="heading" data-bs-toggle="collapse" href="#HeaderSection" aria-expanded="false" aria-controls="HeaderSection">On this page<i class="fas fa-chevron-down float-end"></i>
+                    </a>
+                    <ul class="collapse" id="HeaderSection">
+                        
+                            <li class="nav-item"><a href="#QUICK_233_1">Quick Tips</a></li>
+                            <li class="nav-item"><a href="#INTRODUCTION_65_1">Pest Notes: Introduction</a></li>
+                        
+                            <li class="nav-item"><a href="#IDENTIFICATION_347_1">Identification and Biology</a></li>
+                        
+                            <li class="nav-item"><a href="#DAMAGE_51_1">Damage</a></li>
+                        
+                            <li class="nav-item"><a href="#MANAGEMENT_52_1">Management</a></li>
+                        
+                            <li class="nav-item"><a href="#REFERENCES_266_1">References</a></li>
+                        
+                        <li class="nav-item"><a href="#RESOURCES">Resources</a></li>
+                        <li class="nav-item"><a href="#PUBLICATIONINFORMATION">Publication Information</a></li>
+                    </ul>
+                </span>
+                
+                <div data-bs-spy="scroll" data-bs-target="#navbar-example3" data-bs-offset="0" tabindex="0">
+                     
+                        <div class="callout" id="item-0">
+                            <div class="callout-title">
+                                <span id="QUICK_233_1"></span>
+                                <p class="h3">Quick Tips</p>
+                            </div>
+                            <div class="callout-body" id="calloutBody">
+                                <p><strong>Snails and slugs are among the most despised garden pests.</strong> These slimy mollusks emerge from hiding at night and chew holes in leaves and flowers of many garden plants and fruit. Snails and slugs are similar in structure and biology, except slugs lack an external spiral shell. Management requires vigilance and a combination of practices that includes eliminating moisture and hiding spots, trapping, exclusion, and handpicking. Baits can be helpful but by themselves don't provide adequate control in areas that contain plenty of shelter, food, and moisture.</p>
+
+<p class="h3">How do you know snails and slugs are causing damage?</p>
+<ul>
+  <li>Because they feed at night and hide during the day, you might not observe these pests at first. Go out at night or in the early morning to view them in action.</li>
+  <li>Other pests can cause holes in leaves, flowers, and fruit. Look for the shiny slime trails snails and slugs leave behind.</li>
+</ul>
+
+<p class="h3">What can be done to reduce snails and slugs?</p>
+<ul>
+  <li>Remove shady, cool places where they may hide during the daytime such as weeds, wooden boards, stones, or flowerpots.</li>
+  <li>Plant your garden in the sunniest spot possible.</li>
+  <li>Reduce moisture by switching to drip irrigation or by running sprinklers in the morning rather than later in the day.</li>
+  <li>Install a copper barrier around gardens. Use a 4- to 6- inch-wide band of copper, buried an inch below the soil or attached around the edge of a raised bed.</li>
+  <li>Consider plants with stiff leaves and highly scented foliage since they may be less appetizing to snails. Examples include impatiens, geraniums, lantana, nasturtiums, sage, rosemary, and lavender. </li>
+</ul>
+
+<p class="h3">How do I manage snails and slugs?</p>
+<ul>
+  <li>Handpick from plants at night or from fence ledges, undersides of decks, and meter boxes. </li>
+  <li>Build a trap using a board raised off the ground by 1-inch runners. As mollusks collect under the board, scrape them off and destroy daily.</li>
+  <li>Bury beer traps at ground level in your garden to catch snails and slugs. Check traps daily.</li>
+</ul>
+
+<p class="h3">What about pesticides?</p>
+<ul>
+  <li>Baits containing pesticides will not provide long term control. You must also remove sources of shelter, food, and moisture.</li>
+  <li>Iron phosphate baits are safer for use around dogs, children, and wildlife.</li>
+  <li>Ferric sodium EDTA works similarly to iron phosphate and can kill snails and slugs faster.</li>
+  <li>Metaldehyde baits are available, but they can be poisonous to dogs and birds. Metaldehyde loses its effectiveness rapidly in sunlight and after rain or irrigation.</li>
+  <li>Irrigate before applying bait and apply in the evening on warm days when mollusks are active.</li>
+  <li>Scatter, don't pile, bait around sprinklers and in moist, protected areas where mollusks travel. Always read pesticide labels before applying the product.</li>
+</ul> <p>Download a <a href="https://ipm.ucanr.edu/PDF/QT/qtsnailsslugs.pdf">PDF of this Quick Tips</a>. Descargue un <a href="https://ipm.ucanr.edu/PDF/QTSP/qtspsnailslugs.pdf">PDF de estos Notas Breves</a>.</p>
+                            </div>
+                            <div class="p-3 text-center">
+                                <a href="#" data-bs-toggle="collapse" data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample" class="gradient-vertical" id="expandContent"  onclick="expandQuickTips(event, 'calloutBody', 'expandContent', 'gradient-vertical')">
+                                    Read more Quick Tips for this pest
+                                </a>
+                            </div>
+                        </div>
+                    
+                                        <h2 id="INTRODUCTION_65_1">Pest Notes: Introduction</h2>
+                                    
+                                <!-- cot:1/cse:65/muc:1-->
+                                <p>Snails and slugs are among the most destructive pests found in gardens and landscapes. The <a href="/PMG/H/I-SM-HASP-AD.016.html">brown garden snail</a>, <em>Cornu aspersum</em> (formerly <em>Helix aspersa</em>), is the most common snail causing problems in California gardens. It was introduced from France during the 1850s for use as food. </p>
+<p>Another damaging snail is the white garden snail, <em>Theba pisana</em>. It is currently an established pest only in San Diego County but has been found in Los Angeles and Orange counties as well.</p>
+<p>Common species of slugs that injure landscape plants include: the <a href="/PMG/A/I-SM-ARET-AD.022.html">gray garden slug</a>,<em> Deroceras reticulatum (</em>formerly<em> Agriolimax reticulatus</em>); the banded slug, <em>Lehmannia poirieri</em>; the three-band garden slug, <em>L. valentiana</em>; the tawny slug, <em>Limacus flavus</em>; and the greenhouse slug, <em>Milax gagates</em>. </p> 
+                <img class="img-fluid-content" src='/PMG/IMAGES/H/I-SM-HASP-AD.017.jpg' alt='Brown garden snail, <em>Cornu aspersum</em>. Credit: Jack Kelly Clark, UC IPM' title='Brown garden snail, Cornu aspersum. Credit: Jack Kelly Clark, UC IPM'>
+                <figcaption >Brown garden snail, <em>Cornu aspersum</em>. Credit: Jack Kelly Clark, UC IPM</figcaption>
+            
+                                    <!-- CSE:27/2 -->
+                                
+                                        <h2 id="IDENTIFICATION_347_1">Identification and Biology</h2>
+                                    
+                                <!-- cot:1/cse:347/muc:1-->
+                                <p>Both snails and slugs are members of the mollusk phylum and are similar in structure and biology, except that slugs lack the snail's external spiral shell. These mollusks move by gliding along on a muscular “foot.” This muscle constantly secretes mucus, which facilitates their movement and later dries to form the silvery slime trail that signals the recent presence of either pest.</p>
+		
+      <p>All land slugs and snails are hermaphrodites, so all are able to lay <a href="/PMG/H/I-SM-HASP-EG.004.html">eggs</a> after mating with another individual. Adult brown garden snails lay an average of 80 spherical, <a href="/PMG/H/I-SM-HASP-EG.009.html" target="_self">pearly white eggs</a> at a time into a hole in the soil. They can lay eggs up to 6 times a year. Darker colored eggs are close to hatching. It takes about 2 years for snails to mature. </p>
+		
+      <p>Slugs reach maturity after about 3 to 6 months, depending on the species, and lay translucent oval to round eggs in batches of 3 to 40 beneath leaves, in soil cracks, and in other protected areas.</p>
+		
+      <p>Snails and slugs are most active at night and on cloudy or foggy days. On sunny days, they seek <a href="/PMG/H/I-SM-HASP-AD.032.html">hiding places</a> out of the heat and bright light. Often the only clues to their presence are their silvery trails and plant damage. </p>
+		
+      <p>During cold weather, snails and slugs hibernate in the topsoil. In areas with mild winters, such as southern coastal locations, snails and slugs can be active throughout the year. During hot, dry periods snails estivate (hibernation during hot weather) by sealing themselves off with a parchment-like membrane. They often attach themselves to <a href="/PMG/H/I-SM-HASP-AD.004.html">tree trunks</a>, fences, or walls.</p> 
+                                <!-- cot:1/cse:347/muc:2-->
+                                <iframe class="iframe-content" src="https://www.youtube.com/embed/W-ul631ut1s?si=fWPTepH3z0sc0i85" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
+
+<figcaption>Did a snail eat my plant? (1:30)</figcaption> 
+                                        <h2 id="DAMAGE_51_1">Damage</h2>
+                                    
+                                <!-- cot:1/cse:51/muc:1-->
+                                <p>Snails and slugs feed on a variety of living plants and on decaying plant matter. They create <a href="/PMG/H/I-SM-HASP-AD.006.html">irregular holes</a> with smooth edges on leaves and flowers by scraping with their rasp-like tongues. Small succulent plant parts are easily clipped by snail and slug feeding.</p>
+		
+      <p>Because they prefer succulent foliage or flowers, snails and slugs are primarily pests of seedlings and herbaceous plants. They are also serious pests of turfgrass seedlings and ripening fruits that are close to the ground, such as <a href="/PMG/A/I-SM-ARET-IM.007.html">strawberries</a> and tomatoes. Snails and slugs will also feed on the young <a href="/PMG/H/I-SM-HASP-AD.040.html">plant bark</a> and foliage and fruit of some trees. <a href="/PMG/H/I-SM-HASP-CD.002.html">Citrus</a> are especially susceptible to damage. </p>
+		
+      <p>Snail and slug damage can be confused with feeding by other pests such as earwigs, caterpillars, or other chewing insects. Look for silvery <a href="/PMG/A/I-SM-ARET-AD.022.html">mucous trails</a> to confirm that slugs or snails caused the damage, rather than other pests.</p> 
+                <img class="img-fluid-content" src='/PMG/IMAGES/A/I-SM-ARET-AD.015.jpg' alt='Adult crawling around ripe fruit; Sacramento Credit: Jack Kelly Clark, UC IPM' title='Tawny slug, Limacus flavus, also called yellow cellar slug. Credit: Jack Kelly Clark, UC IPM'>
+                <figcaption >Tawny slug, <em>Limacus flavus,</em> also called yellow cellar slug. Credit: Jack Kelly Clark, UC IPM</figcaption>
+            
+                                    <!-- CSE:27/2 -->
+                                
+                                        <h2 id="MANAGEMENT_52_1">Management</h2>
+                                    
+                                <!-- cot:1/cse:52/muc:1-->
+                                <p>A good snail and slug management program relies on a combination of methods. The first step is to eliminate, as much as possible, all places where they can hide during the day. Boards, stones, debris, weedy areas around tree trunks, leafy branches growing close to the ground, and dense ground covers, such as ivy, are ideal sheltering spots. </p>
+		
+      <p>Though baits can be part of a management program, it is best to use them in conjunction with habitat modification, especially in gardens that contain plenty of shelter, food, and moisture.</p>
+		
+		<h3>Cultural Control</h3>
+        <p>It will not be possible to eliminate some shelters, such as low ledges on fences, the undersides of wooden decks, and water meter boxes, so make a regular practice of trapping and removing snails and slugs from these areas.</p>
+		  
+      <p>Place vegetable gardens or susceptible plants as far away from snail and slug hiding areas as possible. Reducing hiding places allows fewer snails and slugs to survive. The survivors congregate in the remaining shelters, where you can more easily locate and remove them.</p>
+		  
+      <p>Switching from sprinkler irrigation to drip irrigation will reduce humidity and moist surfaces, making the habitat less favorable for these pests. Irrigating near sunrise will reduce the amount of time that foliage and ground are moist.</p>
+		  
+      <p>Solarizing the soil—a technique that uses a clear plastic tarp and the sun's heat—is a good way to kill eggs in raised beds. See the <a href="/home-and-landscape/soil-solarization-for-gardens-landscapes/"><em>Pest Notes: Soil Solarization for Gardens and Landscapes</em></a> for more information. Eggs will also rapidly dry if on the soil surface. If snail eggs are detected in the bed or garden, shallow cultivation will bring them to the soil surface to dry out.</p>
+		  
+      <p><strong>Susceptible and resistant plants.</strong> Plant selection can greatly affect how difficult your battle with snails and slugs will be. Because snails and slugs favor seedlings and plants with succulent foliage, you will need to vigilantly protect them. Some plants these pests will seriously damage include basil, beans, cabbage, dahlia, delphinium, hosta, lettuce, marigolds, strawberries, and many other vegetable plants.</p>
+		  
+      <p>Choose plants that are not attractive to snails and slugs for areas where they are dense. Examples are plants with highly scented foliage, such as lavender, rosemary, and sage and some commonly grown plants including ferns, cyclamen, hydrangea, California poppy, nasturtium, and lantana.</p>
+		  
+      <p>Most ornamental woody plants and ornamental grasses are also not seriously damaged by snails and slugs but can be a hiding place for them during the day. Nevertheless, if you design your landscape using snail- and slug-resistant plants, you are likely to have very limited damage.</p>
+		  
+	
+
+     
+      <p><strong>Hand-picking.</strong> Hand-picking can be very effective if done thoroughly on a regular basis. At first you should look for snails and slugs daily, paying careful attention to potential hiding places. After the population has noticeably declined, weekly hand-picking can be sufficient.</p>
+      <p>To draw out snails and slugs, water the infested area in the late afternoon. After dark, search them out using a flashlight, pick them up (rubber or latex gloves are recommended), place them in a plastic bag, and seal and dispose of them in the trash. You also can put them in a bucket with soapy water or diluted ammonia (5 to 10% solution) and dispose of them after they are dead. Alternatively, crush captured snails and leave them in the garden. </p>
+		  <p><strong>Traps.</strong> You can trap snails and slugs beneath boards or flower pots that you position throughout the garden and landscape. Inverted <a href="/PMG/A/I-SM-ARET-TR.031.html">melon rinds</a> also make good traps. Construct <a href="/PMG/H/I-SM-HASP-TR.006.html">wooden traps</a> using 12- by 15-inch boards (or any easy-to-handle size) raised off the ground by 1-inch runners. The runners make it easy for the pests to crawl underneath. </p>
+  
+      <p><a href="/PMG/H/I-SM-HASP-TR.011.html">Scrape off</a> the accumulated snails and slugs daily and destroy them (see hand-picking). Do not use salt to destroy snails and slugs, as it will increase soil salinity.</p>
+		  
+		
+
+      <p>Some people use <a href="/PMG/A/I-SM-ARET-TR.022.html">beer-baited traps</a> buried at <a href="/PMG/A/I-SM-ARET-TR.014.html">ground level</a> to catch and <a href="/PMG/A/I-SM-ARET-TR.027.html">drown</a> slugs and snails that fall into them. Because it is the fermented part of the product that attracts these pests, you can also use a sugar-water and yeast mixture instead of beer (see Cranshaw, 1997). </p>
+		  
+      <p>Beer/yeast traps attract slugs and snails within an area of only a few feet, and you must replenish the bait every few days to keep the level deep enough to drown the mollusks. Traps must have deep vertical sides to keep the snails and slugs from crawling out and a top to reduce evaporation. These types of traps are available at garden supply stores, or you can make your own by burying a coffee can, margarine container, or plastic bottle with the top at ground level and placing a lid with holes cut into it over the container. </p> 
+                                <!-- cot:1/cse:52/muc:4-->
+                                <iframe class="iframe-content" src="https://www.youtube.com/embed/vEOBOuE9EnE?si=aZtCahRDnkHud73I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
+
+<figcaption>Trapping snails and slugs (1:20)</figcaption> 
+                                <!-- cot:1/cse:52/muc:5-->
+                                <p><strong>Barriers.</strong> Several types of barriers will keep snails and slugs out of planting beds. The easiest to maintain are those made with copper flashing and screen. It is believed that copper barriers are effective because the copper reacts with the slime that snails and slugs secrete, causing a disruption in their nervous system similar to an electric shock. </p>
+		  
+      
+      <p>When erecting vertical copper screens, it is best to use a strip that is at least 2 inches tall so you can bury a portion of it 1 to 2 inches below the soil to prevent slugs from crawling beneath the barrier.</p>
+		  
+      <p><a href="/PMG/H/I-SM-HASP-MC.008.html">Copper foil</a> or tape wrapped around planting boxes, headers, or trunks will repel snails until it becomes tarnished. If the bands do tarnish, you can clean them with a vinegar solution.</p>
+      <p>When <a href="/PMG/H/I-SM-HASP-TR.002.html">banding tree trunks</a>, wrap the copper foil around the trunk and cut it to allow an 8-inch overlap. Attach one end or the middle of the band to the trunk with one staple oriented parallel to the trunk. Overlap and fasten the ends with one or two large paper clips to allow the copper band to slide as the trunk grows. </p>
+      <p>When using copper bands on planter boxes, be sure the soil within the boxes is snail-free before applying them. If this is not the case, hand-pick and remove any snails and slugs that are present after applying the band (but before planting new plants) until the box is free of these pests. </p>
+      <p>Barriers of <strong>dry</strong> <a href="/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=134&uaiStatusKey=9" target="_self">diatomaceous earth</a>, heaped in a band 1 inch high and 3 inches wide around the garden, can also be effective. However, these barriers lose their effectiveness after becoming damp, making them difficult to maintain and not very useful in most garden situations. Crushed egg shells or coffee grounds have not been shown to be effective deterrents.</p>
+      <h3>Biological Control</h3>
+      <p>Snails and slugs have many natural enemies, including ground beetles, rats, pathogens, snakes, toads, turtles, and both domestic and wild birds. Most are rarely effective enough to provide satisfactory control in the garden. </p>
+      <p>One predator found in some California gardens is a large Staphylinid beetle called the <a href="/PMG/O/I-CO-OOLE-AD.015.html">devil's coach horse</a>, <em>Ocypus olens</em>. However, this beetle, which is more than an inch long, will also feed on ripening or decaying fruits and vegetables.</p>
+      <p>Domesticated fowl (such as ducks, geese, or chickens) kept penned in infested areas can be effective snail predators that significantly reduce problems. Seedlings must be protected from feeding damage from these birds.</p>
+      <p>The predatory <a href="/natural-enemies/decollate-snail/">decollate snail</a>, <em>Rumina decollata</em>, is used in Southern California citrus groves and other crops, gardens, and landscapes to <a href="/PMG/R/I-SM-RDEC-BH.009.html">control</a> young brown garden snails and can provide very effective biological control. Decollate snails can also feed on seedlings, small plants, and flowers, although they are less problematic than brown snails. Snail baits will kill decollate snails. You should not use baits where these predators are active. </p>
+      
+		<p>Because of the potential impact of the decollate snail on certain endangered mollusk species, it legally cannot be released in California outside of Fresno, Imperial, Kern, Los Angeles, Madera, Orange, Riverside, Santa Barbara, San Bernardino, San Diego, Ventura, and Tulare counties. <strong>Even in counties where decollate snails are permitted, they should not be introduced in or near natural areas because of the potential danger to endangered native snails.</strong></p>
+     
+      <h3>Chemical Control</h3>
+      <p>Several types of snail and slug bait products (molluscicides) are available. Snail and slug baits can be effective when used properly and in conjunction with a cultural program that incorporates the other methods discussed above. Baits alone will not effectively control snails or slugs in the long term. Baits are also toxic to <strong>all</strong> snails and slugs, including the predatory decollate snail and native species.</p>
+<p><a href="/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=24&uaiStatusKey=9">Iron phosphate</a> baits—available under many trade names, including Sluggo and Slug Magic, have the advantage of being safer for use around children, domestic animals, birds, fish, and other wildlife. Some formulations are listed as acceptable for use for organic systems. They are a good choice for an integrated pest management (IPM) program in your garden. </p>
+<p>Ingesting even small amounts of the bait will cause snails and slugs to stop feeding, although it can take several days to a week for the snails to die. Snails and slugs tend to hide under plants or in other dark areas before they die, so you will not see scattered empty shells or dead snails and slugs as you would if treating them with metaldehyde. </p>
+
+<p>Some formulations of iron phosphate include the insecticide <a href="/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=64">spinosad</a> to increase the spectrum of pests controlled (e.g. Sluggo Plus). Spinosad is an insecticide that will control earwigs and cutworms. These products can also be used in organic systems.</p>
+
+<p>Products that contain <a href="/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=8&uaiStatusKey=9">ferric sodium EDTA</a> (e.g. Eliminator Snail and Slug Killer or newer boxes of Corry’s Snail and Slug Killer), work in a similar manner to iron phosphate but are somewhat faster, killing snails in three days instead of seven. EDTA is used to make the ferric (which is also iron) more available and, therefore, kills the mollusks faster. Products containing ferric sodium EDTA are not labeled for organic use.</p><p>Molluscicides that have <a href="/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=70">sulfur</a> as the active ingredient (e.g. Bug-Geta Snail & Slug Killer 2) also reduce feeding damage caused by snails and slugs, but to a lesser extent than the iron-based products.</p>
+
+<p>Baits containing the active ingredient <a href="/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=33&uaiStatusKey=9">metaldehyde</a> are common. However, metaldehyde baits are particularly poisonous to dogs and cats, and the pelleted form can be attractive to dogs. Do not use metaldehyde snail baits where children and pets could encounter them. Avoid getting metaldehyde bait on plants, especially vegetables. Metaldehyde baits containing 4% active ingredient are more effective than those containing only 2%. </p>
+<p>Some metaldehyde products are formulated with <a href="/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=111&uaiStatusKey=9">carbaryl</a>, partly to increase the spectrum of pests controlled, such as soil- and debris-dwelling insects, spiders, and sowbugs. Carbaryl is toxic to earthworms and to soil-inhabiting beneficial insects, such as ground beetles; therefore, it is better to avoid using snail baits containing this active ingredient. </p>
+
+      <p>Baits containing only metaldehyde are most reliable when temperatures are warm or during periods of lower humidity. The pests usually die within one day of ingesting the chemical or getting it on their foot. If cool, wet weather follows the baiting, they can recover if they ingest a sublethal dose. </p>
+
+      <p>Some metaldehyde baits break down rapidly when exposed to sunlight and high moisture from rain or irrigation. If high rainfall or irrigation is unavoidable, look for products that say they are rainfast or resistant to moisture breakdown on the label.</p>
+      <p><strong>Placement of baits.</strong> For any of the baits, sprinkle them on the soil in areas that snails and slugs regularly frequent, near but not on plants that are attractive to the pests or near pest hiding places such as irrigation boxes. Applying baits repeatedly in the same areas maximizes control, because mollusks tend to return to food source sites.</p>
+      <p>Never pile bait in mounds or clumps, especially those products that are more hazardous. Piling makes bait attractive to pets and children and is not as effective as sprinkling. Piles also tend to clump when wetted, making them less effective. </p>
+      <p>The timing of any baiting is critical. Baiting is less effective during very hot, very dry, or cold times of the year because snails and slugs are less active during these periods. Applying the bait in the late afternoon or evening when snails and slugs are active will take advantage of the nighttime feeding habits of these pests and will improve the success of baiting.</p>
+      <p>Light irrigation will improve the success of baiting because it encourages snails and slugs to forage. However, do not water heavily after bait placement, as high moisture often makes the pellets moldy and less attractive to the pests. </p>
+      <p>Sprinkle bait close to walls and fences, or in other moist and protected locations, or scatter it along areas that snails and slugs cross to get from sheltered areas to the garden.</p> 
+                                <!-- cot:1/cse:52/muc:6-->
+                                <iframe class="iframe-content" src="https://www.youtube.com/embed/weliC30kZ-M?si=gtIhScrLepjKpF2f" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen=""></iframe>
+
+<figcaption>How to apply snail and slug bait (1:24)</figcaption> 
+                                            <div class="alert alert-warning mt-3">The pesticide information on this page may become out of date as products and active ingredients change or become unavailable. Some of the pesticides listed are only available for use by licensed pesticide applicators. No endorsements of named products are intended, nor is criticism implied of products not mentioned.</div>
+                                        
+                                        <h2 id="REFERENCES_266_1">References</h2>
+                                    
+                                <!-- cot:1/cse:266/muc:1-->
+                                <p>Dreistadt SH, Clark JK, Martin TA, Flint ML. 2016. <a href="/IPMPROJECT/ADS/manual_landscape.html"><i>Pests of Landscape Trees and Shrubs: An Integrated Pest Management Guide,</i><i> 3rd ed</i></a><i>.</i> UC ANR Pub 3359, Oakland, CA.</p>
+      
+      <p>Flint ML. 2018. <a href="/IPMPROJECT/ADS/manual_gardenfarms.html"><i>Pests of the Garden and Small Farm, 3rd ed</i>.</a> UC ANR Pub 3332, Oakland, CA.</p>
+      
+      <p>Hata T, Hara AH, Hu BK-S. 1997. Molluscicides and mechanical barriers against slugs, <i>Vaginula plebeia</i> Fischer and <i>Veronicella cubensis</i> Pfeiffer (Stylommatophora: Veronicellidae). <i>Crop Protection</i> 16(6):501&ndash;506.</p>
+      
+		<p>Koehler C, Barclay W. 1983. <a href="http://calag.ucanr.edu/archive/?type=pdf&article=ca.v037n09p15">Snail Barriers. <i>California Agriculture</i></a> 37(9-10):15.</p>
+      
+      <p>McDonnell R, Paine T, Gormally MJ. 2009. <i>Slugs: A Guide to the Invasive and Native Fauna of California.</i> UC ANR Pub 8336, Oakland, CA.</p>
+      
+      <p>Sakovich NJ, Bailey JB, Fisher TW. 1984. <i>Decollate Snails for Control of Brown Garden Snails in Southern California Citrus Groves. </i>UC ANR Pub 21384, Oakland, CA.</p> 
+
+                    <h2 id="RESOURCES">Resources</h2>
+                    <ul>
+                        <li><a href="/IPMPROJECT/about_urban.html">About Pest Notes</a></li>
+                        <li><a href="/PMG/glossary.html">Glossary</a></li>
+                        <li><a href="https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/compare-active-ingredients/?conKey=4548">Compare Risks from Pesticides Mentioned</a></li>
+                        <li><a href="/PMG/PESTNOTES/warning.html">WARNING ON THE USE OF PESTICIDES</a></li>
+                        <li><a href="/PMG/PESTNOTES/index.html">List of other Pest Notes</a></li>
+                    </ul>
+
+					
+
+                    <h2 id="PUBLICATIONINFORMATION">Publication Information</h2>
+                    <div class="authors bg-color-light-blue">
+                        <img src="https://ipm.ucanr.edu/assets_v7/images/uc-peer-reviewed.png" title="UC Peer Reviewed Logo" alt="UC Peer Reviewed Logo">
+                        <p><strong>Pest Notes</strong>: Snails and Slugs</p>
+                        <p><strong>UC ANR Publication 7427</strong></p>
+                        
+                            <p><strong>Author(s)</strong></p>
+                            
+                                    <p><a href="https://ucanr.edu/people/cheryl-wilen">C.A. Wilen</a> (emeritus), UC IPM and UC Cooperative Extension San Diego County</p>
+                                
+                                    <p>M.L. Flint (emeritus), UC IPM and Entomology, UC Davis</p>
+                                
+                            <p><strong>Technical Editor</strong></p>
+                            
+                                    <p><a href="https://ucanr.edu/people/karey-windbiel">K. Windbiel-Rojas</a>, UC Statewide IPM Program</p>
+                                
+                            <p><strong>ANR Associate Editor</strong></p>
+                            
+                                    <p><a href="https://ucanr.edu/people/andrew-m-sutherland">A.M. Sutherland</a>, UC IPM and UC Cooperative Extension, San Francisco Bay Area</p>
+                                
+                            <p><strong>Editor</strong></p>
+                            
+                                    <p><a href="https://ucanr.edu/people/belinda-messenger-sikes">B. Messenger-Sikes</a>, UC IPM</p>
+                                
+                    </div>
+                </div>
+            </div>
+        </div>
+</main>
+
+<meta property="og:url"                content="https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/" />
+<meta property="og:type"               content="website" />
+<meta property="og:title"              content="Snails and Slugs / Home and Landscape / UC Statewide IPM Program (UC IPM)" />
+<meta property="og:description"        content="Snails and slugs are among the most destructive pests found in gardens and landscapes. The brown garden snail, Cornu aspersum (formerly Helix aspersa), is the most common snail causing problems in California gardens. It was introduced from France during the 1850s for use as food. 
+Another damaging snail is the white garden snail, Theba pisana. It is currently an established pest only in San Diego County but has been found in Los Angeles and Orange counties as well.
+Common species of slugs that injure landscape plants include: the gray garden slug, Deroceras reticulatum (formerly Agriolimax reticulatus); the banded slug, Lehmannia poirieri; the three-band garden slug, L. valentiana; the tawny slug, Limacus flavus; and the greenhouse slug, Milax gagates. " />
+<meta property="og:image"              content="https://ipm.ucanr.edu/PMG/IMAGES/H/I-SM-HASP-AD.055banner.jpg" />
+
+<script>
+    //$(document).ready(function () {
+       // /*
+       // $("#collapseExample").on("hide.bs.collapse", function(){
+       //   $("#multiCollapseExampleText").html('<span class="glyphicon glyphicon-collapse-down"></span> Open');
+       // });
+       // */
+        //$("#collapseExample").on("show.bs.collapse", function () {
+            //$("#multiCollapseExampleText").html('');
+        //});
+    //}); 
+
+    const expandQuickTips = (e, contentId, expandLinkId, gradientClass) => {
+    e.preventDefault();
+    const content = document.getElementById(contentId); //content div to expand/collapse
+    const expandLink = document.getElementById(expandLinkId); //expand link el
+
+    content.classList.remove(gradientClass); // css for gradient
+    content.style.maxHeight = 'none';
+    expandLink.style.display = 'none';
+};
+
+// intially hide content
+const setInitQuickTipsHeight = (contentId,expandLinkId) => {
+    const expandLink = document.getElementById(expandLinkId); //expand link el
+    const content = document.getElementById(contentId); 
+    const totalHeight = content.scrollHeight; 
+    const initialHeight = totalHeight * 0.25; 
+    const threshold = 200;
+    if (totalHeight > threshold) {
+        content.style.maxHeight = initialHeight + 'px';
+        content.style.overflow = 'hidden';
+    } else {
+        content.style.maxHeight = totalHeight + 'px'; 
+        expandLink.style.display = 'none';
+    }
+};
+setInitQuickTipsHeight('calloutBody','expandContent');
+</script><!-- INF10\footer-v5.cfm -->
+
+<!-- # WWW03\Templates\WWW_footerNav_3_2023.cfm -->
+
+
+
+
+
+<footer class="footer-old">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-3 col-md-3 col-sm-6">
+        <h2 class="h3">Managing Pests</h2>
+        <ul class="footer-links-wrap">
+          <li><a href="/agriculture/">Agriculture</a></li>
+          <li><a href="/home-and-landscape/">Home and Landscape</a></li>
+          <li><a href="/natural-area-pests/">Natural Area Pests</a></li>
+          <li><a href="/GENERAL/pesticides.html">Pesticide Safety</a></li>
+          <li><a href="/invasive-and-exotic-pests/">Invasive and Exotic Pests</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-3 col-sm-6">
+        <h2 class="h3">About</h2>
+        <ul class="footer-links-wrap">
+          <li><a href="/about/">About UC IPM</a></li>
+          <li><a href="/highlights/">Annual Reports</a></li>
+          <li><a href="/strategic-plan/">UC IPM Strategic Plan</a></li>
+          <li><a href="/IPMPROJECT/programs.html">UC IPM Programs</a></li>
+          <li><a href="/what-is-ipm/">What is IPM?</a></li>
+          <li><a href="/whats-new/">What's New</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-3 col-sm-6">
+        <h2 class="h3">Resources</h2>
+        <ul class="footer-links-wrap">
+          <li><a href="/PMG/glossary.html">Glossary</a></li>
+          <li><a href="/GENERAL/links.html">Links</a></li>
+          <li><a href="/GENERAL/pesticides.html">Pesticide Information</a></li>
+          <li><a href="/IPMPROJECT/pubsmenu.html">Publications and Newsletter</a></li>
+          <li><a href="/IPMPROJECT/recursos-espanol.html"><span lang="es">Recursos en espa&ntilde;ol</span></a></li>
+          <li><a href="/IPMPROJECT/workshops.html">Trainings and Events</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-3 col-sm-6">
+        <h2 class="h3">Get In Touch</h2>
+        <ul class="footer-links-wrap">
+          <li><a href="mailto:ipm-webmaster@ucanr.edu?subject=RE: Snails and Slugs">Contact Us</a></li>
+          <li><a href="mailto:ipm-webmaster@ucanr.edu?subject=Feedback: Snails and Slugs">Feedback</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="footer-secondary">
+  <div class="container">
+    <div class="row">
+      <div class="col-12 footer-secondary-content-wrap">
+        <img src="/assets_v7/images/logo/anr.png" alt="UC IPM logo with an outline of the state of california in the back drop and the UC ANR logo below." width="500px" class="mt-3 mb-3">
+        <div>
+          <div class="footer-icons">
+            
+            <a href="https://www.linkedin.com/showcase/uc-integrated-pest-management/" aria-label="Follow UC IPM on Linkedin"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.youtube.com/user/UCIPM" aria-label="Follow UC IPM on Youtube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.instagram.com/ucipm/" aria-label="Follow UC IPM on Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/UCIPM/" aria-label="Follow UC IPM on Facebook"><i class="fab fa-facebook-square"></i></a>
+          </div>
+        </div>
+        <div class="footer-secondary-link-wrap" role="region" aria-label="UC IPM Home and Landscape specific social media options">
+          <span class="footer-secondary-bolded-text">Home and Landscape: </span><a href="https://www.instagram.com/ucipmurban/">Instagram</a> | <a href="https://www.facebook.com/ucipmurban/">Facebook</a></div>
+        <div class="footer-secondary-link-wrap" role="region" aria-label="Copyright, usage notices and other links.">
+          <a href="/GENERAL/copyright.html">Use Permissions and Citations</a>
+          |
+          <a href="/nondiscrimination-statements/">Nondiscrimination Statement</a>
+          |
+          <a href="/GENERAL/acknowledgments.html">Acknowledgements</a>
+          |
+          <a href="/accessibility/">Accessibility</a>
+          |
+          <a href="https://ucanr.edu/?privacyStatement">Privacy Statement</a>
+          |
+          <a href="/ADMIN/">Staff-Only Page</a>
+          
+          <p class="small fc-uc-dark-blue mt-5">&copy;1996&mdash;2026 Statewide IPM Program, Agriculture and Natural Resources, University of California Regents of the University of California unless otherwise noted.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+	<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js" integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+" crossorigin="anonymous"></script>
+
+
+<script async src="https://siteimproveanalytics.com/js/siteanalyze_8343.js"></script>
+
+
+
+</body>
+</html>

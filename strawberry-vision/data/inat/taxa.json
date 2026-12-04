@@ -1,0 +1,382 @@
+{
+ "Agrotis": {
+  "id": 61739,
+  "name": "Agrotis",
+  "rank": "genus"
+ },
+ "Agrotis ipsilon": {
+  "id": 126276,
+  "name": "Agrotis ipsilon",
+  "rank": "species"
+ },
+ "Aleyrodes spiraeoides": {
+  "id": 901202,
+  "name": "Aleyrodes spiraeoides",
+  "rank": "species"
+ },
+ "Aleyrodidae": {
+  "id": 154784,
+  "name": "Aleyrodidae",
+  "rank": "family"
+ },
+ "Aphididae": {
+  "id": 52381,
+  "name": "Aphididae",
+  "rank": "family"
+ },
+ "Aphis gossypii": {
+  "id": 309466,
+  "name": "Aphis gossypii",
+  "rank": "species"
+ },
+ "Aphrophora permutata": {
+  "id": 345293,
+  "name": "Aphrophora permutata",
+  "rank": "species"
+ },
+ "Argyrotaenia franciscana": {
+  "id": 214155,
+  "name": "Argyrotaenia franciscana",
+  "rank": "species"
+ },
+ "Arion hortensis": {
+  "id": 143042,
+  "name": "Arion hortensis",
+  "rank": "species"
+ },
+ "Armadillidium vulgare": {
+  "id": 56083,
+  "name": "Armadillidium vulgare",
+  "rank": "species"
+ },
+ "Chaetosiphon fragaefolii": {
+  "id": 407903,
+  "name": "Chaetosiphon fragaefolii",
+  "rank": "species"
+ },
+ "Clastoptera lineatocollis": {
+  "id": 1347433,
+  "name": "Clastoptera lineatocollis",
+  "rank": "complex"
+ },
+ "Clepsis peritana": {
+  "id": 132789,
+  "name": "Clepsis peritana",
+  "rank": "species"
+ },
+ "Cornu aspersum": {
+  "id": 480298,
+  "name": "Cornu aspersum",
+  "rank": "species"
+ },
+ "Deroceras reticulatum": {
+  "id": 124432,
+  "name": "Deroceras reticulatum",
+  "rank": "species"
+ },
+ "Drosophila suzukii": {
+  "id": 311582,
+  "name": "Drosophila suzukii",
+  "rank": "species"
+ },
+ "Eotetranychus lewisi": {
+  "id": 297561,
+  "name": "Eotetranychus lewisi",
+  "rank": "species"
+ },
+ "Epiphyas postvittana": {
+  "id": 119934,
+  "name": "Epiphyas postvittana",
+  "rank": "species"
+ },
+ "Forficula auricularia": {
+  "id": 61524,
+  "name": "Forficula auricularia",
+  "rank": "complex"
+ },
+ "Fragaria": {
+  "id": 50299,
+  "name": "Fragaria",
+  "rank": "genus"
+ },
+ "Fragaria × ananassa": {
+  "id": 55366,
+  "name": "Fragaria × ananassa",
+  "rank": "hybrid"
+ },
+ "Frankliniella": {
+  "id": 243761,
+  "name": "Frankliniella",
+  "rank": "genus"
+ },
+ "Frankliniella occidentalis": {
+  "id": 243760,
+  "name": "Frankliniella occidentalis",
+  "rank": "species"
+ },
+ "Helicoverpa zea": {
+  "id": 118492,
+  "name": "Helicoverpa zea",
+  "rank": "species"
+ },
+ "Hoplia callipyge": {
+  "id": 81484,
+  "name": "Hoplia callipyge",
+  "rank": "species"
+ },
+ "Lehmannia": {
+  "id": 172031,
+  "name": "Lehmannia",
+  "rank": "genus"
+ },
+ "Limacus flavus": {
+  "id": 322417,
+  "name": "Limacus flavus",
+  "rank": "species"
+ },
+ "Lygus": {
+  "id": 61886,
+  "name": "Lygus",
+  "rank": "genus"
+ },
+ "Lygus elisus": {
+  "id": 243754,
+  "name": "Lygus elisus",
+  "rank": "species"
+ },
+ "Lygus hesperus": {
+  "id": 243755,
+  "name": "Lygus hesperus",
+  "rank": "species"
+ },
+ "Macrosiphum euphorbiae": {
+  "id": 53859,
+  "name": "Macrosiphum euphorbiae",
+  "rank": "species"
+ },
+ "Milax gagates": {
+  "id": 225159,
+  "name": "Milax gagates",
+  "rank": "species"
+ },
+ "Myzus persicae": {
+  "id": 243745,
+  "name": "Myzus persicae",
+  "rank": "species"
+ },
+ "Nemocestes incomptus": {
+  "id": 455954,
+  "name": "Nemocestes incomptus",
+  "rank": "species"
+ },
+ "Otiorhynchus": {
+  "id": 176197,
+  "name": "Otiorhynchus",
+  "rank": "genus"
+ },
+ "Otiorhynchus cribricollis": {
+  "id": 304742,
+  "name": "Otiorhynchus cribricollis",
+  "rank": "species"
+ },
+ "Otiorhynchus sulcatus": {
+  "id": 226718,
+  "name": "Otiorhynchus sulcatus",
+  "rank": "species"
+ },
+ "Pandemis pyrusana": {
+  "id": 356320,
+  "name": "Pandemis pyrusana",
+  "rank": "species"
+ },
+ "Pantomorus cervinus": {
+  "id": 318474,
+  "name": "Pantomorus cervinus",
+  "rank": "species"
+ },
+ "Peridroma saucia": {
+  "id": 179339,
+  "name": "Peridroma saucia",
+  "rank": "species"
+ },
+ "Philaenus spumarius": {
+  "id": 56189,
+  "name": "Philaenus spumarius",
+  "rank": "species"
+ },
+ "Phytonemus pallidus": {
+  "id": 395197,
+  "name": "Phytonemus pallidus",
+  "rank": "species"
+ },
+ "Plusiinae": {
+  "id": 122455,
+  "name": "Plusiinae",
+  "rank": "subfamily"
+ },
+ "Polyphagotarsonemus latus": {
+  "id": 410134,
+  "name": "Polyphagotarsonemus latus",
+  "rank": "species"
+ },
+ "Porcellio laevis": {
+  "id": 296087,
+  "name": "Porcellio laevis",
+  "rank": "species"
+ },
+ "Porcellio scaber": {
+  "id": 122238,
+  "name": "Porcellio scaber",
+  "rank": "species"
+ },
+ "Spodoptera": {
+  "id": 118931,
+  "name": "Spodoptera",
+  "rank": "genus"
+ },
+ "Spodoptera exigua": {
+  "id": 231425,
+  "name": "Spodoptera exigua",
+  "rank": "species"
+ },
+ "Tarsonemidae": {
+  "id": 245194,
+  "name": "Tarsonemidae",
+  "rank": "family"
+ },
+ "Tetranychus": {
+  "id": 203334,
+  "name": "Tetranychus",
+  "rank": "genus"
+ },
+ "Tetranychus cinnabarinus": {
+  "id": 263191,
+  "name": "Tetranychus cinnabarinus",
+  "rank": "species"
+ },
+ "Tetranychus turkestani": {
+  "id": 263198,
+  "name": "Tetranychus turkestani",
+  "rank": "species"
+ },
+ "Tetranychus urticae": {
+  "id": 203333,
+  "name": "Tetranychus urticae",
+  "rank": "species"
+ },
+ "Theba pisana": {
+  "id": 119608,
+  "name": "Theba pisana",
+  "rank": "species"
+ },
+ "Thripidae": {
+  "id": 83443,
+  "name": "Thripidae",
+  "rank": "family"
+ },
+ "Trialeurodes packardi": {
+  "id": 901208,
+  "name": "Trialeurodes packardi",
+  "rank": "species"
+ },
+ "Trialeurodes vaporariorum": {
+  "id": 409155,
+  "name": "Trialeurodes vaporariorum",
+  "rank": "species"
+ },
+ "Trichoplusia ni": {
+  "id": 202789,
+  "name": "Trichoplusia ni",
+  "rank": "species"
+ },
+ "Helicoverpa": {
+  "id": 83810,
+  "name": "Helicoverpa",
+  "rank": "genus"
+ },
+ "Noctuinae": {
+  "id": 122224,
+  "name": "Noctuinae",
+  "rank": "subfamily"
+ },
+ "Tortricidae": {
+  "id": 47155,
+  "name": "Tortricidae",
+  "rank": "family"
+ },
+ "Apis mellifera": {
+  "id": 47219,
+  "name": "Apis mellifera",
+  "rank": "species"
+ },
+ "Araneae": {
+  "id": 47118,
+  "name": "Araneae",
+  "rank": "order"
+ },
+ "Bombus": {
+  "id": 52775,
+  "name": "Bombus",
+  "rank": "genus"
+ },
+ "Carabidae": {
+  "id": 49567,
+  "name": "Carabidae",
+  "rank": "family"
+ },
+ "Chrysopidae": {
+  "id": 52425,
+  "name": "Chrysopidae",
+  "rank": "family"
+ },
+ "Coccinellidae": {
+  "id": 48486,
+  "name": "Coccinellidae",
+  "rank": "family"
+ },
+ "Formicidae": {
+  "id": 47336,
+  "name": "Formicidae",
+  "rank": "family"
+ },
+ "Geocoris": {
+  "id": 146953,
+  "name": "Geocoris",
+  "rank": "genus"
+ },
+ "Nabis": {
+  "id": 203298,
+  "name": "Nabis",
+  "rank": "genus"
+ },
+ "Orius": {
+  "id": 203276,
+  "name": "Orius",
+  "rank": "genus"
+ },
+ "Phytoseiidae": {
+  "id": 245169,
+  "name": "Phytoseiidae",
+  "rank": "family"
+ },
+ "Syrphidae": {
+  "id": 49995,
+  "name": "Syrphidae",
+  "rank": "family"
+ },
+ "Aleyrodes": {
+  "id": 374007,
+  "name": "Aleyrodes",
+  "rank": "genus"
+ },
+ "Bemisia": {
+  "id": 199416,
+  "name": "Bemisia",
+  "rank": "genus"
+ },
+ "Trialeurodes": {
+  "id": 178771,
+  "name": "Trialeurodes",
+  "rank": "genus"
+ }
+}

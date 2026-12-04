@@ -1,0 +1,454 @@
+{
+ "date": "2026-11-10",
+ "run": "20261110-030622_bioclip2_exp_overnight",
+ "recipe": {
+  "model": "bioclip2",
+  "image_size": 224,
+  "resize": "crop",
+  "crop_scale_min": 0.35,
+  "photo_size": "large",
+  "aux": {},
+  "settings": {
+   "epochs": 10,
+   "lr": 1e-05,
+   "head_lr": 0.001,
+   "weight_decay": 0.05,
+   "batch_size": 32
+  },
+  "seed": 20261024
+ },
+ "training": {
+  "epochs": 10,
+  "minutes": 22.8,
+  "best_epoch": 10,
+  "history": [
+   {
+    "epoch": 1,
+    "train_loss": 1.2781,
+    "val_acc": 0.9209,
+    "val_macro_recall": 0.9326,
+    "seconds": 128.7,
+    "saved": true
+   },
+   {
+    "epoch": 2,
+    "train_loss": 0.8368,
+    "val_acc": 0.9457,
+    "val_macro_recall": 0.9465,
+    "seconds": 135.5,
+    "saved": true
+   },
+   {
+    "epoch": 3,
+    "train_loss": 0.7768,
+    "val_acc": 0.9416,
+    "val_macro_recall": 0.9408,
+    "seconds": 136.5
+   },
+   {
+    "epoch": 4,
+    "train_loss": 0.7445,
+    "val_acc": 0.9394,
+    "val_macro_recall": 0.9412,
+    "seconds": 136.7
+   },
+   {
+    "epoch": 5,
+    "train_loss": 0.7177,
+    "val_acc": 0.9468,
+    "val_macro_recall": 0.9466,
+    "seconds": 136.7,
+    "saved": true
+   },
+   {
+    "epoch": 6,
+    "train_loss": 0.691,
+    "val_acc": 0.9483,
+    "val_macro_recall": 0.9504,
+    "seconds": 136.1,
+    "saved": true
+   },
+   {
+    "epoch": 7,
+    "train_loss": 0.6726,
+    "val_acc": 0.9475,
+    "val_macro_recall": 0.9489,
+    "seconds": 136.7
+   },
+   {
+    "epoch": 8,
+    "train_loss": 0.6587,
+    "val_acc": 0.9498,
+    "val_macro_recall": 0.9494,
+    "seconds": 137.1
+   },
+   {
+    "epoch": 9,
+    "train_loss": 0.6586,
+    "val_acc": 0.9509,
+    "val_macro_recall": 0.9514,
+    "seconds": 137.2,
+    "saved": true
+   },
+   {
+    "epoch": 10,
+    "train_loss": 0.6559,
+    "val_acc": 0.9516,
+    "val_macro_recall": 0.9524,
+    "seconds": 149.3,
+    "saved": true
+   }
+  ],
+  "train_counts": {
+   "strawberry_spider_mite": 411,
+   "strawberry_lygus_damage": 562,
+   "strawberry_aphids": 636,
+   "strawberry_thrips": 436,
+   "strawberry_whiteflies": 987,
+   "strawberry_spotted_wing_drosophila": 478,
+   "strawberry_slug_snail_damage": 643,
+   "strawberry_earwig_damage": 579,
+   "strawberry_leafrollers": 437,
+   "strawberry_armyworms": 459,
+   "strawberry_cutworms": 498,
+   "strawberry_corn_earworm": 505,
+   "strawberry_loopers": 479,
+   "strawberry_root_weevils": 532,
+   "strawberry_spittlebugs": 631,
+   "strawberry_pillbugs_sowbugs": 588,
+   "strawberry_other_invertebrate": 1365,
+   "strawberry_healthy": 671,
+   "strawberry_not_invertebrate": 1727
+  }
+ },
+ "licences": {
+  "train_images": 12624,
+  "by_licence": {
+   "cc-by-nc": 8999,
+   "afzaal-kaggle-permission": 1727,
+   "cc-by": 1290,
+   "cc0": 608
+  },
+  "cc_by_nc_share": 0.7128,
+  "commercial_ok_share": 0.1503,
+  "new_since_champion": 1334,
+  "new_by_licence": {
+   "cc-by-nc": 1177,
+   "cc-by": 113,
+   "cc0": 44
+  },
+  "new_cc_by_nc_share": 0.8823
+ },
+ "gate": {
+  "at": "2026-11-10T03:41:14.141159",
+  "promoted": false,
+  "dry_run": true,
+  "would_promote": false,
+  "reason": "failed: unsupported; production kept unchanged",
+  "checks": {
+   "val_recall": true,
+   "unsupported": false
+  },
+  "challenger_shared": {
+   "val_macro_recall": 0.9514,
+   "test_macro_recall": 0.9758,
+   "test_context_accuracy": 0.8592,
+   "unsupported_confident_rate": 0.252,
+   "classes_compared": 19
+  },
+  "production_shared": {
+   "val_macro_recall": 0.9522,
+   "test_macro_recall": 0.9698,
+   "test_context_accuracy": 0.8738,
+   "unsupported_confident_rate": 0.212,
+   "classes_compared": 19
+  }
+ },
+ "models": {
+  "challenger": {
+   "dir": "runs/20261110-030622_bioclip2_exp_overnight",
+   "run": "20261110-030622_bioclip2_exp_overnight",
+   "temperature": 0.7736,
+   "threshold": 0.2982,
+   "familiarity_threshold": 0.7166,
+   "blur": [
+    32.29,
+    9.25
+   ],
+   "val_macro_recall": 0.9514,
+   "splits": {
+    "val": {
+     "images": 2707,
+     "top1_accuracy": 0.9512,
+     "top1_macro_recall": 0.9514,
+     "gated_macro_recall": 0.9196,
+     "coverage": 0.949,
+     "accuracy_of_answered": 0.9708,
+     "wrong_advice": 67,
+     "wrong_advice_rate": 0.0248,
+     "strawberry_spider_mite": {
+      "n": 147,
+      "top1_recall": 0.9932,
+      "gated_recall": 0.9524
+     },
+     "strawberry_lygus_damage": {
+      "n": 125,
+      "top1_recall": 0.992,
+      "gated_recall": 0.992
+     },
+     "strawberry_aphids": {
+      "n": 176,
+      "top1_recall": 0.9375,
+      "gated_recall": 0.8693
+     }
+    },
+    "test": {
+     "images": 3533,
+     "top1_accuracy": 0.9745,
+     "top1_macro_recall": 0.9758,
+     "gated_macro_recall": 0.9482,
+     "coverage": 0.953,
+     "accuracy_of_answered": 0.9905,
+     "wrong_advice": 28,
+     "wrong_advice_rate": 0.0079,
+     "strawberry_spider_mite": {
+      "n": 148,
+      "top1_recall": 0.973,
+      "gated_recall": 0.9527
+     },
+     "strawberry_lygus_damage": {
+      "n": 161,
+      "top1_recall": 0.9689,
+      "gated_recall": 0.9627
+     },
+     "strawberry_aphids": {
+      "n": 253,
+      "top1_recall": 0.917,
+      "gated_recall": 0.8538
+     }
+    },
+    "test_context": {
+     "images": 206,
+     "top1_accuracy": 0.8592,
+     "top1_macro_recall": 0.8571,
+     "gated_macro_recall": 0.7962,
+     "coverage": 0.9126,
+     "accuracy_of_answered": 0.8936,
+     "wrong_advice": 2,
+     "wrong_advice_rate": 0.0097,
+     "strawberry_spider_mite": {
+      "n": 15,
+      "top1_recall": 0.8,
+      "gated_recall": 0.7333
+     },
+     "strawberry_lygus_damage": {
+      "n": 15,
+      "top1_recall": 0.9333,
+      "gated_recall": 0.9333
+     },
+     "strawberry_aphids": {
+      "n": 74,
+      "top1_recall": 0.8649,
+      "gated_recall": 0.8378
+     }
+    }
+   },
+   "test_context_visible": 0.9581,
+   "ood": {
+    "A_unsupported_pest_cyclamen_broad_mite": {
+     "photos": 40,
+     "confident": 27,
+     "confident_labels": {
+      "strawberry_spider_mite": 14,
+      "strawberry_whiteflies": 12,
+      "strawberry_not_invertebrate": 1
+     }
+    },
+    "B_off_topic_reed_gall_mite": {
+     "photos": 179,
+     "confident": 14,
+     "confident_labels": {
+      "strawberry_loopers": 6,
+      "strawberry_corn_earworm": 3,
+      "strawberry_slug_snail_damage": 3,
+      "strawberry_thrips": 1,
+      "strawberry_cutworms": 1
+     }
+    },
+    "C_lookalike_non_target_caterpillars": {
+     "photos": 31,
+     "confident": 22,
+     "confident_labels": {
+      "strawberry_loopers": 11,
+      "strawberry_armyworms": 11
+     }
+    },
+    "total_confident_rate": 0.252
+   },
+   "jh": {
+    "scored": 159,
+    "wrong_advice": 2,
+    "pest_organism_recall": 0.725,
+    "disease_rejection_rate": 0.8,
+    "disease_healthy": 18,
+    "stress_pest_advice": 0,
+    "stress_healthy": 9,
+    "strawberry_spider_mite": {
+     "n": 5,
+     "recall": 0.8
+    },
+    "strawberry_lygus_damage": {
+     "n": 3,
+     "recall": 1.0
+    },
+    "strawberry_aphids": {
+     "n": 7,
+     "recall": 1.0
+    }
+   }
+  },
+  "champion": {
+   "dir": "runs/20261110-030622_bioclip2_exp_overnight/champion_reeval",
+   "run": "20261025-004148_bioclip2_k2_bioclip_ft_large",
+   "temperature": 0.7846,
+   "threshold": 0.2004,
+   "familiarity_threshold": 0.6992,
+   "blur": [
+    32.29,
+    9.25
+   ],
+   "val_macro_recall": 0.9522,
+   "splits": {
+    "val": {
+     "images": 2707,
+     "top1_accuracy": 0.9516,
+     "top1_macro_recall": 0.9522,
+     "gated_macro_recall": 0.9183,
+     "coverage": 0.949,
+     "accuracy_of_answered": 0.9685,
+     "wrong_advice": 66,
+     "wrong_advice_rate": 0.0244,
+     "strawberry_spider_mite": {
+      "n": 147,
+      "top1_recall": 0.9864,
+      "gated_recall": 0.9456
+     },
+     "strawberry_lygus_damage": {
+      "n": 125,
+      "top1_recall": 0.992,
+      "gated_recall": 0.984
+     },
+     "strawberry_aphids": {
+      "n": 176,
+      "top1_recall": 0.9148,
+      "gated_recall": 0.8295
+     }
+    },
+    "test": {
+     "images": 3533,
+     "top1_accuracy": 0.9677,
+     "top1_macro_recall": 0.9698,
+     "gated_macro_recall": 0.9434,
+     "coverage": 0.9502,
+     "accuracy_of_answered": 0.9869,
+     "wrong_advice": 33,
+     "wrong_advice_rate": 0.0093,
+     "strawberry_spider_mite": {
+      "n": 148,
+      "top1_recall": 0.9797,
+      "gated_recall": 0.9392
+     },
+     "strawberry_lygus_damage": {
+      "n": 161,
+      "top1_recall": 0.9627,
+      "gated_recall": 0.9627
+     },
+     "strawberry_aphids": {
+      "n": 253,
+      "top1_recall": 0.8656,
+      "gated_recall": 0.7905
+     }
+    },
+    "test_context": {
+     "images": 206,
+     "top1_accuracy": 0.8738,
+     "top1_macro_recall": 0.8949,
+     "gated_macro_recall": 0.8451,
+     "coverage": 0.932,
+     "accuracy_of_answered": 0.901,
+     "wrong_advice": 4,
+     "wrong_advice_rate": 0.0194,
+     "strawberry_spider_mite": {
+      "n": 15,
+      "top1_recall": 0.8,
+      "gated_recall": 0.7333
+     },
+     "strawberry_lygus_damage": {
+      "n": 15,
+      "top1_recall": 0.8667,
+      "gated_recall": 0.8667
+     },
+     "strawberry_aphids": {
+      "n": 74,
+      "top1_recall": 0.8784,
+      "gated_recall": 0.8514
+     }
+    }
+   },
+   "test_context_visible": 0.9641,
+   "ood": {
+    "A_unsupported_pest_cyclamen_broad_mite": {
+     "photos": 40,
+     "confident": 26,
+     "confident_labels": {
+      "strawberry_spider_mite": 10,
+      "strawberry_whiteflies": 10,
+      "strawberry_aphids": 5,
+      "strawberry_healthy": 1
+     }
+    },
+    "B_off_topic_reed_gall_mite": {
+     "photos": 179,
+     "confident": 9,
+     "confident_labels": {
+      "strawberry_slug_snail_damage": 4,
+      "strawberry_loopers": 4,
+      "strawberry_cutworms": 1
+     }
+    },
+    "C_lookalike_non_target_caterpillars": {
+     "photos": 31,
+     "confident": 18,
+     "confident_labels": {
+      "strawberry_loopers": 10,
+      "strawberry_armyworms": 8
+     }
+    },
+    "total_confident_rate": 0.212
+   },
+   "jh": {
+    "scored": 159,
+    "wrong_advice": 2,
+    "pest_organism_recall": 0.725,
+    "disease_rejection_rate": 0.8222,
+    "disease_healthy": 16,
+    "stress_pest_advice": 0,
+    "stress_healthy": 7,
+    "strawberry_spider_mite": {
+     "n": 5,
+     "recall": 0.8
+    },
+    "strawberry_lygus_damage": {
+     "n": 3,
+     "recall": 1.0
+    },
+    "strawberry_aphids": {
+     "n": 7,
+     "recall": 1.0
+    }
+   }
+  }
+ },
+ "production_link": "20261025-004148_bioclip2_k2_bioclip_ft_large",
+ "notes_file": "reports/retrain_exp_2026-11-10_notes.md"
+}

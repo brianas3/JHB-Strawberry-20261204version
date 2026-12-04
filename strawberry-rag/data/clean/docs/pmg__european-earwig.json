@@ -1,0 +1,111 @@
+{
+  "doc_id": "pmg__european-earwig",
+  "url": "https://ipm.ucanr.edu/agriculture/strawberry/european-earwig/",
+  "final_url": "https://ipm.ucanr.edu/agriculture/strawberry/european-earwig/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+  "source_tier": "supplementary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pmg",
+  "discovered_from": "https://ipm.ucanr.edu/agriculture/strawberry/",
+  "link_text": "European Earwig",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "European Earwig",
+  "pest_group": "earwigs",
+  "strawberry_specific": true,
+  "fetched_at": "2026-10-23T10:23:49+00:00",
+  "raw_path": "data/raw/html/pmg__european-earwig.html",
+  "raw_sha256": "737ec62be248845e40ceb99f13543f2411886a87f4475f7036f4305d045c3340",
+  "title": "European Earwig",
+  "template": "pmg",
+  "scientific_name": null,
+  "dates": {
+    "text_updated_raw": "Text Updated: 07/18",
+    "text_updated": "2018-07",
+    "updated": "2018-07"
+  },
+  "publication": "UC IPM Pest Management Guidelines: Strawberry UC ANR Publication 3468",
+  "authors": [
+    "F.G. Zalom (emeritus), Entomology, UC Davis",
+    "M.P. Bolda, UC Cooperative Extension Santa Cruz County",
+    "S.K. Dara, UC Cooperative Extension Santa Barbara County",
+    "S.V. Joseph, Entomology, University of Georgia"
+  ],
+  "acknowledgements": [
+    "A.D. Howell, UC Cooperative Extension Ventura County (Lewis mite)",
+    "P.A. Phillips (emeritus), UC Cooperative Extension Ventura County",
+    "N.C. Toscano, Entomology, UC Riverside"
+  ],
+  "sections": [
+    {
+      "heading_path": [
+        "Description of the Pest"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Earwigs feed at night and can be found hidden inside split fruit and around crowns of plants during the day. They are slender brown insects, about 0.5 to 0.75 inch (13–19 mm) long. They have a conspicuous pair of pincers attached to the back end of the abdomen. The adults' wing covers are short and leathery. The pest becomes most destructive as nymphs approach maturity from April to July."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Earwig feeding results in small deep holes in the fruit that can only be distinguished from slug damage by the absence of slime. They will also inhabit cat-faced or open-ended fruit."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To control earwigs, destroy rubbish (e.g. discarded wood or other debris) near strawberry fields to prevent hiding places for them. In South Coast areas, earwigs may become a problem when they are present inside split fruit at harvest."
+        },
+        {
+          "type": "paragraph",
+          "text": "Earwigs can be monitored using inverted containers that are filled with shredded paper and have holes located near their bases. Examine the containers by removing the shredded paper to look for earwigs that have sought shelter. You can also use small cans, about one-third filled with vegetable oil containing a small amount of bacon grease or fish oil. Earwigs are attracted by the bacon grease or fish oil, fall into the vegetable oil, and suffocate. If significant numbers of earwigs are present, apply bait to the tops of beds, between plants."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Organically Acceptable Methods"
+      ],
+      "category": "organic_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Keep strawberry fields clear of rubbish and plant debris for organically certified strawberries."
+        }
+      ]
+    }
+  ],
+  "treatments": [],
+  "references": [],
+  "notices": [],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/F/I-DM-FAUR-AD.005.html",
+      "text": "Earwigs"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/F/I-DM-FAUR-TR.001.html",
+      "text": "small cans"
+    }
+  ],
+  "content_sha256": "7c12ad9bfcfbf19fba6fcbad673e31b76b62e0a6ef51e530b1febc6ae8bd72f3",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

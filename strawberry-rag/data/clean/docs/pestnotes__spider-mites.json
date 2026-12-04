@@ -1,0 +1,415 @@
+{
+  "doc_id": "pestnotes__spider-mites",
+  "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+  "final_url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Notes (Home and Landscape)",
+  "source_tier": "primary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pestnotes",
+  "discovered_from": "https://ipm.ucanr.edu/home-and-landscape/strawberry/",
+  "link_text": "Spider Mites",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Spider Mites",
+  "pest_group": "spider_mites",
+  "strawberry_specific": false,
+  "fetched_at": "2026-10-23T10:23:01+00:00",
+  "raw_path": "data/raw/html/pestnotes__spider-mites.html",
+  "raw_sha256": "e9d240c5b2dee977d89ffd57ea3430672a8ca2c2b8f35bceccc8a00777598270",
+  "title": "Spider Mites",
+  "template": "pest_notes",
+  "scientific_name": null,
+  "dates": {
+    "updated_raw": "Updated: 12/2011",
+    "updated": "2011-12"
+  },
+  "publication": "Pest Notes: Spider Mites; UC ANR Publication 7405",
+  "authors": [
+    "L.D. Godfrey, Entomology, UC Davis"
+  ],
+  "acknowledgements": [],
+  "sections": [
+    {
+      "heading_path": [
+        "Quick Tips"
+      ],
+      "category": "overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Spider mites are common pests of fruit trees, vegetables, berries, vines, houseplants, and ornamental plants. Mites are tiny and difficult to see.Although related to insects, mites are arachnids just like spiders and ticks. If leaves are stippled with white dots or have webbing, check the undersides to see if spider mites are present. Sprays of water, insecticidal oils, or insecticidal soaps can be used for management. Spider mites have many natural predators that often limit their numbers."
+        },
+        {
+          "type": "paragraph",
+          "text": "What to look for:"
+        },
+        {
+          "type": "list",
+          "text": "- To the naked eye, spider mites look like tiny, moving dots. Use a magnifying lens to see them.\n- Adults are less than 1/20 inch long and have eight legs, an oval body, and two colored eyespots near the end of the head.\n- Spider mites live in colonies, mostly on the underside of leaves; a single colony can contain hundreds of mites.\n- When numbers are high, dense webbing can cover leaves, twigs, and fruit."
+        },
+        {
+          "type": "paragraph",
+          "text": "What damage do spider mites cause?"
+        },
+        {
+          "type": "list",
+          "text": "- Spider mites cause damage by sucking cell contents from leaves.\n- A small number of mites isn’t usually a problem, but very high populations can be damaging, especially to annual plants.\n- Often, damage first appears as a stippling of light dots on the leaves; sometimes leaves turn a bronze color. Heavily infested leaves can turn yellow and drop off.\n- Damage is usually most severe in hot, dusty conditions and on water-stressed plants."
+        },
+        {
+          "type": "paragraph",
+          "text": "Protect predators of spider mites."
+        },
+        {
+          "type": "list",
+          "text": "- Spider mites have many predators or “natural enemies”, which help to control their populations and prevent them from causing plant damage.\n- Key natural enemies include predatory thrips, lacewings, and minute pirate bugs.\n- Predatory mites, which are about the same size as plant-feeding mites but have longer legs and are more active, are also effective in reducing spider mite numbers."
+        },
+        {
+          "type": "paragraph",
+          "text": "How do I control spider mites?"
+        },
+        {
+          "type": "list",
+          "text": "- Water plants enough so they are not drought stressed, which increases mites and mite damage.\n- Keep dust down. Plant ground covers, use mulches, and irrigate regularly.\n- Most woody plants can tolerate low to moderate mite populations, and natural enemies are often abundant.\n- If plants are infested, apply a water spray or mist to the undersides of leaves at least once a day."
+        },
+        {
+          "type": "paragraph",
+          "text": "What about pesticides?"
+        },
+        {
+          "type": "list",
+          "text": "- If an insecticide is needed, use an insecticidal oil or insecticidal soap (or a combination of the two). Completely cover the undersides of leaves. Be sure mites are present before treating. Don’t spray when plants are water-stressed or if it is very hot.\n- Spider mites frequently become a problem after applying certain insecticides such as some organophosphates or pyrethroids. These insecticides are not very effective against mites, often kill mite predators and can result in spikes of spider mite populations."
+        },
+        {
+          "type": "paragraph",
+          "text": "Download a PDF of this Quick Tips. Descargue un PDF de estos Notas Breves."
+        },
+        {
+          "type": "paragraph",
+          "text": "Read more Quick Tips for this pest"
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Pest Notes: Introduction"
+      ],
+      "category": "overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mites are common pests in landscapes and gardens that feed on many fruit trees, vines, berries, vegetables, and ornamental plants. Although related to insects, mites aren’t insects but members of the arachnid class along with spiders and ticks. Spider mites (Figure 1), also called webspinning mites, are the most common mite pests and among the most ubiquitous of all pests in the garden and on the farm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Webspinning spider mites include the Pacific spider mite, twospotted spider mite, strawberry spider mite, and several other species. Most common ones are closely related species in the Tetranychus genus and can’t be reliably distinguished in the field. However, there is little need to do so, since their damage, biology, and management are virtually the same."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Identification"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To the naked eye, spider mites look like tiny, moving dots; however, you can see them easily with a 10X hand lens. Adult females, the largest forms, are less than 1/20 inch long. Spider mites live in colonies, mostly on the undersurfaces of leaves; a single colony may contain hundreds of individuals. The names “spider mite” and “webspinning mite” come from the silk webbing most species produce on infested leaves. The presence of webbing is an easy way to distinguish them from all other types of mites and small insects such as aphids and thrips, which can also infest leaf undersides."
+        },
+        {
+          "type": "paragraph",
+          "text": "Adult mites have eight legs and an oval body with two red eyespots near the head end. Females usually have a large, dark blotch on each side of the body and numerous bristles covering the legs and body. Immatures resemble adults (except they are much smaller), and the newly hatched larvae have only six legs. The other immature stages have eight legs. Eggs are spherical and translucent, like tiny droplets, becoming cream colored before hatching (Figure 4)."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Life Cycle"
+      ],
+      "category": "life_cycle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In some parts of California, spider mites may feed and reproduce all year on plants that retain their green leaves throughout the winter. In colder areas and on deciduous trees that drop their leaves, webspinning mites overwinter as red or orange mated females under rough bark scales and in ground litter and trash. They begin feeding and laying eggs when warm weather returns in spring."
+        },
+        {
+          "type": "paragraph",
+          "text": "Spider mites reproduce rapidly in hot weather and commonly become numerous in June through September. If the temperature and food supplies are favorable, a generation can be completed in less than a week (Figure 5). Spider mites prefer hot, dusty conditions and usually are first found on trees or plants adjacent to dusty roadways or at margins of gardens. Plants under water stress also are highly susceptible. As foliage quality declines on heavily infested plants, female mites catch wind currents and disperse to other plants. High mite populations may undergo a rapid decline in late summer when predators overtake them, host plant conditions become unfavorable, and the weather turns cooler as well as following rain."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mites cause damage by sucking cell contents from leaves. A small number of mites usually isn’t reason for concern, but very high populations—levels high enough to show visible damage to leaves—can damage plants, especially herbaceous ones. At first, the damage shows up as a stippling of light dots on the leaves; sometimes the leaves take on a bronze color. As feeding continues, the leaves turn yellowish or reddish and drop off. Often, large amounts of webbing cover leaves, twigs, and fruit. Damage is usually worse when compounded by water stress."
+        },
+        {
+          "type": "paragraph",
+          "text": "Loss of leaves won’t cause yield losses in fruit trees during the year of infestation unless it occurs in spring or very early summer, but it may impact next year’s crop. On annual vegetable crops—such as squash, melons, and watermelons—loss of leaves can have a significant impact on yield and lead to sunburning. On crops such as sugar peas and beans, where pods are attacked, spider mites can cause direct damage. On ornamentals, mites are primarily an aesthetic concern, but they can kill plants if populations become very high on annual plants. Spider mites are also important pests of field-grown roses."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Spider mites have many natural enemies that often limit populations. Adequate irrigation is important, because water-stressed plants are most likely to be damaged. Broad-spectrum insecticide treatments for other pests frequently cause mite outbreaks, so avoid these pesticides when possible. Sprays of water, insecticidal oils, or soaps can be used for management. Always monitor mite levels before treatment."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Monitoring"
+      ],
+      "category": "monitoring",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mites are tiny and difficult to detect. You’ll usually notice plant damage such as stippled or yellow leaves before you spot the mites themselves (Figure 6). Check the undersides of leaves for mites, their eggs, and webbing; you’ll need a hand lens to identify them. To observe mites more closely, shake a few off the leaf surface onto a white sheet of paper. Once disturbed, they will move around rapidly. Be sure mites are present before you treat. Sometimes the mites will be gone by the time you notice the damage; plants will often recover after mites have left."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Biological Control"
+      ],
+      "category": "biological_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Spider mites have many natural enemies, which limit their numbers in many landscapes and gardens, especially when undisturbed by pesticide sprays. Some of the most important are the predatory mites, including the western predatory mite, Galendromus (formerly Metaseiulus) occidentalis, and Phytoseiulus mite species. Predatory mites are about the same size as plant-feeding mites but have longer legs and are more active; they also are more teardrop-shaped than spider mites."
+        },
+        {
+          "type": "paragraph",
+          "text": "Various other insects are also important predators—sixspotted thrips (Scolothrips sexmaculatus), the larvae and adults of the spider mite destroyer lady beetle (Stethorus picipes), the larvae of certain flies including the cecidomyid Feltiella acarivora, and various general predators such as minute pirate bugs, bigeyed bugs, and lacewing larvae. Western flower thrips, Frankliniella occidentalis, can be an important predator on spider mite eggs and larvae, but this species will also inflict severe damage to plants if mites aren’t present on which to feed."
+        },
+        {
+          "type": "paragraph",
+          "text": "The purchase and release of predatory mites can be useful in establishing populations in large plantings or orchards, but the best results are obtained by creating favorable conditions for naturally occurring predators, such as avoiding dusty conditions and insecticide sprays. The major predator mites commercially available for release are the western predatory mite and Phytoseiulus. The western predatory mite is more effective under hot, dry conditions. These predators don’t feed on foliage or become pests; thus if pest mites aren’t available when predatory mites are released, the predators starve or migrate elsewhere."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you wish to establish predators in a heavily infested orchard or garden that has few predators, use a soap spray or selective miticide to bring pest mites to a lower level and then release predatory mites. A good guideline is that one predator is needed for every 10 spider mites to provide control. More than one application of predatory mites may be required if you want to reduce pest populations rapidly. Concentrate releases in hot spots where spider mite numbers are highest. Once established on perennials, predatory mites may reproduce and provide biological control indefinitely without further augmentation unless nonselective insecticides are applied that kill the predators."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Cultural Control"
+      ],
+      "category": "cultural_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cultural practices can have a significant impact on spider mites. Dusty conditions often lead to mite outbreaks. Apply water to pathways and other dusty areas at regular intervals. Water-stressed trees and plants are less tolerant of spider mite damage. Be sure to provide adequate irrigation. Mid­season washing of trees and vines with water to remove dust may help prevent serious late-season mite infestations."
+        },
+        {
+          "type": "paragraph",
+          "text": "In gardens and on small fruit trees, regular, forceful spraying of plants with water often will reduce spider mite numbers adequately. Be sure to get good coverage, especially on the undersides of leaves. If more control is required, use an insecticidal soap or oil in your spray, but test the product on one or two plants to be sure it isn’t damaging to them. (See Chemical Control below.)"
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Chemical Control"
+      ],
+      "category": "chemical_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Spider mites frequently become a problem after applying insecticides. Such outbreaks are commonly a result of the insecticide killing off the mites’ natural enemies but also occur when certain insecticides stimulate mite reproduction. For example, spider mites exposed to carbaryl* (formerly in the product Sevin) in the laboratory have been shown to reproduce faster than untreated populations. Carbaryl, some organophosphates, and some pyrethroids apparently also favor spider mites by increasing the level of nitrogen in leaves. Insecticides applied during hot weather usually appear to have the greatest effect, causing dramatic spider mite outbreaks within a few days."
+        },
+        {
+          "type": "paragraph",
+          "text": "If a treatment for mites is necessary, use selective materials, preferably insecticidal soap or insecticidal oil. Both petroleum-based horticultural oils and plant-based oils such as neem, canola, or cottonseed oils are acceptable. There are also a number of plant extracts formulated as acaricides (a pesticide that kills mites) that exert an effect on spider mites. These include garlic extract, clove oil, mint oils, rosemary oil, cinnamon oil and others. Don’t use soaps or oils on water-stressed plants or when temperatures exceed 90°F. These materials may injure some plants, so check labels and/or test them out on a portion of the foliage several days before applying a full treatment. Oils and soaps must contact mites to kill them, so excellent coverage, especially on the undersides of leaves, is essential, and repeat applications may be required."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sulfur sprays can be used on some vegetables, fruit trees, and ornamentals. This product will burn cucurbits and other plants in some cases. Don’t use sulfur unless it has been shown to be safe for that plant in your locality. Use liquid products such as sulfur and potash soap combinations (e.g., Safer Brand 3-in-1 Garden Spray) rather than sulfur dusts, which drift easily and can be breathed in. Don’t use sulfur if temperatures exceed 90°F, and don’t apply sulfur within 30 days of an oil spray. Sulfur is a skin irritant and eye and respiratory hazard, so always wear appropriate protective clothing."
+        },
+        {
+          "type": "paragraph",
+          "text": "*As of August 1, 2020, pesticides containing the active ingredient carbaryl are restricted use materials in California. A valid pesticide applicator’s license is required for their possession and use. For more information see the California Department of Pesticide Regulation website."
+        }
+      ]
+    }
+  ],
+  "treatments": [],
+  "references": [
+    "Dreistadt SH, JK Clark, TA Martin, ML Flint. 2016. Pests of Landscape Trees and Shrubs: An Integrated Pest Management Guide. 3rd ed. UC ANR Publication 3359. Oakland, CA.",
+    "Flint ML. 2018. Pests of the Garden and Small Farm: A Grower's Guide to Using Less Pesticide, 3rd ed. UC ANR Publication 3332. Oakland, CA."
+  ],
+  "notices": [
+    "The pesticide information on this page may become out of date as products and active ingredients change or become unavailable. Some of the pesticides listed are only available for use by licensed pesticide applicators. No endorsements of named products are intended, nor is criticism implied of products not mentioned."
+  ],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PDF/QT/qtspidermites.pdf",
+      "text": "PDF of this Quick Tips"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PDF/QTSP/qtspspidermites.pdf",
+      "text": "PDF de estos Notas Breves"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-AD.032.html",
+      "text": "Pacific spider mite"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-AD.022.html",
+      "text": "twospotted spider mite"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TTUR-AD.011.html",
+      "text": "strawberry spider mite"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-CO.004.html",
+      "text": "undersurfaces of leaves"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-CD.060.html",
+      "text": "webbing"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-NM.005.html",
+      "text": "Immatures"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-AD.001.html",
+      "text": "red or orange mated females"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-CD.113.html",
+      "text": "stippling"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/C/S-NC-CULT-MO.005.html",
+      "text": "Check the undersides"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/western-predatory-mite/",
+      "text": "western predatory mite"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/phytoseiulus-predatory-mites/",
+      "text": "Phytoseiulus"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/sixspotted-thrips/",
+      "text": "sixspotted thrips"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/spider-mite-destroyer/",
+      "text": "spider mite destroyer lady beetle"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/F/I-DP-FELT-LV.004.html",
+      "text": "cecidomyid"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/minute-pirate-bugs/",
+      "text": "minute pirate bugs"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/bigeyed-bugs/",
+      "text": "bigeyed bugs"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/green-lacewings/",
+      "text": "lacewing larvae"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/F/I-TS-FOCC-AD.015.html",
+      "text": "Western flower thrips"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/C/S-GR-CULT-SA.001.html",
+      "text": "Dusty conditions"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=111",
+      "text": "carbaryl"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=50",
+      "text": "insecticidal soap"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=142",
+      "text": "horticultural oils"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=38",
+      "text": "neem"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=108",
+      "text": "canola"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=121",
+      "text": "clove oil"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=46",
+      "text": "mint oils"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=55",
+      "text": "rosemary oil"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=70",
+      "text": "Sulfur"
+    },
+    {
+      "url": "https://www.cdpr.ca.gov/docs/county/cacltrs/penfltrs/penf2020/202010.htm",
+      "text": "California Department of Pesticide Regulation website"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/IPMPROJECT/ADS/manual_landscape.html",
+      "text": "Pests of Landscape Trees and Shrubs: An Integrated Pest Management Guide"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/IPMPROJECT/ADS/manual_gardenfarms.html",
+      "text": "Pests of the Garden and Small Farm: A Grower's Guide to Using Less Pesticide"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/IPMPROJECT/about_urban.html",
+      "text": "About Pest Notes"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/glossary.html",
+      "text": "Glossary"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/compare-active-ingredients/?conKey=4550",
+      "text": "Compare Risks from Pesticides Mentioned"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/warning.html",
+      "text": "WARNING ON THE USE OF PESTICIDES"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/index.html",
+      "text": "List of other Pest Notes"
+    }
+  ],
+  "content_sha256": "ae94d10cb5360a9069d0a231d3e458b7d3eb37e4c241b956f8b43949691d53b8",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

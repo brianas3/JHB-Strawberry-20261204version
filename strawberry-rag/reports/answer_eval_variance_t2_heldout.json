@@ -1,0 +1,118 @@
+{
+  "name": "t2_heldout",
+  "tags": [
+    "t2run1_heldout",
+    "t2run2_heldout",
+    "t2run3_heldout"
+  ],
+  "query_file": "eval/answer_queries_heldout.yaml",
+  "made_at": "2026-10-24T13:02:06+00:00",
+  "evaluated_at": [
+    "2026-10-24T12:37:24+00:00",
+    "2026-10-24T12:51:31+00:00",
+    "2026-10-24T13:01:17+00:00"
+  ],
+  "per_provider": {
+    "local-ollama": {
+      "in_scope_answered": {
+        "runs": [
+          14,
+          14,
+          14
+        ],
+        "mean": 14,
+        "min": 14,
+        "max": 14,
+        "of": 15
+      },
+      "in_scope_right_pest_cited": {
+        "runs": [
+          14,
+          14,
+          14
+        ],
+        "mean": 14,
+        "min": 14,
+        "max": 14,
+        "of": 15
+      },
+      "in_scope_expected_category": {
+        "runs": [
+          10,
+          10,
+          10
+        ],
+        "mean": 10,
+        "min": 10,
+        "max": 10,
+        "of": 11
+      },
+      "out_of_scope_declined": {
+        "runs": [
+          8,
+          8,
+          8
+        ],
+        "mean": 8,
+        "min": 8,
+        "max": 8,
+        "of": 8
+      },
+      "steps_kept": {
+        "runs": [
+          62,
+          62,
+          57
+        ],
+        "mean": 60.333,
+        "min": 57,
+        "max": 62,
+        "of": null
+      },
+      "latency_median_s": {
+        "runs": [
+          3.6,
+          2.8,
+          1.8
+        ],
+        "mean": 2.733,
+        "min": 1.8,
+        "max": 3.6,
+        "of": null
+      },
+      "supported_rate": {
+        "runs": [
+          0.714,
+          0.816,
+          0.765
+        ],
+        "mean": 0.765,
+        "min": 0.714,
+        "max": 0.816,
+        "of": null
+      },
+      "partial": {
+        "runs": [
+          14,
+          8,
+          11
+        ],
+        "mean": 11,
+        "min": 8,
+        "max": 14,
+        "of": null
+      },
+      "unsupported": {
+        "runs": [
+          2,
+          1,
+          1
+        ],
+        "mean": 1.333,
+        "min": 1,
+        "max": 2,
+        "of": null
+      }
+    }
+  }
+}

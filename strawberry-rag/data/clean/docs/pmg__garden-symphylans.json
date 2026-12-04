@@ -1,0 +1,156 @@
+{
+  "doc_id": "pmg__garden-symphylans",
+  "url": "https://ipm.ucanr.edu/agriculture/strawberry/garden-symphylans/",
+  "final_url": "https://ipm.ucanr.edu/agriculture/strawberry/garden-symphylans/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+  "source_tier": "supplementary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pmg",
+  "discovered_from": "https://ipm.ucanr.edu/agriculture/strawberry/",
+  "link_text": "Garden Symphylan",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Garden Symphylan",
+  "pest_group": "garden_symphylans",
+  "strawberry_specific": true,
+  "fetched_at": "2026-10-23T10:23:52+00:00",
+  "raw_path": "data/raw/html/pmg__garden-symphylans.html",
+  "raw_sha256": "a5d3f9ab3c631077ac662ac8849dca0ef9ed42cc1607264b927a581e9cd60bdc",
+  "title": "Garden Symphylan",
+  "template": "pmg",
+  "scientific_name": null,
+  "dates": {
+    "text_updated_raw": "Text Updated: 07/18",
+    "text_updated": "2018-07",
+    "treatment_table_updated_raw": "Treatment Table Updated: 07/18",
+    "treatment_table_updated": "2018-07",
+    "updated": "2018-07"
+  },
+  "publication": "UC IPM Pest Management Guidelines: Strawberry UC ANR Publication 3468",
+  "authors": [
+    "F.G. Zalom (emeritus), Entomology, UC Davis",
+    "M.P. Bolda, UC Cooperative Extension Santa Cruz County",
+    "S.K. Dara, UC Cooperative Extension Santa Barbara County",
+    "S.V. Joseph, Entomology, University of Georgia"
+  ],
+  "acknowledgements": [
+    "A.D. Howell, UC Cooperative Extension Ventura County (Lewis mite)",
+    "P.A. Phillips (emeritus), UC Cooperative Extension Ventura County",
+    "N.C. Toscano, Entomology, UC Riverside"
+  ],
+  "sections": [
+    {
+      "heading_path": [
+        "Description of the Pest"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Garden symphylans are slender and white, they have 10 to 12 pairs of legs and a pair of antennae. They run rapidly when exposed to light. They occur mainly in moist soils with good structure and a high organic matter content and are often associated with debris from a previous crop that is not completely decomposed. They retreat to deeper soil levels during fallow periods and return to the root zone after crops are planted."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Garden symphylans damage plants by feeding on roots, thus retarding plant growth. They damage the same area every season, so infestations spread slowly and are usually only a problem in fields that were not fumigated or if the fumigation was ineffective."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Soil fumigation for pathogen and weed seed control will kill symphylans. In nonfumigated fields and fields with large amounts of crop residue from the previous crop, continuous flooding for 3 weeks in the summer helps to reduce infestations and discing in a crop of sorghum has been reported to reduce infestations in other crops. In organic fields, however, the best strategy is to avoid fields that have symphylans in the soil."
+        },
+        {
+          "type": "paragraph",
+          "text": "Research from other areas of the country indicates that symphylans can be detected with bait trapping. Either carrots or potatoes can be used as the bait. Cut the bait in half longitudinally and scratch the cut surface just before placing it in a shallow hole on the soil to ensure that the surface is moist. (Be sure that when the hole is created, the soil pores or spaces aren't sealed closed. Symphylans use these spaces to travel to the bait.) Cover the bait with a pot. Use at least a dozen bait traps in the field. After 2 to 5 days, examine the cut surface and the soil upon which it was resting for evidence of symphylans. If they are detected, consider an insecticide application. Because the recommended treatment is best applied before transplanting, bait traps for symphylans a few weeks before transplanting."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management"
+      ],
+      "category": "chemical_control",
+      "blocks": [
+        {
+          "type": "table_note",
+          "text": "Not all registered pesticides are listed. The following are ranked with the pesticides having the greatest IPM value listed first—the most effective and least harmful to natural enemies, honey bees, and the environment are at the top of the table. When choosing a pesticide, consider information relating to air and water quality, resistance management, and the pesticide's properties and application timing. Always read the label of the product being used."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option A: DIAZINON*\n- Example trade name: Diazinon AG 500; Amount per acre: 1 qt; REI‡ (hours): 72 (3 days); PHI‡ (days): 5\n- Example trade name: Diazinon 50W; Amount per acre: 2 lb; REI‡ (hours): 72 (3 days); PHI‡ (days): 5\nMode-of-action group: 1B\nComments: Broadcast before transplanting and incorporate into top 4 inches of soil. Application after transplanting is less effective, and diazinon must be well watered into the soil. Do not allow this product to run off into surface waters. Highly toxic to bees."
+        },
+        {
+          "type": "table_note",
+          "text": "‡\nRestricted entry interval (REI) is the number of hours (unless otherwise noted) from treatment until the treated area can be safely entered without protective clothing. Preharvest interval (PHI) is the number of days from treatment to harvest. In some cases, the REI exceeds the PHI. The longer of two intervals is the minimum time that must elapse before harvest.\n*\nPermit required from county agricultural commissioner for purchase or use.\n[1]\nRotate insecticides with a different mode-of-action group number, and do not use products with the same mode-of-action group number more than twice per season to help prevent the development of resistance. For example, the organophosphates have a group number of 1B; insecticides with a 1B group number should be alternated with insecticides that have a group number other than 1B. Mode-of-action group numbers for insecticides and miticides (un=unknown or uncertain mode of action) are assigned by IRAC (Insecticide Resistance Action Committee)."
+        }
+      ]
+    }
+  ],
+  "treatments": [
+    {
+      "label": "A",
+      "group": "",
+      "active_ingredient": "DIAZINON*",
+      "products": [
+        {
+          "trade_name": "Diazinon AG 500",
+          "Amount per acre": "1 qt",
+          "REI‡ (hours)": "72 (3 days)",
+          "PHI‡ (days)": "5"
+        },
+        {
+          "trade_name": "Diazinon 50W",
+          "Amount per acre": "2 lb",
+          "REI‡ (hours)": "72 (3 days)",
+          "PHI‡ (days)": "5"
+        }
+      ],
+      "mode_of_action": "1B",
+      "comments": "Broadcast before transplanting and incorporate into top 4 inches of soil. Application after transplanting is less effective, and diazinon must be well watered into the soil. Do not allow this product to run off into surface waters. Highly toxic to bees.",
+      "notes": [],
+      "text": "Treatment option A: DIAZINON*\n- Example trade name: Diazinon AG 500; Amount per acre: 1 qt; REI‡ (hours): 72 (3 days); PHI‡ (days): 5\n- Example trade name: Diazinon 50W; Amount per acre: 2 lb; REI‡ (hours): 72 (3 days); PHI‡ (days): 5\nMode-of-action group: 1B\nComments: Broadcast before transplanting and incorporate into top 4 inches of soil. Application after transplanting is less effective, and diazinon must be well watered into the soil. Do not allow this product to run off into surface waters. Highly toxic to bees."
+    }
+  ],
+  "references": [],
+  "notices": [],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/S/I-SY-SIMM-AD.003.html",
+      "text": "symphylans"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/S/I-SY-SIMM-CD.002.html",
+      "text": "damage"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/agriculture/strawberry/Relative-Toxicities-of-Insecticides-and-Miticides-Used-in-Strawberry-to-Natural-Enemies-and-Honey-Bees/",
+      "text": "least harmful to natural enemies, honey bees"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/mitigation/",
+      "text": "environment"
+    },
+    {
+      "url": "http://irac-online.org/",
+      "text": "IRAC (Insecticide Resistance Action Committee)"
+    }
+  ],
+  "content_sha256": "b6d47b49ff4827e9f7ee4c16992c63aab5b8de1c5fe967abdac73771007f11d6",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

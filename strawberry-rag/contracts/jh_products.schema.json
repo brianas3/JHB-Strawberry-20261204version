@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "jh_products.schema.json",
+  "title": "jh_products.yaml: JH Biotech products verified per pest group (filled by Ben, reviewed by a JH agronomist)",
+  "description": "Only products whose label lists strawberry AND the pest. An empty table is valid. Checked by `python -m kb check-products`; entries that fail are never shown. Keys of `products` and `supporting` must be pest groups of config.yaml → scope.pest_groups. New optional fields may be added to an entry; they are passed through to /analyze unchanged.",
+  "type": "object",
+  "required": [
+    "products"
+  ],
+  "properties": {
+    "products": {
+      "type": "object",
+      "description": "pest_group → products shown as treatment options.",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/product"
+        }
+      }
+    },
+    "supporting": {
+      "type": "object",
+      "description": "pest_group → products that support plant health (e.g. biostimulants) but are not labelled against the pest. Never shown as a treatment.",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/supporting"
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "source": {
+      "type": "object",
+      "description": "Where the facts come from: a label URL or a file, and the page.",
+      "properties": {
+        "url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "page": {
+          "type": [
+            "string",
+            "integer"
+          ]
+        }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "url"
+          ]
+        },
+        {
+          "required": [
+            "file"
+          ]
+        }
+      ],
+      "required": [
+        "page"
+      ]
+    },
+    "product": {
+      "type": "object",
+      "required": [
+        "name",
+        "product_line",
+        "active_ingredient",
+        "label_lists_strawberry",
+        "label_lists_pest",
+        "label_pest_line",
+        "source",
+        "reviewed_by",
+        "reviewed_on"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "product_line": {
+          "type": "string",
+          "description": "e.g. a JHB product family."
+        },
+        "active_ingredient": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label_lists_strawberry": {
+          "const": true
+        },
+        "label_lists_pest": {
+          "const": true
+        },
+        "label_pest_line": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The label line naming the pest, quoted exactly."
+        },
+        "epa_reg_no": {
+          "type": "string"
+        },
+        "ca_registered": {
+          "type": "boolean"
+        },
+        "omri": {
+          "type": "boolean",
+          "description": "OMRI listed (organic)."
+        },
+        "rate": {
+          "type": "string",
+          "description": "As written on the label, with units."
+        },
+        "rei": {
+          "type": "string",
+          "description": "Restricted-entry interval, as on the label."
+        },
+        "phi": {
+          "type": "string",
+          "description": "Pre-harvest interval, as on the label."
+        },
+        "restrictions": {
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "reviewed_by": {
+          "type": "string",
+          "minLength": 1,
+          "description": "JH agronomist who checked the entry."
+        },
+        "reviewed_on": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "supporting": {
+      "type": "object",
+      "required": [
+        "name",
+        "use",
+        "source",
+        "reviewed_by",
+        "reviewed_on"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "product_line": {
+          "type": "string"
+        },
+        "use": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What the label says it is for."
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "reviewed_by": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewed_on": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

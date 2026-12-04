@@ -1,0 +1,135 @@
+{
+  "doc_id": "pestnotes__loopers",
+  "url": "https://ipm.ucanr.edu/home-and-landscape/loopers/",
+  "final_url": "https://ipm.ucanr.edu/home-and-landscape/loopers/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Notes (Home and Landscape)",
+  "source_tier": "primary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pestnotes",
+  "discovered_from": "https://ipm.ucanr.edu/home-and-landscape/strawberry/",
+  "link_text": "Loopers",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Loopers",
+  "pest_group": "loopers",
+  "strawberry_specific": false,
+  "fetched_at": "2026-10-23T10:22:46+00:00",
+  "raw_path": "data/raw/html/pestnotes__loopers.html",
+  "raw_sha256": "8a24abe7bbe2ad01413d2b4c5789ad5a96f1af23165a9e0c7dcfe54ab01f473d",
+  "title": "Loopers",
+  "template": "pest_notes",
+  "scientific_name": null,
+  "dates": {},
+  "publication": null,
+  "authors": [],
+  "acknowledgements": [],
+  "sections": [
+    {
+      "heading_path": [
+        "Identification"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Loopers are green caterpillars with several white stripes down their backs. They arch their backs as they crawl, this looping movement giving them their name. The most common looper is the cabbage looper, Trichoplusia ni. View similar looking species."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Life Cycle"
+      ],
+      "category": "life_cycle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Eggs are laid singly on undersides of older leaves; eggs are dome-shaped with ridges. The larvae occur primarily on the underside of leaves and are easily recognized by their habit of arching their backs. They feed mostly on mature foliage. The pupa is enclosed in a thin silk cocoon spun on the underside of mature leaves, in the crown of the plant, or in debris on the ground. Adults are moths."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Loopers eat irregular holes in leaves, most often older leaves. They may also bore holes in lettuce and cabbage heads or damage fruit."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Solutions"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Handpick. Apply Bacillus thuringiensis or spinosad; they are effective against loopers, especially when caterpillars are small. Natural control by viral diseases, general predators, and parasites (Hyposoter, Copidosoma, Trichogramma) is often effective. Floating row covers can prevent egg laying."
+        }
+      ]
+    }
+  ],
+  "treatments": [],
+  "references": [],
+  "notices": [
+    "The pesticide information on this page may become out of date as products and active ingredients change or become unavailable. Some of the pesticides listed are only available for use by licensed pesticide applicators. No endorsements of named products are intended, nor is criticism implied of products not mentioned."
+  ],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/PESTS/ID/idcaterpillar.html",
+      "text": "View similar looking species"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TRNI-EG.011.html",
+      "text": "Eggs"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TRNI-PU.002.html",
+      "text": "pupa"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TRNI-AD.004.html",
+      "text": "moths"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=95",
+      "text": "Bacillus thuringiensis"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=64",
+      "text": "spinosad"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/DISEASES/viraldis.html",
+      "text": "viral diseases"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/GARDEN/CONTROLS/genpredators.html",
+      "text": "general predators"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/caterpillar-hyposoter-parasitoid/",
+      "text": "Hyposoter"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/caterpillar-copidosoma-parasitoids/",
+      "text": "Copidosoma"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/trichogramma-parasitoids/",
+      "text": "Trichogramma"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/protectivecov.html",
+      "text": "Floating row covers"
+    }
+  ],
+  "content_sha256": "fb80ca44d73a656bece3220f8a73faad48ab95d5e95eb03916def004666ee868",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

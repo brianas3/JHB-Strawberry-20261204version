@@ -1,0 +1,78 @@
+{
+    "county": "Ventura",
+    "pest_group": "armyworms",
+    "date": "2026-11-09",
+    "name": "Armyworms",
+    "basis": "seasonal",
+    "rules_review": "team draft, pending JH agronomist review",
+    "data_source": "Open-Meteo forecast model for Oxnard (strawberry area) (34.20, -119.18); data CC BY 4.0",
+    "uc_ipm_pages": [
+        "https://ipm.ucanr.edu/home-and-landscape/armyworms/",
+        "https://ipm.ucanr.edu/agriculture/strawberry/beet-armyworm/"
+    ],
+    "risk_status": "rated",
+    "level": "low",
+    "reason": "cool or off-season weather: armyworm generations develop slowly",
+    "rule_source": "UC IPM, Pest Management Guidelines: Beet Armyworm: \"Moths from overwintering larvae lay eggs in spring (late winter in Southern California).\"",
+    "inputs": {},
+    "weather": {
+        "tmax_f": 84.8,
+        "tmin_f": 58.1,
+        "rh_mean": 46.0,
+        "precip_mm": 0.0,
+        "tmax5_f": 84.3,
+        "tmean5_f": 69.9,
+        "rh5": 44.4,
+        "vpd5": 3.2,
+        "cloud5": 7.8,
+        "leafwet5": 10.2,
+        "soil_t7_f": 63.9,
+        "rain7_mm": 0.0,
+        "rain30_mm": 43.2,
+        "days_since_rain": 8,
+        "et0_7_mm": 25.7,
+        "tmax5_anom_f": 15.5,
+        "winter_rain_pct": null,
+        "kind": "forecast",
+        "normal_tmax_f": 68.8,
+        "normal_tmin_f": 54.2
+    },
+    "outlook": [
+        {
+            "date": "2026-11-10",
+            "level": "low",
+            "reason": "cool or off-season weather: armyworm generations develop slowly"
+        },
+        {
+            "date": "2026-11-11",
+            "level": "low",
+            "reason": "cool or off-season weather: armyworm generations develop slowly"
+        },
+        {
+            "date": "2026-11-12",
+            "level": "low",
+            "reason": "cool or off-season weather: armyworm generations develop slowly"
+        },
+        {
+            "date": "2026-11-13",
+            "level": "low",
+            "reason": "cool or off-season weather: armyworm generations develop slowly"
+        },
+        {
+            "date": "2026-11-14",
+            "level": "low",
+            "reason": "cool or off-season weather: armyworm generations develop slowly"
+        },
+        {
+            "date": "2026-11-15",
+            "level": "low",
+            "reason": "cool or off-season weather: armyworm generations develop slowly"
+        },
+        {
+            "date": "2026-11-16",
+            "level": "low",
+            "reason": "cool or off-season weather: armyworm generations develop slowly"
+        }
+    ],
+    "outlook_summary": "Steady: about LOW for the next 7 days (forecast)."
+}

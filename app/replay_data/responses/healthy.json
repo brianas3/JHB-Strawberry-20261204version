@@ -1,0 +1,33 @@
+{
+ "request_id": "61fbe3c66756",
+ "received_at": "2026-11-09T19:22:10+00:00",
+ "county": "Ventura",
+ "status": "healthy",
+ "diagnosis": {
+  "label": "strawberry_healthy",
+  "confidence": 0.9782,
+  "source": "vision_service"
+ },
+ "advice": {
+  "type": "diagnosis",
+  "diagnosis": {
+   "label": "strawberry_healthy",
+   "confidence": 0.9782
+  },
+  "status": "healthy",
+  "message": "No supported pest was recognised in this photo. That does not confirm the plant is healthy: keep monitoring your plants regularly.",
+  "talk_to_expert": {
+   "recommended": false,
+   "reason": "",
+   "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+  },
+  "generated_at": "2026-11-09T19:22:11+00:00"
+ },
+ "talk_to_expert": {
+  "recommended": false,
+  "reason": "",
+  "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+ },
+ "risk": null,
+ "message": "No supported pest was recognised in this photo. That does not confirm the plant is healthy: keep monitoring your plants regularly."
+}

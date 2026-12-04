@@ -1,0 +1,50 @@
+{
+  "run": "20261024-135520_convnext",
+  "model": "convnext",
+  "classes": [
+    "strawberry_spider_mite",
+    "strawberry_lygus_damage",
+    "strawberry_aphids",
+    "strawberry_thrips",
+    "strawberry_whiteflies",
+    "strawberry_spotted_wing_drosophila",
+    "strawberry_slug_snail_damage",
+    "strawberry_earwig_damage",
+    "strawberry_leafrollers",
+    "strawberry_armyworms",
+    "strawberry_cutworms",
+    "strawberry_corn_earworm",
+    "strawberry_loopers",
+    "strawberry_root_weevils",
+    "strawberry_spittlebugs",
+    "strawberry_pillbugs_sowbugs",
+    "strawberry_healthy",
+    "strawberry_not_invertebrate"
+  ],
+  "image_size": 224,
+  "healthy_label": "strawberry_healthy",
+  "out_of_scope_label": "strawberry_not_invertebrate",
+  "other_label": "strawberry_other_invertebrate",
+  "groups": {
+    "caterpillars": [
+      "strawberry_leafrollers",
+      "strawberry_armyworms",
+      "strawberry_cutworms",
+      "strawberry_corn_earworm",
+      "strawberry_loopers"
+    ],
+    "small_sap_feeders": [
+      "strawberry_aphids",
+      "strawberry_whiteflies",
+      "strawberry_spider_mite",
+      "strawberry_thrips"
+    ]
+  },
+  "temperature": 0.8186,
+  "threshold": 0.7226,
+  "blur_threshold": 41.99,
+  "blur_hard_threshold": 9.72,
+  "min_side": 128,
+  "test_macro_recall": 0.9233,
+  "created": "2026-10-24T16:33:11.112661"
+}

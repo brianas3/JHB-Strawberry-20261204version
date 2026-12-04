@@ -1,0 +1,330 @@
+{
+  "doc_id": "pmg__beet-armyworm",
+  "url": "https://ipm.ucanr.edu/agriculture/strawberry/beet-armyworm/",
+  "final_url": "https://ipm.ucanr.edu/agriculture/strawberry/beet-armyworm/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+  "source_tier": "supplementary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pmg",
+  "discovered_from": "https://ipm.ucanr.edu/agriculture/strawberry/",
+  "link_text": "Beet Armyworm",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Beet Armyworm",
+  "pest_group": "armyworms",
+  "strawberry_specific": true,
+  "fetched_at": "2026-10-23T10:23:34+00:00",
+  "raw_path": "data/raw/html/pmg__beet-armyworm.html",
+  "raw_sha256": "2b6101e7e25b9f81324194e8d1166d4e4523e9c2483782055a136e0ea7bad342",
+  "title": "Beet Armyworm",
+  "template": "pmg",
+  "scientific_name": null,
+  "dates": {
+    "text_updated_raw": "Text Updated: 07/18",
+    "text_updated": "2018-07",
+    "treatment_table_updated_raw": "Treatment Table Updated: 07/18",
+    "treatment_table_updated": "2018-07",
+    "updated": "2018-07"
+  },
+  "publication": "UC IPM Pest Management Guidelines: Strawberry UC ANR Publication 3468",
+  "authors": [
+    "F.G. Zalom (emeritus), Entomology, UC Davis",
+    "M.P. Bolda, UC Cooperative Extension Santa Cruz County",
+    "S.K. Dara, UC Cooperative Extension Santa Barbara County",
+    "S.V. Joseph, Entomology, University of Georgia"
+  ],
+  "acknowledgements": [
+    "A.D. Howell, UC Cooperative Extension Ventura County (Lewis mite)",
+    "P.A. Phillips (emeritus), UC Cooperative Extension Ventura County",
+    "N.C. Toscano, Entomology, UC Riverside"
+  ],
+  "sections": [
+    {
+      "heading_path": [
+        "Description of the Pest"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The beet armyworm adult is a gray and brown moth that lays its masses of round, pale-colored eggs beneath a covering of hairlike fluff collected from their wings. Newly hatched armyworms are often green and feed in groups, skeletonizing the undersides of leaves. Older beet armyworm larvae are green and smooth skinned with light stripes lengthwise along their sides. They commonly have a black spot on their side above the second leg."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Moths from overwintering larvae lay eggs in spring (late winter in Southern California). Young larvae feed on foliage and crowns before attacking berries. Damage most commonly occurs in Southern California and Santa Maria growing areas, but damage can be serious in any region if larvae feed on the crowns of newly transplanted strawberry plants. Feeding at this time can kill the young transplants. Damage also can occur to summer-planted strawberries. Fall populations of adult females often fly into strawberry fields to lay eggs. Newly hatched armyworms feed on foliage, skeletonizing the upper or lower leaf surfaces next to their egg mass. Beet armyworm numbers can become greater in previously infested second-year plantings and damage fruits in spring. Larger armyworms feed directly into the berries, while smaller armyworms often feed on the shoulder of the berry beneath the calyx sepals."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "As with lygus and cutworm management, weed control in and around fields is an important aspect of managing armyworms. Insecticides may be necessary in Southern California if beet armyworm numbers are high around the time of transplanting. At other times, consider the level of parasitism and mortality from disease before making the decision to spray for beet armyworm."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Biological Control"
+      ],
+      "category": "biological_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Young beet armyworms can be heavily parasitized by the ichneumonid parasitic wasp, Hyposoter exiguae. This parasite can easily be monitored in the armyworm populations by simply pulling young worms apart and looking for the parasite larva inside. In addition, armyworms often become diseased with a virus that can cause high mortality; larvae turn black when killed by the virus. High natural mortality translates to few mature larvae surviving to cause further damage."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Cultural Control"
+      ],
+      "category": "cultural_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Because adult moths are attracted to weeds for egg laying, good weed control helps minimize armyworm numbers."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Organically Acceptable Methods"
+      ],
+      "category": "organic_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use cultural and naturally occurring biological controls, and sprays of Bacillus thuringiensis ssp. aizawai or the Entrust formulation of spinosad on organically certified strawberries."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Monitoring and Treatment Decisions"
+      ],
+      "category": "monitoring",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In Southern California and the Santa Maria growing area, plants are most vulnerable to beet armyworms soon after transplanting when larval feeding in the crown can kill the young transplants. Monitor beet armyworms flights with pheromone traps just before and after transplanting. If moth catches indicate a lot of beet armyworm activity, examine young strawberry plants for egg masses and time treatments to egg hatch."
+        },
+        {
+          "type": "paragraph",
+          "text": "At other times of the year and in other areas, if large numbers of predators, parasites, or virus are present, delay spraying to determine if armyworms will be controlled by natural enemies."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Monitoring and Treatment Decisions"
+      ],
+      "category": "chemical_control",
+      "blocks": [
+        {
+          "type": "table_note",
+          "text": "Not all registered pesticides are listed. The following are ranked with the pesticides having the greatest IPM value listed first—the most effective and least harmful to natural enemies, honey bees, and the environment are at the top of the table. When choosing a pesticide, consider information relating to air and water quality, resistance management, and the pesticide's properties and application timing. Always read the label of the product being used."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option A: METHOXYFENOZIDE\n- Example trade name: Intrepid 2F; Amount per acre: 6–12 fl oz; REI‡ (hours): 4; PHI‡ (days): 3\nMode-of-action group: 18"
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option B: SPINETORAM\n- Example trade name: Radiant SC; Amount per acre: 6–10 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5\nComments: Rotate to an insecticide with a different mode of action after two successive applications of either spinetoram or spinosad to help delay the development of resistance to group 5 insecticides. The use of this insecticide may best be reserved for control of western flower thrips because the options are more limited for this pest. Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option C: SPINOSAD\n- Example trade name: Entrust)#; Amount per acre: 1.25–2 oz; REI‡ (hours): 4; PHI‡ (days): 1\n- Example trade name: Success; Amount per acre: 4–6 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5\nComments: Most effective against younger larvae. Rotate to an insecticide with a different mode of action after two successive applications. Maintaining proper pH of the spray tank water is critical for maximum efficacy. Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option D: BACILLUS THURINGIENSIS ssp. KURSTAKI#\n- Example trade name: Deliver; Amount per acre: 0.5–1.5 lb; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: 11A\nComments: Spray when armyworms are still small. To be effective, Bacillus thuringiensis must be applied no later than the second instar stage."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option E: BACILLUS THURINGIENSIS ssp. AIZAWAI#\n- Example trade name: Agree WG, Xentari; Amount per acre: 0.5–2 lb; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: 11A\nComments: Spray when armyworms are still small. To be effective, Bacillus thuringiensis must be applied no later than the second instar stage."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option F: DIAZINON*\n- Example trade name: Diazinon AG600 WBC; Amount per acre: 12.75 fl oz/100 gal water; REI‡ (hours): 72 (3 days); PHI‡ (days): 5\nMode-of-action group: 1B\nComments: Do not allow this insecticide to run off into surface waters. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+        },
+        {
+          "type": "table_note",
+          "text": "‡\nRestricted entry interval (REI) is the number of hours (unless otherwise noted) from treatment until the treated area can be safely entered without protective clothing. Preharvest interval (PHI) is the number of days from treatment to harvest. In some cases, the REI exceeds the PHI. The longer of two intervals is the minimum time that must elapse before harvest.\n#\nAcceptable for use on organically grown produce.\n*\nPermit required from county agricultural commissioner for purchase or use.\n[1]\nRotate insecticides with a different mode-of-action group number, and do not use products with the same mode-of-action group number more than twice per season to help prevent the development of resistance. For example, the organophosphates have a group number of 1B; insecticides with a 1B group number should be alternated with insecticides that have a group number other than 1B. Mode-of-action group numbers for insecticides and miticides (un=unknown or uncertain mode of action) are assigned by IRAC (Insecticide Resistance Action Committee)."
+        }
+      ]
+    }
+  ],
+  "treatments": [
+    {
+      "label": "A",
+      "group": "",
+      "active_ingredient": "METHOXYFENOZIDE",
+      "products": [
+        {
+          "trade_name": "Intrepid 2F",
+          "Amount per acre": "6–12 fl oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "3"
+        }
+      ],
+      "mode_of_action": "18",
+      "comments": "",
+      "notes": [],
+      "text": "Treatment option A: METHOXYFENOZIDE\n- Example trade name: Intrepid 2F; Amount per acre: 6–12 fl oz; REI‡ (hours): 4; PHI‡ (days): 3\nMode-of-action group: 18"
+    },
+    {
+      "label": "B",
+      "group": "",
+      "active_ingredient": "SPINETORAM",
+      "products": [
+        {
+          "trade_name": "Radiant SC",
+          "Amount per acre": "6–10 fl oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "1"
+        }
+      ],
+      "mode_of_action": "5",
+      "comments": "Rotate to an insecticide with a different mode of action after two successive applications of either spinetoram or spinosad to help delay the development of resistance to group 5 insecticides. The use of this insecticide may best be reserved for control of western flower thrips because the options are more limited for this pest. Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging.",
+      "notes": [],
+      "text": "Treatment option B: SPINETORAM\n- Example trade name: Radiant SC; Amount per acre: 6–10 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5\nComments: Rotate to an insecticide with a different mode of action after two successive applications of either spinetoram or spinosad to help delay the development of resistance to group 5 insecticides. The use of this insecticide may best be reserved for control of western flower thrips because the options are more limited for this pest. Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+    },
+    {
+      "label": "C",
+      "group": "",
+      "active_ingredient": "SPINOSAD",
+      "products": [
+        {
+          "trade_name": "Entrust)#",
+          "Amount per acre": "1.25–2 oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "1"
+        },
+        {
+          "trade_name": "Success",
+          "Amount per acre": "4–6 fl oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "1"
+        }
+      ],
+      "mode_of_action": "5",
+      "comments": "Most effective against younger larvae. Rotate to an insecticide with a different mode of action after two successive applications. Maintaining proper pH of the spray tank water is critical for maximum efficacy. Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging.",
+      "notes": [],
+      "text": "Treatment option C: SPINOSAD\n- Example trade name: Entrust)#; Amount per acre: 1.25–2 oz; REI‡ (hours): 4; PHI‡ (days): 1\n- Example trade name: Success; Amount per acre: 4–6 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5\nComments: Most effective against younger larvae. Rotate to an insecticide with a different mode of action after two successive applications. Maintaining proper pH of the spray tank water is critical for maximum efficacy. Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+    },
+    {
+      "label": "D",
+      "group": "",
+      "active_ingredient": "BACILLUS THURINGIENSIS ssp. KURSTAKI#",
+      "products": [
+        {
+          "trade_name": "Deliver",
+          "Amount per acre": "0.5–1.5 lb",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "11A",
+      "comments": "Spray when armyworms are still small. To be effective, Bacillus thuringiensis must be applied no later than the second instar stage.",
+      "notes": [],
+      "text": "Treatment option D: BACILLUS THURINGIENSIS ssp. KURSTAKI#\n- Example trade name: Deliver; Amount per acre: 0.5–1.5 lb; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: 11A\nComments: Spray when armyworms are still small. To be effective, Bacillus thuringiensis must be applied no later than the second instar stage."
+    },
+    {
+      "label": "E",
+      "group": "",
+      "active_ingredient": "BACILLUS THURINGIENSIS ssp. AIZAWAI#",
+      "products": [
+        {
+          "trade_name": "Agree WG, Xentari",
+          "Amount per acre": "0.5–2 lb",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "11A",
+      "comments": "Spray when armyworms are still small. To be effective, Bacillus thuringiensis must be applied no later than the second instar stage.",
+      "notes": [],
+      "text": "Treatment option E: BACILLUS THURINGIENSIS ssp. AIZAWAI#\n- Example trade name: Agree WG, Xentari; Amount per acre: 0.5–2 lb; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: 11A\nComments: Spray when armyworms are still small. To be effective, Bacillus thuringiensis must be applied no later than the second instar stage."
+    },
+    {
+      "label": "F",
+      "group": "",
+      "active_ingredient": "DIAZINON*",
+      "products": [
+        {
+          "trade_name": "Diazinon AG600 WBC",
+          "Amount per acre": "12.75 fl oz/100 gal water",
+          "REI‡ (hours)": "72 (3 days)",
+          "PHI‡ (days)": "5"
+        }
+      ],
+      "mode_of_action": "1B",
+      "comments": "Do not allow this insecticide to run off into surface waters. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging.",
+      "notes": [],
+      "text": "Treatment option F: DIAZINON*\n- Example trade name: Diazinon AG600 WBC; Amount per acre: 12.75 fl oz/100 gal water; REI‡ (hours): 72 (3 days); PHI‡ (days): 5\nMode-of-action group: 1B\nComments: Do not allow this insecticide to run off into surface waters. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+    }
+  ],
+  "references": [],
+  "notices": [],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/S/I-LP-SGUA-AD.002.html",
+      "text": "gray and brown moth"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/S/I-LP-SGUA-EG.024.html",
+      "text": "eggs"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/S/I-LP-SGUA-LV.037.html",
+      "text": "Older beet armyworm larvae"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/caterpillar-hyposoter-parasitoid/",
+      "text": "Hyposoter exiguae"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/S/I-LP-SPRA-HE.001.html",
+      "text": "parasite larva"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/S/I-LP-SGUA-LV.038.html",
+      "text": "turn black"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/agriculture/strawberry/Relative-Toxicities-of-Insecticides-and-Miticides-Used-in-Strawberry-to-Natural-Enemies-and-Honey-Bees/",
+      "text": "least harmful to natural enemies, honey bees"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/mitigation/",
+      "text": "environment"
+    },
+    {
+      "url": "http://irac-online.org/",
+      "text": "IRAC (Insecticide Resistance Action Committee)"
+    }
+  ],
+  "content_sha256": "e420c7a849b092da267fcb655eeaa2f2dda8b9c7c3b2367b545d3182e80eef9f",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

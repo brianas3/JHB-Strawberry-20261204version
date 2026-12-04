@@ -1,0 +1,201 @@
+{
+  "doc_id": "pestnotes__hoplia-beetle",
+  "url": "https://ipm.ucanr.edu/home-and-landscape/hoplia-beetle/",
+  "final_url": "https://ipm.ucanr.edu/home-and-landscape/hoplia-beetle/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Notes (Home and Landscape)",
+  "source_tier": "primary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pestnotes",
+  "discovered_from": "https://ipm.ucanr.edu/home-and-landscape/strawberry/",
+  "link_text": "Hoplia Beetle",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Hoplia Beetle",
+  "pest_group": "root_weevils_and_beetles",
+  "strawberry_specific": false,
+  "fetched_at": "2026-10-23T10:22:43+00:00",
+  "raw_path": "data/raw/html/pestnotes__hoplia-beetle.html",
+  "raw_sha256": "88ab841af47db9b9ef5c1e2150d2d9c46d4c34f16547f5d7dbeb343a4fd8aa91",
+  "title": "Hoplia Beetle",
+  "template": "pest_notes",
+  "scientific_name": null,
+  "dates": {
+    "updated_raw": "Updated: 11/2010",
+    "updated": "2010-11"
+  },
+  "publication": "Pest Notes: Hoplia Beetle; UC ANR Publication 7499",
+  "authors": [
+    "E.J. Perry (emeritus), UC Cooperative Extension Stanislaus County"
+  ],
+  "acknowledgements": [],
+  "sections": [
+    {
+      "heading_path": [
+        "In Brief"
+      ],
+      "category": "overview",
+      "blocks": [
+        {
+          "type": "list",
+          "text": "- The hoplia beetle is a common pest of roses and other plants in many parts of California, especially the Central Valley.\n- It is a problem only from late March to May when the adult beetles feed on light-colored blossoms.\n- Their chewing can destroy a rose’s early buds and flowers, but the beetles don’t feed on the leaves.\n- Regularly handpick them off the flowers they are feeding on and dispose of them in a bucket of soapy water."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Pest Notes: Introduction"
+      ],
+      "category": "overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The hoplia beetle, Hoplia callipyge (family Scarabaeidae), is a common pest of roses and other plants in many parts of California, especially the Central Valley. Because it has just one generation a year, it is a problem only from late March to May when the adult beetles feed on light-colored blossoms."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Identification"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The adult beetle is oval and about 1/4 inch long. The head and thorax are a dark, reddish brown, and the wing covers are dark to light brown. Most of the body is a beautiful, iridescent silvery green in sunlight. The larvae are small, crescent-shaped grubs that live in the soil."
+        },
+        {
+          "type": "paragraph",
+          "text": "The hoplia beetle is in the same family as the Japanese beetle and sometimes is mistaken for that insect. However, there currently are no known populations of Japanese beetle in California. The hoplia beetle also is often mistakenly identified as the rose chafer, a pest beetle of roses that does not occur in California. (See Pest Notes: Roses in the Garden and Landscape­: Insect and Mite Pests and Beneficials listed in References for other insect pests in roses.)"
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Life Cycle"
+      ],
+      "category": "life_cycle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Female beetles lay glossy, white eggs in the soil of alfalfa fields, pastures, and in other areas of undisturbed vegetation, such as along fences and ditches. The larvae feed on decaying vegetation and plant roots but don’t damage woody plant roots. They develop slowly, remaining in the larval or pupal stage throughout the winter. In early spring they complete development, and adult beetles emerge from the soil. The adults fly to gardens where they feed on roses and other flowers. Adults generally are active from late March to early May. After feeding for several weeks, adults fly back to their egg-laying sites. There is a single generation each year."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hoplia beetle adults are especially attracted to light-colored flowers and chew round holes in the petals of white, yellow, apricot, and pink roses. Their chewing can destroy a rose’s early buds and flowers, but the beetles don’t feed on the leaves. Hoplia beetles also feed on the flowers of calla, citrus, irises, lilies, magnolia, olive, peonies, poppies, and strawberries and on the young leaves and fruit of almonds, grapes, and peaches."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "One way to manage hoplia beetles in your garden is to regularly handpick them off the flowers they are feeding on and dispose of them in a bucket of soapy water, or shake them out of the blooms directly into the soapy water. You also can just clip off blooms infested with beetles and dispose of them. Regular handpicking can be an important way of reducing future beetle populations in the immediate area."
+        },
+        {
+          "type": "paragraph",
+          "text": "Another nonchemical control measure is to fill white, 5-gallon buckets with water and a few drops of detergent to break the surface tension. Place these buckets in several locations throughout the rose garden; they’ll attract the beetles, which fall in the buckets and drown. The effectiveness of this method hasn’t been tested by research, and like handpicking, it might serve only to reduce the beetle population somewhat."
+        },
+        {
+          "type": "paragraph",
+          "text": "When planting roses in an area where these beetles are plentiful, consider choosing darker-colored varieties such as red roses to help avoid problems with this pest."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sprays generally aren’t recommended. It’s very difficult to obtain effective control with insecticides, because the blossoms protect the beetles and the spray must come in direct contact with the beetles in order for it to kill them. Chemical control of the larvae in most cases isn’t possible, because they can live in the soil outside the garden or in surrounding landscapes. Systemic insecticides aren’t effective against the adults, because concentrations high enough to be toxic don’t occur in the blossoms where they feed."
+        },
+        {
+          "type": "paragraph",
+          "text": "If chewing damage can’t be tolerated for the 2- to 4-week period the beetles are present, an insecticide such as carbaryl* (Sevin), malathion, or the pyrethroid cyfluthrin can be applied. These insecticides kill only those beetles present at the time of the spray applications. Don’t spray blooming plants where honey bees are present, because most insecticides are very toxic to them. Avoid using these insecticides when possible. They are harmful to natural enemies, and some materials have been found in urban surface water systems at levels that warrant concern."
+        },
+        {
+          "type": "paragraph",
+          "text": "*As of August 1, 2020, pesticides containing the active ingredient carbaryl are restricted use materials in California. A valid pesticide applicator’s license is required for their possession and use. For more information see the California Department of Pesticide Regulation website."
+        }
+      ]
+    }
+  ],
+  "treatments": [],
+  "references": [
+    "Chittenden FH. 1901. Some Insects Injurious to the Violet, Rose, and Other Ornamental Plants. Washington, D.C.: USDA Div. of Entomology.",
+    "Dreistadt SH, Clark JK, Flint ML. 2016. Pests of Landscape Trees and Shrubs: An Integrated Pest Management Guide, 3rd ed. UC ANR Publication 3359. Oakland, CA.",
+    "Essig EO. 1913. Injurious and Beneficial Insects of California. California State Commission of Horticulture. The Monthly Bulletin: Vol. II, Nos. 1 and 2.",
+    "Flint ML, Karlik JF. 2019. Pest Notes: Roses: Insects and Mites. UC ANR Publication 7466. Oakland, CA."
+  ],
+  "notices": [
+    "The pesticide information on this page may become out of date as products and active ingredients change or become unavailable. Some of the pesticides listed are only available for use by licensed pesticide applicators. No endorsements of named products are intended, nor is criticism implied of products not mentioned."
+  ],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-CO-HDIS-AD.001.html",
+      "text": "hoplia beetle"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-CO-HDIS-AD.014.html",
+      "text": "holes in the petals"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-CO-HCAL-LV.007.html",
+      "text": "strawberries"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=111&uaiStatusKey=9",
+      "text": "carbaryl"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=28&uaiStatusKey=9",
+      "text": "malathion"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=129&uaiStatusKey=9",
+      "text": "cyfluthrin"
+    },
+    {
+      "url": "https://www.cdpr.ca.gov/docs/county/cacltrs/penfltrs/penf2020/202010.htm",
+      "text": "California Department of Pesticide Regulation website"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/IPMPROJECT/ADS/manual_landscape.html",
+      "text": "Pests of Landscape Trees and Shrubs: An Integrated Pest Management Guide"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7466.html",
+      "text": "Pest Notes: Roses: Insects and Mites"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/IPMPROJECT/about_urban.html",
+      "text": "About Pest Notes"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/glossary.html",
+      "text": "Glossary"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/compare-active-ingredients/?conKey=4493",
+      "text": "Compare Risks from Pesticides Mentioned"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/warning.html",
+      "text": "WARNING ON THE USE OF PESTICIDES"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/index.html",
+      "text": "List of other Pest Notes"
+    }
+  ],
+  "content_sha256": "2f9977d48a896cc864e1bf39415e5f243791b90b472cb1eb47a7906cc6c74b00",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

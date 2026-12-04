@@ -1,0 +1,415 @@
+{
+  "doc_id": "pmg__leafrollers",
+  "url": "https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/",
+  "final_url": "https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+  "source_tier": "supplementary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pmg",
+  "discovered_from": "https://ipm.ucanr.edu/agriculture/strawberry/",
+  "link_text": "Leafrollers",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Leafrollers",
+  "pest_group": "leafrollers",
+  "strawberry_specific": true,
+  "fetched_at": "2026-10-23T10:23:55+00:00",
+  "raw_path": "data/raw/html/pmg__leafrollers.html",
+  "raw_sha256": "bbf7d3d6b263a0ecc1d67a9470a2cd48ab81fee90830d1114eb32dd5ff85add3",
+  "title": "Leafrollers",
+  "template": "pmg",
+  "scientific_name": null,
+  "dates": {
+    "text_updated_raw": "Text Updated: 07/18",
+    "text_updated": "2018-07",
+    "treatment_table_updated_raw": "Treatment Table Updated: 07/18",
+    "treatment_table_updated": "2018-07",
+    "updated": "2018-07"
+  },
+  "publication": "UC IPM Pest Management Guidelines: Strawberry UC ANR Publication 3468",
+  "authors": [
+    "F.G. Zalom (emeritus), Entomology, UC Davis",
+    "M.P. Bolda, UC Cooperative Extension Santa Cruz County",
+    "S.K. Dara, UC Cooperative Extension Santa Barbara County",
+    "S.V. Joseph, Entomology, University of Georgia"
+  ],
+  "acknowledgements": [
+    "A.D. Howell, UC Cooperative Extension Ventura County (Lewis mite)",
+    "P.A. Phillips (emeritus), UC Cooperative Extension Ventura County",
+    "N.C. Toscano, Entomology, UC Riverside"
+  ],
+  "sections": [
+    {
+      "heading_path": [
+        "Description of the Pest"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Several leafrollers in the family Tortricidae are present in strawberry and vegetable-growing areas of the Central Coast. Of these species, the garden tortrix is the most likely to be found feeding on strawberry fruit. The orange tortrix and apple pandemis are primarily foliar feeders. The light brown apple moth, an introduced species, was first detected in the San Francisco and Monterey Bay areas in spring 2007."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some leafrollers have only one generation in a year, but most leafrollers that feed on strawberry foliage have 2 to 4 generations a year, depending on species and location. When disturbed, these leafroller caterpillars wriggle vigorously."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Description of the Pest",
+        "Garden Tortrix"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The adult garden tortrix is a buff-brown moth that is about 1/4 inch (6 mm) long. Each of the forewings is marked with a dark brown diagonal stripe and a marginal spot producing a chevron pattern when at rest. A faint whitish line borders the anterior edge of the brown stripe. This character and the overall lighter color distinguish adult garden tortrix from orange tortrix. The slender caterpillars of the garden tortrix are nearly 1/2 inch (13 mm) long when mature. Caterpillars have light brown to green bodies and light brown heads. The head has a small, distinct dark brown spot on each side. Larvae and pupae overwinter in debris around the base of the plant."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Description of the Pest",
+        "Orange Tortrix and Apple Pandemis"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Adult orange tortrix and apple pandemis moths are about 1/2 inch (13 mm) long. Orange tortrix moths have light brown forewings. Apple pandemis moths have a series of lighter and darker rust colored V-shaped bands with the center band on the forewings edged with white. Apple pandemis caterpillars are green with yellowish green or straw-colored head capsules. Orange tortrix caterpillars have straw-colored to greenish bodies with a yellowish head capsule and prothoracic shield."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Description of the Pest",
+        "Light Brown Apple Moth"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "(View field identification guide)"
+        },
+        {
+          "type": "paragraph",
+          "text": "In both appearance and behavior, the light brown apple moth is similar to the other leafroller species. Adults are light brown, about 1/4 to 1/2 inch (6–13 mm) long and display variable patterns of dark brown on the wings. Like other tortricid moths, they have the typical bell-shaped wings while at rest. The caterpillar is pale to medium green and has a light brown head capsule. Fully-grown caterpillars are 1/2 to 3/4 inch (10–19 mm) long."
+        },
+        {
+          "type": "paragraph",
+          "text": "Updated information on light brown apple moth and regulatory quarantine procedures in California can be found at your county Agricultural Commissioner's office."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most leafroller larvae, including the light brown apple moth, tie one or more strawberry leaves together with white webbing to create shelters. Larvae can also create shelters by folding leaves or the sepals of the calyx to fruit and may feed from these sheltered areas on the surface or internal tissues of fruit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Early in the season, the garden tortrix serves a valuable function in breaking down and recycling old leaf and fruit litter. It generally does not cause significant damage when strawberry plants are small. However, as the leafroller numbers increase and the plant canopies close in, more ripening berries come in contact with trash where they may become exposed to the tortrix larvae. When this happens, larvae will often spin a nest in creases along the berry's surface and may chew small, shallow holes in the berry, incidental to their scavenging. Thus, as numbers increase in late spring or early summer, significant fruit losses can result from both larval contamination and secondary rots invading the feeding holes. During late June and July, contamination of south coast fields just before the berries are sent to the processors can be a serious problem. Fruit damage can appear similar to that caused by other Lepidoptera larvae including corn earworm, armyworms, and cutworms."
+        },
+        {
+          "type": "paragraph",
+          "text": "The light brown apple moth is unique; although damage caused is similar to other leafrollers, its detection in strawberry fields will result in restrictions shipping fruit out of the quarantine area."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In areas with a chronic tortrix problem, it may be feasible to remove accumulated trash in spring around the plants to limit the potential for a large increase in leafroller numbers. This is especially important in summer plantings and second year fields where it is more likely for leafrollers to be present."
+        },
+        {
+          "type": "paragraph",
+          "text": "Because it is difficult to distinguish the light brown apple moth larvae from other leafrollers in appearance and behavior, a preventive approach, consisting of sanitation, monitoring, and chemical treatments, targeting all leafrollers is currently suggested for strawberry fields within quarantine zones. This will ensure that no larvae will be present in harvested fruit. This approach will avoid shipment delays and possible loss of fruit marketability."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Organically Acceptable Methods"
+      ],
+      "category": "organic_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Remove dead vegetation from strawberry fields to reduce overwintering populations. Use sprays of Bacillus thuringiensis and the Entrust formulation of spinosad on organically certified strawberries. Sprays of Bacillus thuringiensis can be more effective if applied multiple times at close intervals, because it exposes survivors of previous applications to another dose of this insecticide. Additionally, it can be helpful to lower water carrier volumes to concentrate the dose of the insecticide ingested by the larvae."
+        },
+        {
+          "type": "paragraph",
+          "text": "While the USDA–CDFA regulatory regime is in place for light brown apple moth, the use of mating disruption pheromone dispensers (Isomate LBAM Plus, Pacific Biocontrol Corporation) is strongly recommended for management and reduction of light brown apple moth in organic strawberry. The ‘twist ties' type of dispensers should be applied evenly at the rate of 200 to 300 dispensers per acre above the canopy by attaching them to wires or tall sticks across the field."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Monitoring and Treatment Decisions"
+      ],
+      "category": "monitoring",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "There are several ways to monitor for leafrollers, including the light brown apple moth."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the spring, before the commencement of harvest, begin monitoring by examining plants for larvae. Leaf rolls made by larvae are not hard to find and tend to consist of one or more (usually mid-aged) strawberry leaves webbed together. If a leafroller or the concomitant webbing is detected, it is recommended to search more thoroughly in the immediate vicinity of the initial find, because leafrollers often aggregate. Larvae in fruit can be detected during harvest. The infested fruit and larvae should be destroyed. Webbing under the calyx, frass, or holes in the fruit, all indicate leafroller activity. Fruits have to be observed closely, since early leafroller instars are exceedingly small and can hide under the calyx."
+        },
+        {
+          "type": "paragraph",
+          "text": "With all leafrollers, directed sprays that penetrate the foliage canopy at a sufficient volume are recommended. Because of the tendency to have overlapping generations, it is difficult to target a specific larval stage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Garden tortrix larvae are particularly difficult to control with sprays, because they are found in the litter beneath the protective canopy of strawberry leaves."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Monitoring and Treatment Decisions"
+      ],
+      "category": "chemical_control",
+      "blocks": [
+        {
+          "type": "table_note",
+          "text": "Not all registered pesticides are listed. The following are ranked with the pesticides having the greatest IPM value listed first—the most effective and least harmful to natural enemies, honey bees, and the environment are at the top of the table. When choosing a pesticide, consider information relating to air and water quality, resistance management, and the pesticide's properties and application timing. Always read the label of the product being used."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option A: SPINOSAD\n- Example trade name: Entrust)#; Amount per acre: 1.25–2 oz; REI‡ (hours): 4; PHI‡ (days): 1\n- Example trade name: Success; Amount per acre: 4–6 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5\nComments: Most effective against younger larvae. Rotate to an insecticide with a different mode of action after two successive applications. Maintaining proper pH of the spray tank water is critical for maximum efficacy. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option B: CHLORANTRANILIPROLE\n- Example trade name: Coragen; Amount per acre: 3.5–5.0 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 28"
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option C: BACILLUS THURINGIENSIS ssp. KURSTAKI#\n- Example trade name: Thuricide; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: 11A\nComments: Spray when armyworms are still small. To be effective, Bacillus thuringiensis must be applied no later than the second instar stage."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option D: METHOXYFENOZIDE\n- Example trade name: Intrepid 2F; Amount per acre: 6–12 fl oz; REI‡ (hours): 4; PHI‡ (days): 3\nMode-of-action group: 18"
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option E: SPINETORAM\n- Example trade name: Radiant SC; Amount per acre: 6–10 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5\nComments: Rotate to an insecticide with a different mode of action after two successive applications (Success and Entrust have the same mode of action). Maintaining proper pH of the spray tank water is critical for maximum efficacy. Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option F: DIAZINON*\n- Example trade name: Diazinon AG600 WBC; Amount per acre: 12.75 fl oz/100 gal water; REI‡ (hours): 72 (3 days); PHI‡ (days): 5\nMode-of-action group: 1B\nComments: Do not allow this pesticide to run off into surface waters. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+        },
+        {
+          "type": "table_note",
+          "text": "‡\nRestricted entry interval (REI) is the number of hours (unless otherwise noted) from treatment until the treated area can be safely entered without protective clothing. Preharvest interval (PHI) is the number of days from treatment to harvest. In some cases, the REI exceeds the PHI. The longer of two intervals is the minimum time that must elapse before harvest.\n#\nAcceptable for use on organically grown produce.\n*\nPermit required from county agricultural commissioner for purchase or use.\n[1]\nRotate insecticides with a different mode-of-action group number, and do not use products with the same mode-of-action group number more than twice per season to help prevent the development of resistance. For example, the organophosphates have a group number of 1B; insecticides with a 1B group number should be alternated with insecticides that have a group number other than 1B. Mode-of-action group numbers for insecticides and miticides (un=unknown or uncertain mode of action) are assigned by IRAC (Insecticide Resistance Action Committee)."
+        }
+      ]
+    }
+  ],
+  "treatments": [
+    {
+      "label": "A",
+      "group": "",
+      "active_ingredient": "SPINOSAD",
+      "products": [
+        {
+          "trade_name": "Entrust)#",
+          "Amount per acre": "1.25–2 oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "1"
+        },
+        {
+          "trade_name": "Success",
+          "Amount per acre": "4–6 fl oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "1"
+        }
+      ],
+      "mode_of_action": "5",
+      "comments": "Most effective against younger larvae. Rotate to an insecticide with a different mode of action after two successive applications. Maintaining proper pH of the spray tank water is critical for maximum efficacy. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging.",
+      "notes": [],
+      "text": "Treatment option A: SPINOSAD\n- Example trade name: Entrust)#; Amount per acre: 1.25–2 oz; REI‡ (hours): 4; PHI‡ (days): 1\n- Example trade name: Success; Amount per acre: 4–6 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5\nComments: Most effective against younger larvae. Rotate to an insecticide with a different mode of action after two successive applications. Maintaining proper pH of the spray tank water is critical for maximum efficacy. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+    },
+    {
+      "label": "B",
+      "group": "",
+      "active_ingredient": "CHLORANTRANILIPROLE",
+      "products": [
+        {
+          "trade_name": "Coragen",
+          "Amount per acre": "3.5–5.0 fl oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "1"
+        }
+      ],
+      "mode_of_action": "28",
+      "comments": "",
+      "notes": [],
+      "text": "Treatment option B: CHLORANTRANILIPROLE\n- Example trade name: Coragen; Amount per acre: 3.5–5.0 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 28"
+    },
+    {
+      "label": "C",
+      "group": "",
+      "active_ingredient": "BACILLUS THURINGIENSIS ssp. KURSTAKI#",
+      "products": [
+        {
+          "trade_name": "Thuricide",
+          "Amount per acre": "Label rates",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "11A",
+      "comments": "Spray when armyworms are still small. To be effective, Bacillus thuringiensis must be applied no later than the second instar stage.",
+      "notes": [],
+      "text": "Treatment option C: BACILLUS THURINGIENSIS ssp. KURSTAKI#\n- Example trade name: Thuricide; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: 11A\nComments: Spray when armyworms are still small. To be effective, Bacillus thuringiensis must be applied no later than the second instar stage."
+    },
+    {
+      "label": "D",
+      "group": "",
+      "active_ingredient": "METHOXYFENOZIDE",
+      "products": [
+        {
+          "trade_name": "Intrepid 2F",
+          "Amount per acre": "6–12 fl oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "3"
+        }
+      ],
+      "mode_of_action": "18",
+      "comments": "",
+      "notes": [],
+      "text": "Treatment option D: METHOXYFENOZIDE\n- Example trade name: Intrepid 2F; Amount per acre: 6–12 fl oz; REI‡ (hours): 4; PHI‡ (days): 3\nMode-of-action group: 18"
+    },
+    {
+      "label": "E",
+      "group": "",
+      "active_ingredient": "SPINETORAM",
+      "products": [
+        {
+          "trade_name": "Radiant SC",
+          "Amount per acre": "6–10 fl oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "1"
+        }
+      ],
+      "mode_of_action": "5",
+      "comments": "Rotate to an insecticide with a different mode of action after two successive applications (Success and Entrust have the same mode of action). Maintaining proper pH of the spray tank water is critical for maximum efficacy. Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging.",
+      "notes": [],
+      "text": "Treatment option E: SPINETORAM\n- Example trade name: Radiant SC; Amount per acre: 6–10 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5\nComments: Rotate to an insecticide with a different mode of action after two successive applications (Success and Entrust have the same mode of action). Maintaining proper pH of the spray tank water is critical for maximum efficacy. Toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+    },
+    {
+      "label": "F",
+      "group": "",
+      "active_ingredient": "DIAZINON*",
+      "products": [
+        {
+          "trade_name": "Diazinon AG600 WBC",
+          "Amount per acre": "12.75 fl oz/100 gal water",
+          "REI‡ (hours)": "72 (3 days)",
+          "PHI‡ (days)": "5"
+        }
+      ],
+      "mode_of_action": "1B",
+      "comments": "Do not allow this pesticide to run off into surface waters. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging.",
+      "notes": [],
+      "text": "Treatment option F: DIAZINON*\n- Example trade name: Diazinon AG600 WBC; Amount per acre: 12.75 fl oz/100 gal water; REI‡ (hours): 72 (3 days); PHI‡ (days): 5\nMode-of-action group: 1B\nComments: Do not allow this pesticide to run off into surface waters. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+    }
+  ],
+  "references": [],
+  "notices": [],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/I-LP-PPER-AD.002.html",
+      "text": "adult garden tortrix"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/I-LP-PPER-LV.002.html",
+      "text": "Caterpillars"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/A/I-LP-ACIT-AD.011.html",
+      "text": "Orange tortrix moths"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/I-LP-PPYR-AD.002.html",
+      "text": "Apple pandemis moths"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/I-LP-PPYR-LV.042.html",
+      "text": "Apple pandemis caterpillars"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/A/I-LP-ACIT-LV.002.html",
+      "text": "Orange tortrix caterpillars"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PDF/PMG/LBAMinCAnurseries.pdf",
+      "text": "(View field identification guide)"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/E/I-LP-EPOS-AD.003.html",
+      "text": "Adults"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/E/I-LP-EPOS-LV.002.html",
+      "text": "caterpillar"
+    },
+    {
+      "url": "https://www.cdfa.ca.gov/exec/county/countymap/",
+      "text": "county Agricultural Commissioner's office"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TORT-CD.001.html",
+      "text": "tie one or more strawberry leaves together"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/I-LP-PPER-CD.006.html",
+      "text": "nest in creases"
+    },
+    {
+      "url": "http://stream.ucanr.edu/relay/nbmurray/Scouting_and_Field_Identification_of_Light_Brown_A_-_20140709_154356_7.html",
+      "text": "detection in strawberry fields"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TORT-LV.001.html",
+      "text": "calyx"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TORT-KC.001.html",
+      "text": "frass"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/agriculture/strawberry/Relative-Toxicities-of-Insecticides-and-Miticides-Used-in-Strawberry-to-Natural-Enemies-and-Honey-Bees/",
+      "text": "least harmful to natural enemies, honey bees"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/mitigation/",
+      "text": "environment"
+    },
+    {
+      "url": "http://irac-online.org/",
+      "text": "IRAC (Insecticide Resistance Action Committee)"
+    }
+  ],
+  "content_sha256": "100f62983443127e72bb81d87ec3225498578e6ec6988ff562efef047dd38842",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

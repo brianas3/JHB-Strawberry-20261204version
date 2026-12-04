@@ -1,0 +1,31 @@
+{
+  "chunks": 481,
+  "documents": 40,
+  "shared_chunks": 5,
+  "words_min_median_max": [
+    7,
+    101,
+    285
+  ],
+  "by_category": {
+    "chemical_control": 159,
+    "identification": 61,
+    "cultural_control": 53,
+    "damage": 48,
+    "management": 45,
+    "overview": 36,
+    "monitoring": 25,
+    "biological_control": 24,
+    "life_cycle": 16,
+    "organic_control": 14
+  },
+  "excluded_docs": [
+    "pmg__saltmarsh-caterpillar",
+    "pmg__vinegar-fly",
+    "pmg__whiteflies"
+  ],
+  "excluded_sections": {
+    "extra__cultural-tips-for-growing-strawberry": 6
+  },
+  "written_at": "2026-10-24T12:00:43+00:00"
+}

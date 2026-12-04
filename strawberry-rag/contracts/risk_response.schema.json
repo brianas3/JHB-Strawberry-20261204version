@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "risk_response.schema.json",
+  "title": "Regional risk service response (implemented by ../strawberry-weather)",
+  "description": "Returned by GET {risk_url}?county=&pest_group=&date=YYYY-MM-DD. Consumed by kb/integration.py, passed through to the grower. pest_group values are the knowledge base's (GET /labels). Errors and timeouts are allowed: the advice is still given. A pest whose UC IPM pages give no weather condition (risk_status no_rule), or a day without a value the rule needs (no_data), is answered without a level, with a message. The service never sends a top-level `status` (kb/integration.py sets its own).",
+  "type": "object",
+  "anyOf": [
+    {"required": ["level"]},
+    {"required": ["risk_status", "message"], "properties": {"risk_status": {"enum": ["no_rule", "no_data"]}}}
+  ],
+  "properties": {
+    "county": {"type": "string"},
+    "pest_group": {"type": "string"},
+    "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "level": {"enum": ["low", "medium", "high"]},
+    "risk_status": {"enum": ["rated", "no_rule", "no_data"], "description": "rated = a level is given."},
+    "message": {"type": "string", "description": "Why there is no level (no_rule / no_data)."},
+    "reason": {"type": "string", "description": "One short human sentence, shown after the level."},
+    "rule_source": {"type": "string", "description": "Where the rule comes from, e.g. a UC IPM sentence."},
+    "data_source": {"type": "string", "description": "e.g. a weather model and place."},
+    "mock": {"type": "boolean", "description": "true only for scripts/mock_partners.py."}
+  },
+  "not": {"required": ["status"]},
+  "additionalProperties": true
+}

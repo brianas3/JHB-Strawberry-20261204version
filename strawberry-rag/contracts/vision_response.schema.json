@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "vision_response.schema.json",
+  "title": "Vision service response (implemented by the vision team)",
+  "description": "Returned by POST {vision_url} with multipart field 'photo'. Consumed by kb/integration.py. Extra fields are allowed and ignored.",
+  "type": "object",
+  "required": ["label", "confidence"],
+  "properties": {
+    "label": {"type": ["string", "null"], "description": "A key of labels.yaml; null only when image_ok is false. Healthy plants: 'strawberry_healthy'."},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1, "description": "Below advisor.diagnosis_min_confidence the grower is sent to an expert."},
+    "image_ok": {"type": "boolean", "description": "false = photo not clear or not a strawberry leaf/fruit/shoot; no advice is given."},
+    "reason": {"type": ["string", "null"], "description": "Shown to the grower when image_ok is false."},
+    "plant_part": {"type": ["string", "null"]},
+    "model_version": {"type": ["string", "null"]},
+    "mock": {"type": "boolean", "description": "true only for scripts/mock_partners.py."}
+  },
+  "additionalProperties": true
+}

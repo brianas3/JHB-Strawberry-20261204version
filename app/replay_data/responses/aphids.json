@@ -1,0 +1,299 @@
+{
+ "request_id": "4a871f056503",
+ "received_at": "2026-11-09T19:21:55+00:00",
+ "county": "Ventura",
+ "status": "answered",
+ "diagnosis": {
+  "label": "strawberry_aphids",
+  "confidence": 0.9768,
+  "pest_group": "aphids",
+  "display_name": "Aphids",
+  "source": "vision_service"
+ },
+ "advice": {
+  "type": "diagnosis",
+  "diagnosis": {
+   "label": "strawberry_aphids",
+   "confidence": 0.9768,
+   "pest_group": "aphids",
+   "display_name": "Aphids"
+  },
+  "status": "answered",
+  "message": "Possible aphids: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it.",
+  "summary": "",
+  "steps": [
+   {
+    "category": "identification",
+    "text": "Strawberry aphids are pale green to yellow with transverse striations and knobbed hairs on the abdomen.",
+    "citations": [
+     "S1"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "identification",
+    "text": "Melon aphids are small, globular, and vary in color from yellowish green to greenish black.",
+    "citations": [
+     "S1"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "identification",
+    "text": "Green peach aphids are green to greenish yellow and have a black spot on the top of the abdomen.",
+    "citations": [
+     "S1"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "identification",
+    "text": "Potato aphids are larger, have both pink and green forms, and have long legs giving them a spiderlike appearance.",
+    "citations": [
+     "S1"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "monitoring",
+    "text": "In Southern California, start monitoring when the first leaf is fully expanded and sample 40 trifoliate leaves per acre.",
+    "citations": [
+     "S3"
+    ],
+    "support": "partial",
+    "support_note": "The cited text mentions starting monitoring when the first leaf is fully expanded and sampling 40 trifoliate leaves per acre, but it specifies this for Southern California, not necessarily for all regions."
+   },
+   {
+    "category": "cultural_control",
+    "text": "Control dust to facilitate parasite and predator activity.",
+    "citations": [
+     "S4"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "biological_control",
+    "text": "Consider parasite and predator numbers before making treatment decisions.",
+    "citations": [
+     "S5"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "organic_control",
+    "text": "Use insecticidal soap, azadirachtin, neem oil, and pyrethrin on organically certified strawberries.",
+    "citations": [
+     "S6"
+    ],
+    "support": "partial",
+    "support_note": "The cited text lists insecticidal soap, azadirachtin, neem oil, and pyrethrin as options for organically certified strawberries, but it does not specify that all of these must be used."
+   },
+   {
+    "category": "chemical_control",
+    "text": "Apply insecticidal soap if aphid numbers reach 10 per leaf in the Central Coast.",
+    "citations": [
+     "S3",
+     "S7"
+    ],
+    "support": "supported"
+   }
+  ],
+  "confirm_in_field": "Use a hand lens to check for the characteristic striations and hairs on the abdomen of the aphids (S1).",
+  "warnings": [
+   "Pesticide details come from UC IPM tables last updated 2024-04. Always follow the current product label and local regulations."
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/aphids/",
+    "title": "Aphids",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Description of the Pest",
+    "category": "identification",
+    "pest_group": "aphids",
+    "tier": "supplementary",
+    "updated": "2024-04",
+    "score": 0.6443,
+    "excerpt": "Strawberry aphid is pale green to yellow. Both adults and nymphs have transverse striations (horizontal lines) across the abdomen and are covered with knobbed hairs that are readily seen with a hand lens. These striations and hairs are not found on any of the other aphid species infesting strawberry.\n\nMelon aphid is small, globular, and color varies from yellowish green to greenish black. This spe"
+   },
+   {
+    "id": "S3",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/aphids/",
+    "title": "Aphids",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Monitoring and Treatment Decisions",
+    "category": "monitoring",
+    "pest_group": "aphids",
+    "tier": "supplementary",
+    "updated": "2024-04",
+    "score": 0.705,
+    "excerpt": "- In strawberry nurseries, consider controlling aphids as soon as they appear on the plants, to reduce the spread of viruses, especially for the earliest generations.\n- In Southern California, start taking weekly samples when the first leaf is fully expanded. Remove the oldest trifoliate leaf and record if any aphids are present. It is not necessary to count the aphid numbers. Randomly sample 40 t"
+   },
+   {
+    "id": "S4",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/aphids/",
+    "title": "Aphids",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Cultural Control",
+    "category": "cultural_control",
+    "pest_group": "aphids",
+    "tier": "supplementary",
+    "updated": "2024-04",
+    "score": 0.7085,
+    "excerpt": "- Control dust (e.g., with water sprays on driveways or with cereal crops at ends of beds) to facilitate parasite and predator activity.\n- Avoid excess nitrogen fertilizer, as aphid numbers tend to be especially high in plants that receive too much nitrogen.\n- Some row covers (plastic tunnels or Remay-type enclosures) reduce aphid numbers to below economic levels, but the costs can be a limiting f"
+   },
+   {
+    "id": "S5",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/aphids/",
+    "title": "Aphids",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Biological Control",
+    "category": "biological_control",
+    "pest_group": "aphids",
+    "tier": "supplementary",
+    "updated": "2024-04",
+    "score": 0.7629,
+    "excerpt": "A complex of at least seven species of primary parasites have been reared from aphids infesting strawberry plants. However, the parasites themselves are attacked by a large number of hyperparasite species (parasites of the parasites) that limit the buildup of primary parasites.\n\nGeneralist predators such as syrphid fly or green lacewing larvae often provide a greater level of control. Lacewings ca"
+   },
+   {
+    "id": "S6",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/aphids/",
+    "title": "Aphids",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Organically Acceptable Methods",
+    "category": "organic_control",
+    "pest_group": "aphids",
+    "tier": "supplementary",
+    "updated": "2024-04",
+    "score": 0.7309,
+    "excerpt": "Use cultural and biological controls and sprays of insecticidal soap, azadirachtin (Neemix), neem oil (Trilogy), and pyrethrin (PyGanic) on organically certified strawberries."
+   },
+   {
+    "id": "S7",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/aphids/",
+    "title": "Aphids",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Monitoring and Treatment Decisions",
+    "category": "chemical_control",
+    "pest_group": "aphids",
+    "tier": "supplementary",
+    "updated": "2024-04",
+    "score": 0.7211,
+    "excerpt": "Treatment option E: INSECTICIDAL SOAP [ORGANIC OPTIONS (Efficacy research may be lacking on these products)]\n- Example trade name: M-Pede)#; Amount per acre: 2%; REI‡ (hours): 12; PHI‡ (days): 0\nMode-of-action group: A contact insecticide with smothering and barrier effects.\nComments: The potential for phytotoxicity has not been fully evaluated. Growers are encouraged to test product or product mi"
+   }
+  ],
+  "llm": {
+   "provider": "local-ollama",
+   "model": "qwen2.5:14b",
+   "latency_s": 25.93
+  },
+  "validation": {
+   "ok": true,
+   "issues": [],
+   "claims": {
+    "status": "checked",
+    "judge_model": "qwen2.5:14b",
+    "verdicts": {
+     "supported": 8,
+     "partial": 3
+    },
+    "dropped": [],
+    "summary_removed": true
+   }
+  },
+  "talk_to_expert": {
+   "recommended": true,
+   "reason": "Confirm with a licensed PCA before applying any pesticide.",
+   "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+  },
+  "cached": true,
+  "jh_products": [],
+  "jh_products_note": "JH Biotech product recommendations are pending JH review.",
+  "generated_at": "2026-11-09T19:21:56+00:00"
+ },
+ "talk_to_expert": {
+  "recommended": true,
+  "reason": "Confirm with a licensed PCA before applying any pesticide.",
+  "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+ },
+ "risk": {
+  "status": "ok",
+  "county": "Ventura",
+  "pest_group": "aphids",
+  "date": "2026-11-10",
+  "name": "Aphids",
+  "basis": "weather",
+  "rules_review": "team draft, pending JH agronomist review",
+  "data_source": "Open-Meteo forecast model for Oxnard (strawberry area) (34.20, -119.18); data CC BY 4.0",
+  "uc_ipm_pages": [
+   "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+   "https://ipm.ucanr.edu/agriculture/strawberry/aphids/"
+  ],
+  "risk_status": "rated",
+  "level": "low",
+  "reason": "outside the aphid build-up season or the 65-80°F range; numbers usually decline from May-June",
+  "rule_source": "UC IPM, Pest Management Guidelines: Aphids: \"Aphid numbers usually peak during late March in Central and Southern California and undergo a natural decline to economically insignificant levels during May and June.\"",
+  "inputs": {},
+  "weather": {
+   "tmax_f": 88.3,
+   "tmin_f": 58.8,
+   "rh_mean": 42.0,
+   "precip_mm": 0.0,
+   "tmax5_f": 86.6,
+   "tmean5_f": 71.6,
+   "rh5": 40.6,
+   "vpd5": 3.6,
+   "cloud5": 8.0,
+   "leafwet5": 8.0,
+   "soil_t7_f": 63.9,
+   "rain7_mm": 0.0,
+   "rain30_mm": 43.1,
+   "days_since_rain": 9,
+   "et0_7_mm": 27.1,
+   "tmax5_anom_f": 17.9,
+   "winter_rain_pct": null,
+   "kind": "forecast",
+   "normal_tmax_f": 68.8,
+   "normal_tmin_f": 54.1
+  },
+  "outlook": [
+   {
+    "date": "2026-11-11",
+    "level": "low",
+    "reason": "outside the aphid build-up season or the 65-80°F range; numbers usually decline from May-June"
+   },
+   {
+    "date": "2026-11-12",
+    "level": "low",
+    "reason": "outside the aphid build-up season or the 65-80°F range; numbers usually decline from May-June"
+   },
+   {
+    "date": "2026-11-13",
+    "level": "low",
+    "reason": "outside the aphid build-up season or the 65-80°F range; numbers usually decline from May-June"
+   },
+   {
+    "date": "2026-11-14",
+    "level": "low",
+    "reason": "outside the aphid build-up season or the 65-80°F range; numbers usually decline from May-June"
+   },
+   {
+    "date": "2026-11-15",
+    "level": "low",
+    "reason": "outside the aphid build-up season or the 65-80°F range; numbers usually decline from May-June"
+   },
+   {
+    "date": "2026-11-16",
+    "level": "low",
+    "reason": "outside the aphid build-up season or the 65-80°F range; numbers usually decline from May-June"
+   },
+   {
+    "date": "2026-11-17",
+    "level": "low",
+    "reason": "outside the aphid build-up season or the 65-80°F range; numbers usually decline from May-June"
+   }
+  ],
+  "outlook_summary": "Steady: about LOW for the next 7 days (forecast)."
+ },
+ "message": "Possible aphids: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it. Today's Aphids risk in Ventura: LOW — outside the aphid build-up season or the 65-80°F range; numbers usually decline from May-June."
+}

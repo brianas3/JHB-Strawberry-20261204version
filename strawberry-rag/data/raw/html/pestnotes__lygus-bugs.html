@@ -1,0 +1,611 @@
+<!-- INF10\startRequest.cfm -->
+
+<!-- page-view-home-and-landscape\index.cfm -->
+
+<!-- ck:5086 --><!-- rp:/home-and-landscape/lygus-bugs --><!-- isPA:false --> 
+
+<!-- // Debug: ~infVer:10.0.0~/home-and-landscape/lygus-bugs~ck:5086~sk:9~v:0~pk:HLS~pv:01~tn:uc-guide-2x8~tv:2025~tk:1~ -->
+
+<!-- INF10\header-v5.cfm -->
+
+
+
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	
+	
+	
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap" />
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700&amp;subset=latin,latin-ext" type="text/css" />
+	
+	
+	
+	<link rel="stylesheet" href="/assets_v7/styles/bootstrap-1.css" type="text/css" />
+	<link rel="icon" type="image/png" href="/assets_v7/images/favicon.ico" />
+			
+	
+	
+	
+	
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+	
+		<script src="https://unpkg.com/htmx.org@1.6.1"></script>
+	
+		<link href="/assets_v7/fontawesome7_1_0/css/fontawesome.min.css" rel="stylesheet">
+  		<link href="/assets_v7/fontawesome7_1_0/css/brands.min.css" rel="stylesheet">
+  		<link href="/assets_v7/fontawesome7_1_0/css/solid.min.css" rel="stylesheet">
+		<link href="/assets_v7/fontawesome7_1_0/css/regular.min.css" rel="stylesheet">
+	
+		<!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NPR7B4');</script>
+		<!-- End Google Tag Manager -->
+	
+	
+	
+
+	<script async src="https://cse.google.com/cse.js?cx=005318318591192111806:oa2cd9kjx8k"></script>
+
+	<style>	
+		.icon-bar {
+		position: fixed;
+		z-index: 500;
+		top: calc(100vh - (100vh - 40%));
+		right: 0;
+		left: calc(100vw - 105px);
+		width: 140px;
+		-webkit-transform: translateY(-50%);
+		-ms-transform: translateY(-50%);
+		transform: translateY(-50%);
+		transform: rotate(-90deg);
+		}
+
+		.icon-bar a {
+		display: block;
+		text-align: center;
+		padding: 14px;
+		transition: all 0.3s ease;
+		color: white !important;
+		font-size: 14px;
+		border-bottom: none;
+		}
+		
+		.icon-bar a:hover {
+		background-color: #000;
+		}
+		
+		.pdf {
+		background: #bb0000;
+		color: white;
+		}
+
+		.print {
+		background: #008EAA;
+		color: white;
+		}
+		
+		.feedback {
+		background: #008EAA;
+		color: white;
+		}
+
+		@media print { 
+			.icon-bar {
+				display: none !important;
+			}
+		}
+	</style>
+	
+	
+		
+	<title>Lygus Bugs / Home and Landscape / UC Statewide IPM Program (UC IPM)</title>
+</head>
+
+<body>
+	
+		<!-- Google Tag Manager (noscript) -->
+		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NPR7B4" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- End Google Tag Manager (noscript) -->
+	<!-- WWW03\Templates\WWW_headerNav_3_2023.cfm -->
+
+<div class="modal fade" id="notificationsModal" tabindex="-1" aria-labelledby="notificationsModal" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content" >
+            <div class="modal-header flex-wrap">
+                <div class="modal-title" id="notificationsModalLabel">Notifications</div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="notificationsModalContent">
+                Loading...
+
+            </div>
+            <div class="modal-footer d-block">
+                <button type="button" class="btn btn-text float-start" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<nav class="navbar navbar-expand-lg navbar-light shadow megamenu-nav" id="nav"  >
+    <div class="container-fluid">
+        
+            <a class="navbar-brand" href="/" onclick="_sz.push(['event', 'Mega Menu', 'Logo', 'UC IPM']);"><img src="/assets_v7/images/logo/header-logo-ipm.png" width="150px" alt="UC IPM logo"></a>
+            
+        <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-content" aria-label="mobile menu" onclick="_sz.push(['event', 'Mega Menu', 'Manage Pests', 'Collapsed']);">
+            <div class="hamburger-toggle">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </button>
+        <div class="collapse navbar-collapse" id="navbar-content">
+            <ul class="navbar-nav mr-auto mb-2 mb-lg-0">
+                <li class="nav-item dropdown dropdown-mega position-static">
+                    <a class="nav-link dropdown-toggle toggle-animation" href="#" data-bs-toggle="dropdown" data-bs-auto-close="outside" onclick="_sz.push(['event', 'Mega Menu', 'Manage Pests', '/page-view-home-and-landscape/index.cfm?requestPage=/home-and-landscape/lygus-bugs/']);">Manage
+                        Pests<i class="fas fa-chevron-down ms-1"></i></a>
+                    <div class="nav-dropdown dropdown-menu">
+                        <div class="mega-content">
+                            <div class="container-fluid">
+                                <div class="row">
+                                    <div class="col-lg-4 col-sm-12 col-md-12 mb-1 mt-1">
+                                        <p data-bs-toggle="collapse" href="#collapseExample-1" role="button" aria-expanded="false" aria-controls="collapseExample" class="toggle-animation mb-0 mt-3 mb-3 no-click">Home &amp; Landscape<i class="fas fa-chevron-down ms-1 d-inline d-lg-none"></i></p>
+                                        <div class="list-group collapse hidden-collapse" id="collapseExample-1">
+
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/" class="dropdown-item">Home, Garden, Turf and Landscape Pests</a>
+                                            <a href="https://ucanr.edu/blogs/UCIPMurbanpests/" class="dropdown-item">Blog</a>
+                                            <a href="https://ucanr.edu/site/urban-community-ipm-webinars" class="dropdown-item">Webinars</a>
+                                            <a href="https://ipm.ucanr.edu/IPMPROJECT/videolibrary.html" class="dropdown-item">Video</a>
+                                            
+                                            <a href="https://ipm.ucanr.edu/invasive-and-exotic-pests/" class="dropdown-item">Invasive and Exotic Pests</a>
+
+                                            <h6 class="dropdown-header mt-4">Tools</h6>
+                                            
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/" class="dropdown-item">Pesticide Active Ingredient Database</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/plant-problem-diagnostic-tool/" class="dropdown-item">Plant Problem Diagnostic Tool</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/seasonal-landscape-ipm-checklist/" class="dropdown-item">Seasonal Landscape IPM Checklist</a>
+                                            
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/wildlife-pest-identification/" class="dropdown-item">Wildlife Identification Tool</a>
+                                            <a href="https://ipm.ucanr.edu/natural-enemies/" class="dropdown-item">Natural Enemies Gallery</a>
+                                            <a href="https://ipm.ucanr.edu/PMG/weeds_intro.html" class="dropdown-item">Weed Gallery</a>
+                                            <h6 class="dropdown-header mt-4">Resources</h6>
+                                            
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/resources-for-landscape-professionals/" class="dropdown-item">Landscape Professionals</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/resources-for-multi-unit-housing-managers/" class="dropdown-item">Multi-unit Housing Managers</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/retail-nursery-and-garden-center-ipm-news/" class="dropdown-item">Retail Nurseries and Garden Centers</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/resources-for-schools-and-child-care-centers/" class="dropdown-item">Schools and Child Care Centers</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/resources-for-structural-pest-management-professionals/" class="dropdown-item">Structural Pest Management Professionals</a>
+                                            <a href="https://ipm.ucanr.edu/home-and-landscape/master-gardeners/" class="dropdown-item">UC Master Gardeners</a>
+                                            
+                                            
+                                            
+                                            
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4 col-sm-12 col-md-12 mb-1 mt-1">
+                                        <p data-bs-toggle="collapse" href="#collapseExample-2" role="button" aria-expanded="false" aria-controls="collapseExample" class="toggle-animation mb-0 mt-3 mb-3 no-click">Agriculture<i class="fas fa-chevron-down ms-1 d-inline d-lg-none"></i></p>
+                                        <div class="list-group collapse hidden-collapse" id="collapseExample-2">
+                                            <a href="https://ipm.ucanr.edu/agriculture/" class="dropdown-item">Pest Management Guidelines</a>
+                                            <a href="https://ipm.ucanr.edu/invasive-and-exotic-pests/" class="dropdown-item">Invasive and Exotic Pests</a>
+                                            <a href="https://ipm.ucanr.edu/GENERAL/pesticides.html" class="dropdown-item">Pesticide Information</a>
+                                            <h6 class="dropdown-header mt-4">Tools</h6>
+                                            <a href="https://ipm.ucanr.edu/bee-precaution-pesticide-ratings/" class="dropdown-item">Bee Precaution Pesticide Ratings</a>
+                                            <a href="https://ipm.ucanr.edu/agriculture/pest-manage/" class="dropdown-item">PestManage Decision Support Tool</a>
+                                            <a href="https://ipm.ucanr.edu/WEATHER/" class="dropdown-item">Weather, Models and Degree Days</a>
+                                            <span class="border-top"></span>
+                                            <h6 class="dropdown-header mt-4 mb-2">Resources</h6>
+                                            <a href="https://ipm.ucanr.edu/PMG/glossary.html" class="dropdown-item">Glossary</a>
+                                            <a href="https://ipm.ucanr.edu/mitigation/" class="dropdown-item">Mitigating Pesticides</a>
+                                            <a href="https://ipm.ucanr.edu/natural-enemies/" class="dropdown-item">Natural Enemies Gallery</a>
+                                            <a href="https://ipm.ucanr.edu/GENERAL/links.html" class="dropdown-item">Pest Management Sites</a>
+                                            <a href="https://ipm.ucanr.edu/PMG/weeds_intro.html" class="dropdown-item">Weed Gallery</a>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4 col-sm-12 col-md-12 mb-1 mt-1">
+                                        <p data-bs-toggle="collapse" href="#collapseExample-3" role="button" aria-expanded="false" aria-controls="collapseExample" class="toggle-animation mb-0 mt-3 mb-3 no-click">Natural Areas<i class="fas fa-chevron-down ms-1 d-inline d-lg-none"></i></p>
+                                        <div class="list-group collapse hidden-collapse" id="collapseExample-3">
+                                            <a href="https://ipm.ucanr.edu/natural-area-pests/" class="dropdown-item">Natural Area Pests</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="https://ipm.ucanr.edu/events/" onclick="_sz.push(['event', 'Mega Menu', 'Events and Trainings', '/page-view-home-and-landscape/index.cfm?requestPage=/home-and-landscape/lygus-bugs/']);">Events
+                        and Trainings</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="https://ipm.ucanr.edu/about/" aria-disabled="true" onclick="_sz.push(['event', 'Mega Menu', 'About', '/page-view-home-and-landscape/index.cfm?requestPage=/home-and-landscape/lygus-bugs/']);">About</a>
+                </li>
+            </ul>
+            <ul class="navbar-nav d-flex ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#searchModal" aria-disabled="true" onclick="_sz.push(['event', 'Mega Menu', 'Search', '/page-view-home-and-landscape/index.cfm?requestPage=/home-and-landscape/lygus-bugs/']);"><i class="fa-solid fa-magnifying-glass me-2"></i>Search</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="https://ipm.ucanr.edu/make-a-gift/" onclick="_sz.push(['event', 'Mega Menu', 'Donate', '/page-view-home-and-landscape/index.cfm?requestPage=/home-and-landscape/lygus-bugs/']);">Donate</a>
+                </li>
+                
+                
+                
+                
+                
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Account Settings Modal -->
+<div class="modal fade" id="accountSettingsModal" tabindex="-1" aria-labelledby="accountSettingsModalLabel" aria-hidden="true">
+	<div class="modal-dialog">
+		<div class="modal-content" >
+            <div class="modal-header" >
+                <div class="modal-title" id="accountSettingsModalLabel">Account Settings</div>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="accountSettingsModalBody">
+
+            </div>
+            <div class="modal-footer d-block">
+                <button type="button" class="btn btn-text float-start" data-bs-dismiss="modal" aria-label="Close">Close</button>
+                <button type="button" class="btn btn-primary float-end" hx-trigger="click" hx-post="htmx-INF-10-htmx-accountSettingsModalContent.cfm?submit=submit" hx-target="#accountSettingsModalBody" name="submit" value="submit" hx-include="[name='firstName'],[name='lastName']">
+                    Save
+                </button>
+            </div>
+		</div>
+	</div>
+</div>
+
+<script>
+    document.addEventListener('click', function (e) {
+        // Hamburger menu
+        if (e.target.classList.contains('hamburger-toggle')) {
+            e.target.children[0].classList.toggle('active');
+        }
+    })
+    var dropDownToggle = document.querySelectorAll('.toggle-animation');
+    dropDownToggle.forEach((dropdown) => {
+        dropdown.addEventListener('click', function () {
+            var icon = this.querySelector('.fas');
+            icon.classList.toggle('fa-chevron-down');
+            icon.classList.toggle('fa-chevron-up');
+        });
+    });
+    //change for medium and below
+    var adjustIconFloat = () => {
+        var breakpoint = 992;
+        var icons = document.querySelectorAll('.fa-chevron-down');
+        if (window.innerWidth <= breakpoint) {
+            icons.forEach(icon => {
+                icon.style.float = 'right';
+            });
+        } else {
+            icons.forEach(icon => {
+                icon.style.float = '';
+            });
+        }
+    }
+    window.addEventListener('resize', adjustIconFloat);
+    adjustIconFloat();
+</script>
+
+
+
+
+
+
+
+
+	
+
+	
+
+	<!-- Search Modal -->
+	<div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel" aria-hidden="true">
+		<div class="modal-dialog modal-xl modal-dialog-scrollable">
+			<div class="modal-content">
+				<div class="modal-header">
+					<p class="h1 modal-title fs-5" id="searchModalLabel">Search</p>
+					<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" onclick="_sz.push(['event', 'Search Modal', 'Button', 'X']);"></button>
+				</div>
+				<div class="modal-body">
+					<form class="row g-3" onsubmit="location.href = '#gsc.tab=0&gsc.q=' + document.getElementById('searchInput').value + '&gsc.sort='; return false;">
+						<div class="col">
+							<label for="searchInput" class="visually-hidden">search</label>
+							<input type="search" class="form-control" id="searchInput" placeholder="What's your pest problem?">
+						</div>
+						<div class="col-auto">
+							<button type="button" class="btn btn-primary" onclick="location.href = '#gsc.tab=0&gsc.q=' + document.getElementById('searchInput').value + '&gsc.sort='; _sz.push(['event', 'Search Modal', 'Button', 'Search']);">Search</button>
+						</div>
+					</form>
+					<div class="gcse-searchresults-only"></div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	
+
+<!-- HLS01\Templates\HLS_uc-guide-2x8_1_2025.cfm -->
+
+<!-- INF10\inf_contents-v10.cfm -->
+
+
+
+ 
+<main>
+    <div class="content-header-wrap urban">
+       <!-- INF10\inf_breadcrumb-v10.cfm -->
+
+
+
+<div class="breadcrumb-wrapper">
+	<div class="container">
+		<div class="row justify-content-center">
+			<div class="col-md-10 col-sm-12">
+				<nav aria-label="breadcrumb">
+					<ol class="breadcrumb">
+						<li class="breadcrumb-item"><a href="/">UC IPM</a></li><li class="breadcrumb-item"><a href="/home-and-landscape/">Home and Landscape</a></li>
+					</ol>
+				</nav>
+			</div>
+		</div>
+	</div>
+</div>
+
+       
+        <header>
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-sm-12">
+                        <p class="eyebrow">Home and Landscape</p>
+                        <h1>Lygus Bugs</h1>
+                        <div class="info">
+                            
+                            <ul>
+  <li><em>Lygus</em> species</li>
+</ul>
+                            
+                            
+                            
+                            
+                        </div>
+                        <div class="icons">
+                            
+            <a href="https://www.linkedin.com/shareArticle/?mini=true&url=https://ipm.ucanr.edu/home-and-landscape/lygus-bugs/" target="_blank" aria-label="Share on LinkedIn"><i class="fab fa-linkedin"></i></a>
+        
+            <a href="https://bsky.app/intent/compose?text=Learn%20about%20Lygus%20Bugs%20at%20UC%20IPM%2E%20https%3A%2F%2Fipm%2Eucanr%2Eedu%2Fhome%2Dand%2Dlandscape%2Flygus%2Dbugs%2F" target="_blank"  aria-label="Share on Bluesky"><i class="fa-brands fa-square-bluesky"></i></a>
+        
+            <a href="https://www.facebook.com/sharer/sharer.php?u=https://ipm.ucanr.edu/home-and-landscape/lygus-bugs/" target="_blank" aria-label="Share on Facebook"><i class="fab fa-facebook-square"></i></a>
+        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-2 col-md-2 d-none d-md-block">
+                <div class="position-sticky sticky-top" style="top:30px; z-index:0;">
+                    <nav id="navbar-example3" class="side-nav">
+                        <div class="h3 mb-3">On this page</div>
+                            
+                                    <a class="nav-link" href="#IDENTIFICATION_247_1">Identification</a>
+                                
+                                    <a class="nav-link" href="#LIFE_241_1">Life Cycle</a>
+                                
+                                    <a class="nav-link" href="#DAMAGE_51_1">Damage</a>
+                                
+                                    <a class="nav-link" href="#SOLUTIONS_593_1">Solutions</a>
+                                
+                                    <a class="nav-link" href="#REFERENCES_266_1">References</a>
+                                
+                            
+                    </nav>
+                </div>
+            </div>
+            <div class="col-md-8 col-lg-8 col-sm-12 content-body">
+                <span class="in-nav-mobile d-block d-md-none">
+                    <a class="heading" data-bs-toggle="collapse" href="#HeaderSection" aria-expanded="false" aria-controls="HeaderSection">On this page<i class="fas fa-chevron-down float-end"></i>
+                    </a>
+                    <ul class="collapse" id="HeaderSection">
+                        
+                                <li class="nav-item"><a href="#IDENTIFICATION_247_1">Identification</a></li>
+                            
+                                <li class="nav-item"><a href="#LIFE_241_1">Life Cycle</a></li>
+                            
+                                <li class="nav-item"><a href="#DAMAGE_51_1">Damage</a></li>
+                            
+                                <li class="nav-item"><a href="#SOLUTIONS_593_1">Solutions</a></li>
+                            
+                                <li class="nav-item"><a href="#REFERENCES_266_1">References</a></li>
+                            
+                        
+                    </ul>
+                </span>
+                
+                <div data-bs-spy="scroll" data-bs-target="#navbar-example3" data-bs-offset="0" tabindex="0">
+                    
+                                <!-- cot:1/cse:65/muc:1-->
+                                <p>Lygus bugs (plant bugs, family Miridae) suck and feed on buds, fruit, and young shoots of various plants. At least 19 <em>Lygus</em> species occur in California. The pest species are the pale legume bug (<em>Lygus elisus</em>), the tarnished plant bug (<em>L. lineolaris</em>), and the western tarnished plant bug (<em>L. hesperus</em>). Western tarnished plant bug is the most common pest species.</p> 
+                                        <h2 id="IDENTIFICATION_247_1">Identification</h2>
+                                    
+                                <!-- cot:1/cse:247/muc:1-->
+                                <p>Symptoms of lygus bug presence as described below under Damage are generally what is first noticed. Other true bugs (Heteroptera) such as <a href="/PMG/GARDEN/VEGES/PESTS/stinkbug.html">stink bugs</a> can cause similar or the same damage. This feeding injury does not become apparent until after tissue has grown, by which time the bugs are commonly no longer present. It may not be possible to determine the cause of plant injury unless the bugs were earlier observed feeding on the plant(s).</p>
+<p>Adult lygus bugs are 1/5 to 1/4 inch long. They are about one-half as wide and have a flattened upper side. <em>Lygus</em> species have a distinctive contrastingly colored triangle (<a href="/PMG/L/I-HM-LHES-KC.003.html">scutellum</a>) in the middle of the back where the wings attach. Individuals that overwintered are more dark, generally dark brown to reddish in comparison to individuals that matured from eggs laid during the current growing season.</p>
+<p><a href="/PMG/L/I-HM-LELI-AD.003.html"><strong>Pale legume bug</strong></a>, <em>L</em>. <em>elisus</em>, adults have a body that is pale green or yellowish green with black or dark brown. Their wings are translucent grayish, which can cause this species to appear gray depending on the extent to which the body is visible through the wings. Pale legume bug cunei (<a href="/PMG/L/I-HM-LHES-KC.003.html">cuneus</a>), are triangular-shaped areas near the end of the forewings, which blend with the coloration of surrounding body parts, unlike tarnished plant bug that has contrastingly colored cunei.</p>
+<p><strong>Tarnished plant bug</strong>, <em>L</em>. <em>lineolaris</em>, adults are mostly reddish brown with black, yellowish, and whitish. They have numerous black, reddish, and yellowish markings on the frons (between the eyes) and extensive black markings on the pronotum, unlike pale legume bug and western tarnished plant bug. Tarnished plant bugs have <a href="/PMG/L/I-HM-LHES-KC.003.html">cunei</a> that are pale or greenish with black tips that contrast with the rest of the body's coloration. This differs from the other two pest <em>Lygus</em> species where the coloration of cunei matches that of the surrounding body parts.</p> 
+                <img class="img-fluid-content shrink" src='/PMG/IMAGES/L/I-HM-LLIN-AD.008.jpg' alt='Adult resting on cotton leaf, 3X;  ; Tucson, AZ Credit: Jack Kelly Clark, UC IPM' title='Adult tarnished plant bug. Credit: Jack Kelly Clark, UC IPM'>
+                <figcaption class="figcaption-shrink">Adult tarnished plant bug. Credit: Jack Kelly Clark, UC IPM</figcaption>
+            
+                                    <!-- CSE:27/2 -->
+                                
+                                <!-- cot:1/cse:247/muc:3-->
+                                <p><a href="/PMG/L/I-HM-LHES-AD.019.html"><strong>Western tarnished plant bug</strong></a>, <em>L</em>. <em>hesperus</em>, adults are mostly yellowish to greenish brown with black and sometimes orange or red, but when the bug is at rest the abdomen can appear gray because it is viewed through the gray wings covering it. They have cunei that blend with the coloration of surrounding body parts, unlike tarnished plant bug that has contrastingly colored cunei.</p>
+<p><a href="/PMG/L/I-HM-LHES-EG.005.html">Eggs</a> of lygus bugs are creamy white to translucent, oblong to slightly curved, elongated, and flattened on one end. They are about 1/25 inch (1 mm) long and easily overlooked because they are laid in plant tissue with just the flat end projecting.</p>
+<p>First instars (nymphs) are whitish. Second through fourth instars are pale green and wingless. Fifth (last) instars have distinct wing pads and develop some coloration of the forthcoming adult, such as brownish. The last instar is about 1/6 inch long. Only an expert can identify the species of <em>Lygus</em> nymphs.</p>
+<h3>Lookalikes</h3>
+<p>Second through fifth <a href="/PMG/L/I-HM-LHES-NM.017.html">instars (nymphs) resemble green or yellowish aphids</a>. However these lygus bug instars have red-tipped antennae that are generally held forward, five black spots on top, and more motility; they are more active than aphids.</p>
+<p>Aphids that feed openly on plants are distinguished by antennae generally held backwards over the body and two rear-facing tubes (cornicles) apparent on top of the abdomen.</p>
+<p>Adults of lygus bugs resemble those of various other plant bugs (family Miridae) and bigeyed bugs (Geocoridae), including:</p>
+<ul>
+  <li><a href="/natural-enemies/bigeyed-bugs/">Bigeyed bugs</a>, <em>Geocoris</em> species      and other genera, are 1/8 to 1/4 inch long and beneficial predators that      can be discriminated from lygus bugs by <a href="/PMG/L/I-HM-LHES-KC.001.html">this illustration</a>.</li>
+  <li><a href="/PMG/N/I-HM-NLON-AD.001.html">Buckeye bug</a>, <em>Neurocolpus      longirostris</em>, is about 1/3 inch long, brownish to straw-colored, and      slightly hunched back. The base of antennae widen, <a href="https://bugguide.net/node/view/272454">brushlike or comblike</a>.</li>
+  <li><a href="/PMG/C/I-HM-CASP-AD.002.html">Calocoris bug</a>, <em>Closterotomus</em> <em>norvegicus</em>,      which is 1/4 to 1/3 inch long with a yellowish green head, thorax,      and <a href="/PMG/L/I-HM-LHES-KC.003.html">scutellum</a> and      a brown or green abdomen.</li>
+  <li><a href="/PMG/C/I-HM-CVER-AD.001.html">Mullein plant bug</a>, <em>Campylomma      verbasci</em>, is grayish to greenish brown and about 1/10 inch long with      blackish antenna tips, cunei, and leg spines.</li>
+  <li><a href="/PMG/P/I-HM-PCAL-AD.001.html">Proba bug</a>, <em>Proba      californica</em>, is 1/5 inch long and has a scutellum that is not      contrastingly colored or prominent.</li>
+  <li><a href="/PMG/P/I-HM-PVAC-AD.001.html">Psallus plant bug</a>, <em>Pygovepres</em> <em>vaccinicola</em>,      is 1/8 inch long and pale orange to reddish with whitish coloration. The      cunei are bicolored with a darker orange or more reddish tip.</li>
+</ul> 
+                                        <h2 id="LIFE_241_1">Life Cycle</h2>
+                                    
+                                <!-- cot:1/cse:241/muc:1-->
+                                <p>Lygus bugs overwinter as adults in plant debris on the ground, in protected places of woody hosts, and in uncultivated areas outside of gardens and landscapes. In late winter as temperatures rise, the adult females begin laying eggs on a wide range of plants, especially mustards. As herbaceous plants begin to dry up in uncultivated and unirrigated areas, the adult lygus bugs migrate to irrigated plants where they mate, feed, and lay eggs. Lygus bugs can have 6 to 10 overlapping generations per year.</p> 
+                <img class="img-fluid-content shrink" src='/PMG/IMAGES/L/I-HM-LHES-NM.013.jpg' alt='Nymphs on cotton leaf; ; Tucson, AZ Credit: Jack Kelly Clark, UC IPM' title='First instar (lower left), third instar (top), and fifth instar of western tarnished plant bug. Credit: Jack Kelly Clark, UC IPM'>
+                <figcaption class="figcaption-shrink">First instar (lower left), third instar (top), and fifth instar of western tarnished plant bug. Credit: Jack Kelly Clark, UC IPM</figcaption>
+            
+                                    <!-- CSE:27/2 -->
+                                
+                                        <h2 id="DAMAGE_51_1">Damage</h2>
+                                    
+                                <!-- cot:1/cse:51/muc:1-->
+                                <p>It is believed that the adult stage is chiefly responsible for damaging fruits and vegetables. Feeding damage begins in the spring when adults lay eggs and suck and feed on shoot tips. Later these shoot tips droop, wilt, and die. This can result in growth from lateral buds that appears bushy and distorted.</p>
+<p>When lygus bugs feed on fruit and vegetable buds, these commonly drop which reduces the potential yield amount. When lygus bugs feed on young fruits and vegetables, as these grow, they become at least slightly discolored and distorted around the feeding sites. The flesh underneath becomes discolored and pithy and fails to develop its mature color and flavor. When feeding on nearly ripe fruit and vegetables, the site of feeding becomes a <a href="/PMG/L/I-HM-LHES-CD.059.html">small, dead area</a> where a small cavity develops.</p>
+<p>Lygus bug damage is sporadic and does not occur every year. In general their abundance is highest after winters of higher rainfall. This causes more lush growth of unmanaged vegetation such as mustards and other weeds that support a higher abundance and survival of the bugs during the winter and spring.</p> 
+                <img class="img-fluid-content shrink" src='/PMG/IMAGES/L/I-HM-LHES-CD.054.jpg' alt='FRUIT DAMAGE Credit: Jack Kelly Clark, UC IPM' title='Lygus bug feeding when this strawberry was very small resulted in distorted growth. Credit: Jack Kelly Clark, UC IPM'>
+                <figcaption class="figcaption-shrink">Lygus bug feeding when this strawberry was very small resulted in distorted growth. Credit: Jack Kelly Clark, UC IPM</figcaption>
+            
+                                    <!-- CSE:27/2 -->
+                                
+                <img class="img-fluid-content shrink" src='/PMG/IMAGES/L/I-HM-LHES-CD.044.jpg' alt='Damaged fruit, early season, showing puncture wounds, . Credit: Jack Kelly Clark, UC IPM' title='Lygus bug feeding when these pears were young resulted in dead, crescent-shaped lesions. Credit: Jack Kelly Clark, UC IPM'>
+                <figcaption class="figcaption-shrink">Lygus bug feeding when these pears were young resulted in dead, crescent-shaped lesions. Credit: Jack Kelly Clark, UC IPM</figcaption>
+            
+                                    <!-- CSE:27/2 -->
+                                
+                                        <h2 id="SOLUTIONS_593_1">Solutions</h2>
+                                    
+                                <!-- cot:1/cse:593/muc:1-->
+                                <p>Lygus bugs are difficult to manage. When damage on plants can be recognized, the bugs themselves are commonly no longer present. Whether their feeding damage will become abundant or present at all is generally not predictable unless the bugs are observed feeding on those plants.</p>
+<p>Control broadleaved weeds that grow during the winter because many of these host lygus bugs that move to gardens and landscapes during later generations. Weed hosts include knotweed, lambsquarters, London rocket, mustards, redroot pigweed, shepherd’s-purse, and wild radish.</p>
+<p>Where lygus bug is believed to have been the cause of damage to vegetables during previous growing seasons, the bugs can be excluded with fine-mesh cloth or screening installed on hoops or otherwise held above plants so the bugs cannot feed and oviposit through the covering. No insecticides are recommended for control of lygus bugs in gardens and landscapes.</p>
+<p>Lygus bugs have many natural enemies that may help reduce their numbers under some circumstances. Predators include <a href="/natural-enemies/bigeyed-bugs/">bigeyed bugs</a> and <a href="/natural-enemies/damsel-bugs/">damsel bugs</a>, which attack eggs and nymphs. <a href="/natural-enemies/anaphes-egg-parasitoids/"><em>Anaphes iole</em></a> is a parasitic wasp that attacks lygus bug eggs.</p> 
+                <img class="img-fluid-content shrink" src='/PMG/IMAGES/L/I-HM-LHES-AI.001.jpg' alt='Anaphes iole laying egg in lygus egg Credit: Jack Kelly Clark, UC IPM' title='Parasitic wasp attacking a lygus bug egg. Credit: Jack Kelly Clark, UC IPM'>
+                <figcaption class="figcaption-shrink">Parasitic wasp attacking a lygus bug egg. Credit: Jack Kelly Clark, UC IPM</figcaption>
+            
+                                    <!-- CSE:27/2 -->
+                                
+                                            <div class="alert alert-warning mt-3">The pesticide information on this page may become out of date as products and active ingredients change or become unavailable. Some of the pesticides listed are only available for use by licensed pesticide applicators. No endorsements of named products are intended, nor is criticism implied of products not mentioned.</div>
+                                        
+                                        <h2 id="REFERENCES_266_1">References</h2>
+                                    
+                                <!-- cot:1/cse:266/muc:1-->
+                                <p>Adapted from <em>Pest Management Guidelines: Strawberry</em> and <a href="/IPMPROJECT/ADS/manual_gardenfarms.html"><em>Pests of the Garden and Small Farm: A Grower's Guide to Using Less Pesticide</em></a>, University of California Statewide Integrated Pest Management Program (UC IPM).</p> 
+                </div>
+            </div>
+        </div>
+</main>
+
+<!-- INF10\footer-v5.cfm -->
+
+<!-- # WWW03\Templates\WWW_footerNav_3_2023.cfm -->
+
+
+
+
+
+<footer class="footer-old">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-3 col-md-3 col-sm-6">
+        <h2 class="h3">Managing Pests</h2>
+        <ul class="footer-links-wrap">
+          <li><a href="/agriculture/">Agriculture</a></li>
+          <li><a href="/home-and-landscape/">Home and Landscape</a></li>
+          <li><a href="/natural-area-pests/">Natural Area Pests</a></li>
+          <li><a href="/GENERAL/pesticides.html">Pesticide Safety</a></li>
+          <li><a href="/invasive-and-exotic-pests/">Invasive and Exotic Pests</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-3 col-sm-6">
+        <h2 class="h3">About</h2>
+        <ul class="footer-links-wrap">
+          <li><a href="/about/">About UC IPM</a></li>
+          <li><a href="/highlights/">Annual Reports</a></li>
+          <li><a href="/strategic-plan/">UC IPM Strategic Plan</a></li>
+          <li><a href="/IPMPROJECT/programs.html">UC IPM Programs</a></li>
+          <li><a href="/what-is-ipm/">What is IPM?</a></li>
+          <li><a href="/whats-new/">What's New</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-3 col-sm-6">
+        <h2 class="h3">Resources</h2>
+        <ul class="footer-links-wrap">
+          <li><a href="/PMG/glossary.html">Glossary</a></li>
+          <li><a href="/GENERAL/links.html">Links</a></li>
+          <li><a href="/GENERAL/pesticides.html">Pesticide Information</a></li>
+          <li><a href="/IPMPROJECT/pubsmenu.html">Publications and Newsletter</a></li>
+          <li><a href="/IPMPROJECT/recursos-espanol.html"><span lang="es">Recursos en espa&ntilde;ol</span></a></li>
+          <li><a href="/IPMPROJECT/workshops.html">Trainings and Events</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-3 col-sm-6">
+        <h2 class="h3">Get In Touch</h2>
+        <ul class="footer-links-wrap">
+          <li><a href="mailto:ipm-webmaster@ucanr.edu?subject=RE: Lygus Bugs">Contact Us</a></li>
+          <li><a href="mailto:ipm-webmaster@ucanr.edu?subject=Feedback: Lygus Bugs">Feedback</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="footer-secondary">
+  <div class="container">
+    <div class="row">
+      <div class="col-12 footer-secondary-content-wrap">
+        <img src="/assets_v7/images/logo/anr.png" alt="UC IPM logo with an outline of the state of california in the back drop and the UC ANR logo below." width="500px" class="mt-3 mb-3">
+        <div>
+          <div class="footer-icons">
+            
+            <a href="https://www.linkedin.com/showcase/uc-integrated-pest-management/" aria-label="Follow UC IPM on Linkedin"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.youtube.com/user/UCIPM" aria-label="Follow UC IPM on Youtube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.instagram.com/ucipm/" aria-label="Follow UC IPM on Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/UCIPM/" aria-label="Follow UC IPM on Facebook"><i class="fab fa-facebook-square"></i></a>
+          </div>
+        </div>
+        <div class="footer-secondary-link-wrap" role="region" aria-label="UC IPM Home and Landscape specific social media options">
+          <span class="footer-secondary-bolded-text">Home and Landscape: </span><a href="https://www.instagram.com/ucipmurban/">Instagram</a> | <a href="https://www.facebook.com/ucipmurban/">Facebook</a></div>
+        <div class="footer-secondary-link-wrap" role="region" aria-label="Copyright, usage notices and other links.">
+          <a href="/GENERAL/copyright.html">Use Permissions and Citations</a>
+          |
+          <a href="/nondiscrimination-statements/">Nondiscrimination Statement</a>
+          |
+          <a href="/GENERAL/acknowledgments.html">Acknowledgements</a>
+          |
+          <a href="/accessibility/">Accessibility</a>
+          |
+          <a href="https://ucanr.edu/?privacyStatement">Privacy Statement</a>
+          |
+          <a href="/ADMIN/">Staff-Only Page</a>
+          
+          <p class="small fc-uc-dark-blue mt-5">&copy;1996&mdash;2026 Statewide IPM Program, Agriculture and Natural Resources, University of California Regents of the University of California unless otherwise noted.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+	<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js" integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+" crossorigin="anonymous"></script>
+
+
+<script async src="https://siteimproveanalytics.com/js/siteanalyze_8343.js"></script>
+
+
+
+</body>
+</html>

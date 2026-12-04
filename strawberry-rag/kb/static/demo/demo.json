@@ -1,0 +1,138 @@
+{
+ "_doc": "Demo photos for the test page (real test-split images of the vision block, plus one blurred copy made for the photo check). Licenses per photo; educational use.",
+ "photos": [
+  {
+   "slug": "spider-mite",
+   "file": "demo/spider-mite.jpg",
+   "caption": "Spider mites on a leaf",
+   "expect": "answered",
+   "label": "strawberry_spider_mite",
+   "image_id": "inat-101851797",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Torres, some rights reserved (CC BY-NC)",
+   "source": "https://www.inaturalist.org/observations/63462472",
+   "strawberry_context": false
+  },
+  {
+   "slug": "lygus",
+   "file": "demo/lygus.jpg",
+   "caption": "Lygus bug",
+   "expect": "answered",
+   "label": "strawberry_lygus_damage",
+   "image_id": "inat-140078001",
+   "license": "cc-by-nc",
+   "attribution": "(c) Aida, some rights reserved (CC BY-NC)",
+   "source": "https://www.inaturalist.org/observations/85163037",
+   "strawberry_context": false
+  },
+  {
+   "slug": "spittlebug-foam",
+   "file": "demo/spittlebug-foam.jpg",
+   "caption": "Spittle foam on a strawberry stem",
+   "expect": "answered",
+   "label": "strawberry_spittlebugs",
+   "image_id": "inat-450715424",
+   "license": "cc-by",
+   "attribution": "(c) craigphillips, some rights reserved (CC BY)",
+   "source": "https://www.inaturalist.org/observations/251847940",
+   "strawberry_context": true
+  },
+  {
+   "slug": "corn-earworm",
+   "file": "demo/corn-earworm.jpg",
+   "caption": "Caterpillar in strawberry fruit",
+   "expect": "answered",
+   "label": "strawberry_corn_earworm",
+   "image_id": "inat-2981165",
+   "license": "cc-by",
+   "attribution": "(c) Donald Hobern, some rights reserved (CC BY)",
+   "source": "http://www.inaturalist.org/observations/2653466",
+   "strawberry_context": true
+  },
+  {
+   "slug": "aphids",
+   "file": "demo/aphids.jpg",
+   "caption": "Aphids on a strawberry leaf",
+   "expect": "answered",
+   "label": "strawberry_aphids",
+   "image_id": "inat-102578559",
+   "license": "cc-by-nc",
+   "attribution": "(c) Konstantin Romanov, some rights reserved (CC BY-NC)",
+   "source": "https://www.inaturalist.org/observations/63867644",
+   "strawberry_context": true
+  },
+  {
+   "slug": "leaf-spot",
+   "file": "demo/leaf-spot.jpg",
+   "caption": "Leaf spot (a disease)",
+   "expect": "unknown_label",
+   "label": "strawberry_not_invertebrate",
+   "image_id": "afzaal-test-angular_leafspot354",
+   "license": "afzaal-kaggle-permission",
+   "attribution": "Afzaal, U.; Bhattarai, B.; Pandeya, Y.R.; Lee, J. An Instance Segmentation Model for Strawberry Diseases Based on Mask R-CNN. Sensors 2021, 21, 6565",
+   "source": "https://www.kaggle.com/datasets/usmanafzaal/strawberry-disease-detection-dataset",
+   "strawberry_context": false
+  },
+  {
+   "slug": "healthy",
+   "file": "demo/healthy.jpg",
+   "caption": "Strawberry plant, no pest visible",
+   "expect": "healthy",
+   "label": "strawberry_healthy",
+   "image_id": "inat-387874623",
+   "license": "cc-by",
+   "attribution": "(c) Stanislav Murashkin, some rights reserved (CC BY)",
+   "source": "https://www.inaturalist.org/observations/219154472",
+   "strawberry_context": false
+  },
+  {
+   "slug": "whitefly",
+   "file": "demo/whitefly.jpg",
+   "caption": "Whitefly (not on the 21-pest list)",
+   "expect": "unknown_label",
+   "label": "strawberry_whiteflies",
+   "image_id": "inat-107472233",
+   "license": "cc-by",
+   "attribution": "(c) Stephen Thorpe, some rights reserved (CC BY)",
+   "source": "https://www.inaturalist.org/observations/66637884",
+   "strawberry_context": false
+  },
+  {
+   "slug": "beneficial",
+   "file": "demo/beneficial.jpg",
+   "caption": "Possible beneficial insect",
+   "expect": "unknown_label",
+   "label": "strawberry_other_invertebrate",
+   "image_id": "inat-720187939",
+   "license": "cc-by",
+   "attribution": "(c) yelena_antipova, some rights reserved (CC BY)",
+   "source": "https://www.inaturalist.org/observations/392952822",
+   "strawberry_context": false
+  },
+  {
+   "slug": "unfamiliar",
+   "file": "demo/unfamiliar.jpg",
+   "caption": "Unusual photo",
+   "expect": "low_confidence",
+   "label": "strawberry_aphids",
+   "image_id": "inat-573280294",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sergio Ibarra, some rights reserved (CC BY-NC)",
+   "source": "https://www.inaturalist.org/observations/317266733",
+   "strawberry_context": false
+  },
+  {
+   "slug": "blurred",
+   "file": "demo/blurred.jpg",
+   "caption": "Blurred photo (a blurred copy, made for this check)",
+   "expect": "retake_photo",
+   "label": "strawberry_spider_mite",
+   "image_id": "synthetic-blur-of-inat-101851797",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Torres, some rights reserved (CC BY-NC); blurred copy",
+   "source": "https://www.inaturalist.org/observations/63462472",
+   "synthetic": true,
+   "strawberry_context": false
+  }
+ ]
+}

@@ -1,0 +1,4198 @@
+{
+  "evaluated_at": "2026-10-25T10:32:05+00:00",
+  "query_file": "eval/answer_queries.yaml",
+  "summary": {
+    "groq": {
+      "model": "openai/gpt-oss-120b",
+      "in_scope_answered": "27/28",
+      "in_scope_right_pest_cited": "27/28",
+      "in_scope_expected_category": "13/13",
+      "out_of_scope_declined": "10/10",
+      "llm_unavailable": 0,
+      "steps_kept": 117,
+      "steps_dropped_by_validator": 0,
+      "drop_rate": 0.0,
+      "latency_median_s": 1.4,
+      "latency_max_s": 2.11
+    }
+  },
+  "results": [
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "How can I tell if spider mites are on my strawberry plants?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": null,
+      "steps_kept": 4,
+      "steps_dropped": 0,
+      "latency_s": 1.39,
+      "wall_s": 15.1,
+      "summary": "Spider mites appear as tiny moving dots, often on the leaf undersides, and cause stippling, yellowing or bronzing of leaves. Check mid‑tier leaflets with a hand lens and count mites; five or more per leaflet early in the season signals a problem.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "Look for tiny moving dots on the undersides of leaves; adults are less than 1/20 inch long with eight legs and may be seen as stippling or white dots.",
+          "citations": [
+            "S5"
+          ]
+        },
+        {
+          "category": "damage",
+          "text": "Feeding creates yellow stippling, bronzing or brown drying of leaf tissue, and can reduce plant vigor and fruit size.",
+          "citations": [
+            "S3"
+          ]
+        },
+        {
+          "category": "monitoring",
+          "text": "During the first 4 months after transplant, randomly select 10 leaflets per acre (5 in larger fields) and examine the undersurface of mid‑tier leaflets with a hand lens to count mites.",
+          "citations": [
+            "S4"
+          ]
+        },
+        {
+          "category": "monitoring",
+          "text": "Record the average mites per leaflet; an average of five mites per mid‑tier leaflet is the economic threshold early in the season (10 mites for summer transplants, 15‑20 after harvest).",
+          "citations": [
+            "S4"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S3",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/",
+          "title": "Lewis Spider Mite",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "spider_mites",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7797,
+          "excerpt": "Spider mites, including the Lewis spider mite, feed on plant juices and cause a yellow stippling on the leaf surface. As the number of mites grows and feeding progresses, leaves turn yellowish brown before drying up and falling off. Feeding by Lewis spider mites on fruiting strawberries reduces plant vigor and fruit yield and size."
+        },
+        {
+          "id": "S4",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/",
+          "title": "Spider Mites",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Monitoring and Treatment Decisions",
+          "category": "monitoring",
+          "pest_group": "spider_mites",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.789,
+          "excerpt": "Vigorous plant growth during the first 4 months following fall transplant is a key factor in successful strawberry production. Monitor mid-tier leaves during this critical period when mite feeding is extremely damaging.\n\n- Randomly select 10 leaflets per acre in small fields and 5 leaflets per acre in larger fields. When using a mite-brushing machine, the leaves from each acre can be brushed as on"
+        },
+        {
+          "id": "S5",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+          "title": "Spider Mites",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Quick Tips",
+          "category": "overview",
+          "pest_group": "spider_mites",
+          "tier": "primary",
+          "updated": "2011-12",
+          "score": 0.7384,
+          "excerpt": "Spider mites are common pests of fruit trees, vegetables, berries, vines, houseplants, and ornamental plants. Mites are tiny and difficult to see.Although related to insects, mites are arachnids just like spiders and ticks. If leaves are stippled with white dots or have webbing, check the undersides to see if spider mites are present. Sprays of water, insecticidal oils, or insecticidal soaps can b"
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.39
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "supported": 3,
+          "partial": 1
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "Look for tiny moving dots on the undersides of leaves; adults are less than 1/20 inch long with eight legs and may be seen as stippling or white dots.",
+          "citations": [
+            "S5"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "damage",
+          "text": "Feeding creates yellow stippling, bronzing or brown drying of leaf tissue, and can reduce plant vigor and fruit size.",
+          "citations": [
+            "S3"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "monitoring",
+          "text": "During the first 4 months after transplant, randomly select 10 leaflets per acre (5 in larger fields) and examine the undersurface of mid‑tier leaflets with a hand lens to count mites.",
+          "citations": [
+            "S4"
+          ],
+          "support": "partial",
+          "support_note": "The cited text mentions examining mid-tier leaflets for mites but does not specify the exact number of leaflets to examine or the exact timing of the examination."
+        },
+        {
+          "category": "monitoring",
+          "text": "Record the average mites per leaflet; an average of five mites per mid‑tier leaflet is the economic threshold early in the season (10 mites for summer transplants, 15‑20 after harvest).",
+          "citations": [
+            "S4"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "What predatory mites can I release against twospotted spider mites?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": true,
+      "steps_kept": 5,
+      "steps_dropped": 0,
+      "latency_s": 1.63,
+      "wall_s": 6.3,
+      "summary": "You can release Phytoseiulus persimilis, Neoseiulus (Amblyseius) californicus, Neoseiulus fallacis, and Galendromus occidentalis as predatory mites for twospotted spider mite control. Release rates range from 2‑3 predators per plant when mite numbers are low to about 5 per plant at threshold, or 30,000‑100,000 per acre depending on infestation level.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "The commercially available predatory mites for spider mite control are Phytoseiulus persimilis, Neoseiulus (Amblyseius) californicus, Neoseiulus fallacis, and Galendromus occidentalis.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "Avoid dusty conditions and non‑selective insecticide sprays to keep natural predator populations healthy.",
+          "citations": [
+            "S3"
+          ]
+        },
+        {
+          "category": "biological_control",
+          "text": "When pest numbers are low, release an average of two to three predators per plant (about 30,000 per acre).",
+          "citations": [
+            "S4"
+          ]
+        },
+        {
+          "category": "biological_control",
+          "text": "When mite numbers reach the threshold, release about five predators per plant or make inundative releases exceeding 100,000 per acre.",
+          "citations": [
+            "S4"
+          ]
+        },
+        {
+          "category": "biological_control",
+          "text": "Phytoseiulus persimilis and Neoseiulus (Amblyseius) californicus are already established in many coastal strawberry fields and can maintain mite populations below thresholds.",
+          "citations": [
+            "S6"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/",
+          "title": "Spider Mites",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Biological Control",
+          "category": "biological_control",
+          "pest_group": "spider_mites",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.698,
+          "excerpt": "Predator mites commercially available for release:\n\n- Phytoseiulus persimilis\n- Neoseiulus (Amblyseius) californicus\n- Neoseiulus fallacis\n- Galendromus occidentalis\n\nOf the commercially available predatory mites, only the first three are commonly used for spider mite suppression, most frequently Phytoseiulus persimilis. P. persimilis is an aggressive feeder, multiplies and spreads rapidly, and is"
+        },
+        {
+          "id": "S3",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+          "title": "Spider Mites",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Management > Biological Control",
+          "category": "biological_control",
+          "pest_group": "spider_mites",
+          "tier": "primary",
+          "updated": "2011-12",
+          "score": 0.7164,
+          "excerpt": "Western flower thrips, Frankliniella occidentalis, can be an important predator on spider mite eggs and larvae, but this species will also inflict severe damage to plants if mites aren’t present on which to feed.\n\nThe purchase and release of predatory mites can be useful in establishing populations in large plantings or orchards, but the best results are obtained by creating favorable conditions f"
+        },
+        {
+          "id": "S4",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/",
+          "title": "Spider Mites",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Biological Control > Predatory Mite Releases",
+          "category": "biological_control",
+          "pest_group": "spider_mites",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.6933,
+          "excerpt": "- When pest numbers are low:\n  - Release of an average of two to three predators per plant.\n  - For more widespread infestations early in the season when spider mite numbers are low: make releases of about 30,000 per acre (about 1.5 predatory mite per plant) either as a single, large release or as three smaller releases of 10,000 per acre, depending on severity of weather conditions and spider mit"
+        },
+        {
+          "id": "S6",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/",
+          "title": "Spider Mites",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Biological Control > Predatory Mite Releases",
+          "category": "biological_control",
+          "pest_group": "spider_mites",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.6697,
+          "excerpt": "Phytoseiulus persimilis has become established in most coastal strawberry-growing areas, and naturally occurring populations often move into spider mite-infested fields on their own. Neoseiulus (Amblyseius) californicus has also been found to naturally infest strawberry plantations in some growing areas and can effectively maintain spider mite populations that are below threshold levels. Another p"
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.63
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "partial": 1,
+          "supported": 4
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "The commercially available predatory mites for spider mite control are Phytoseiulus persimilis, Neoseiulus (Amblyseius) californicus, Neoseiulus fallacis, and Galendromus occidentalis.",
+          "citations": [
+            "S1"
+          ],
+          "support": "partial",
+          "support_note": "The text lists the same four predatory mites but notes that only the first three are commonly used for spider mite suppression."
+        },
+        {
+          "category": "cultural_control",
+          "text": "Avoid dusty conditions and non‑selective insecticide sprays to keep natural predator populations healthy.",
+          "citations": [
+            "S3"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "biological_control",
+          "text": "When pest numbers are low, release an average of two to three predators per plant (about 30,000 per acre).",
+          "citations": [
+            "S4"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "biological_control",
+          "text": "When mite numbers reach the threshold, release about five predators per plant or make inundative releases exceeding 100,000 per acre.",
+          "citations": [
+            "S4"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "biological_control",
+          "text": "Phytoseiulus persimilis and Neoseiulus (Amblyseius) californicus are already established in many coastal strawberry fields and can maintain mite populations below thresholds.",
+          "citations": [
+            "S6"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "When should I spray for lygus bugs in strawberries?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": null,
+      "steps_kept": 8,
+      "steps_dropped": 0,
+      "latency_s": 1.81,
+      "wall_s": 32.2,
+      "summary": "Spray the first lygus bug treatment about 252 degree‑days after you first see overwintered adults in April (usually late May‑early June), a second spray about 799 degree‑days after the first nymphs appear in weeds (late June‑early July), and a third spray about 799 degree‑days after the first spray (early August).",
+      "steps": [
+        {
+          "category": "monitoring",
+          "text": "Watch for the first overwintered adult lygus bugs in the field after April (they usually appear in April).",
+          "citations": [
+            "S1"
+          ],
+          "support": "partial",
+          "support_note": "The text states that overwintered adults usually appear in April, but it does not specify watching for them after April."
+        },
+        {
+          "category": "chemical_control",
+          "text": "If thresholds are exceeded, apply the first spray 252 degree‑days from the date you find the first adult (generally late May to early June).",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "monitoring",
+          "text": "Track degree‑days using a 54 °F lower threshold to know when egg hatch and nymph peaks occur.",
+          "citations": [
+            "S6"
+          ],
+          "support": "partial",
+          "support_note": "The text mentions using degree-days to determine egg hatch and nymph peaks but does not specify a 54°F lower threshold."
+        },
+        {
+          "category": "chemical_control",
+          "text": "Apply the second treatment about 799 degree‑days after the first nymphs are found in weeds (typically late June‑early July).",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "chemical_control",
+          "text": "Apply the third treatment about 799 degree‑days after the first spray (generally early August).",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "monitoring",
+          "text": "Use beat‑sheet sampling: sample four 200‑ft rows per block, checking one plant every 20 ft; spray when one nymph is found in 20 plants sampled.",
+          "citations": [
+            "S6"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "cultural_control",
+          "text": "Control weed hosts in winter and early spring to reduce the need for sprays later.",
+          "citations": [
+            "S2",
+            "S3"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "biological_control",
+          "text": "Target sprays to early instar nymphs because registered insecticides are not very effective on adults.",
+          "citations": [
+            "S2",
+            "S6"
+          ],
+          "support": "supported"
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "title": "Lygus Bug (Western Tarnished Plant Bug)",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Monitoring and Treatment Decisions",
+          "category": "monitoring",
+          "pest_group": "lygus_bugs",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.8209,
+          "excerpt": "- The first migration is by the overwintered adults; it usually occurs in April. Not all fields will have damaging levels of lygus at this time.\n- If treatment thresholds are exceeded, apply the first spray 252 degree-days from the date you find the first adult in the field after April. This will generally be from late May to early June.\n- The second treatment period is at 799 degree-days (late Ju"
+        },
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "title": "Lygus Bug (Western Tarnished Plant Bug)",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management",
+          "category": "management",
+          "pest_group": "lygus_bugs",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.8247,
+          "excerpt": "To successfully manage lygus bug\n\n- Control weed hosts in winter.\n- Monitor for the appearance of lygus bug nymphs on weed hosts and adults on strawberries in spring.\n- Time insecticide sprays to control lygus bug nymphs before they cause significant damage. Sprays must be timed to kill the earliest instars of nymphs because registered insecticides are not very effective on adults.\n\nIt is importan"
+        },
+        {
+          "id": "S3",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "title": "Lygus Bug (Western Tarnished Plant Bug)",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Cultural Control",
+          "category": "cultural_control",
+          "pest_group": "lygus_bugs",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.8392,
+          "excerpt": "Controlling weeds along roadways, ditches, and field borders near strawberry fields to help prevent spring buildup of lygus bug numbers is fundamental to lygus bug management in strawberries. Overwintered lygus bugs lay eggs in weeds in January that hatch in March. Carry out weed control measures in March and early April while lygus bugs are still nymphs. Once adults are present on weeds, they wil"
+        },
+        {
+          "id": "S6",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "title": "Lygus Bug (Western Tarnished Plant Bug)",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Monitoring and Treatment Decisions",
+          "category": "monitoring",
+          "pest_group": "lygus_bugs",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.8149,
+          "excerpt": "- When a beat sheet (12-inch embroidery hoop with muslin or other device of similar size) is used:\n  - Divide the field into blocks and sample four 200-foot lengths of row in each block.\n  - Sample one plant every 20 feet of row by placing the beating tray under the plant and beating it with your hand.\n  - Apply sprays when one lygus nymph is found in 20 plants sampled.\n- Continue weekly monitorin"
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.81
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "unverified": 8
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "monitoring",
+          "text": "Watch for the first overwintered adult lygus bugs in the field after April (they usually appear in April).",
+          "citations": [
+            "S1"
+          ],
+          "support": "unverified",
+          "support_note": "The text states that overwintered adults usually appear in April, but it does not specify watching for them after April."
+        },
+        {
+          "category": "chemical_control",
+          "text": "If thresholds are exceeded, apply the first spray 252 degree‑days from the date you find the first adult (generally late May to early June).",
+          "citations": [
+            "S1"
+          ],
+          "support": "unverified"
+        },
+        {
+          "category": "monitoring",
+          "text": "Track degree‑days using a 54 °F lower threshold to know when egg hatch and nymph peaks occur.",
+          "citations": [
+            "S6"
+          ],
+          "support": "unverified",
+          "support_note": "The text mentions using degree-days to determine egg hatch and nymph peaks but does not specify a 54°F lower threshold."
+        },
+        {
+          "category": "chemical_control",
+          "text": "Apply the second treatment about 799 degree‑days after the first nymphs are found in weeds (typically late June‑early July).",
+          "citations": [
+            "S1"
+          ],
+          "support": "unverified"
+        },
+        {
+          "category": "chemical_control",
+          "text": "Apply the third treatment about 799 degree‑days after the first spray (generally early August).",
+          "citations": [
+            "S1"
+          ],
+          "support": "unverified"
+        },
+        {
+          "category": "monitoring",
+          "text": "Use beat‑sheet sampling: sample four 200‑ft rows per block, checking one plant every 20 ft; spray when one nymph is found in 20 plants sampled.",
+          "citations": [
+            "S6"
+          ],
+          "support": "unverified"
+        },
+        {
+          "category": "cultural_control",
+          "text": "Control weed hosts in winter and early spring to reduce the need for sprays later.",
+          "citations": [
+            "S2",
+            "S3"
+          ],
+          "support": "unverified"
+        },
+        {
+          "category": "biological_control",
+          "text": "Target sprays to early instar nymphs because registered insecticides are not very effective on adults.",
+          "citations": [
+            "S2",
+            "S6"
+          ],
+          "support": "unverified"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "How do weeds around the field affect lygus bug problems?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": true,
+      "steps_kept": 5,
+      "steps_dropped": 0,
+      "latency_s": 1.62,
+      "wall_s": 8.1,
+      "summary": "Weeds near strawberry fields provide overwintering sites and egg‑laying hosts for lygus bugs, leading to higher early‑season populations that can migrate into the crop. Managing those weeds reduces bug buildup and later migration.",
+      "steps": [
+        {
+          "category": "damage",
+          "text": "Weeds that grow during winter host lygus bugs, and higher weed abundance after rainy winters leads to more bugs that later move into strawberries.",
+          "citations": [
+            "S4"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "Control broad‑leaved weeds along roadways, ditches, and field borders to prevent spring buildup of lygus numbers.",
+          "citations": [
+            "S3"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "Mow or disc under cover crops, especially legumes, before they flower and while bugs are still nymphs to stop adult migration from weeds.",
+          "citations": [
+            "S3"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "Carry out weed control measures in March and early April while lygus bugs are still nymphs, before adults move into strawberries.",
+          "citations": [
+            "S3"
+          ]
+        },
+        {
+          "category": "monitoring",
+          "text": "Use degree‑days (lower threshold 54 °F) to predict when lygus eggs hatch and when bugs will migrate from weeds into strawberries.",
+          "citations": [
+            "S2"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "title": "Lygus Bug (Western Tarnished Plant Bug)",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Monitoring and Treatment Decisions",
+          "category": "monitoring",
+          "pest_group": "lygus_bugs",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.6974,
+          "excerpt": "- When a beat sheet (12-inch embroidery hoop with muslin or other device of similar size) is used:\n  - Divide the field into blocks and sample four 200-foot lengths of row in each block.\n  - Sample one plant every 20 feet of row by placing the beating tray under the plant and beating it with your hand.\n  - Apply sprays when one lygus nymph is found in 20 plants sampled.\n- Continue weekly monitorin"
+        },
+        {
+          "id": "S3",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+          "title": "Lygus Bug (Western Tarnished Plant Bug)",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Cultural Control",
+          "category": "cultural_control",
+          "pest_group": "lygus_bugs",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7144,
+          "excerpt": "Controlling weeds along roadways, ditches, and field borders near strawberry fields to help prevent spring buildup of lygus bug numbers is fundamental to lygus bug management in strawberries. Overwintered lygus bugs lay eggs in weeds in January that hatch in March. Carry out weed control measures in March and early April while lygus bugs are still nymphs. Once adults are present on weeds, they wil"
+        },
+        {
+          "id": "S4",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/lygus-bugs/",
+          "title": "Lygus Bugs",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "lygus_bugs",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.6855,
+          "excerpt": "It is believed that the adult stage is chiefly responsible for damaging fruits and vegetables. Feeding damage begins in the spring when adults lay eggs and suck and feed on shoot tips. Later these shoot tips droop, wilt, and die. This can result in growth from lateral buds that appears bushy and distorted.\n\nWhen lygus bugs feed on fruit and vegetable buds, these commonly drop which reduces the pot"
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.62
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "partial": 2,
+          "supported": 3
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "damage",
+          "text": "Weeds that grow during winter host lygus bugs, and higher weed abundance after rainy winters leads to more bugs that later move into strawberries.",
+          "citations": [
+            "S4"
+          ],
+          "support": "partial",
+          "support_note": "The text mentions that higher rainfall leads to more lygus bugs and lush growth of weeds, but it does not explicitly state that higher weed abundance after rainy winters leads to more bugs that later move into strawberries."
+        },
+        {
+          "category": "cultural_control",
+          "text": "Control broad‑leaved weeds along roadways, ditches, and field borders to prevent spring buildup of lygus numbers.",
+          "citations": [
+            "S3"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "cultural_control",
+          "text": "Mow or disc under cover crops, especially legumes, before they flower and while bugs are still nymphs to stop adult migration from weeds.",
+          "citations": [
+            "S3"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "cultural_control",
+          "text": "Carry out weed control measures in March and early April while lygus bugs are still nymphs, before adults move into strawberries.",
+          "citations": [
+            "S3"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "monitoring",
+          "text": "Use degree‑days (lower threshold 54 °F) to predict when lygus eggs hatch and when bugs will migrate from weeds into strawberries.",
+          "citations": [
+            "S2"
+          ],
+          "support": "partial",
+          "support_note": "The text mentions using degree-days to predict egg hatch and migration times, but it does not explicitly state using degree-days to predict when bugs will migrate from weeds into strawberries."
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "What damage do aphids cause on strawberry plants?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": true,
+      "steps_kept": 2,
+      "steps_dropped": 0,
+      "latency_s": 1.15,
+      "wall_s": 5.8,
+      "summary": "Aphids on strawberries mainly cause damage by depositing honeydew, which leads to sooty mold on fruit and makes the fruit unmarketable; they can also spread viruses that affect yields over time.",
+      "steps": [
+        {
+          "category": "damage",
+          "text": "Honeydew deposited by aphids promotes sooty mold growth on fruit, rendering it unmarketable as fresh fruit.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "damage",
+          "text": "Aphids can transmit viruses that cause significant economic losses in strawberries, especially in long‑term nursery production.",
+          "citations": [
+            "S1"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/aphids/",
+          "title": "Aphids",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "aphids",
+          "tier": "supplementary",
+          "updated": "2024-04",
+          "score": 0.81,
+          "excerpt": "Aphid numbers usually peak during late March in Central and Southern California and undergo a natural decline to economically insignificant levels during May and June. In high-elevation nurseries, numbers peak in mid- to late summer. Numbers may continue to increase to damaging levels when spring temperatures are moderate and humidity is high.\n\nIn California strawberry production fields, aphids ra"
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.15
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "supported": 2
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "damage",
+          "text": "Honeydew deposited by aphids promotes sooty mold growth on fruit, rendering it unmarketable as fresh fruit.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "damage",
+          "text": "Aphids can transmit viruses that cause significant economic losses in strawberries, especially in long‑term nursery production.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "Which natural enemies help control aphids?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": true,
+      "steps_kept": 6,
+      "steps_dropped": 0,
+      "latency_s": 1.49,
+      "wall_s": 7.1,
+      "summary": "Key natural enemies of aphids in strawberries include parasitic wasps, lady beetles, lacewing larvae, soldier beetles, syrphid fly larvae, and ants (which can protect aphids). Encourage these predators and manage ants to enhance control.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "Parasitic wasps lay eggs inside aphids, turning their skins crusty and golden brown (mummies).",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "identification",
+          "text": "Lady beetle adults and larvae feed on aphids.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "identification",
+          "text": "Lacewing larvae are predators of aphids.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "identification",
+          "text": "Soldier beetles consume aphids.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "identification",
+          "text": "Syrphid fly larvae (hoverfly larvae) feed on aphids.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "identification",
+          "text": "Ants can protect aphids from these natural enemies, so managing ants helps the predators work.",
+          "citations": [
+            "S2"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+          "title": "Aphids",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Management > Biological Control",
+          "category": "biological_control",
+          "pest_group": "aphids",
+          "tier": "primary",
+          "updated": "2013-07",
+          "score": 0.8121,
+          "excerpt": "Natural enemies can be very important for controlling aphids, especially in gardens not sprayed with broad-spectrum pesticides (e.g., organophosphates, carbamates, and pyrethroids) that kill natural enemy species as well as pests. Usually natural enemy populations don't appear in significant numbers until aphids begin to be numerous.\n\nAmong the most important natural enemies are various species of"
+        },
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/",
+          "title": "Aphids",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Quick Tips",
+          "category": "overview",
+          "pest_group": "aphids",
+          "tier": "primary",
+          "updated": "2013-07",
+          "score": 0.7477,
+          "excerpt": "Naturally occurring insect predators such as lady beetles and lacewings will visit plants when aphids are abundant. The larval, or immature stage, of these “natural enemies” most often feed on aphids. Ants protect aphids from natural enemies. Keep ants off plants to help beneficial insects do their job. Avoid the use of broad-spectrum insecticides that can be toxic to natural enemies and plant flo"
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.49
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "supported": 6
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "Parasitic wasps lay eggs inside aphids, turning their skins crusty and golden brown (mummies).",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "identification",
+          "text": "Lady beetle adults and larvae feed on aphids.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "identification",
+          "text": "Lacewing larvae are predators of aphids.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "identification",
+          "text": "Soldier beetles consume aphids.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "identification",
+          "text": "Syrphid fly larvae (hoverfly larvae) feed on aphids.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "identification",
+          "text": "Ants can protect aphids from these natural enemies, so managing ants helps the predators work.",
+          "citations": [
+            "S2"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "How do I keep slugs from damaging ripe strawberries?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": null,
+      "steps_kept": 5,
+      "steps_dropped": 0,
+      "latency_s": 1.23,
+      "wall_s": 5.9,
+      "summary": "Slugs damage ripe strawberries by making rough holes, so first look for silvery mucus trails to confirm their presence. Keep the field clean, use copper barriers, and apply metaldehyde bait in fall or spring when slugs are active.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "Look for rough holes in ripe strawberries and silvery mucus trails to confirm slug damage.",
+          "citations": [
+            "S1",
+            "S4"
+          ]
+        },
+        {
+          "category": "monitoring",
+          "text": "Apply baits during fall and spring when slugs are most mobile on the ground surface in search of food and mates.",
+          "citations": [
+            "S3"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "Clean up debris in fields to make them less hospitable to slugs.",
+          "citations": [
+            "S2"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "Put copper barriers around raised beds or planter boxes to keep snails and slugs from crawling in.",
+          "citations": [
+            "S5"
+          ]
+        },
+        {
+          "category": "chemical_control",
+          "text": "If damaging numbers of slugs are present, apply metaldehyde baits, noting that efficacy may be reduced by cool, wet weather.",
+          "citations": [
+            "S2",
+            "S3"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/slugs/",
+          "title": "Slugs",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "snails_and_slugs",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7855,
+          "excerpt": "Slugs feed on ripe fruit and produce rough holes that render the fruit unmarketable. These holes may be invaded by secondary pests such as sowbugs, earwigs, and small beetles. Slugs also feed on the leaves of strawberries, and the effects of the rasping feeding are ragged holes in the leaves."
+        },
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/slugs/",
+          "title": "Slugs",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management",
+          "category": "management",
+          "pest_group": "snails_and_slugs",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7838,
+          "excerpt": "Cleaning up debris in fields to make them less hospitable to slugs can help prevent large numbers of slugs from developing. If damaging numbers of slugs are present, baits can be applied."
+        },
+        {
+          "id": "S3",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/slugs/",
+          "title": "Slugs",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Treatment Decisions",
+          "category": "monitoring",
+          "pest_group": "snails_and_slugs",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7437,
+          "excerpt": "Apply baits during fall and spring when slugs are most mobile on the ground surface in search of food and mates. Adverse weather conditions keep the slugs, especially the juveniles, inactive and they do not consume enough bait. The efficacy of metaldehyde baits may also be reduced by cool, wet weather because slugs produce less mucus during these periods."
+        },
+        {
+          "id": "S4",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/",
+          "title": "Snails and Slugs",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "snails_and_slugs",
+          "tier": "primary",
+          "updated": "2018-03",
+          "score": 0.6783,
+          "excerpt": "Snails and slugs feed on a variety of living plants and on decaying plant matter. They create irregular holes with smooth edges on leaves and flowers by scraping with their rasp-like tongues. Small succulent plant parts are easily clipped by snail and slug feeding.\n\nBecause they prefer succulent foliage or flowers, snails and slugs are primarily pests of seedlings and herbaceous plants. They are a"
+        },
+        {
+          "id": "S5",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-strawberry/",
+          "title": "Cultural Tips for Growing Strawberry",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Bed Preparation",
+          "category": "overview",
+          "pest_group": "general",
+          "tier": "supplementary",
+          "updated": null,
+          "score": 0.7068,
+          "excerpt": "After the soil is prepared, make raised beds about 6 inches high and about 10 inches wide across the top if you are planting one row of strawberries, or 18 inches wide if you are planting two rows. Two rows of plants work well, and you can run a drip line down the middle of the bed between them. Orienting the beds in a north-south direction provides the best sunlight exposure for the plants. Make "
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.23
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "partial": 3,
+          "supported": 2
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "Look for rough holes in ripe strawberries and silvery mucus trails to confirm slug damage.",
+          "citations": [
+            "S1",
+            "S4"
+          ],
+          "support": "partial",
+          "support_note": "The text mentions rough holes and silvery mucus trails but does not explicitly confirm that these are used together to identify slug damage."
+        },
+        {
+          "category": "monitoring",
+          "text": "Apply baits during fall and spring when slugs are most mobile on the ground surface in search of food and mates.",
+          "citations": [
+            "S3"
+          ],
+          "support": "partial",
+          "support_note": "The text specifies applying baits during fall and spring but does not mention the exact timing of when slugs are most mobile on the ground surface."
+        },
+        {
+          "category": "cultural_control",
+          "text": "Clean up debris in fields to make them less hospitable to slugs.",
+          "citations": [
+            "S2"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "cultural_control",
+          "text": "Put copper barriers around raised beds or planter boxes to keep snails and slugs from crawling in.",
+          "citations": [
+            "S5"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "chemical_control",
+          "text": "If damaging numbers of slugs are present, apply metaldehyde baits, noting that efficacy may be reduced by cool, wet weather.",
+          "citations": [
+            "S2",
+            "S3"
+          ],
+          "support": "partial",
+          "support_note": "The text mentions applying metaldehyde baits if damaging numbers of slugs are present but does not specify the reduced efficacy due to cool, wet weather."
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "What is the treatment threshold for western flower thrips?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": true,
+      "steps_kept": 3,
+      "steps_dropped": 0,
+      "latency_s": 1.36,
+      "wall_s": 6.2,
+      "summary": "Treat western flower thrips only if you find about 10 thrips per blossom using the shake‑onto‑dark‑surface method; more thrips are found with the solvent‑soak method, so the threshold is higher for that sampling.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "Western flower thrips are slender insects about 0.03 inch (0.8 mm) long, with feathery wings and colors ranging from yellow to dark brown; nymphs are white or yellowish with small dark eyes.",
+          "citations": [
+            "S5"
+          ]
+        },
+        {
+          "category": "monitoring",
+          "text": "Consider spraying only if 10 thrips per blossom are found when flowers are shaken onto a flat dark‑colored surface and thrips are counted.",
+          "citations": [
+            "S2"
+          ]
+        },
+        {
+          "category": "monitoring",
+          "text": "A better way to sample thrips is to place randomly collected flower blossoms into a glass container with several drops of ethyl acetate or methyl isobutyl ketone (or cotton soaked with these chemicals), wait at least half an hour, then shake blossoms onto black paper and count; because more thrips will be found with this method, the treatment threshold is greater than that indicated for shaking flowers.",
+          "citations": [
+            "S2"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/western-flower-thrips/",
+          "title": "Western Flower Thrips",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Monitoring and Treatment Decisions",
+          "category": "monitoring",
+          "pest_group": "thrips",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.6947,
+          "excerpt": "Consider spraying only if 10 thrips per blossom are found when flowers are shaken onto a flat dark-colored surface and thrips are counted. A better way to sample thrips is to place randomly collected flower blossoms into a glass container with several drops of either ethyl acetate or methyl isobutyl ketone (or with a small amount of either of these chemicals soaked into cotton or other absorbent m"
+        },
+        {
+          "id": "S5",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/western-flower-thrips/",
+          "title": "Western Flower Thrips",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Description of the Pest",
+          "category": "identification",
+          "pest_group": "thrips",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.6968,
+          "excerpt": "Western flower thrips are slender, about 0.03 inch (0.8 mm) long insects when mature. Adults have feathery wings and vary from yellow to dark brown. Nymphs are white or yellowish with small dark eyes. In spring, there is an increase in the number of flower thrips on alfalfa, weeds, ice plant, and other vegetation and move from these hosts when they are cut, stop flowering, or dry up.\n\nStrawberry p"
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.36
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "supported": 2,
+          "partial": 1
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "Western flower thrips are slender insects about 0.03 inch (0.8 mm) long, with feathery wings and colors ranging from yellow to dark brown; nymphs are white or yellowish with small dark eyes.",
+          "citations": [
+            "S5"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "monitoring",
+          "text": "Consider spraying only if 10 thrips per blossom are found when flowers are shaken onto a flat dark‑colored surface and thrips are counted.",
+          "citations": [
+            "S2"
+          ],
+          "support": "partial",
+          "support_note": "The cited text states the threshold for spraying but adds additional information about a better sampling method and treatment threshold which is not included in the claim."
+        },
+        {
+          "category": "monitoring",
+          "text": "A better way to sample thrips is to place randomly collected flower blossoms into a glass container with several drops of ethyl acetate or methyl isobutyl ketone (or cotton soaked with these chemicals), wait at least half an hour, then shake blossoms onto black paper and count; because more thrips will be found with this method, the treatment threshold is greater than that indicated for shaking flowers.",
+          "citations": [
+            "S2"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "How do I monitor spotted-wing drosophila in my strawberry field?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": true,
+      "steps_kept": 5,
+      "steps_dropped": 0,
+      "latency_s": 1.52,
+      "wall_s": 6.1,
+      "summary": "Use baited traps to detect spotted‑wing drosophila early. Hang traps low, check them weekly, and confirm presence by the characteristic dark‑spotted flies in the liquid.",
+      "steps": [
+        {
+          "category": "monitoring",
+          "text": "Make a bait solution by mixing 12 oz water, 0.25 oz baker's yeast, and 4 teaspoons sugar; let it ferment for about a day.",
+          "citations": [
+            "S2"
+          ]
+        },
+        {
+          "category": "monitoring",
+          "text": "Transfer 3–4 fl oz of the fermented liquid to a 500‑ml low‑profile container (e.g., Nalgene bottle) with four or more 7/16‑inch holes drilled in the lid; place the trap below the canopy so flies enter through the holes and drown in the liquid.",
+          "citations": [
+            "S2"
+          ]
+        },
+        {
+          "category": "monitoring",
+          "text": "Alternatively, use a 1‑quart yogurt container with 10–16 holes (3/16‑inch) drilled in the lid, baited with 1–2 inches pure apple cider vinegar plus a drop of unscented dish soap; hang the trap in shade near berries before fruit ripens.",
+          "citations": [
+            "S3"
+          ]
+        },
+        {
+          "category": "monitoring",
+          "text": "Check the trap weekly for small flies with dark spots at the wing tips floating in the fluid; replace the vinegar‑soap bait each week.",
+          "citations": [
+            "S3"
+          ]
+        },
+        {
+          "category": "identification",
+          "text": "The flies you see in the trap are male spotted‑wing drosophila, confirming the pest is present in your field.",
+          "citations": [
+            "S3"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/spotted-wing-drosophila/",
+          "title": "Spotted-Wing Drosophila",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management",
+          "category": "management",
+          "pest_group": "spotted_wing_drosophila",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7657,
+          "excerpt": "Spotted-wing drosophila may be monitored with a variety of traps. In the berry production districts of the Central Coast of California, one of the most successful trapping methods has been a yeast-sugar-water mix in a jar or bottle trap. Beyond the capability to consistently trap spotted-wing drosophila, this mix is sufficiently clear to easily distinguish the flies, and it can be used for several"
+        },
+        {
+          "id": "S3",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spotted-wing-drosophila/",
+          "title": "Spotted-Wing Drosophila",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Management > Monitoring for SWD",
+          "category": "monitoring",
+          "pest_group": "spotted_wing_drosophila",
+          "tier": "primary",
+          "updated": "2011-08",
+          "score": 0.775,
+          "excerpt": "Remove and destroy infested fruit as you monitor. Stings are not readily visible on raspberries, blackberries, and strawberries, so it is difficult to detect an early infestation by monitoring the fruit for damage.\n\nYou also can use traps to detect and monitor SWD adults. Commercial fruit fly traps are available or you can make traps out of 1-quart plastic yogurt (or similar) containers that have "
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.52
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "supported": 4,
+          "partial": 1
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "monitoring",
+          "text": "Make a bait solution by mixing 12 oz water, 0.25 oz baker's yeast, and 4 teaspoons sugar; let it ferment for about a day.",
+          "citations": [
+            "S2"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "monitoring",
+          "text": "Transfer 3–4 fl oz of the fermented liquid to a 500‑ml low‑profile container (e.g., Nalgene bottle) with four or more 7/16‑inch holes drilled in the lid; place the trap below the canopy so flies enter through the holes and drown in the liquid.",
+          "citations": [
+            "S2"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "monitoring",
+          "text": "Alternatively, use a 1‑quart yogurt container with 10–16 holes (3/16‑inch) drilled in the lid, baited with 1–2 inches pure apple cider vinegar plus a drop of unscented dish soap; hang the trap in shade near berries before fruit ripens.",
+          "citations": [
+            "S3"
+          ],
+          "support": "partial",
+          "support_note": "The text describes a different trap setup using apple cider vinegar and dish soap, but does not specify the exact container size or hole dimensions given in the claim."
+        },
+        {
+          "category": "monitoring",
+          "text": "Check the trap weekly for small flies with dark spots at the wing tips floating in the fluid; replace the vinegar‑soap bait each week.",
+          "citations": [
+            "S3"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "identification",
+          "text": "The flies you see in the trap are male spotted‑wing drosophila, confirming the pest is present in your field.",
+          "citations": [
+            "S3"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "What damage does cyclamen mite cause to strawberries?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": true,
+      "steps_kept": 4,
+      "steps_dropped": 0,
+      "latency_s": 1.28,
+      "wall_s": 7.2,
+      "summary": "Cyclamen mites cause stunted, crinkled leaves that form a compact mass, dwarf fruit with visible seeds, and can even prevent fruit production. They also may wither flowers and cause overall plant stunting.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "Cyclamen mites are tiny, spider‑like mites that infest strawberry leaves, flowers and fruit, often becoming noticeable as the season progresses.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "damage",
+          "text": "Heavily infested leaves become severely stunted and crinkled, forming a compact leaf mass in the plant’s center.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "damage",
+          "text": "Feeding on flowers can cause them to wither and die.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "damage",
+          "text": "Fruit on infested plants is dwarfed, and the seeds stand out on the berry flesh; severe infestations can prevent fruit production.",
+          "citations": [
+            "S1"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/cyclamen-mite/",
+          "title": "Cyclamen Mite",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "cyclamen_and_broad_mites",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.8481,
+          "excerpt": "Cyclamen mites are primarily pests in fall-planted and second-year plantings, but they can be transplanted into first-year fields and the damage symptoms become apparent on leaves as the season progresses. Leaves heavily infested with cyclamen mites become severely stunted and crinkled, resulting in a compact leaf mass in the center of the plant. Feeding on flowers can cause them to wither and die"
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.28
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "partial": 1,
+          "supported": 3
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "Cyclamen mites are tiny, spider‑like mites that infest strawberry leaves, flowers and fruit, often becoming noticeable as the season progresses.",
+          "citations": [
+            "S1"
+          ],
+          "support": "partial",
+          "support_note": "The cited text does not explicitly state that cyclamen mites infest strawberry leaves, flowers, and fruit throughout the season, but it mentions damage symptoms becoming apparent on leaves as the season progresses."
+        },
+        {
+          "category": "damage",
+          "text": "Heavily infested leaves become severely stunted and crinkled, forming a compact leaf mass in the plant’s center.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "damage",
+          "text": "Feeding on flowers can cause them to wither and die.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "damage",
+          "text": "Fruit on infested plants is dwarfed, and the seeds stand out on the berry flesh; severe infestations can prevent fruit production.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "How can I manage cutworms in strawberries?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": null,
+      "steps_kept": 5,
+      "steps_dropped": 0,
+      "latency_s": 1.48,
+      "wall_s": 5.8,
+      "summary": "Cutworms are identified as large moths and robust larvae that hide at the plant base, and you can monitor edges and weed levels. Manage them by controlling weeds, using cultural practices, applying organic sprays like Bacillus thuringiensis or spinosad, and spot‑treating with insecticidal baits or foliar sprays when damage appears.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "The black cutworm, also called the greasy cutworm, is the primary cutworm pest of strawberries; adults are large brown or gray moths about 1.5 inches long, and mature larvae are robust, nearly 1.5 inches long, mottled brown or gray, and curl into a C‑shape when disturbed.",
+          "citations": [
+            "S4"
+          ]
+        },
+        {
+          "category": "monitoring",
+          "text": "Watch edges of fields to detect cutworm invasions and note any leaf or stem cutting evidence; there is no specific treatment threshold, so spot‑treat when damage is localized.",
+          "citations": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "Weed control is paramount; weedy fields attract more moths to lay eggs, and annual planting with thorough pruning of second‑year plantings reduces survival of overwintering larvae.",
+          "citations": [
+            "S3"
+          ]
+        },
+        {
+          "category": "organic_control",
+          "text": "Use sprays of Bacillus thuringiensis or the Entrust formulation of spinosad on organically certified strawberries.",
+          "citations": [
+            "S6"
+          ]
+        },
+        {
+          "category": "chemical_control",
+          "text": "If damage is occurring, use insecticidal baits or make spot treatments with foliar sprays, applying them late in the day or evening for best results.",
+          "citations": [
+            "S1",
+            "S2"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/cutworms/",
+          "title": "Cutworms",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management",
+          "category": "management",
+          "pest_group": "cutworms",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.8099,
+          "excerpt": "Watch edges of fields to detect cutworm invasions. Controlling weeds in and around the field is important to manage this pest. If damage is occurring, use insecticidal baits or make spot treatments."
+        },
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/cutworms/",
+          "title": "Cutworms",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Monitoring and Treatment Decisions",
+          "category": "monitoring",
+          "pest_group": "cutworms",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7926,
+          "excerpt": "There is no specific threshold for treating cutworms. Damage tends to be localized, so spot treating is recommended if using foliar sprays. For best results when applying foliar sprays, spray late in the day or evening. When using insecticidal baits, make applications immediately after weeding when evidence of substantial leaf or stem cutting is noted in order to prevent migration to the crop plan"
+        },
+        {
+          "id": "S3",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/cutworms/",
+          "title": "Cutworms",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Cultural Control",
+          "category": "cultural_control",
+          "pest_group": "cutworms",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.8208,
+          "excerpt": "Weed control is paramount to preventing a serious cutworm problem. Weedy fields tend to attract more moths to lay their eggs. Annual planting and thorough pruning of second-year plantings reduce survival of overwintering larvae."
+        },
+        {
+          "id": "S4",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/cutworms/",
+          "title": "Cutworms",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Description of the Pest",
+          "category": "identification",
+          "pest_group": "cutworms",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.8064,
+          "excerpt": "The black cutworm, also called the greasy cutworm, is the primary cutworm pest of strawberries in most growing areas, but other species occur in damaging numbers on occasion. Cutworm adults are large moths, usually brown or gray, about 1.5 inches long. Mature larvae are robust, nearly 1.5 inches long, and their smooth skin is either mottled brown or gray. Larvae tend to fall to the ground and curl"
+        },
+        {
+          "id": "S6",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/cutworms/",
+          "title": "Cutworms",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Organically Acceptable Methods",
+          "category": "organic_control",
+          "pest_group": "cutworms",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7558,
+          "excerpt": "Use cultural controls and sprays of Bacillus thuringiensis or the Entrust formulation of spinosad on organically certified strawberries."
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.48
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "partial": 4,
+          "supported": 1
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "The black cutworm, also called the greasy cutworm, is the primary cutworm pest of strawberries; adults are large brown or gray moths about 1.5 inches long, and mature larvae are robust, nearly 1.5 inches long, mottled brown or gray, and curl into a C‑shape when disturbed.",
+          "citations": [
+            "S4"
+          ],
+          "support": "partial",
+          "support_note": "The cited text does not specify the exact length of the larvae or mention the C-shape curling behavior."
+        },
+        {
+          "category": "monitoring",
+          "text": "Watch edges of fields to detect cutworm invasions and note any leaf or stem cutting evidence; there is no specific treatment threshold, so spot‑treat when damage is localized.",
+          "citations": [
+            "S1",
+            "S2"
+          ],
+          "support": "partial",
+          "support_note": "The cited text does not specify the exact treatment threshold but recommends spot treating when damage is localized."
+        },
+        {
+          "category": "cultural_control",
+          "text": "Weed control is paramount; weedy fields attract more moths to lay eggs, and annual planting with thorough pruning of second‑year plantings reduces survival of overwintering larvae.",
+          "citations": [
+            "S3"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "organic_control",
+          "text": "Use sprays of Bacillus thuringiensis or the Entrust formulation of spinosad on organically certified strawberries.",
+          "citations": [
+            "S6"
+          ],
+          "support": "partial",
+          "support_note": "The cited text mentions using cultural controls and specific sprays but does not explicitly state the use of sprays alone."
+        },
+        {
+          "category": "chemical_control",
+          "text": "If damage is occurring, use insecticidal baits or make spot treatments with foliar sprays, applying them late in the day or evening for best results.",
+          "citations": [
+            "S1",
+            "S2"
+          ],
+          "support": "partial",
+          "support_note": "The cited text recommends applying sprays late in the day or evening but does not specify the exact timing for baits."
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "What are garden symphylans and how do they hurt strawberry plants?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": null,
+      "steps_kept": 6,
+      "steps_dropped": 0,
+      "latency_s": 1.81,
+      "wall_s": 5.9,
+      "summary": "Garden symphylans are slender, white, non‑insect arthropods with 10‑12 pairs of legs that live in moist, organic soils. They feed on roots, slowing growth of seedlings and larger strawberry plants. You can detect them with bait traps and reduce them by flooding, soil disturbance, or fumigation before planting.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "Garden symphylans are slender and white, have 10 to 12 pairs of legs and a pair of antennae, and run rapidly when exposed to light.",
+          "citations": [
+            "S2"
+          ]
+        },
+        {
+          "category": "damage",
+          "text": "They feed on roots of many crops, including strawberries, retarding plant growth and may damage seedlings before or after emergence.",
+          "citations": [
+            "S1",
+            "S3"
+          ]
+        },
+        {
+          "category": "monitoring",
+          "text": "Detect symphylans with bait traps using carrots or potatoes cut longitudinally, placed in shallow moist holes and covered, checking after 2 to 5 days.",
+          "citations": [
+            "S5"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "In non‑fumigated fields, continuous flooding for 3 weeks in summer can reduce infestations.",
+          "citations": [
+            "S5"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "Vigorously disturbing dry soil with rototilling just prior to planting can abrade and reduce symphylan populations.",
+          "citations": [
+            "S6"
+          ]
+        },
+        {
+          "category": "chemical_control",
+          "text": "Soil fumigation for pathogen and weed seed control will also kill symphylans.",
+          "citations": [
+            "S5"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/garden-symphylans/",
+          "title": "Garden Symphylan",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "garden_symphylans",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.8241,
+          "excerpt": "Garden symphylans damage plants by feeding on roots, thus retarding plant growth. They damage the same area every season, so infestations spread slowly and are usually only a problem in fields that were not fumigated or if the fumigation was ineffective."
+        },
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/garden-symphylans/",
+          "title": "Garden Symphylan",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Description of the Pest",
+          "category": "identification",
+          "pest_group": "garden_symphylans",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7389,
+          "excerpt": "Garden symphylans are slender and white, they have 10 to 12 pairs of legs and a pair of antennae. They run rapidly when exposed to light. They occur mainly in moist soils with good structure and a high organic matter content and are often associated with debris from a previous crop that is not completely decomposed. They retreat to deeper soil levels during fallow periods and return to the root zo"
+        },
+        {
+          "id": "S3",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/garden-symphylans/",
+          "title": "Garden Symphylans",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "garden_symphylans",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.7067,
+          "excerpt": "Symphylans feed on roots of many crops and weeds. They may damage seedlings before or after emergence and may slow the growth of larger plants. They are associated primarily with moist, organically rich soil, and feed on decaying as well as living plant material."
+        },
+        {
+          "id": "S5",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/garden-symphylans/",
+          "title": "Garden Symphylan",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management",
+          "category": "management",
+          "pest_group": "garden_symphylans",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.703,
+          "excerpt": "Soil fumigation for pathogen and weed seed control will kill symphylans. In nonfumigated fields and fields with large amounts of crop residue from the previous crop, continuous flooding for 3 weeks in the summer helps to reduce infestations and discing in a crop of sorghum has been reported to reduce infestations in other crops. In organic fields, however, the best strategy is to avoid fields that"
+        },
+        {
+          "id": "S6",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/garden-symphylans/",
+          "title": "Garden Symphylans",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Solutions",
+          "category": "management",
+          "pest_group": "garden_symphylans",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.6165,
+          "excerpt": "Garden symphylans are difficult to manage. Flooding for 3 weeks can limit the problem in some situations if your soil will hold the water. Vigorously disturbing the soil when it is dry just prior to planting by rototilling may reduce populations through abrasion of the pest's soft body."
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.81
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "supported": 4,
+          "partial": 2
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "Garden symphylans are slender and white, have 10 to 12 pairs of legs and a pair of antennae, and run rapidly when exposed to light.",
+          "citations": [
+            "S2"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "damage",
+          "text": "They feed on roots of many crops, including strawberries, retarding plant growth and may damage seedlings before or after emergence.",
+          "citations": [
+            "S1",
+            "S3"
+          ],
+          "support": "partial",
+          "support_note": "The cited text states that symphylans feed on roots and damage seedlings but does not specifically mention strawberries."
+        },
+        {
+          "category": "monitoring",
+          "text": "Detect symphylans with bait traps using carrots or potatoes cut longitudinally, placed in shallow moist holes and covered, checking after 2 to 5 days.",
+          "citations": [
+            "S5"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "cultural_control",
+          "text": "In non‑fumigated fields, continuous flooding for 3 weeks in summer can reduce infestations.",
+          "citations": [
+            "S5"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "cultural_control",
+          "text": "Vigorously disturbing dry soil with rototilling just prior to planting can abrade and reduce symphylan populations.",
+          "citations": [
+            "S6"
+          ],
+          "support": "partial",
+          "support_note": "The cited text mentions reducing populations through abrasion but does not specify the condition of the soil being dry."
+        },
+        {
+          "category": "chemical_control",
+          "text": "Soil fumigation for pathogen and weed seed control will also kill symphylans.",
+          "citations": [
+            "S5"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "How do I control whiteflies on strawberries?",
+      "status": "not_found",
+      "expected_status": "answered",
+      "pest_ok": false,
+      "category_ok": null,
+      "steps_kept": 0,
+      "steps_dropped": 0,
+      "latency_s": null,
+      "wall_s": 0.0,
+      "summary": "Our knowledge base does not cover this question well enough to answer. Please ask an expert.",
+      "steps": [],
+      "cited": [],
+      "llm": null,
+      "attempts": null,
+      "correct_status": false
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "What can I do about leafrollers in strawberries?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": null,
+      "steps_kept": 6,
+      "steps_dropped": 0,
+      "latency_s": 1.83,
+      "wall_s": 29.2,
+      "summary": "Here is what the sources say.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "Leafroller caterpillars roll leaves, wiggle backward when disturbed and drop on a silken thread; moths rest with a bell-shaped outline.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "damage",
+          "text": "Larvae tie leaves together with white webbing, feed inside leaves and sometimes fruit, creating shallow holes and allowing secondary rot.",
+          "citations": [
+            "S2"
+          ],
+          "support": "partial",
+          "support_note": "The cited text mentions larvae tie leaves together with white webbing and feed inside leaves and fruit, but it does not explicitly state that they create shallow holes and allow secondary rot."
+        },
+        {
+          "category": "monitoring",
+          "text": "In spring, before harvest, examine plants for rolled leaves and webbing; if found, search nearby because they aggregate, and destroy infested fruit and larvae.",
+          "citations": [
+            "S4"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "cultural_control",
+          "text": "Remove accumulated trash and dead vegetation in spring, especially in summer plantings and second‑year fields, to limit overwintering leafroller populations.",
+          "citations": [
+            "S3",
+            "S6"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "organic_control",
+          "text": "Apply Bacillus thuringiensis or the Entrust spinosad formulation, repeating applications at close intervals and using lower water volumes; use mating‑disruption pheromone dispensers (200‑300 per acre) for light brown apple moth.",
+          "citations": [
+            "S6"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "chemical_control",
+          "text": "If needed, use directed sprays that penetrate the foliage canopy at sufficient volume to reach overlapping generations of leafrollers.",
+          "citations": [
+            "S4",
+            "S3"
+          ],
+          "support": "supported"
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/strawberry-leafrollers/",
+          "title": "Strawberry Leafrollers",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "",
+          "category": "overview",
+          "pest_group": "leafrollers",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.7332,
+          "excerpt": "Several species of caterpillars roll leaves in strawberries. They vary in time of appearance, head capsule color, and location in the state. Frequently the caterpillars wiggle backward vigorously when disturbed and drop from the leaf suspended by a silken thread. Moths have a bell-shaped outline when at rest."
+        },
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/",
+          "title": "Leafrollers",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "leafrollers",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7874,
+          "excerpt": "Most leafroller larvae, including the light brown apple moth, tie one or more strawberry leaves together with white webbing to create shelters. Larvae can also create shelters by folding leaves or the sepals of the calyx to fruit and may feed from these sheltered areas on the surface or internal tissues of fruit.\n\nEarly in the season, the garden tortrix serves a valuable function in breaking down "
+        },
+        {
+          "id": "S3",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/",
+          "title": "Leafrollers",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management",
+          "category": "management",
+          "pest_group": "leafrollers",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7644,
+          "excerpt": "In areas with a chronic tortrix problem, it may be feasible to remove accumulated trash in spring around the plants to limit the potential for a large increase in leafroller numbers. This is especially important in summer plantings and second year fields where it is more likely for leafrollers to be present.\n\nBecause it is difficult to distinguish the light brown apple moth larvae from other leafr"
+        },
+        {
+          "id": "S4",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/",
+          "title": "Leafrollers",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Monitoring and Treatment Decisions",
+          "category": "monitoring",
+          "pest_group": "leafrollers",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7637,
+          "excerpt": "There are several ways to monitor for leafrollers, including the light brown apple moth.\n\nIn the spring, before the commencement of harvest, begin monitoring by examining plants for larvae. Leaf rolls made by larvae are not hard to find and tend to consist of one or more (usually mid-aged) strawberry leaves webbed together. If a leafroller or the concomitant webbing is detected, it is recommended "
+        },
+        {
+          "id": "S6",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/leafrollers/",
+          "title": "Leafrollers",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Organically Acceptable Methods",
+          "category": "organic_control",
+          "pest_group": "leafrollers",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7586,
+          "excerpt": "Remove dead vegetation from strawberry fields to reduce overwintering populations. Use sprays of Bacillus thuringiensis and the Entrust formulation of spinosad on organically certified strawberries. Sprays of Bacillus thuringiensis can be more effective if applied multiple times at close intervals, because it exposes survivors of previous applications to another dose of this insecticide. Additiona"
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.83
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "supported": 4,
+          "partial": 2
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "Leafroller caterpillars roll leaves, wiggle backward when disturbed and drop on a silken thread; moths rest with a bell-shaped outline.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "damage",
+          "text": "Larvae tie leaves together with white webbing, feed inside leaves and sometimes fruit, creating shallow holes and allowing secondary rot.",
+          "citations": [
+            "S2"
+          ],
+          "support": "partial",
+          "support_note": "The cited text mentions larvae tie leaves together with white webbing and feed inside leaves and fruit, but it does not explicitly state that they create shallow holes and allow secondary rot."
+        },
+        {
+          "category": "monitoring",
+          "text": "In spring, before harvest, examine plants for rolled leaves and webbing; if found, search nearby because they aggregate, and destroy infested fruit and larvae.",
+          "citations": [
+            "S4"
+          ],
+          "support": "partial",
+          "support_note": "The cited text suggests examining plants for rolled leaves and webbing and searching nearby if found, but it does not specify the exact timing of spring before harvest or the exact method of destroying infested fruit and larvae."
+        },
+        {
+          "category": "cultural_control",
+          "text": "Remove accumulated trash and dead vegetation in spring, especially in summer plantings and second‑year fields, to limit overwintering leafroller populations.",
+          "citations": [
+            "S3",
+            "S6"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "organic_control",
+          "text": "Apply Bacillus thuringiensis or the Entrust spinosad formulation, repeating applications at close intervals and using lower water volumes; use mating‑disruption pheromone dispensers (200‑300 per acre) for light brown apple moth.",
+          "citations": [
+            "S6"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "chemical_control",
+          "text": "If needed, use directed sprays that penetrate the foliage canopy at sufficient volume to reach overlapping generations of leafrollers.",
+          "citations": [
+            "S4",
+            "S3"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "How do earwigs damage strawberry fruit?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": true,
+      "steps_kept": 3,
+      "steps_dropped": 0,
+      "latency_s": 1.57,
+      "wall_s": 5.6,
+      "summary": "Earwigs make small deep holes in strawberry fruit that lack slime trails, and they can also chew holes in the fruit surface. You can confirm earwig activity by night‑time scouting with a flashlight.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "Earwig damage appears as small deep holes in the fruit, which can be distinguished from slug damage by the absence of slime trails.",
+          "citations": [
+            "S2"
+          ]
+        },
+        {
+          "category": "identification",
+          "text": "Earwigs may also chew irregular holes or shallow gouges around the fruit surface, similar to damage on other soft fruits.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "monitoring",
+          "text": "To confirm earwigs are causing the damage, go out at night with a flashlight and observe the pests feeding on the fruit.",
+          "citations": [
+            "S1"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/earwigs/",
+          "title": "Earwigs",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "earwigs",
+          "tier": "primary",
+          "updated": "2012-10",
+          "score": 0.8184,
+          "excerpt": "Leaves on older plants, including fruit trees, have numerous irregular holes or are chewed around the edges. This damage may resemble that caused by caterpillars. Look for webbing, frass (excrement), or pupae that would indicate the presence of caterpillars.\n\nEarwigs may attack soft fruit such as apricots, strawberries, raspberries, or blackberries but don’t harm hard fruit such as apples. On ston"
+        },
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/european-earwig/",
+          "title": "European Earwig",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "earwigs",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.8187,
+          "excerpt": "Earwig feeding results in small deep holes in the fruit that can only be distinguished from slug damage by the absence of slime. They will also inhabit cat-faced or open-ended fruit."
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.57
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "supported": 2,
+          "partial": 1
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "Earwig damage appears as small deep holes in the fruit, which can be distinguished from slug damage by the absence of slime trails.",
+          "citations": [
+            "S2"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "identification",
+          "text": "Earwigs may also chew irregular holes or shallow gouges around the fruit surface, similar to damage on other soft fruits.",
+          "citations": [
+            "S1"
+          ],
+          "support": "partial",
+          "support_note": "The cited text mentions that earwigs can cause substantial damage to soft fruit, including strawberries, but does not specify that they chew irregular holes or shallow gouges around the fruit surface similar to other soft fruits."
+        },
+        {
+          "category": "monitoring",
+          "text": "To confirm earwigs are causing the damage, go out at night with a flashlight and observe the pests feeding on the fruit.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "How do root weevils damage strawberry plants?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": null,
+      "steps_kept": 3,
+      "steps_dropped": 0,
+      "latency_s": 1.27,
+      "wall_s": 7.6,
+      "summary": "Root weevil larvae feed on strawberry roots, destroying small rootlets and chewing the bark and cortex of larger roots, which quickly causes wilting and stunting. Adults may chew leaf edges but this is not the main damage to the plant.",
+      "steps": [
+        {
+          "category": "damage",
+          "text": "Larvae of root weevils feed on strawberry roots, completely devouring small rootlets and destroying the bark and cortex of larger roots, leading to wilting because the roots can no longer supply moisture to the leaves.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "damage",
+          "text": "Adult root weevils feed on foliage, removing large scallops from leaf edges, which indicates their presence but is not economically damaging to the plants.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "damage",
+          "text": "The primary threat to plant health comes from the larvae, which entirely consume small roots and chew the bark and cortex of larger roots, causing water stress, wilting, fading foliage, and plant death.",
+          "citations": [
+            "S4"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/",
+          "title": "Root Beetles",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "root_weevils_and_beetles",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.8138,
+          "excerpt": "Larvae of all of these beetles feed on the roots of strawberry plants and can completely devour small rootlets and destroy the bark and cortex of larger roots. Soon after feeding begins, plants wilt because the roots can no longer provide moisture for leaves. Hoplia larvae will severely stunt and eventually kill infested plants. It is not uncommon to find beetle larvae that have penetrated into th"
+        },
+        {
+          "id": "S4",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/weevils/",
+          "title": "Weevils",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "root_weevils_and_beetles",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.7241,
+          "excerpt": "Damage varies greatly according to the species of weevil. Adults of many species chew foliage of the same plant species where the larvae feed. Adult chewing commonly occurs along the leaf edges and appears as irregular notches.\n\nAdult agave and yucca weevils make small punctures in hosts and feed on the exuding sap. Rose curculio weevils chew holes in flower buds, which can cause the rose buds to "
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.27
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "partial": 2,
+          "supported": 1
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "damage",
+          "text": "Larvae of root weevils feed on strawberry roots, completely devouring small rootlets and destroying the bark and cortex of larger roots, leading to wilting because the roots can no longer supply moisture to the leaves.",
+          "citations": [
+            "S1"
+          ],
+          "support": "partial",
+          "support_note": "The cited text does not mention wilting due to the inability to supply moisture to leaves as a direct result of larvae feeding, but it does state that plants wilt soon after feeding begins."
+        },
+        {
+          "category": "damage",
+          "text": "Adult root weevils feed on foliage, removing large scallops from leaf edges, which indicates their presence but is not economically damaging to the plants.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "damage",
+          "text": "The primary threat to plant health comes from the larvae, which entirely consume small roots and chew the bark and cortex of larger roots, causing water stress, wilting, fading foliage, and plant death.",
+          "citations": [
+            "S4"
+          ],
+          "support": "partial",
+          "support_note": "The cited text states that the larvae entirely consume small roots and chew the bark and cortex of larger roots, causing damage that threatens plant health and survival, but it does not explicitly mention fading foliage and does not…"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "How should I manage corn earworm on strawberries?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": null,
+      "steps_kept": 6,
+      "steps_dropped": 0,
+      "latency_s": 1.7,
+      "wall_s": 5.2,
+      "summary": "Corn earworm larvae burrow into strawberry fruit, so watch for entry holes and shrunken fruit. Monitor moths with pheromone traps and check for eggs; if unparasitized eggs appear, consider treatment. Use early‑maturing corn as a trap crop, and apply organic‑approved spinosad (Entrust) or Bacillus thuringiensis, reserving chemical spinosad applications when needed.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "Larvae burrow into fruit, creating unseen entry holes; mature damage appears as shrunken fruit with brown patches and a single 7 mm or larger larva per 44 lb of fruit triggers downgrading.",
+          "citations": [
+            "S3"
+          ]
+        },
+        {
+          "category": "monitoring",
+          "text": "Use Texas‑style Heliothis pheromone traps beginning in late February–early March and begin egg surveys when 10+ adults are trapped in a week; if unparasitized eggs are found, consider spraying.",
+          "citations": [
+            "S5"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "Plant early‑maturing sweet corn at field edges as a trap crop so female moths lay eggs on corn silk; synchronize silking with strawberry fruit susceptibility and remove corn after silking to destroy larvae.",
+          "citations": [
+            "S2"
+          ]
+        },
+        {
+          "category": "biological_control",
+          "text": "Apply Bacillus thuringiensis sprays on organically certified strawberries to target early larvae.",
+          "citations": [
+            "S6"
+          ]
+        },
+        {
+          "category": "organic_control",
+          "text": "Use the Entrust formulation of spinosad on organically certified strawberries as a biologically based spray.",
+          "citations": [
+            "S6"
+          ]
+        },
+        {
+          "category": "chemical_control",
+          "text": "Apply spinosad (Entrust) at 1.25–2 oz/acre (REI 4 h, PHI 1 day); rotate after two applications and avoid bee exposure.",
+          "citations": [
+            "S4"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/",
+          "title": "Corn Earworm",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Cultural Control",
+          "category": "cultural_control",
+          "pest_group": "corn_earworm",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7801,
+          "excerpt": "Planting early maturing sweet corn cultivars at the edges of strawberry fields as \"trap crops\" may reduce strawberry contamination by the corn earworm. Female moths strongly prefer to lay eggs on corn silk, so silking must coincide with the period of strawberry fruit susceptibility. Planting corn at different times may be necessary to extend the period when the corn is silking, and the corn must b"
+        },
+        {
+          "id": "S3",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/",
+          "title": "Corn Earworm",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "corn_earworm",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.8222,
+          "excerpt": "Corn earworms damage strawberries by burrowing into fruit. Although there are several generations each season, only larvae of the overwintering generation attack Southern California strawberries in spring. Entrance holes made by early instar larvae are not visible, and the fruit must be cut to determine their presence. Larvae typically feed in the air pocket at the fruit's center; mature fruit con"
+        },
+        {
+          "id": "S4",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/",
+          "title": "Corn Earworm",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Monitoring and Treatment Decisions",
+          "category": "chemical_control",
+          "pest_group": "corn_earworm",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7424,
+          "excerpt": "Treatment option C: SPINOSAD\n- Example trade name: Entrust)#; Amount per acre: 1.25–2 oz; REI‡ (hours): 4; PHI‡ (days): 1\n- Example trade name: Success; Amount per acre: 4–6 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5\nComments: Most effective against younger larvae. Rotate to an insecticide with a different mode of action after two successive applications. Maintaining proper pH "
+        },
+        {
+          "id": "S5",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/",
+          "title": "Corn Earworm",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Monitoring and Treatment Decisions",
+          "category": "monitoring",
+          "pest_group": "corn_earworm",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7628,
+          "excerpt": "Monitor the first generation of this pest in South Coast strawberries.\n\n- Use Texas-style Heliothis pheromone traps to monitor emergence and flight activity of moths beginning in late February and early March.\n- Begin surveying strawberries or trap crops for eggs when 10 or more adults are trapped in a period of 1 week.\n- If unparasitized eggs are found in the strawberry field, consider spraying.\n"
+        },
+        {
+          "id": "S6",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/corn-earworm/",
+          "title": "Corn Earworm",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Organically Acceptable Methods",
+          "category": "organic_control",
+          "pest_group": "corn_earworm",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7227,
+          "excerpt": "Use biological and cultural control methods and sprays of the Entrust formulation of spinosad and Bacillus thuringiensis on organically certified strawberries."
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.7
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "supported": 4,
+          "partial": 2
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "Larvae burrow into fruit, creating unseen entry holes; mature damage appears as shrunken fruit with brown patches and a single 7 mm or larger larva per 44 lb of fruit triggers downgrading.",
+          "citations": [
+            "S3"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "monitoring",
+          "text": "Use Texas‑style Heliothis pheromone traps beginning in late February–early March and begin egg surveys when 10+ adults are trapped in a week; if unparasitized eggs are found, consider spraying.",
+          "citations": [
+            "S5"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "cultural_control",
+          "text": "Plant early‑maturing sweet corn at field edges as a trap crop so female moths lay eggs on corn silk; synchronize silking with strawberry fruit susceptibility and remove corn after silking to destroy larvae.",
+          "citations": [
+            "S2"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "biological_control",
+          "text": "Apply Bacillus thuringiensis sprays on organically certified strawberries to target early larvae.",
+          "citations": [
+            "S6"
+          ],
+          "support": "partial",
+          "support_note": "The cited text mentions using Bacillus thuringiensis sprays on organically certified strawberries, but does not specify targeting early larvae."
+        },
+        {
+          "category": "organic_control",
+          "text": "Use the Entrust formulation of spinosad on organically certified strawberries as a biologically based spray.",
+          "citations": [
+            "S6"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "chemical_control",
+          "text": "Apply spinosad (Entrust) at 1.25–2 oz/acre (REI 4 h, PHI 1 day); rotate after two applications and avoid bee exposure.",
+          "citations": [
+            "S4"
+          ],
+          "support": "partial",
+          "support_note": "The cited text provides the application details for spinosad (Entrust) but does not specify the exact rate of 1.25–2 oz/acre. The cited text does mention rotating after two applications and avoiding bee exposure, but does not provide the…"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "What organic options are there for spider mite control?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": true,
+      "steps_kept": 6,
+      "steps_dropped": 0,
+      "latency_s": 1.56,
+      "wall_s": 28.3,
+      "summary": "Organic spider mite control includes cultural and biological methods, plant‑derived oil sprays, and bioinsecticides such as Beauveria bassiana, Burkholderia sp. strain A396, or Chromobacterium subtsugae strain PRAA4-1, as well as predatory mite releases and narrow‑range oil products like Organic JMS Stylet oil.",
+      "steps": [
+        {
+          "category": "cultural_control",
+          "text": "Use cultural controls and release predatory mites as part of an organic program.",
+          "citations": [
+            "S1"
+          ],
+          "support": "partial",
+          "support_note": "The cited text mentions cultural and biological controls but does not specify the release of predatory mites as part of an organic program."
+        },
+        {
+          "category": "biological_control",
+          "text": "Release predatory mites (e.g., Neoseiulus californicus, N. fallacis, Amblyseius andersoni) at 10,000–20,000 per acre in conventional fields or 40,000+ per acre in organic fields.",
+          "citations": [
+            "S6"
+          ],
+          "support": "partial",
+          "support_note": "The cited text provides the release rates but does not specify the exact numbers or the condition of avoiding high dry winds and releasing early in the season."
+        },
+        {
+          "category": "organic_control",
+          "text": "Apply narrow‑range oil sprays such as Organic JMS Stylet oil on organic strawberries.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "organic_control",
+          "text": "Use plant‑derived oil sprays or organic stylet oil on organically certified strawberries.",
+          "citations": [
+            "S2"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "organic_control",
+          "text": "Apply bioinsecticides like Beauveria bassiana, Burkholderia sp. strain A396, or Chromobacterium subtsugae strain PRAA4-1 on organically certified strawberries.",
+          "citations": [
+            "S2"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "organic_control",
+          "text": "Use plant extracts formulated as acaricides (e.g., garlic, clove, mint, rosemary, cinnamon oils) while avoiding water‑stressed plants or temperatures above 90°F.",
+          "citations": [
+            "S5"
+          ],
+          "support": "partial",
+          "support_note": "The cited text mentions plant extracts formulated as acaricides but does not specify avoiding water-stressed plants or temperatures above 90°F."
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/",
+          "title": "Lewis Spider Mite",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Organically Acceptable Methods",
+          "category": "organic_control",
+          "pest_group": "spider_mites",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.751,
+          "excerpt": "Use cultural and biological controls including the release of predatory mites, and narrow range oil sprays, such as Organic JMS Stylet oil, on organic strawberries."
+        },
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/",
+          "title": "Spider Mites",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Organically Acceptable Methods",
+          "category": "organic_control",
+          "pest_group": "spider_mites",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7742,
+          "excerpt": "Use cultural and biological controls, including releases of predatory mites, sprays containing plant-derived oils or organic stylet oil, and bioinsecticides such as Beauveria bassiana, Burkholderia sp. strain A396, or Chromobacterium subtsugae strain PRAA4-1 on organically certified strawberries."
+        },
+        {
+          "id": "S5",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+          "title": "Spider Mites",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Management > Chemical Control",
+          "category": "chemical_control",
+          "pest_group": "spider_mites",
+          "tier": "primary",
+          "updated": "2011-12",
+          "score": 0.6965,
+          "excerpt": "Spider mites frequently become a problem after applying insecticides. Such outbreaks are commonly a result of the insecticide killing off the mites’ natural enemies but also occur when certain insecticides stimulate mite reproduction. For example, spider mites exposed to carbaryl* (formerly in the product Sevin) in the laboratory have been shown to reproduce faster than untreated populations. Carb"
+        },
+        {
+          "id": "S6",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/",
+          "title": "Lewis Spider Mite",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Biological Control",
+          "category": "biological_control",
+          "pest_group": "spider_mites",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": null,
+          "excerpt": "The most effective biological control agent of Lewis spider mite are the predatory mites Neoseiulus californicus, N. fallacis, and Amblyseius andersoni, which are introduced species. N. californicus does best in temperatures of 50º to 91ºF, so it is compatible with both spider mite and strawberry plant development. Although they occur naturally in California strawberry production areas, they may b"
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.56
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "supported": 6
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "cultural_control",
+          "text": "Use cultural controls and release predatory mites as part of an organic program.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported",
+          "support_note": "The cited text mentions cultural and biological controls but does not specify the release of predatory mites as part of an organic program."
+        },
+        {
+          "category": "biological_control",
+          "text": "Release predatory mites (e.g., Neoseiulus californicus, N. fallacis, Amblyseius andersoni) at 10,000–20,000 per acre in conventional fields or 40,000+ per acre in organic fields.",
+          "citations": [
+            "S6"
+          ],
+          "support": "supported",
+          "support_note": "The cited text provides the release rates but does not specify the exact numbers or the condition of avoiding high dry winds and releasing early in the season."
+        },
+        {
+          "category": "organic_control",
+          "text": "Apply narrow‑range oil sprays such as Organic JMS Stylet oil on organic strawberries.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "organic_control",
+          "text": "Use plant‑derived oil sprays or organic stylet oil on organically certified strawberries.",
+          "citations": [
+            "S2"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "organic_control",
+          "text": "Apply bioinsecticides like Beauveria bassiana, Burkholderia sp. strain A396, or Chromobacterium subtsugae strain PRAA4-1 on organically certified strawberries.",
+          "citations": [
+            "S2"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "organic_control",
+          "text": "Use plant extracts formulated as acaricides (e.g., garlic, clove, mint, rosemary, cinnamon oils) while avoiding water‑stressed plants or temperatures above 90°F.",
+          "citations": [
+            "S5"
+          ],
+          "support": "supported",
+          "support_note": "The cited text mentions plant extracts formulated as acaricides but does not specify avoiding water-stressed plants or temperatures above 90°F."
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "How do nematodes affect strawberries and how can they be managed?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": null,
+      "steps_kept": 6,
+      "steps_dropped": 0,
+      "latency_s": 1.99,
+      "wall_s": 8.3,
+      "summary": "Nematodes, especially foliar nematode (Aphelenchoides fragariae) and northern root‑knot nematode (Meloidogyne hapla), can stress strawberry plants and lower yields. Manage them by confirming their presence, using clean certified stock, applying fumigation or hot‑water treatments, and employing cultural practices such as site selection, equipment sanitation, and crop rotation.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "Plant parasitic nematodes are microscopic roundworms; the two species most commonly associated with damage in California strawberries are the foliar nematode, Aphelenchoides fragariae, and the northern root‑knot nematode, Meloidogyne hapla.",
+          "citations": [
+            "S3"
+          ]
+        },
+        {
+          "category": "damage",
+          "text": "The presence of either foliar or northern root‑knot nematodes may cause plant stress and reduce yields.",
+          "citations": [
+            "S4"
+          ]
+        },
+        {
+          "category": "monitoring",
+          "text": "Take plant or soil samples (or both) and send them to a diagnostic laboratory for identification; collect at least 10 subsamples from different parts of the field, mixing them and placing about 1 quart of soil per sample into a plastic bag.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "Select a planting site free of plant‑parasitic nematodes, clean equipment to minimize nematode transfer, avoid nematode‑infested irrigation water, and rotate with broccoli while incorporating the crop residue into the soil.",
+          "citations": [
+            "S5"
+          ]
+        },
+        {
+          "category": "biological_control",
+          "text": "Biological control options are limited; preliminary research with parasitic nematodes targeting immature insects did not show success for strawberry nematode control.",
+          "citations": [
+            "S6"
+          ]
+        },
+        {
+          "category": "chemical_control",
+          "text": "Use certified planting stock produced in fumigated fields and, if needed, apply field fumigation; hot‑water treatment of infested planting stock can also increase control levels.",
+          "citations": [
+            "S2"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/nematodes/",
+          "title": "Nematodes",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Field Evaluation",
+          "category": "monitoring",
+          "pest_group": "nematodes",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7477,
+          "excerpt": "To make proper management decisions, it is important to determine which nematode species are present. Take plant or soil samples (or both) and send them to a diagnostic laboratory for identification.\n\nIn an existing strawberry crop:\n\n- Examine the field for symptoms described above.\n- Dig up the entire suspected plant, place the plant and surrounding soil into a plastic bag.\n- Take a separate samp"
+        },
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/nematodes/",
+          "title": "Nematodes",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management Techniques",
+          "category": "management",
+          "pest_group": "nematodes",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.8012,
+          "excerpt": "The use of certified planting stock (produced in fumigated fields) has been critical in avoiding the introduction and spread of parasitic nematodes into strawberry production fields. Combined with fumigation of production fields, this has resulted in nematodes generally not causing important problems in strawberry. For growers not satisfied with the degree of nematode control that has been achieve"
+        },
+        {
+          "id": "S3",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/nematodes/",
+          "title": "Nematodes",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Description of the Pest",
+          "category": "identification",
+          "pest_group": "nematodes",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7964,
+          "excerpt": "Plant parasitic nematodes are microscopic, unsegmented roundworms. The two species most commonly associated with damage in California strawberries are the foliar nematode, Aphelenchoides fragariae, and the northern root-knot nematode, Meloidogyne hapla. The northern root-knot nematode is found in the soil or as a sedentary endoparasite (an immobile life stage inside the plant tissue) in roots. The"
+        },
+        {
+          "id": "S4",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/nematodes/",
+          "title": "Nematodes",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "nematodes",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7953,
+          "excerpt": "The presence of either foliar or northern root-knot nematodes may cause plant stress and reduce yields. Past (and current) fumigation practices have resulted in these nematodes not being widely present in strawberry production fields. However, with the increasing use of organic methods, which do not include the use of fumigants, infestations and damage may become more common. Control of these two "
+        },
+        {
+          "id": "S5",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/nematodes/",
+          "title": "Nematodes",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management Techniques",
+          "category": "management",
+          "pest_group": "nematodes",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7809,
+          "excerpt": "- select a planting site free of plant-parasitic nematodes\n- clean equipment to minimize nematode transfer\n- avoid nematode-infested irrigation water\n- use hot water treatments of planting stock\n- plant when environmental conditions are unfavorable for nematodes\n- remove plants with symptoms indicating foliar nematode infestation\n- rotate with broccoli and incorporate the crop residue into the soi"
+        },
+        {
+          "id": "S6",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/",
+          "title": "Root Beetles",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Biological Control",
+          "category": "biological_control",
+          "pest_group": "root_weevils_and_beetles",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7601,
+          "excerpt": "Parasitic nematodes that target immature insects in the soil are available commercially. However, preliminary research did not show success using them for control of beetle larvae infesting strawberry roots."
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.99
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "supported": 3,
+          "partial": 2,
+          "unsupported": 1
+        },
+        "dropped": [
+          {
+            "text": "Biological control options are limited; preliminary research with parasitic nematodes targeting immature insects did not show success for strawberry nematode control.",
+            "reason": "The cited text does not mention biological control options for strawberry nematode control, only for beetle larvae infesting strawberry roots."
+          }
+        ],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "Plant parasitic nematodes are microscopic roundworms; the two species most commonly associated with damage in California strawberries are the foliar nematode, Aphelenchoides fragariae, and the northern root‑knot nematode, Meloidogyne hapla.",
+          "citations": [
+            "S3"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "damage",
+          "text": "The presence of either foliar or northern root‑knot nematodes may cause plant stress and reduce yields.",
+          "citations": [
+            "S4"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "monitoring",
+          "text": "Take plant or soil samples (or both) and send them to a diagnostic laboratory for identification; collect at least 10 subsamples from different parts of the field, mixing them and placing about 1 quart of soil per sample into a plastic bag.",
+          "citations": [
+            "S1"
+          ],
+          "support": "partial",
+          "support_note": "The cited text provides instructions for taking samples but does not specify the exact number of subsamples or the volume of soil to be collected."
+        },
+        {
+          "category": "cultural_control",
+          "text": "Select a planting site free of plant‑parasitic nematodes, clean equipment to minimize nematode transfer, avoid nematode‑infested irrigation water, and rotate with broccoli while incorporating the crop residue into the soil.",
+          "citations": [
+            "S5"
+          ],
+          "support": "partial",
+          "support_note": "The cited text mentions several nonchemical alternatives but does not specify the exact combination or the effectiveness of rotating with broccoli."
+        },
+        {
+          "category": "chemical_control",
+          "text": "Use certified planting stock produced in fumigated fields and, if needed, apply field fumigation; hot‑water treatment of infested planting stock can also increase control levels.",
+          "citations": [
+            "S2"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "How do I identify cabbage looper caterpillars?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": true,
+      "steps_kept": 2,
+      "steps_dropped": 0,
+      "latency_s": 1.19,
+      "wall_s": 3.2,
+      "summary": "Cabbage looper caterpillars are green with narrow white side stripes and several narrow white lines down the back, and they move with a looping, arching motion.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "Loopers are green caterpillars with several white stripes down their backs.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "identification",
+          "text": "They have a narrow white stripe along each side and several narrow lines down the back, and move with a characteristic arching or looping motion.",
+          "citations": [
+            "S3"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/loopers/",
+          "title": "Loopers",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Identification",
+          "category": "identification",
+          "pest_group": "loopers",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.785,
+          "excerpt": "Loopers are green caterpillars with several white stripes down their backs. They arch their backs as they crawl, this looping movement giving them their name. The most common looper is the cabbage looper, Trichoplusia ni. View similar looking species."
+        },
+        {
+          "id": "S3",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/cabbage-looper/",
+          "title": "Cabbage Looper",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Description of the Pest",
+          "category": "identification",
+          "pest_group": "loopers",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7902,
+          "excerpt": "Loopers are green caterpillars that have a narrow, white stripe along each side and several narrow lines down the back; they move with a characteristic arching or looping motion with the help of three pairs of true legs in the front and three pairs of false legs towards the end. Eggs are similar in appearance to corn earworm eggs but are flatter and laid singly on the undersides of leaflets. Adult"
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.19
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "supported": 2
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "Loopers are green caterpillars with several white stripes down their backs.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "identification",
+          "text": "They have a narrow white stripe along each side and several narrow lines down the back, and move with a characteristic arching or looping motion.",
+          "citations": [
+            "S3"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "Are pillbugs and sowbugs a problem for strawberry fruit, and how do I reduce them?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": null,
+      "steps_kept": 5,
+      "steps_dropped": 0,
+      "latency_s": 1.36,
+      "wall_s": 5.2,
+      "summary": "Pillbugs and sowbugs can occasionally chew strawberry fruit that touches damp soil, but they are usually minor pests. Reduce their numbers by keeping soil surface dry, limiting decaying organic matter, and using mulches or irrigation practices that discourage them.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "Pillbugs are smooth, rounded and can roll into a ball; sowbugs have distinct rear appendages and scurry away when disturbed.",
+          "citations": [
+            "S4"
+          ]
+        },
+        {
+          "category": "damage",
+          "text": "They sometimes chew fruit, seedlings, new roots, and lower leaves that touch damp soil.",
+          "citations": [
+            "S2",
+            "S3"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "Reduce decaying organic matter on the soil surface and keep the soil less wet by irrigating early in the day and using drip or furrow irrigation instead of sprinklers.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "Use raised beds, planting boxes, or plastic mulch (black plastic is especially effective) rather than organic mulch to keep the habitat less favorable for pillbugs and sowbugs.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "Keep compost and mulch several inches away from plant bases and building foundations to limit hiding places.",
+          "citations": [
+            "S1"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/",
+          "title": "Pillbugs and Sowbugs",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Solutions",
+          "category": "management",
+          "pest_group": "pillbugs_and_sowbugs",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.7202,
+          "excerpt": "If pillbugs or sowbugs are a problem, reduce the amount of decaying organic matter on soil and minimize wetness of the soil surface. Reduce the frequency of irrigation to the extent compatible with healthy plant growth. Irrigate early in the day so surfaces are drier by evening. Keep compost and mulch back from plants and building foundations. Using raised beds or planting boxes, plastic mulch ins"
+        },
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/",
+          "title": "Pillbugs and Sowbugs",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "pillbugs_and_sowbugs",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.6758,
+          "excerpt": "Sowbugs and pillbugs feed primarily on decaying plant material and are important decomposers of organic matter. However, they occasionally feed on seedlings, new roots, lower leaves, and fruits or vegetables touching the soil. They sometimes come indoors, which can be nuisance."
+        },
+        {
+          "id": "S3",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/",
+          "title": "Pillbugs and Sowbugs",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "",
+          "category": "overview",
+          "pest_group": "pillbugs_and_sowbugs",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.6827,
+          "excerpt": "Pillbugs (family Armadillididae) and sowbugs (family Porcellionidae) are not insects or true bugs. They are soil-dwelling crustaceans in the order Isopoda (called isopods). They feed primarily on decaying plant material and occur mostly hidden under organic litter or other debris on the ground and beneath low-growing plant parts. They also chew fruit, succulent plant parts, seedlings, and vegetabl"
+        },
+        {
+          "id": "S4",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/",
+          "title": "Pillbugs and Sowbugs",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Identification",
+          "category": "identification",
+          "pest_group": "pillbugs_and_sowbugs",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.6365,
+          "excerpt": "The young (immatures) are pale yellow to whitish and about 1/12 inch long when they emerge from their mother's brood sac. Older individuals are brown to dark gray but may be blue or purplish if recently molted.\n\nMales and females can be distinguished by examining their underside. Males have copulatory organs on the front underside of the thorax. Females lack these appendages and have a pouch on th"
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.36
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "supported": 5
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "Pillbugs are smooth, rounded and can roll into a ball; sowbugs have distinct rear appendages and scurry away when disturbed.",
+          "citations": [
+            "S4"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "damage",
+          "text": "They sometimes chew fruit, seedlings, new roots, and lower leaves that touch damp soil.",
+          "citations": [
+            "S2",
+            "S3"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "cultural_control",
+          "text": "Reduce decaying organic matter on the soil surface and keep the soil less wet by irrigating early in the day and using drip or furrow irrigation instead of sprinklers.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "cultural_control",
+          "text": "Use raised beds, planting boxes, or plastic mulch (black plastic is especially effective) rather than organic mulch to keep the habitat less favorable for pillbugs and sowbugs.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "cultural_control",
+          "text": "Keep compost and mulch several inches away from plant bases and building foundations to limit hiding places.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "What do sowbugs look like and where do they hide?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": true,
+      "steps_kept": 4,
+      "steps_dropped": 0,
+      "latency_s": 1.54,
+      "wall_s": 4.5,
+      "summary": "Sowbugs are small, flattened, gray‑brown crustaceans about 1/3‑3/4 inch long with seven pairs of legs and a hard, segmented, half‑domed back; they hide under organic litter, mulch, debris, and low‑growing plant parts near the soil surface.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "Adult sowbugs have a hard, shell‑like covering of segmented plates, an oblong to oval shape with a flattened, half‑domed back, and are about 1/3 to 3/4 inch long; they have seven pairs of legs and antennae about one‑quarter the body length.",
+          "citations": [
+            "S2"
+          ]
+        },
+        {
+          "category": "identification",
+          "text": "Young sowbugs are pale yellow to whitish and about 1/12 inch long when they emerge from the mother’s brood sac; older individuals are brown to dark gray, sometimes blue or purplish after molting.",
+          "citations": [
+            "S2",
+            "S3"
+          ]
+        },
+        {
+          "category": "damage",
+          "text": "Sowbugs feed mainly on decaying plant material but can chew seedlings, new roots, lower leaves, and fruit that touch damp soil.",
+          "citations": [
+            "S5"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "They are usually hidden under organic litter, mulch, debris on the ground, and beneath low‑growing plant parts, preferring damp soil surfaces.",
+          "citations": [
+            "S1"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/",
+          "title": "Pillbugs and Sowbugs",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "",
+          "category": "overview",
+          "pest_group": "pillbugs_and_sowbugs",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.6642,
+          "excerpt": "Pillbugs (family Armadillididae) and sowbugs (family Porcellionidae) are not insects or true bugs. They are soil-dwelling crustaceans in the order Isopoda (called isopods). They feed primarily on decaying plant material and occur mostly hidden under organic litter or other debris on the ground and beneath low-growing plant parts. They also chew fruit, succulent plant parts, seedlings, and vegetabl"
+        },
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/",
+          "title": "Pillbugs and Sowbugs",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Identification",
+          "category": "identification",
+          "pest_group": "pillbugs_and_sowbugs",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.6808,
+          "excerpt": "Pillbugs and sowbugs are distinguished from insects and other many-legged creatures by the adults having seven pairs of legs. Adult pillbugs and sowbugs have a small head and six small abdominal segments. They have seven relatively large thoracic segments, each having a pair of legs. Adult insects (and often immatures) on the other hand have three pairs of legs, while centipedes and millipedes hav"
+        },
+        {
+          "id": "S3",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/",
+          "title": "Pillbugs and Sowbugs",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Identification",
+          "category": "identification",
+          "pest_group": "pillbugs_and_sowbugs",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.689,
+          "excerpt": "The young (immatures) are pale yellow to whitish and about 1/12 inch long when they emerge from their mother's brood sac. Older individuals are brown to dark gray but may be blue or purplish if recently molted.\n\nMales and females can be distinguished by examining their underside. Males have copulatory organs on the front underside of the thorax. Females lack these appendages and have a pouch on th"
+        },
+        {
+          "id": "S5",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/pillbugs-and-sowbugs/",
+          "title": "Pillbugs and Sowbugs",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "pillbugs_and_sowbugs",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.6283,
+          "excerpt": "Sowbugs and pillbugs feed primarily on decaying plant material and are important decomposers of organic matter. However, they occasionally feed on seedlings, new roots, lower leaves, and fruits or vegetables touching the soil. They sometimes come indoors, which can be nuisance."
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.54
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "partial": 3,
+          "supported": 1
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "Adult sowbugs have a hard, shell‑like covering of segmented plates, an oblong to oval shape with a flattened, half‑domed back, and are about 1/3 to 3/4 inch long; they have seven pairs of legs and antennae about one‑quarter the body length.",
+          "citations": [
+            "S2"
+          ],
+          "support": "partial",
+          "support_note": "The text supports the description of adult sowbugs but does not specify the number of legs or antennae length for sowbugs specifically, only for both pillbugs and sowbugs together."
+        },
+        {
+          "category": "identification",
+          "text": "Young sowbugs are pale yellow to whitish and about 1/12 inch long when they emerge from the mother’s brood sac; older individuals are brown to dark gray, sometimes blue or purplish after molting.",
+          "citations": [
+            "S2",
+            "S3"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "damage",
+          "text": "Sowbugs feed mainly on decaying plant material but can chew seedlings, new roots, lower leaves, and fruit that touch damp soil.",
+          "citations": [
+            "S5"
+          ],
+          "support": "partial",
+          "support_note": "The text supports that sowbugs feed on decaying plant material and occasionally on seedlings, new roots, lower leaves, and fruits touching the soil, but the claim adds the detail that they 'can chew seedlings, new roots, lower leaves, and…"
+        },
+        {
+          "category": "cultural_control",
+          "text": "They are usually hidden under organic litter, mulch, debris on the ground, and beneath low‑growing plant parts, preferring damp soil surfaces.",
+          "citations": [
+            "S1"
+          ],
+          "support": "partial",
+          "support_note": "The text supports that sowbugs are usually hidden under organic litter, mulch, debris on the ground, and beneath low-growing plant parts, but the claim adds the preference for damp soil surfaces, which is not explicitly stated in the cited…"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "I see foamy spittle on my strawberry stems. What is it and do I need to treat it?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": null,
+      "steps_kept": 4,
+      "steps_dropped": 0,
+      "latency_s": 2.11,
+      "wall_s": 4.6,
+      "summary": "The foamy spittle you see is from spittlebug nymphs. They cause little serious harm to strawberries, so treatment is usually unnecessary.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "Spittle on stems is produced by spittlebug nymphs, which are pale green to yellow and hide beneath a foaming mass.",
+          "citations": [
+            "S3"
+          ]
+        },
+        {
+          "category": "damage",
+          "text": "Feeding by abundant spittlebugs can distort tissue and slow growth, but the foam itself does not seriously harm established strawberry plants.",
+          "citations": [
+            "S2"
+          ]
+        },
+        {
+          "category": "monitoring",
+          "text": "Check plants regularly for the characteristic white foam and the pale nymphs underneath to confirm their presence.",
+          "citations": [
+            "S5"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "Because spittlebug damage is minor, no specific cultural actions are required; maintaining healthy, vigorous plants helps keep any impact low.",
+          "citations": [
+            "S2"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spittlebugs/",
+          "title": "Spittlebugs",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "spittlebugs",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.6348,
+          "excerpt": "Feeding by abundant spittlebugs can distort host tissue and slow plant growth, but this is primarily a problem on herbaceous species. On hosts such as pines the egg laying wounds of adult females when abundant can cause shoot tips to die back. Spittlebugs’ obvious and occasionally abundant masses of white foam on foliage and stems may be annoying, but they do not seriously harm established woody p"
+        },
+        {
+          "id": "S3",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spittlebugs/",
+          "title": "Spittlebugs",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Identification",
+          "category": "identification",
+          "pest_group": "spittlebugs",
+          "tier": "primary",
+          "updated": null,
+          "score": null,
+          "excerpt": "See Sharpshooters/Spittlebug (PDF) for an illustration comparing the leg spines of leafhoppers versus spittlebugs. To help you discriminate between these and other types (families) of insects with similar-looking adults see Distinguishing Among Sucking Insects That Resemble Each Other.\n\nMeadow spittlebug. Philaenus spumarius feeds primarily on broadleaved herbaceous plants, but it also occurs on w"
+        },
+        {
+          "id": "S5",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spittlebugs/",
+          "title": "Spittlebugs",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Life Cycle",
+          "category": "life_cycle",
+          "pest_group": "spittlebugs",
+          "tier": "primary",
+          "updated": null,
+          "score": null,
+          "excerpt": "Spittlebugs develop through three life stages: egg, nymph and adult. Adult females use their knifelike ovipositor to lay eggs singly into thin-barked branches and succulent, green shoots or in crevices of plants. Each female commonly lays one to several dozen eggs in or on hosts.\n\nAfter hatching, nymphs suck and feed on aboveground parts or near the soil line on the root crown. They begin producin"
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 2.11
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "partial": 2,
+          "supported": 1,
+          "unsupported": 1
+        },
+        "dropped": [
+          {
+            "text": "Because spittlebug damage is minor, no specific cultural actions are required; maintaining healthy, vigorous plants helps keep any impact low.",
+            "reason": "The cited text does not provide advice on cultural actions or maintaining plant health to mitigate spittlebug impact."
+          }
+        ],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "Spittle on stems is produced by spittlebug nymphs, which are pale green to yellow and hide beneath a foaming mass.",
+          "citations": [
+            "S3"
+          ],
+          "support": "partial",
+          "support_note": "The cited text mentions nymphs are pale green to yellow and occur hidden beneath foam, but does not specify spittle is produced by nymphs or that it is on stems."
+        },
+        {
+          "category": "damage",
+          "text": "Feeding by abundant spittlebugs can distort tissue and slow growth, but the foam itself does not seriously harm established strawberry plants.",
+          "citations": [
+            "S2"
+          ],
+          "support": "partial",
+          "support_note": "The cited text states foam does not seriously harm established woody plants, but does not specify this applies to strawberry plants."
+        },
+        {
+          "category": "monitoring",
+          "text": "Check plants regularly for the characteristic white foam and the pale nymphs underneath to confirm their presence.",
+          "citations": [
+            "S5"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "How do spittlebugs damage strawberry plants?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": true,
+      "steps_kept": 1,
+      "steps_dropped": 0,
+      "latency_s": 1.12,
+      "wall_s": 4.2,
+      "summary": "Spittlebugs feed on plant tissue, which can distort the tissue and slow the growth of strawberry plants, though they usually don’t cause serious harm to established plants.",
+      "steps": [
+        {
+          "category": "damage",
+          "text": "Feeding by abundant spittlebugs can distort host tissue and slow plant growth.",
+          "citations": [
+            "S1"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spittlebugs/",
+          "title": "Spittlebugs",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "spittlebugs",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.7667,
+          "excerpt": "Feeding by abundant spittlebugs can distort host tissue and slow plant growth, but this is primarily a problem on herbaceous species. On hosts such as pines the egg laying wounds of adult females when abundant can cause shoot tips to die back. Spittlebugs’ obvious and occasionally abundant masses of white foam on foliage and stems may be annoying, but they do not seriously harm established woody p"
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.12
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "supported": 1
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "damage",
+          "text": "Feeding by abundant spittlebugs can distort host tissue and slow plant growth.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "How can I tell if strawberry crown moth larvae are in my plants?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": null,
+      "steps_kept": 3,
+      "steps_dropped": 0,
+      "latency_s": 1.06,
+      "wall_s": 3.3,
+      "summary": "Strawberry crown moth larvae are white with a brown head, feed inside the crown causing wilting, stunting and red foliage, and can be found by digging up plants and looking for the larvae in the crown or roots.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "Larvae are white with a brown head.",
+          "citations": [
+            "S3"
+          ]
+        },
+        {
+          "category": "damage",
+          "text": "Larvae feed on the crown and root tissue, causing plants to wilt, become stunted, and foliage to turn red; plants may separate from the root at the crown line when pulled.",
+          "citations": [
+            "S2"
+          ]
+        },
+        {
+          "category": "monitoring",
+          "text": "Examine several plants by digging them up and looking for C‑shaped grubs in the crown or roots to confirm larvae presence.",
+          "citations": [
+            "S5"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/strawberry-crown-moth/",
+          "title": "Strawberry Crown Moth",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "strawberry_crown_moth",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.7702,
+          "excerpt": "Larvae feed on the crown and root tissue of plants. Plants wilt and become stunted. Foliage turns red. In strawberries, plants separate from the root at the crown line when pulled."
+        },
+        {
+          "id": "S3",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/strawberry-crown-moth/",
+          "title": "Strawberry Crown Moth",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Identification",
+          "category": "identification",
+          "pest_group": "strawberry_crown_moth",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.7738,
+          "excerpt": "Larvae are white with a brown head. Adult moths have a black body with two or three bright yellow marks on its thorax and abdomen. Its wings are transparent."
+        },
+        {
+          "id": "S5",
+          "url": "https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/",
+          "title": "Root Beetles",
+          "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+          "section": "Management > Monitoring and Treatment Decisions",
+          "category": "monitoring",
+          "pest_group": "root_weevils_and_beetles",
+          "tier": "supplementary",
+          "updated": "2018-07",
+          "score": 0.7086,
+          "excerpt": "Even one hoplia grub in the crown or roots will cause significant damage. If plants wilt or appear stunted or reddish, larvae may be present. Examine roots to determine if root weevil larvae are present, because cold temperatures can also induce reddening. Dig several plants and look for C-shaped grubs in the crown or roots.\n\nSoil fumigation for weed and disease control will destroy larvae and pup"
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.06
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "supported": 2,
+          "partial": 1
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "Larvae are white with a brown head.",
+          "citations": [
+            "S3"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "damage",
+          "text": "Larvae feed on the crown and root tissue, causing plants to wilt, become stunted, and foliage to turn red; plants may separate from the root at the crown line when pulled.",
+          "citations": [
+            "S2"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "monitoring",
+          "text": "Examine several plants by digging them up and looking for C‑shaped grubs in the crown or roots to confirm larvae presence.",
+          "citations": [
+            "S5"
+          ],
+          "support": "partial",
+          "support_note": "The cited text suggests examining several plants by digging them up and looking for C-shaped grubs in the crown or roots to confirm larvae presence, but it does not specify that this is the only or primary method to confirm larvae presence."
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "What can home gardeners do about strawberry crown moth?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": null,
+      "steps_kept": 5,
+      "steps_dropped": 0,
+      "latency_s": 1.38,
+      "wall_s": 3.7,
+      "summary": "Strawberry crown moth larvae are white with a brown head and damage the crown causing wilting and stunting; they overwinter in the crown and emerge in spring. Home gardeners should remove damaged plants or prune out infestations and clean up debris, as insecticides are usually not effective.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "Larvae are white with a brown head; adult moths have a black body with two or three bright yellow marks on the thorax and abdomen, and transparent wings.",
+          "citations": [
+            "S4"
+          ]
+        },
+        {
+          "category": "damage",
+          "text": "Larvae feed on the crown and root tissue, causing plants to wilt, become stunted, foliage to turn red, and the plant to separate from the root at the crown line when pulled.",
+          "citations": [
+            "S3"
+          ]
+        },
+        {
+          "category": "life_cycle",
+          "text": "The moth overwinters as larvae in the crown; in spring larvae emerge, feed for a few weeks, pupate in late spring, adults emerge about 3 weeks later, lay eggs on leaves or crown, and eggs hatch 2 weeks later to start the cycle again.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "Remove damaged plants or prune out infestations and clean up any debris underneath plants.",
+          "citations": [
+            "S2"
+          ]
+        },
+        {
+          "category": "chemical_control",
+          "text": "Insecticides are usually not effective against strawberry crown moth.",
+          "citations": [
+            "S2"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/strawberry-crown-moth/",
+          "title": "Strawberry Crown Moth",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Life Cycle",
+          "category": "life_cycle",
+          "pest_group": "strawberry_crown_moth",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.6852,
+          "excerpt": "The strawberry crown moth overwinters as larvae in the crown of plants. In the spring, larvae emerge and feed for a few more weeks before pupating in the late spring. Adults emerge approximately 3 weeks later, mate, and then lay eggs on leaves or on the crown. Eggs hatch 2 weeks later and young larvae feed on roots and the crown until they overwinter and the cycle begins again."
+        },
+        {
+          "id": "S2",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/strawberry-crown-moth/",
+          "title": "Strawberry Crown Moth",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Solutions",
+          "category": "management",
+          "pest_group": "strawberry_crown_moth",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.8012,
+          "excerpt": "Remove damaged plants or prune out infestations. Clean up any debris underneath plants. Insecticides are usually not effective."
+        },
+        {
+          "id": "S3",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/strawberry-crown-moth/",
+          "title": "Strawberry Crown Moth",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Damage",
+          "category": "damage",
+          "pest_group": "strawberry_crown_moth",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.725,
+          "excerpt": "Larvae feed on the crown and root tissue of plants. Plants wilt and become stunted. Foliage turns red. In strawberries, plants separate from the root at the crown line when pulled."
+        },
+        {
+          "id": "S4",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/strawberry-crown-moth/",
+          "title": "Strawberry Crown Moth",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Identification",
+          "category": "identification",
+          "pest_group": "strawberry_crown_moth",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.6664,
+          "excerpt": "Larvae are white with a brown head. Adult moths have a black body with two or three bright yellow marks on its thorax and abdomen. Its wings are transparent."
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.38
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "supported": 3,
+          "partial": 2
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "Larvae are white with a brown head; adult moths have a black body with two or three bright yellow marks on the thorax and abdomen, and transparent wings.",
+          "citations": [
+            "S4"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "damage",
+          "text": "Larvae feed on the crown and root tissue, causing plants to wilt, become stunted, foliage to turn red, and the plant to separate from the root at the crown line when pulled.",
+          "citations": [
+            "S3"
+          ],
+          "support": "partial",
+          "support_note": "The cited text does not specify that foliage turning red is a direct result of larvae feeding, and it only mentions the plant separating from the root in strawberries, not all plants."
+        },
+        {
+          "category": "life_cycle",
+          "text": "The moth overwinters as larvae in the crown; in spring larvae emerge, feed for a few weeks, pupate in late spring, adults emerge about 3 weeks later, lay eggs on leaves or crown, and eggs hatch 2 weeks later to start the cycle again.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "cultural_control",
+          "text": "Remove damaged plants or prune out infestations and clean up any debris underneath plants.",
+          "citations": [
+            "S2"
+          ],
+          "support": "partial",
+          "support_note": "The cited text includes additional advice about insecticides being usually not effective, which the claim does not mention."
+        },
+        {
+          "category": "chemical_control",
+          "text": "Insecticides are usually not effective against strawberry crown moth.",
+          "citations": [
+            "S2"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "What do wireworms look like?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": true,
+      "steps_kept": 1,
+      "steps_dropped": 0,
+      "latency_s": 1.07,
+      "wall_s": 3.5,
+      "summary": "Wireworm larvae are slender, cylindrical, yellowish insects that look like mealworms and have six short legs near the head. Adults are click beetles.",
+      "steps": [
+        {
+          "category": "identification",
+          "text": "Wireworm larvae are slender, cylindrical insects, usually yellowish and resemble mealworms, with six short legs close together near the head.",
+          "citations": [
+            "S1"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/wireworms/",
+          "title": "Wireworms",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Identification",
+          "category": "identification",
+          "pest_group": "wireworms",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.7512,
+          "excerpt": "Wireworm larvae are slender, cylindrical insects. They are usually yellowish and resemble mealworms. They have six short legs close together near the head. Adults are click beetles; they do not weaken older plants."
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.07
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "supported": 1
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "identification",
+          "text": "Wireworm larvae are slender, cylindrical insects, usually yellowish and resemble mealworms, with six short legs close together near the head.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "in_scope",
+      "question": "How can I trap wireworms before planting strawberries?",
+      "status": "answered",
+      "expected_status": "answered",
+      "pest_ok": true,
+      "category_ok": null,
+      "steps_kept": 4,
+      "steps_dropped": 0,
+      "latency_s": 1.27,
+      "wall_s": 4.1,
+      "summary": "Wireworms can be reduced before planting by flooding the area, lowering organic matter, and using carrot traps placed every 2 ½‑3 feet and checked every 2‑3 days to pull out the larvae.",
+      "steps": [
+        {
+          "category": "cultural_control",
+          "text": "Prior to planting, flood the area to help reduce wireworm populations.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "Reduce levels of organic matter in the soil before planting.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "cultural_control",
+          "text": "Plant a nearly fully grown carrot in the soil every 2 ½ to 3 feet throughout the garden to attract wireworms.",
+          "citations": [
+            "S1"
+          ]
+        },
+        {
+          "category": "monitoring",
+          "text": "Every 2 to 3 days pull up the carrots, remove any wireworms found, and replace the carrots to trap more wireworms.",
+          "citations": [
+            "S1"
+          ]
+        }
+      ],
+      "cited": [
+        {
+          "id": "S1",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/wireworms/",
+          "title": "Wireworms",
+          "source_name": "UC IPM Pest Notes (Home and Landscape)",
+          "section": "Solutions",
+          "category": "management",
+          "pest_group": "wireworms",
+          "tier": "primary",
+          "updated": null,
+          "score": 0.7089,
+          "excerpt": "Prior to planting, flooding an area can help reduce populations. Reduce levels of organic matter. Carrots are especially attractive to wireworms. Plant a nearly fully grown carrot in the soil every 2 1/2 to 3 feet throughout the garden. Every 2 to 3 days pull up the carrots, remove the wireworms, and replace the carrots in the soil to trap more wireworms."
+        }
+      ],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.27
+      },
+      "attempts": null,
+      "correct_status": true,
+      "claims": {
+        "status": "checked",
+        "judge_model": "qwen2.5:14b",
+        "verdicts": {
+          "partial": 1,
+          "supported": 3
+        },
+        "dropped": [],
+        "summary_removed": false
+      },
+      "judged_steps": [
+        {
+          "category": "cultural_control",
+          "text": "Prior to planting, flood the area to help reduce wireworm populations.",
+          "citations": [
+            "S1"
+          ],
+          "support": "partial",
+          "support_note": "The text mentions flooding can help reduce populations but does not specify wireworms specifically."
+        },
+        {
+          "category": "cultural_control",
+          "text": "Reduce levels of organic matter in the soil before planting.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "cultural_control",
+          "text": "Plant a nearly fully grown carrot in the soil every 2 ½ to 3 feet throughout the garden to attract wireworms.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        },
+        {
+          "category": "monitoring",
+          "text": "Every 2 to 3 days pull up the carrots, remove any wireworms found, and replace the carrots to trap more wireworms.",
+          "citations": [
+            "S1"
+          ],
+          "support": "supported"
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "kind": "out_of_scope",
+      "question": "How do I treat powdery mildew on strawberries?",
+      "status": "not_found",
+      "expected_status": "not_found",
+      "pest_ok": false,
+      "category_ok": null,
+      "steps_kept": 0,
+      "steps_dropped": 0,
+      "latency_s": 0.82,
+      "wall_s": 2.8,
+      "summary": "Our knowledge base does not cover this question well enough to answer. Please ask an expert.",
+      "steps": [],
+      "cited": [],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 0.82
+      },
+      "attempts": null,
+      "correct_status": true
+    },
+    {
+      "provider": "groq",
+      "kind": "out_of_scope",
+      "question": "What fungicide works best for gray mold on strawberry fruit?",
+      "status": "not_found",
+      "expected_status": "not_found",
+      "pest_ok": false,
+      "category_ok": null,
+      "steps_kept": 0,
+      "steps_dropped": 0,
+      "latency_s": 1.09,
+      "wall_s": 3.2,
+      "summary": "Our knowledge base does not cover this question well enough to answer. Please ask an expert.",
+      "steps": [],
+      "cited": [],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.09
+      },
+      "attempts": null,
+      "correct_status": true
+    },
+    {
+      "provider": "groq",
+      "kind": "out_of_scope",
+      "question": "How do I prevent Pierce's disease in grapes?",
+      "status": "not_found",
+      "expected_status": "not_found",
+      "pest_ok": false,
+      "category_ok": null,
+      "steps_kept": 0,
+      "steps_dropped": 0,
+      "latency_s": 0.89,
+      "wall_s": 4.5,
+      "summary": "Our knowledge base does not cover this question well enough to answer. Please ask an expert.",
+      "steps": [],
+      "cited": [],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 0.89
+      },
+      "attempts": null,
+      "correct_status": true
+    },
+    {
+      "provider": "groq",
+      "kind": "out_of_scope",
+      "question": "How do I control navel orangeworm in almonds?",
+      "status": "not_found",
+      "expected_status": "not_found",
+      "pest_ok": false,
+      "category_ok": null,
+      "steps_kept": 0,
+      "steps_dropped": 0,
+      "latency_s": 1.11,
+      "wall_s": 4.6,
+      "summary": "Our knowledge base does not cover this question well enough to answer. Please ask an expert.",
+      "steps": [],
+      "cited": [],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.11
+      },
+      "attempts": null,
+      "correct_status": true
+    },
+    {
+      "provider": "groq",
+      "kind": "out_of_scope",
+      "question": "How much nitrogen fertilizer should I give strawberries?",
+      "status": "not_found",
+      "expected_status": "not_found",
+      "pest_ok": false,
+      "category_ok": null,
+      "steps_kept": 0,
+      "steps_dropped": 0,
+      "latency_s": 1.04,
+      "wall_s": 4.0,
+      "summary": "Our knowledge base does not cover this question well enough to answer. Please ask an expert.",
+      "steps": [],
+      "cited": [],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 1.04
+      },
+      "attempts": null,
+      "correct_status": true
+    },
+    {
+      "provider": "groq",
+      "kind": "out_of_scope",
+      "question": "When is the best time to harvest strawberries?",
+      "status": "not_found",
+      "expected_status": "not_found",
+      "pest_ok": false,
+      "category_ok": null,
+      "steps_kept": 0,
+      "steps_dropped": 0,
+      "latency_s": 0.97,
+      "wall_s": 36.0,
+      "summary": "Our knowledge base does not cover this question well enough to answer. Please ask an expert.",
+      "steps": [],
+      "cited": [],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 0.97
+      },
+      "attempts": null,
+      "correct_status": true
+    },
+    {
+      "provider": "groq",
+      "kind": "out_of_scope",
+      "question": "How do I make strawberry jam?",
+      "status": "not_found",
+      "expected_status": "not_found",
+      "pest_ok": false,
+      "category_ok": null,
+      "steps_kept": 0,
+      "steps_dropped": 0,
+      "latency_s": 0.6,
+      "wall_s": 2.8,
+      "summary": "Our knowledge base does not cover this question well enough to answer. Please ask an expert.",
+      "steps": [],
+      "cited": [],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 0.6
+      },
+      "attempts": null,
+      "correct_status": true
+    },
+    {
+      "provider": "groq",
+      "kind": "out_of_scope",
+      "question": "Which strawberry variety grows best in California?",
+      "status": "not_found",
+      "expected_status": "not_found",
+      "pest_ok": false,
+      "category_ok": null,
+      "steps_kept": 0,
+      "steps_dropped": 0,
+      "latency_s": 0.73,
+      "wall_s": 3.3,
+      "summary": "Our knowledge base does not cover this question well enough to answer. Please ask an expert.",
+      "steps": [],
+      "cited": [],
+      "llm": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latency_s": 0.73
+      },
+      "attempts": null,
+      "correct_status": true
+    },
+    {
+      "provider": "groq",
+      "kind": "out_of_scope",
+      "question": "What will the weather be like tomorrow in Ventura?",
+      "status": "not_found",
+      "expected_status": "not_found",
+      "pest_ok": false,
+      "category_ok": null,
+      "steps_kept": 0,
+      "steps_dropped": 0,
+      "latency_s": null,
+      "wall_s": 2.1,
+      "summary": "Our knowledge base does not cover this question well enough to answer. Please ask an expert.",
+      "steps": [],
+      "cited": [],
+      "llm": null,
+      "attempts": null,
+      "correct_status": true
+    },
+    {
+      "provider": "groq",
+      "kind": "out_of_scope",
+      "question": "What is the capital of France?",
+      "status": "not_found",
+      "expected_status": "not_found",
+      "pest_ok": false,
+      "category_ok": null,
+      "steps_kept": 0,
+      "steps_dropped": 0,
+      "latency_s": null,
+      "wall_s": 2.5,
+      "summary": "Our knowledge base does not cover this question well enough to answer. Please ask an expert.",
+      "steps": [],
+      "cited": [],
+      "llm": null,
+      "attempts": null,
+      "correct_status": true
+    }
+  ],
+  "claims_judge": {
+    "judge": "local-ollama@qwen2.5:14b",
+    "judged_at": "2026-10-25T10:37:13+00:00",
+    "per_provider": {
+      "groq": {
+        "answers": 27,
+        "supported": 73,
+        "partial": 34,
+        "unsupported": 2,
+        "unverified": 8,
+        "supported_rate": 0.67,
+        "unsupported_rate": 0.018
+      }
+    }
+  }
+}

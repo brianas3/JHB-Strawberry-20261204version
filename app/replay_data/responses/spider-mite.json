@@ -1,0 +1,306 @@
+{
+ "request_id": "4b9fbcbc3d54",
+ "received_at": "2026-11-09T19:21:24+00:00",
+ "county": "Ventura",
+ "status": "answered",
+ "diagnosis": {
+  "label": "strawberry_spider_mite",
+  "confidence": 0.9736,
+  "pest_group": "spider_mites",
+  "display_name": "Spider mites",
+  "source": "vision_service"
+ },
+ "advice": {
+  "type": "diagnosis",
+  "diagnosis": {
+   "label": "strawberry_spider_mite",
+   "confidence": 0.9736,
+   "pest_group": "spider_mites",
+   "display_name": "Spider mites"
+  },
+  "status": "answered",
+  "message": "Possible spider mites: an AI photo prediction, not a confirmed diagnosis. The possible presence of spider mites, specifically carmine or twospotted spider mites, should be confirmed by examining leaf undersides for mites or eggs. If confirmed, manage them by monitoring and cultural, biological, and chemical controls as appropriate.",
+  "summary": "The possible presence of spider mites, specifically carmine or twospotted spider mites, should be confirmed by examining leaf undersides for mites or eggs. If confirmed, manage them by monitoring and cultural, biological, and chemical controls as appropriate.",
+  "steps": [
+   {
+    "category": "identification",
+    "text": "Carmine spider mites are bright red and commonly found in Southern California, Central Coast, and San Joaquin Valley. Twospotted spider mites have yellow or greenish bodies with dark spots on each side.",
+    "citations": [
+     "S1",
+     "S2"
+    ],
+    "support": "partial",
+    "support_note": "The text describes the color and location of carmine spider mites and twospotted spider mites but does not specify the exact color of twospotted spider mites as yellow or greenish with dark spots."
+   },
+   {
+    "category": "monitoring",
+    "text": "To confirm the presence of spider mites, examine mid-tier leaflets for mites or eggs using a hand lens or mite-brushing machine.",
+    "citations": [
+     "S5"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "cultural_control",
+    "text": "Roguing heavily infested plants and controlling dust can help reduce mite numbers.",
+    "citations": [
+     "S8"
+    ],
+    "support": "partial",
+    "support_note": "The cited text mentions controlling dust but does not specify the method of controlling dust as watering or oiling surrounding roads and planting dust control barriers."
+   },
+   {
+    "category": "biological_control",
+    "text": "Release predatory mites such as Neoseiulus californicus at a rate of 10,000 to 20,000 per acre in conventional fields and 40,000 or more per acre in organic fields.",
+    "citations": [
+     "S9"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "organic_control",
+    "text": "Organic options include releases of predatory mites and sprays containing plant-derived oils or organic stylet oil.",
+    "citations": [
+     "S11",
+     "S12"
+    ],
+    "support": "partial",
+    "support_note": "The cited text mentions releases of predatory mites and sprays containing plant-derived oils or organic stylet oil, but it does not specify that these are organic options."
+   },
+   {
+    "category": "chemical_control",
+    "text": "If necessary, use miticides like etoxazole (Zeal Miticide) at 2–3 oz per acre, but alternate miticides to avoid resistance.",
+    "citations": [
+     "S14"
+    ],
+    "support": "supported"
+   }
+  ],
+  "confirm_in_field": "Confirm the presence of spider mites by examining mid-tier leaflets for mites or eggs using a hand lens or mite-brushing machine (S5).",
+  "warnings": [
+   "Pesticide details come from UC IPM tables last updated 2018-07. Always follow the current product label and local regulations."
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/",
+    "title": "Spider Mites",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Description of the Pest > Carmine spider mite",
+    "category": "identification",
+    "pest_group": "spider_mites",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.63,
+    "excerpt": "Carmine spider mite, a close relative of the twospotted spider mite, is bright red. It is commonly found at low densities in Southern California, Central Coast, and San Joaquin Valley growing regions. Carmine mite numbers usually decline as temperatures warm in spring."
+   },
+   {
+    "id": "S2",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/",
+    "title": "Spider Mites",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Description of the Pest > Twospotted spider mite",
+    "category": "identification",
+    "pest_group": "spider_mites",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.6273,
+    "excerpt": "Twospotted spider mite eggs are about 0.006 inch (0.14 mm) in diameter and are laid on the undersides of leaves. They are spherical, clear, and colorless when laid but become pearly white as hatch approaches.\n\nNymphs, adult males, and reproductive adult females are oval and generally yellow or greenish. There are one or more dark spots on each side of their bodies, and the top of the abdomen is fr"
+   },
+   {
+    "id": "S5",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/",
+    "title": "Spider Mites",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Monitoring and Treatment Decisions",
+    "category": "monitoring",
+    "pest_group": "spider_mites",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.687,
+    "excerpt": "Vigorous plant growth during the first 4 months following fall transplant is a key factor in successful strawberry production. Monitor mid-tier leaves during this critical period when mite feeding is extremely damaging.\n\n- Randomly select 10 leaflets per acre in small fields and 5 leaflets per acre in larger fields. When using a mite-brushing machine, the leaves from each acre can be brushed as on"
+   },
+   {
+    "id": "S8",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/",
+    "title": "Lewis Spider Mite",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Cultural Control",
+    "category": "cultural_control",
+    "pest_group": "spider_mites",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.7289,
+    "excerpt": "Roguing (removing) heavily infested plants can reduce mite numbers. Controlling dust by watering or oiling surrounding roads and planting dust control barriers helps to reduce Lewis spider mite numbers."
+   },
+   {
+    "id": "S9",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/",
+    "title": "Lewis Spider Mite",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Biological Control",
+    "category": "biological_control",
+    "pest_group": "spider_mites",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.7131,
+    "excerpt": "The most effective biological control agent of Lewis spider mite are the predatory mites Neoseiulus californicus, N. fallacis, and Amblyseius andersoni, which are introduced species. N. californicus does best in temperatures of 50º to 91ºF, so it is compatible with both spider mite and strawberry plant development. Although they occur naturally in California strawberry production areas, they may b"
+   },
+   {
+    "id": "S11",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/",
+    "title": "Spider Mites",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Organically Acceptable Methods",
+    "category": "organic_control",
+    "pest_group": "spider_mites",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.7737,
+    "excerpt": "Use cultural and biological controls, including releases of predatory mites, sprays containing plant-derived oils or organic stylet oil, and bioinsecticides such as Beauveria bassiana, Burkholderia sp. strain A396, or Chromobacterium subtsugae strain PRAA4-1 on organically certified strawberries."
+   },
+   {
+    "id": "S12",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/",
+    "title": "Lewis Spider Mite",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Organically Acceptable Methods",
+    "category": "organic_control",
+    "pest_group": "spider_mites",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.7634,
+    "excerpt": "Use cultural and biological controls including the release of predatory mites, and narrow range oil sprays, such as Organic JMS Stylet oil, on organic strawberries."
+   },
+   {
+    "id": "S14",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/spider-mites/",
+    "title": "Spider Mites",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Monitoring and Treatment Decisions",
+    "category": "chemical_control",
+    "pest_group": "spider_mites",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.7417,
+    "excerpt": "Treatment option D: ETOXAZOLE\n- Example trade name: Zeal Miticide; Amount per acre: 2–3 oz; REI‡ (hours): 12; PHI‡ (days): 1\nMode-of-action group: 10B\nComments: A mite growth regulator that is most effective against eggs and immatures. Most effective when applied before high numbers develop, but it will eventually control even high numbers of mites. Effective against both twospotted and carmine sp"
+   }
+  ],
+  "llm": {
+   "provider": "local-ollama",
+   "model": "qwen2.5:14b",
+   "latency_s": 48.93
+  },
+  "validation": {
+   "ok": true,
+   "issues": [],
+   "claims": {
+    "status": "checked",
+    "judge_model": "qwen2.5:14b",
+    "verdicts": {
+     "partial": 3,
+     "supported": 5
+    },
+    "dropped": [],
+    "summary_removed": false
+   }
+  },
+  "talk_to_expert": {
+   "recommended": true,
+   "reason": "Confirm with a licensed PCA before applying any pesticide.",
+   "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+  },
+  "cached": true,
+  "jh_products": [],
+  "jh_products_note": "JH Biotech product recommendations are pending JH review.",
+  "generated_at": "2026-11-09T19:21:25+00:00"
+ },
+ "talk_to_expert": {
+  "recommended": true,
+  "reason": "Confirm with a licensed PCA before applying any pesticide.",
+  "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+ },
+ "risk": {
+  "status": "ok",
+  "county": "Ventura",
+  "pest_group": "spider_mites",
+  "date": "2026-11-10",
+  "name": "Spider Mites",
+  "basis": "weather",
+  "rules_review": "team draft, pending JH agronomist review",
+  "data_source": "Open-Meteo forecast model for Oxnard (strawberry area) (34.20, -119.18); data CC BY 4.0",
+  "uc_ipm_pages": [
+   "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+   "https://ipm.ucanr.edu/agriculture/strawberry/lewis-spider-mite/",
+   "https://ipm.ucanr.edu/weather/phenology-models-description/twospotted-spider-mite/"
+  ],
+  "risk_status": "rated",
+  "level": "medium",
+  "reason": "a mite generation takes about 13.2 days at this week's temperatures (about 14 days at 77°F)",
+  "rule_source": "UC IPM, Pest Management Guidelines: Lewis Spider Mite: \"the lifecycle from egg to adult emergence occurs in about 14 days, at 77°F.\"",
+  "inputs": {
+   "mite_gen_days": 13.25
+  },
+  "weather": {
+   "tmax_f": 88.3,
+   "tmin_f": 58.8,
+   "rh_mean": 42.0,
+   "precip_mm": 0.0,
+   "tmax5_f": 86.6,
+   "tmean5_f": 71.6,
+   "rh5": 40.6,
+   "vpd5": 3.6,
+   "cloud5": 8.0,
+   "leafwet5": 8.0,
+   "soil_t7_f": 63.9,
+   "rain7_mm": 0.0,
+   "rain30_mm": 43.1,
+   "days_since_rain": 9,
+   "et0_7_mm": 27.1,
+   "tmax5_anom_f": 17.9,
+   "winter_rain_pct": null,
+   "kind": "forecast",
+   "normal_tmax_f": 68.8,
+   "normal_tmin_f": 54.1
+  },
+  "outlook": [
+   {
+    "date": "2026-11-11",
+    "level": "medium",
+    "reason": "a mite generation takes about 12.5 days at this week's temperatures (about 14 days at 77°F)"
+   },
+   {
+    "date": "2026-11-12",
+    "level": "medium",
+    "reason": "a mite generation takes about 11.9 days at this week's temperatures (about 14 days at 77°F)"
+   },
+   {
+    "date": "2026-11-13",
+    "level": "medium",
+    "reason": "a mite generation takes about 11.8 days at this week's temperatures (about 14 days at 77°F)"
+   },
+   {
+    "date": "2026-11-14",
+    "level": "medium",
+    "reason": "a mite generation takes about 11.8 days at this week's temperatures (about 14 days at 77°F)"
+   },
+   {
+    "date": "2026-11-15",
+    "level": "medium",
+    "reason": "a mite generation takes about 12.3 days at this week's temperatures (about 14 days at 77°F)"
+   },
+   {
+    "date": "2026-11-16",
+    "level": "medium",
+    "reason": "a mite generation takes about 12.8 days at this week's temperatures (about 14 days at 77°F)"
+   },
+   {
+    "date": "2026-11-17",
+    "level": "low",
+    "reason": "a mite generation would take about 14.2 days at this week's temperatures: slow build-up"
+   }
+  ],
+  "outlook_summary": "Easing: LOW from 2026-11-17 (forecast, next 7 days)."
+ },
+ "message": "Possible spider mites: an AI photo prediction, not a confirmed diagnosis. The possible presence of spider mites, specifically carmine or twospotted spider mites, should be confirmed by examining leaf undersides for mites or eggs. If confirmed, manage them by monitoring and cultural, biological, and chemical controls as appropriate. Today's Spider mites risk in Ventura: MEDIUM — a mite generation takes about 13.2 days at this week's temperatures (about 14 days at 77°F)."
+}

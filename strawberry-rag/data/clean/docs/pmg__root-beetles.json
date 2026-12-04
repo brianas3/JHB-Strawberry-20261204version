@@ -1,0 +1,392 @@
+{
+  "doc_id": "pmg__root-beetles",
+  "url": "https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/",
+  "final_url": "https://ipm.ucanr.edu/agriculture/strawberry/root-beetles/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+  "source_tier": "supplementary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pmg",
+  "discovered_from": "https://ipm.ucanr.edu/agriculture/strawberry/",
+  "link_text": "Root Beetles",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Root Beetles",
+  "pest_group": "root_weevils_and_beetles",
+  "strawberry_specific": true,
+  "fetched_at": "2026-10-23T10:24:04+00:00",
+  "raw_path": "data/raw/html/pmg__root-beetles.html",
+  "raw_sha256": "3325c0ac0b42de446bc1679bcebdea35b7421747a045bf9c4f275adad97dd5a8",
+  "title": "Root Beetles",
+  "template": "pmg",
+  "scientific_name": null,
+  "dates": {
+    "text_updated_raw": "Text Updated: 07/18",
+    "text_updated": "2018-07",
+    "treatment_table_updated_raw": "Treatment Table Updated: 07/18",
+    "treatment_table_updated": "2018-07",
+    "updated": "2018-07"
+  },
+  "publication": "UC IPM Pest Management Guidelines: Strawberry UC ANR Publication 3468",
+  "authors": [
+    "F.G. Zalom (emeritus), Entomology, UC Davis",
+    "M.P. Bolda, UC Cooperative Extension Santa Cruz County",
+    "S.K. Dara, UC Cooperative Extension Santa Barbara County",
+    "S.V. Joseph, Entomology, University of Georgia"
+  ],
+  "acknowledgements": [
+    "A.D. Howell, UC Cooperative Extension Ventura County (Lewis mite)",
+    "P.A. Phillips (emeritus), UC Cooperative Extension Ventura County",
+    "N.C. Toscano, Entomology, UC Riverside"
+  ],
+  "sections": [
+    {
+      "heading_path": [
+        "Description of the Pest"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Root beetles are occasional problems on California strawberries primarily in nonfumigated and/or second-year plantings in the San Joaquin Valley. They feed at night and hide around the crowns of plants during the day and, with the exception of adult hoplia beetles, they cannot fly. The adults, nearly all females, emerge in late spring or summer, feed on strawberry foliage, and lay their eggs around the crowns about 1 month after emergence. After hatching, the larvae work their way into the soil and feed on strawberry roots and crowns through the fall."
+        },
+        {
+          "type": "paragraph",
+          "text": "Root weevil larvae have curved, white or pink bodies that are about 0.38 inch (9.7 mm) long when fully grown. They have distinct brown heads and no legs. In spring, they resume feeding and can cause extensive damage before they pupate. Root weevils have a single generation each year."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Fuller rose beetle, also called Fuller rose weevil, can be distinguished from the other weevils by an oblique, white band on the side of each wing cover. In addition, their larvae have pale, almost white heads. The black vine weevil is the largest and has a distinct black color. The woods weevil is the smallest of the group."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hoplia are scarab beetles that are brown and 0.40 inches (10 mm) long. They are primarily a problem in San Joaquin Valley plantations that have not been fumigated. In the San Joaquin Valley, adults emerge in mid-April and are active for about 1 month. They are attracted to strawberry flowers and fruits, where they feed on petals and young, green fruit. Eggs are laid on the soil or on strawberry crowns; the resulting larvae enter the soil to feed on roots and are found associated with the roots from fall through spring. The larvae are 0.45 inches (11 mm) long and characteristically C-shaped. They feed for 2 years before pupating."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Larvae of all of these beetles feed on the roots of strawberry plants and can completely devour small rootlets and destroy the bark and cortex of larger roots. Soon after feeding begins, plants wilt because the roots can no longer provide moisture for leaves. Hoplia larvae will severely stunt and eventually kill infested plants. It is not uncommon to find beetle larvae that have penetrated into the lower portion of the plant's crown."
+        },
+        {
+          "type": "paragraph",
+          "text": "Adult weevils feed on foliage and remove large scallops from the leaves. Such leaf damage is a good indication that weevils are present but is not economically damaging to the plants. Adult hoplia beetles feed on flower petals, but it is not known if their feeding injures young fruit."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The rapid removal of plantings following harvest and preplant fumigation destroy beetle larvae and pupae in the soil. Soil solarization may be effective for hoplia beetles in the Central Valley. The use of sudangrass as a cover crop may serve to increase beetle numbers in the field."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Biological Control"
+      ],
+      "category": "biological_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Parasitic nematodes that target immature insects in the soil are available commercially. However, preliminary research did not show success using them for control of beetle larvae infesting strawberry roots."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Cultural Control"
+      ],
+      "category": "cultural_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Annual plantings reduce the likelihood of high numbers of beetles building up in fields. Rotating to a nonhost crop (such as lettuce or cole crops) will further reduce beetle numbers in the soil."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Organically Acceptable Methods"
+      ],
+      "category": "organic_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use cultural controls, especially annual plantings, soil solarization for hoplia beetles, and crop rotation on organically certified strawberries."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Monitoring and Treatment Decisions"
+      ],
+      "category": "monitoring",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Even one hoplia grub in the crown or roots will cause significant damage. If plants wilt or appear stunted or reddish, larvae may be present. Examine roots to determine if root weevil larvae are present, because cold temperatures can also induce reddening. Dig several plants and look for C-shaped grubs in the crown or roots."
+        },
+        {
+          "type": "paragraph",
+          "text": "Soil fumigation for weed and disease control will destroy larvae and pupae in the soil, and root weevils and hoplia beetle do not appear to become problems in fumigated fields. In nonfumigated fields, chemigation can be effective."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Monitoring and Treatment Decisions"
+      ],
+      "category": "chemical_control",
+      "blocks": [
+        {
+          "type": "table_note",
+          "text": "Not all registered pesticides are listed. The following are ranked with the pesticides having the greatest IPM value listed first—the most effective and least harmful to natural enemies, honey bees, and the environment are at the top of the table. When choosing a pesticide, consider information relating to air and water quality, resistance management, and the pesticide's properties and application timing. Always read the label of the product being used."
+        },
+        {
+          "type": "table_note",
+          "text": "Note: Fumigants such as 1,3-dichloropropene, chloropicrin, and metam products are a source of volatile organic compounds (VOCs) but minimally reactive with other air contaminants that form ozone."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option A: SEQUENTIAL APPLICATION [PREPLANT FUMIGATION]"
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option: 1,3-DICHLOROPROPENE*§ /CHLOROPICRIN*§ [First, apply one of the following]\n- Example trade name: Telone C35; Amount per acre: Label rates; REI‡ (hours): See label; PHI‡ (days): 0\n- Example trade name: InLine; Amount per acre: 28–33 gal (drip); REI‡ (hours): See label; PHI‡ (days): 0\nMode-of-action group: —/8B\nComments: Effective for control of nematodes, soilborne fungal pathogens, and insects. InLine requires a plastic tarp. Use higher rates or impermeable films to improve weed and nematode control. One gallon of product weighs 11.2 lb."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option: 1,3-DICHLOROPROPENE*§ [First, apply one of the following]\n- Example trade name: Telone II; Amount per acre: 9–12 gal (shank); REI‡ (hours): See label; PHI‡ (days): 0\nComments: Liquid that diffuses as a gas through soil. Effective against nematodes and insects. Rates vary with soil texture and efficacy strongly affected by soil moisture and temperature. One gallon of product weighs 10.1 lb."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option: CHLOROPICRIN*§ [First, apply one of the following]\n- Example trade name: Tri-Clor EC; Amount per acre: Label rates; REI‡ (hours): See label; PHI‡ (days): 0\nMode-of-action group: 8B\nComments: A liquid that diffuses as a gas through soil. Very effective for control of soilborne fungal pathogens and insects. Drip irrigation requires an emulsifier. For shank fumigation, use higher rates or impermeable films to improve weed and nematode control. For drip fumigation, the use of TIF will improve both nematode and weed control. Tri-Clor: One gallon of product weighs 13.88 lb; Tri-Clor EC: One gallon of product weighs 13.46 lb."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option: METAM SODIUM*§ [Then, 5 to 7 days later apply one of the following]\n- Example trade name: Vapam HL, Sectagon 42; Amount per acre: 37.5–75 gal; REI‡ (hours): See label; PHI‡ (days): 0\nComments: Water-soluble liquid that decomposes to a gaseous fumigant (methyl isothiocyanate). Efficacy affected by soil texture, moisture, temperature, and percent organic matter. One gallon of product contains 4.26 lb of metam sodium."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option: METAM POTASSIUM*§ [Then, 5 to 7 days later apply one of the following]\n- Example trade name: K-Pam HL; Amount per acre: 30–60 gal; REI‡ (hours): See label; PHI‡ (days): 0\nComments: Water-soluble liquid that decomposes to a gaseous fumigant (methyl isothiocyanate). Efficacy affected by soil texture, moisture, temperature, and percent organic matter. One gallon of product contains 5.8 lb of metam potassium."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option A: DIAZINON* [CHEMIGATION]\n- Example trade name: Diazinon 50W; Amount per acre: Label rates; REI‡ (hours): 72 (3 days); PHI‡ (days): 5\nMode-of-action group: 1B\nComments: Liquid diazinon applied through the drip irrigation system can be fairly effective, and a second application can give almost 100% control. Highly toxic to bees."
+        },
+        {
+          "type": "table_note",
+          "text": "‡\nRestricted entry interval (REI) is the number of hours (unless otherwise noted) from treatment until the treated area can be safely entered without protective clothing. Preharvest interval (PHI) is the number of days from treatment to harvest. In some cases, the REI exceeds the PHI. The longer of two intervals is the minimum time that must elapse before harvest.\n*\nPermit required from county agricultural commissioner for purchase or use.\n[1]\nRotate insecticides with a different mode-of-action group number, and do not use products with the same mode-of-action group number more than twice per season to help prevent the development of resistance. For example, the organophosphates have a group number of 1B; insecticides with a 1B group number should be alternated with insecticides that have a group number other than 1B. Mode-of-action group numbers for insecticides and miticides (un=unknown or uncertain mode of action) are assigned by IRAC (Insecticide Resistance Action Committee).\n§\nDo not exceed the maximum rates allowed under the California Code of Regulations Restricted Materials Use Requirements, which may be lower than maximum label rates."
+        }
+      ]
+    }
+  ],
+  "treatments": [
+    {
+      "label": "A",
+      "group": "PREPLANT FUMIGATION",
+      "active_ingredient": "SEQUENTIAL APPLICATION",
+      "products": [],
+      "mode_of_action": "",
+      "comments": "",
+      "notes": [],
+      "text": "Treatment option A: SEQUENTIAL APPLICATION [PREPLANT FUMIGATION]"
+    },
+    {
+      "label": "•",
+      "group": "First, apply one of the following",
+      "active_ingredient": "1,3-DICHLOROPROPENE*§ /CHLOROPICRIN*§",
+      "products": [
+        {
+          "trade_name": "Telone C35",
+          "Amount per acre": "Label rates",
+          "REI‡ (hours)": "See label",
+          "PHI‡ (days)": "0"
+        },
+        {
+          "trade_name": "InLine",
+          "Amount per acre": "28–33 gal (drip)",
+          "REI‡ (hours)": "See label",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "—/8B",
+      "comments": "Effective for control of nematodes, soilborne fungal pathogens, and insects. InLine requires a plastic tarp. Use higher rates or impermeable films to improve weed and nematode control. One gallon of product weighs 11.2 lb.",
+      "notes": [],
+      "text": "Treatment option: 1,3-DICHLOROPROPENE*§ /CHLOROPICRIN*§ [First, apply one of the following]\n- Example trade name: Telone C35; Amount per acre: Label rates; REI‡ (hours): See label; PHI‡ (days): 0\n- Example trade name: InLine; Amount per acre: 28–33 gal (drip); REI‡ (hours): See label; PHI‡ (days): 0\nMode-of-action group: —/8B\nComments: Effective for control of nematodes, soilborne fungal pathogens, and insects. InLine requires a plastic tarp. Use higher rates or impermeable films to improve weed and nematode control. One gallon of product weighs 11.2 lb."
+    },
+    {
+      "label": "•",
+      "group": "First, apply one of the following",
+      "active_ingredient": "1,3-DICHLOROPROPENE*§",
+      "products": [
+        {
+          "trade_name": "Telone II",
+          "Amount per acre": "9–12 gal (shank)",
+          "REI‡ (hours)": "See label",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "",
+      "comments": "Liquid that diffuses as a gas through soil. Effective against nematodes and insects. Rates vary with soil texture and efficacy strongly affected by soil moisture and temperature. One gallon of product weighs 10.1 lb.",
+      "notes": [],
+      "text": "Treatment option: 1,3-DICHLOROPROPENE*§ [First, apply one of the following]\n- Example trade name: Telone II; Amount per acre: 9–12 gal (shank); REI‡ (hours): See label; PHI‡ (days): 0\nComments: Liquid that diffuses as a gas through soil. Effective against nematodes and insects. Rates vary with soil texture and efficacy strongly affected by soil moisture and temperature. One gallon of product weighs 10.1 lb."
+    },
+    {
+      "label": "•",
+      "group": "First, apply one of the following",
+      "active_ingredient": "CHLOROPICRIN*§",
+      "products": [
+        {
+          "trade_name": "Tri-Clor EC",
+          "Amount per acre": "Label rates",
+          "REI‡ (hours)": "See label",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "8B",
+      "comments": "A liquid that diffuses as a gas through soil. Very effective for control of soilborne fungal pathogens and insects. Drip irrigation requires an emulsifier. For shank fumigation, use higher rates or impermeable films to improve weed and nematode control. For drip fumigation, the use of TIF will improve both nematode and weed control. Tri-Clor: One gallon of product weighs 13.88 lb; Tri-Clor EC: One gallon of product weighs 13.46 lb.",
+      "notes": [],
+      "text": "Treatment option: CHLOROPICRIN*§ [First, apply one of the following]\n- Example trade name: Tri-Clor EC; Amount per acre: Label rates; REI‡ (hours): See label; PHI‡ (days): 0\nMode-of-action group: 8B\nComments: A liquid that diffuses as a gas through soil. Very effective for control of soilborne fungal pathogens and insects. Drip irrigation requires an emulsifier. For shank fumigation, use higher rates or impermeable films to improve weed and nematode control. For drip fumigation, the use of TIF will improve both nematode and weed control. Tri-Clor: One gallon of product weighs 13.88 lb; Tri-Clor EC: One gallon of product weighs 13.46 lb."
+    },
+    {
+      "label": "•",
+      "group": "Then, 5 to 7 days later apply one of the following",
+      "active_ingredient": "METAM SODIUM*§",
+      "products": [
+        {
+          "trade_name": "Vapam HL, Sectagon 42",
+          "Amount per acre": "37.5–75 gal",
+          "REI‡ (hours)": "See label",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "",
+      "comments": "Water-soluble liquid that decomposes to a gaseous fumigant (methyl isothiocyanate). Efficacy affected by soil texture, moisture, temperature, and percent organic matter. One gallon of product contains 4.26 lb of metam sodium.",
+      "notes": [],
+      "text": "Treatment option: METAM SODIUM*§ [Then, 5 to 7 days later apply one of the following]\n- Example trade name: Vapam HL, Sectagon 42; Amount per acre: 37.5–75 gal; REI‡ (hours): See label; PHI‡ (days): 0\nComments: Water-soluble liquid that decomposes to a gaseous fumigant (methyl isothiocyanate). Efficacy affected by soil texture, moisture, temperature, and percent organic matter. One gallon of product contains 4.26 lb of metam sodium."
+    },
+    {
+      "label": "•",
+      "group": "Then, 5 to 7 days later apply one of the following",
+      "active_ingredient": "METAM POTASSIUM*§",
+      "products": [
+        {
+          "trade_name": "K-Pam HL",
+          "Amount per acre": "30–60 gal",
+          "REI‡ (hours)": "See label",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "",
+      "comments": "Water-soluble liquid that decomposes to a gaseous fumigant (methyl isothiocyanate). Efficacy affected by soil texture, moisture, temperature, and percent organic matter. One gallon of product contains 5.8 lb of metam potassium.",
+      "notes": [],
+      "text": "Treatment option: METAM POTASSIUM*§ [Then, 5 to 7 days later apply one of the following]\n- Example trade name: K-Pam HL; Amount per acre: 30–60 gal; REI‡ (hours): See label; PHI‡ (days): 0\nComments: Water-soluble liquid that decomposes to a gaseous fumigant (methyl isothiocyanate). Efficacy affected by soil texture, moisture, temperature, and percent organic matter. One gallon of product contains 5.8 lb of metam potassium."
+    },
+    {
+      "label": "A",
+      "group": "CHEMIGATION",
+      "active_ingredient": "DIAZINON*",
+      "products": [
+        {
+          "trade_name": "Diazinon 50W",
+          "Amount per acre": "Label rates",
+          "REI‡ (hours)": "72 (3 days)",
+          "PHI‡ (days)": "5"
+        }
+      ],
+      "mode_of_action": "1B",
+      "comments": "Liquid diazinon applied through the drip irrigation system can be fairly effective, and a second application can give almost 100% control. Highly toxic to bees.",
+      "notes": [],
+      "text": "Treatment option A: DIAZINON* [CHEMIGATION]\n- Example trade name: Diazinon 50W; Amount per acre: Label rates; REI‡ (hours): 72 (3 days); PHI‡ (days): 5\nMode-of-action group: 1B\nComments: Liquid diazinon applied through the drip irrigation system can be fairly effective, and a second application can give almost 100% control. Highly toxic to bees."
+    }
+  ],
+  "references": [],
+  "notices": [],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/O/I-CO-OCRI-AD.001.html",
+      "text": "Root beetles"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/I-CO-PCER-CD.014.html",
+      "text": "feed on strawberry foliage"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/I-CO-PCER-LV.002.html",
+      "text": "the larvae"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/I-CO-PCER-CD.004.html",
+      "text": "damage"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/I-CO-PCER-AD.003.html",
+      "text": "Fuller rose beetle"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/O/I-CO-OSUL-AD.005.html",
+      "text": "black vine weevil"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-CO-HDIS-AD.004.html",
+      "text": "adults"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-CO-HCAL-LV.002.html",
+      "text": "C-shaped"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-CO-HCAL-CD.007.html",
+      "text": "feed on the roots"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/H/I-CO-HCAL-CD.010.html",
+      "text": "severely stunt and eventually kill"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/P/I-CO-PCER-CD.012.html",
+      "text": "large scallops"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/agriculture/strawberry/drip-fumigation/",
+      "text": "Soil fumigation"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/agriculture/strawberry/Relative-Toxicities-of-Insecticides-and-Miticides-Used-in-Strawberry-to-Natural-Enemies-and-Honey-Bees/",
+      "text": "least harmful to natural enemies, honey bees"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/mitigation/",
+      "text": "environment"
+    },
+    {
+      "url": "http://irac-online.org/",
+      "text": "IRAC (Insecticide Resistance Action Committee)"
+    },
+    {
+      "url": "https://www.cdpr.ca.gov/docs/legbills/calcode/020404.htm",
+      "text": "Restricted Materials Use Requirements"
+    }
+  ],
+  "content_sha256": "8c3736d858d2530f4640787e6b518d7171cfda27ab1c7ff32d361f6de5e580d6",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

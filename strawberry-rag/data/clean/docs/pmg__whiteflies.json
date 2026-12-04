@@ -1,0 +1,504 @@
+{
+  "doc_id": "pmg__whiteflies",
+  "url": "https://ipm.ucanr.edu/agriculture/strawberry/whiteflies/",
+  "final_url": "https://ipm.ucanr.edu/agriculture/strawberry/whiteflies/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+  "source_tier": "supplementary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pmg",
+  "discovered_from": "https://ipm.ucanr.edu/agriculture/strawberry/",
+  "link_text": "Whiteflies",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Whiteflies",
+  "pest_group": "whiteflies",
+  "strawberry_specific": true,
+  "fetched_at": "2026-10-23T10:24:25+00:00",
+  "raw_path": "data/raw/html/pmg__whiteflies.html",
+  "raw_sha256": "6a4af43b0765091f653037074acf4ff7014f0e7c96a69b313a53febf94db62d7",
+  "title": "Whiteflies",
+  "template": "pmg",
+  "scientific_name": null,
+  "dates": {
+    "text_updated_raw": "Text Updated: 07/18",
+    "text_updated": "2018-07",
+    "treatment_table_updated_raw": "Treatment Table Updated: 07/18",
+    "treatment_table_updated": "2018-07",
+    "updated": "2018-07"
+  },
+  "publication": "UC IPM Pest Management Guidelines: Strawberry UC ANR Publication 3468",
+  "authors": [
+    "F.G. Zalom (emeritus), Entomology, UC Davis",
+    "M.P. Bolda, UC Cooperative Extension Santa Cruz County",
+    "S.K. Dara, UC Cooperative Extension Santa Barbara County",
+    "S.V. Joseph, Entomology, University of Georgia"
+  ],
+  "acknowledgements": [
+    "A.D. Howell, UC Cooperative Extension Ventura County (Lewis mite)",
+    "P.A. Phillips (emeritus), UC Cooperative Extension Ventura County",
+    "N.C. Toscano, Entomology, UC Riverside"
+  ],
+  "sections": [
+    {
+      "heading_path": [
+        "Description of the Pest"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Iris whiteflies and, to a lesser extent, strawberry whiteflies have always been present in low numbers in strawberry fields in California. These species are usually kept below damaging levels by their natural enemies. In recent years, however, a third species, the greenhouse whitefly, has become a major pest in certain areas on the Central Coast and in Southern California. The greenhouse whitefly has a large host range including avocados, beans, blackberries and other berries, cucumbers, eggplants, lettuce, melons, peas, peppers, tomatoes, and many ornamentals, and these alternate hosts serve as sources for whiteflies that enter strawberry fields."
+        },
+        {
+          "type": "paragraph",
+          "text": "Whiteflies go through six stages in their development: eggs; first, second, third, and fourth instar immatures; and the adult. Eggs are microscopic and laid on the underside of leaves. Whiteflies do not have a true pupal stage, but the last part of the fourth instar, when the red eyes of the adult whitefly begin to appear, is often referred to as the \"pupa.\" Only adults and the newly hatched nymphs (i.e., crawlers) are mobile. Greenhouse whiteflies numbers tend to increase in fall, reaching peak densities in late fall through winter in Central Coast plantings. In warm weather, whiteflies can complete a generation in as little as 18 days."
+        },
+        {
+          "type": "paragraph",
+          "text": "Whiteflies are easy to distinguish from other insect pests: adults of all species are about 0.04 inch (1 mm) in size with four membranous wings that are coated with white powdery wax. Whitefly species are most reliably distinguished from each other by examining the late fourth instar or red-eyed \"pupal\" stage."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Description of the Pest",
+        "Greenhouse Whitefly"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The greenhouse whitefly has long, waxy filaments around the margins in the \"pupal\" stage. When seen from the side, the greenhouse whitefly \"pupae\" are circular with flat tops, with the filaments emerging from the tops. Adult greenhouse whiteflies are solid white and hold their wings parallel (flat) to the top of the body."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Description of the Pest",
+        "Strawberry Whitefly"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Both adults and nymphs of the strawberry whitefly look similar to the greenhouse whitefly, but the strawberry whitefly nymphs never have the long filaments often found on the greenhouse whitefly \"pupae.\""
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Description of the Pest",
+        "Iris Whitefly"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Iris whitefly \"pupae\" also lack long filaments but have short waxy ones around their bodies. Iris whitefly adults hold their wings flat over their backs and have a dot on each wing."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Greenhouse whitefly can transmit viruses and is known to vector virus decline of strawberry in California. Whiteflies may reduce crop yields directly through their feeding on leaf sap, stunts plant growth, and decreases sugars in fruit. They also produce sticky honeydew that they excrete during feeding. The honeydew may cover plants and support the growth of black sooty mold fungus."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Successful management of greenhouse whiteflies requires an integrated program that focuses on prevention and relies on cultural and biological control methods when possible. Insecticides are often necessary if strawberries are grown so that continuous plantings are present in areas where greenhouse whiteflies have become established (summer plantings or second-year plantings adjacent to new plantings), if whitefly biological controls are disrupted by the use of a nonselective insecticide, or if adult whiteflies invade the strawberry plantations from adjacent crop hosts or from backyards. No precise treatment threshold has yet been developed for greenhouse whiteflies on strawberries, but even feeding at relatively low densities after transplanting can result in yield loss. Apply insecticides when honeydew, moderate to high numbers of whiteflies, or both are apparent during periods of warmer weather for summer- and fall-planted berries. Select insecticides carefully and use them only when monitoring indicates a need."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Biological Control"
+      ],
+      "category": "biological_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In most crops, greenhouse whiteflies and iris whiteflies are generally kept under control by naturally occurring parasitic wasps and general predators. Natural enemies of whiteflies include parasitic wasps of the genera Encarsia, Eretmocerus, and Prospaltella, bigeyed bugs, pirate bugs, and lacewing larvae. In summer, in certain areas on the Central Coast and in Ventura County, 30 to 40% of greenhouse whiteflies are parasitized by native parasites."
+        },
+        {
+          "type": "paragraph",
+          "text": "Encarsia formosa is used worldwide for greenhouse whitefly suppression in greenhouses, but more research is necessary to determine if the release of this or other parasites can be helpful in preventing whiteflies from increasing in numbers in field situations."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Cultural Control"
+      ],
+      "category": "cultural_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For summer-planted strawberries, the practice of topping (cutting of old leaves, stems, runners, and old fruit spurs) in spring helps to reduce overwintering immature populations. Monitor whiteflies on adjacent hosts and initiate control there, if possible, before these crops are harvested to prevent the whiteflies from moving to strawberries. Minimizing dust by keeping field roads watered or oiled allows biological control to work effectively."
+        },
+        {
+          "type": "paragraph",
+          "text": "The source of infestation for new plantings on the Central Coast appears to be adjacent strawberry fields that are being maintained for a second year of berry production and summer plantings that have become infested from the previous season's fall plantings. It is important that berries held for a second year be monitored beyond the last day of harvest. If whiteflies are observed in the previous year's plantings once new fields are transplanted, the older plants need to be treated to protect new plantings in adjacent areas. Early pruning may be beneficial to reduce source populations. When berries are pruned it is important that the discarded plant material is removed from the field. It may not be economically feasible to maintain multiple-year plantings when severe infestations have been experienced the area."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Organically Acceptable Methods"
+      ],
+      "category": "organic_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Preserve naturally occurring biological control agents, and use cultural controls, sprays of narrow range oil, azadirachtin (Neemix), Isaria fumosorosea (PFR-97), Beauveria bassiana (Botanigard), and insecticidal soaps on organically certified strawberries. Releases of Encarsia formosa into hot spots against low-to-moderate numbers of greenhouse whitefly are also acceptable for use on organic strawberries."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Monitoring and Treatment Decisions"
+      ],
+      "category": "monitoring",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "There are two monitoring methods for whiteflies: yellow sticky traps and leaf counts."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sticky traps are useful for detection of whitefly infestation and determining relative infestation levels, but the number of whiteflies may not correlate closely with the number of immature whiteflies on leaves. Therefore, in addition to sticky trap counts, inspect strawberry foliage throughout the field on a weekly basis. Place one yellow sticky trap every ten acres and next to field edges to catch adult whiteflies as they move into the strawberry fields. Put the sticky cards vertically on stakes, just above the crop canopy. Count the number of adults trapped on each card weekly and record counts to track whitefly numbers. Replace sticky traps as necessary."
+        },
+        {
+          "type": "paragraph",
+          "text": "Monitor plants by counting the number of adults on 20 mid-tier leaflets in each quarter of a field and determine the average number. Also examine nymphs to determine what proportion of the nymphs are black, indicating they are parasitized."
+        },
+        {
+          "type": "paragraph",
+          "text": "When monitoring indicates that adult whitefly numbers are increasing rapidly and nymphs that are detected on leaves have no indication of parasitism (i.e., are not black), begin insecticide applications with products that control adult whiteflies. Insecticides (except imidacloprid), oils, and soaps are most effective against adults and early instar whiteflies but not against eggs. Very few insecticides are effective against the fourth instar \"pupal stage.\" Try to time insecticide applications to when monitoring indicates that most of the population is in the adult and first-, second-, or third-instar stage."
+        },
+        {
+          "type": "paragraph",
+          "text": "If there is high risk of new plantings from nearby summer plantings or second-year fields that already have whiteflies, consider a preventive application of imidacloprid (Admire) at planting by injection into the planting hole or through the drip system. If application is through drip irrigation, it is best to preirrigate to make sure that the soil profile is well watered, then apply enough water to move the insecticide into the root zone. Imidacloprid (Admire) must be taken up by the plant to be effective."
+        },
+        {
+          "type": "paragraph",
+          "text": "Good coverage of the underside of leaves is essential for effective use of insecticides against whiteflies, but dosage applied is also important. When treating whiteflies, use lower volumes of water than would normally be used against pests like spider mites and drive the sprayer more slowly over the field if possible. An air-assist sprayer might help. More than one application may be required for high numbers of whiteflies or if monitoring indicates that whitefly numbers are continuing to increase. Rotating between chemical classes when making multiple applications is recommended to reduce the development of resistance."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Monitoring and Treatment Decisions"
+      ],
+      "category": "chemical_control",
+      "blocks": [
+        {
+          "type": "table_note",
+          "text": "Not all registered pesticides are listed. The following are ranked with the pesticides having the greatest IPM value listed first—the most effective and least harmful to natural enemies, honey bees, and the environment are at the top of the table. When choosing a pesticide, consider information relating to air and water quality, resistance management, and the pesticide's properties and application timing. Always read the label of the product being used."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option A: IMIDACLOPRID\n- Example trade name: Admire Pro, soil; Amount per acre: 10.5–14 fl oz; REI‡ (hours): 12; PHI‡ (days): 14\nMode-of-action group: 4A\nComments: A neonicotinoid insecticide. Best used as a preventive treatment. Can be applied through drip lines; see label for restrictions. When applying through drip, preirrigate so soil is moist. This insecticide must move into the root zone and be taken up by the plants to be effective, so sufficient water must be applied to promote its movement through the soil. Only apply once per year. Has a long residual activity; more moves into plant with each irrigation. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging. Review and follow the California neonicotinoid regulations effective January 1, 2024. Permissible application rates of this insecticide may be lower than label rates if applying more than one neonicotinoid active ingredient or using more than one application method in the same season."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option B: PYRIPROXYFEN\n- Example trade name: Esteem 0.86EC; Amount per acre: 10 fl oz; REI‡ (hours): 12; PHI‡ (days): 2\nMode-of-action group: 7C\nComments: Apply after an application of imidacloprid (Admire) and when whitefly numbers just begin to increase. Control of adult whiteflies will take about 2 to 3 weeks following application, so apply before whitefly numbers increase significantly."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option C: FENPROPATHRIN* PLUS MALATHION\n- Example trade name: Danitol 2.4EC; Amount per acre: 10.66 fl oz; REI‡ (hours): 24; PHI‡ (days): 2\n- Example trade name: Malathion 5EC; Amount per acre: 1.5–3.2 pt; REI‡ (hours): 12; PHI‡ (days): 3\nMode-of-action group: 3A / 1B\nComments: Fenpropathrin is a pyrethroid and malathion is an organophosphate. Use of fenpropathrin is limited to two applications per year and multiple applications of pyrethroids can lead to resistance in target populations, so use the insecticide only when whitefly numbers warrant its use. Applications made early in the season can lead to severe mite outbreaks later on. For tank mixes, observe all directions for use on all labels, and employ the most restrictive limits and precautions. Never exceed the maximum active ingredient on any label when tank mixing products that contain the same active ingredient. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option D: THIAMETHOXAM\n- Example trade name: Actara; Amount per acre: 3–4 oz; REI‡ (hours): 12; PHI‡ (days): 3\nMode-of-action group: 4A\nComments: Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging. Review and follow the California neonicotinoid regulations effective January 1, 2024. Permissible application rates of this insecticide may be lower than label rates if applying more than one neonicotinoid active ingredient or using more than one application method in the same season."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option A: AZADIRACHTIN# [(Efficacy research may be lacking on these products)]\n- Example trade name: AzaGuard, Neemix 4.5; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: un\nComments: An insect growth regulator."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option B: ISARIA FUMOSOROSEA # PLUS AZADIRACHTIN# [(Efficacy research may be lacking on these products)]\n- Example trade name: PFR-97 20% WDG; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\n- Example trade name: Neemix 4.5; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: — / un\nComments: An insect growth regulator."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option C: BEAUVERIA BASSIANA# PLUS AZADIRACHTIN# [(Efficacy research may be lacking on these products)]\n- Example trade name: BotaniGard ES; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\n- Example trade name: AzaGuard; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: — / un\nComments: An insect growth regulator."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option D: NARROW RANGE OIL# [(Efficacy research may be lacking on these products)]\n- Example trade name: Omni Oil 6E; Amount per acre: 1–2%; REI‡ (hours): 12; PHI‡ (days): 0\nMode-of-action group: Contact including smothering and barrier effects.\nComments: The potential for phytotoxicity has not been fully evaluated. Growers are encouraged to test product or product mixes for phytotoxicity before field applications to determine safety margins. Apply in 60 gal water/ acre with air-assist, low-volume ground equipment or 200 gal water/acre. Moderately effective against low to moderate numbers when coverage is excellent. Make applications only during winter months when plants are semi-dormant to reduce the risk of phytotoxicity. Do not use oil from peak bloom through fruiting period or when air temperatures are expected to exceed 75°F within several days following application. Do not apply from Jan 16 to May 30 in Orange and San Diego counties or the Oxnard Plains; do not apply from Feb 1 to June 15 in the Santa Maria Valley, and do not apply from Mar 1 to Jun 30 in Monterey and Santa Cruz counties."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option E: INSECTICIDAL SOAP# [(Efficacy research may be lacking on these products)]\n- Example trade name: M-Pede; Amount per acre: 1.25–2.5 oz/gal water; REI‡ (hours): 12; PHI‡ (days): 0\nMode-of-action group: A contact insecticide with smothering and barrier effects.\nComments: The potential for phytotoxicity has not been fully evaluated. Growers are encouraged to test product or product mixes for phytotoxicity before field applications to determine safety margins. Do not exceed one application per month or two per season. Can burn plants, so apply only when temperatures are cool. Moderately effective against nymphs only. Requires excellent coverage."
+        },
+        {
+          "type": "table_note",
+          "text": "‡\nRestricted entry interval (REI) is the number of hours (unless otherwise noted) from treatment until the treated area can be safely entered without protective clothing. Preharvest interval (PHI) is the number of days from treatment to harvest. In some cases, the REI exceeds the PHI. The longer of two intervals is the minimum time that must elapse before harvest.\n#\nAcceptable for use on organically grown produce.\n*\nPermit required from county agricultural commissioner for purchase or use.\n[1]\nRotate insecticides with a different mode-of-action group number, and do not use products with the same mode-of-action group number more than twice per season to help prevent the development of resistance. For example, the organophosphates have a group number of 1B; insecticides with a 1B group number should be alternated with insecticides that have a group number other than 1B. Mode-of-action group numbers (un=unknown or uncertain mode of action) are assigned by IRAC (Insecticide Resistance Action Committee)."
+        }
+      ]
+    }
+  ],
+  "treatments": [
+    {
+      "label": "A",
+      "group": "",
+      "active_ingredient": "IMIDACLOPRID",
+      "products": [
+        {
+          "trade_name": "Admire Pro, soil",
+          "Amount per acre": "10.5–14 fl oz",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "14"
+        }
+      ],
+      "mode_of_action": "4A",
+      "comments": "A neonicotinoid insecticide. Best used as a preventive treatment. Can be applied through drip lines; see label for restrictions. When applying through drip, preirrigate so soil is moist. This insecticide must move into the root zone and be taken up by the plants to be effective, so sufficient water must be applied to promote its movement through the soil. Only apply once per year. Has a long residual activity; more moves into plant with each irrigation. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging. Review and follow the California neonicotinoid regulations effective January 1, 2024. Permissible application rates of this insecticide may be lower than label rates if applying more than one neonicotinoid active ingredient or using more than one application method in the same season.",
+      "notes": [],
+      "text": "Treatment option A: IMIDACLOPRID\n- Example trade name: Admire Pro, soil; Amount per acre: 10.5–14 fl oz; REI‡ (hours): 12; PHI‡ (days): 14\nMode-of-action group: 4A\nComments: A neonicotinoid insecticide. Best used as a preventive treatment. Can be applied through drip lines; see label for restrictions. When applying through drip, preirrigate so soil is moist. This insecticide must move into the root zone and be taken up by the plants to be effective, so sufficient water must be applied to promote its movement through the soil. Only apply once per year. Has a long residual activity; more moves into plant with each irrigation. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging. Review and follow the California neonicotinoid regulations effective January 1, 2024. Permissible application rates of this insecticide may be lower than label rates if applying more than one neonicotinoid active ingredient or using more than one application method in the same season."
+    },
+    {
+      "label": "B",
+      "group": "",
+      "active_ingredient": "PYRIPROXYFEN",
+      "products": [
+        {
+          "trade_name": "Esteem 0.86EC",
+          "Amount per acre": "10 fl oz",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "2"
+        }
+      ],
+      "mode_of_action": "7C",
+      "comments": "Apply after an application of imidacloprid (Admire) and when whitefly numbers just begin to increase. Control of adult whiteflies will take about 2 to 3 weeks following application, so apply before whitefly numbers increase significantly.",
+      "notes": [],
+      "text": "Treatment option B: PYRIPROXYFEN\n- Example trade name: Esteem 0.86EC; Amount per acre: 10 fl oz; REI‡ (hours): 12; PHI‡ (days): 2\nMode-of-action group: 7C\nComments: Apply after an application of imidacloprid (Admire) and when whitefly numbers just begin to increase. Control of adult whiteflies will take about 2 to 3 weeks following application, so apply before whitefly numbers increase significantly."
+    },
+    {
+      "label": "C",
+      "group": "",
+      "active_ingredient": "FENPROPATHRIN* PLUS MALATHION",
+      "products": [
+        {
+          "trade_name": "Danitol 2.4EC",
+          "Amount per acre": "10.66 fl oz",
+          "REI‡ (hours)": "24",
+          "PHI‡ (days)": "2"
+        },
+        {
+          "trade_name": "Malathion 5EC",
+          "Amount per acre": "1.5–3.2 pt",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "3"
+        }
+      ],
+      "mode_of_action": "3A / 1B",
+      "comments": "Fenpropathrin is a pyrethroid and malathion is an organophosphate. Use of fenpropathrin is limited to two applications per year and multiple applications of pyrethroids can lead to resistance in target populations, so use the insecticide only when whitefly numbers warrant its use. Applications made early in the season can lead to severe mite outbreaks later on. For tank mixes, observe all directions for use on all labels, and employ the most restrictive limits and precautions. Never exceed the maximum active ingredient on any label when tank mixing products that contain the same active ingredient. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging.",
+      "notes": [],
+      "text": "Treatment option C: FENPROPATHRIN* PLUS MALATHION\n- Example trade name: Danitol 2.4EC; Amount per acre: 10.66 fl oz; REI‡ (hours): 24; PHI‡ (days): 2\n- Example trade name: Malathion 5EC; Amount per acre: 1.5–3.2 pt; REI‡ (hours): 12; PHI‡ (days): 3\nMode-of-action group: 3A / 1B\nComments: Fenpropathrin is a pyrethroid and malathion is an organophosphate. Use of fenpropathrin is limited to two applications per year and multiple applications of pyrethroids can lead to resistance in target populations, so use the insecticide only when whitefly numbers warrant its use. Applications made early in the season can lead to severe mite outbreaks later on. For tank mixes, observe all directions for use on all labels, and employ the most restrictive limits and precautions. Never exceed the maximum active ingredient on any label when tank mixing products that contain the same active ingredient. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+    },
+    {
+      "label": "D",
+      "group": "",
+      "active_ingredient": "THIAMETHOXAM",
+      "products": [
+        {
+          "trade_name": "Actara",
+          "Amount per acre": "3–4 oz",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "3"
+        }
+      ],
+      "mode_of_action": "4A",
+      "comments": "Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging. Review and follow the California neonicotinoid regulations effective January 1, 2024. Permissible application rates of this insecticide may be lower than label rates if applying more than one neonicotinoid active ingredient or using more than one application method in the same season.",
+      "notes": [],
+      "text": "Treatment option D: THIAMETHOXAM\n- Example trade name: Actara; Amount per acre: 3–4 oz; REI‡ (hours): 12; PHI‡ (days): 3\nMode-of-action group: 4A\nComments: Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging. Review and follow the California neonicotinoid regulations effective January 1, 2024. Permissible application rates of this insecticide may be lower than label rates if applying more than one neonicotinoid active ingredient or using more than one application method in the same season."
+    },
+    {
+      "label": "A",
+      "group": "(Efficacy research may be lacking on these products)",
+      "active_ingredient": "AZADIRACHTIN#",
+      "products": [
+        {
+          "trade_name": "AzaGuard, Neemix 4.5",
+          "Amount per acre": "Label rates",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "un",
+      "comments": "An insect growth regulator.",
+      "notes": [],
+      "text": "Treatment option A: AZADIRACHTIN# [(Efficacy research may be lacking on these products)]\n- Example trade name: AzaGuard, Neemix 4.5; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: un\nComments: An insect growth regulator."
+    },
+    {
+      "label": "B",
+      "group": "(Efficacy research may be lacking on these products)",
+      "active_ingredient": "ISARIA FUMOSOROSEA # PLUS AZADIRACHTIN#",
+      "products": [
+        {
+          "trade_name": "PFR-97 20% WDG",
+          "Amount per acre": "Label rates",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        },
+        {
+          "trade_name": "Neemix 4.5",
+          "Amount per acre": "Label rates",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "— / un",
+      "comments": "An insect growth regulator.",
+      "notes": [],
+      "text": "Treatment option B: ISARIA FUMOSOROSEA # PLUS AZADIRACHTIN# [(Efficacy research may be lacking on these products)]\n- Example trade name: PFR-97 20% WDG; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\n- Example trade name: Neemix 4.5; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: — / un\nComments: An insect growth regulator."
+    },
+    {
+      "label": "C",
+      "group": "(Efficacy research may be lacking on these products)",
+      "active_ingredient": "BEAUVERIA BASSIANA# PLUS AZADIRACHTIN#",
+      "products": [
+        {
+          "trade_name": "BotaniGard ES",
+          "Amount per acre": "Label rates",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        },
+        {
+          "trade_name": "AzaGuard",
+          "Amount per acre": "Label rates",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "— / un",
+      "comments": "An insect growth regulator.",
+      "notes": [],
+      "text": "Treatment option C: BEAUVERIA BASSIANA# PLUS AZADIRACHTIN# [(Efficacy research may be lacking on these products)]\n- Example trade name: BotaniGard ES; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\n- Example trade name: AzaGuard; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: — / un\nComments: An insect growth regulator."
+    },
+    {
+      "label": "D",
+      "group": "(Efficacy research may be lacking on these products)",
+      "active_ingredient": "NARROW RANGE OIL#",
+      "products": [
+        {
+          "trade_name": "Omni Oil 6E",
+          "Amount per acre": "1–2%",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "Contact including smothering and barrier effects.",
+      "comments": "The potential for phytotoxicity has not been fully evaluated. Growers are encouraged to test product or product mixes for phytotoxicity before field applications to determine safety margins. Apply in 60 gal water/ acre with air-assist, low-volume ground equipment or 200 gal water/acre. Moderately effective against low to moderate numbers when coverage is excellent. Make applications only during winter months when plants are semi-dormant to reduce the risk of phytotoxicity. Do not use oil from peak bloom through fruiting period or when air temperatures are expected to exceed 75°F within several days following application. Do not apply from Jan 16 to May 30 in Orange and San Diego counties or the Oxnard Plains; do not apply from Feb 1 to June 15 in the Santa Maria Valley, and do not apply from Mar 1 to Jun 30 in Monterey and Santa Cruz counties.",
+      "notes": [],
+      "text": "Treatment option D: NARROW RANGE OIL# [(Efficacy research may be lacking on these products)]\n- Example trade name: Omni Oil 6E; Amount per acre: 1–2%; REI‡ (hours): 12; PHI‡ (days): 0\nMode-of-action group: Contact including smothering and barrier effects.\nComments: The potential for phytotoxicity has not been fully evaluated. Growers are encouraged to test product or product mixes for phytotoxicity before field applications to determine safety margins. Apply in 60 gal water/ acre with air-assist, low-volume ground equipment or 200 gal water/acre. Moderately effective against low to moderate numbers when coverage is excellent. Make applications only during winter months when plants are semi-dormant to reduce the risk of phytotoxicity. Do not use oil from peak bloom through fruiting period or when air temperatures are expected to exceed 75°F within several days following application. Do not apply from Jan 16 to May 30 in Orange and San Diego counties or the Oxnard Plains; do not apply from Feb 1 to June 15 in the Santa Maria Valley, and do not apply from Mar 1 to Jun 30 in Monterey and Santa Cruz counties."
+    },
+    {
+      "label": "E",
+      "group": "(Efficacy research may be lacking on these products)",
+      "active_ingredient": "INSECTICIDAL SOAP#",
+      "products": [
+        {
+          "trade_name": "M-Pede",
+          "Amount per acre": "1.25–2.5 oz/gal water",
+          "REI‡ (hours)": "12",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "A contact insecticide with smothering and barrier effects.",
+      "comments": "The potential for phytotoxicity has not been fully evaluated. Growers are encouraged to test product or product mixes for phytotoxicity before field applications to determine safety margins. Do not exceed one application per month or two per season. Can burn plants, so apply only when temperatures are cool. Moderately effective against nymphs only. Requires excellent coverage.",
+      "notes": [],
+      "text": "Treatment option E: INSECTICIDAL SOAP# [(Efficacy research may be lacking on these products)]\n- Example trade name: M-Pede; Amount per acre: 1.25–2.5 oz/gal water; REI‡ (hours): 12; PHI‡ (days): 0\nMode-of-action group: A contact insecticide with smothering and barrier effects.\nComments: The potential for phytotoxicity has not been fully evaluated. Growers are encouraged to test product or product mixes for phytotoxicity before field applications to determine safety margins. Do not exceed one application per month or two per season. Can burn plants, so apply only when temperatures are cool. Moderately effective against nymphs only. Requires excellent coverage."
+    }
+  ],
+  "references": [],
+  "notices": [],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-HO-TVAP-EG.002.html",
+      "text": "Eggs"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-HO-TVAP-PU.001.html",
+      "text": "long, waxy filaments"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-HO-TVAP-AD.017.html",
+      "text": "Adult greenhouse whiteflies"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/A/I-HO-ASPI-NM.001.html",
+      "text": "short waxy ones"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/A/I-HO-ASPI-AD.002.html",
+      "text": "Iris whitefly adults"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/A/I-HO-ASPI-AD.003.html",
+      "text": "dot on each wing"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-HO-TVAP-CD.007.html",
+      "text": "black sooty mold"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/whitefly-encarsia-formosa-parasitoid/",
+      "text": "Encarsia"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/bigeyed-bugs/",
+      "text": "bigeyed bugs"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/minute-pirate-bugs/",
+      "text": "pirate bugs"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/natural-enemies/green-lacewings/",
+      "text": "lacewing larvae"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/T/I-HO-TVAP-EF.012.html",
+      "text": "parasitized"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/agriculture/strawberry/Relative-Toxicities-of-Insecticides-and-Miticides-Used-in-Strawberry-to-Natural-Enemies-and-Honey-Bees/",
+      "text": "least harmful to natural enemies, honey bees"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/mitigation/",
+      "text": "environment"
+    },
+    {
+      "url": "https://www.cdpr.ca.gov/laws-and-regulations/california-code-of-regulations-title-3-food-and-agriculture-division-6-pesticides-and-pest-control-operations/chapter-4-environmental-protection/#article-2-neonicotinoid-pesticide-exposure-protection",
+      "text": "California neonicotinoid regulations"
+    },
+    {
+      "url": "http://irac-online.org/",
+      "text": "IRAC (Insecticide Resistance Action Committee)"
+    }
+  ],
+  "content_sha256": "dbbe1541bd214224d5cfd0c261488332ac5737eca638c1b12c6388ee0b4e5bf4",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

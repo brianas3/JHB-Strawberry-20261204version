@@ -1,0 +1,259 @@
+{
+  "doc_id": "pmg__saltmarsh-caterpillar",
+  "url": "https://ipm.ucanr.edu/agriculture/strawberry/saltmarsh-caterpillar/",
+  "final_url": "https://ipm.ucanr.edu/agriculture/strawberry/saltmarsh-caterpillar/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+  "source_tier": "supplementary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pmg",
+  "discovered_from": "https://ipm.ucanr.edu/agriculture/strawberry/",
+  "link_text": "Saltmarsh Caterpillar",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Saltmarsh Caterpillar",
+  "pest_group": "saltmarsh_caterpillar",
+  "strawberry_specific": true,
+  "fetched_at": "2026-10-23T10:24:07+00:00",
+  "raw_path": "data/raw/html/pmg__saltmarsh-caterpillar.html",
+  "raw_sha256": "86850b6aa0fc141f69d8c117ea0b88ed785b1097cd740871edb2202a4a591d49",
+  "title": "Saltmarsh Caterpillar",
+  "template": "pmg",
+  "scientific_name": null,
+  "dates": {
+    "text_updated_raw": "Text Updated: 07/18",
+    "text_updated": "2018-07",
+    "treatment_table_updated_raw": "Treatment Table Updated: 07/18",
+    "treatment_table_updated": "2018-07",
+    "updated": "2018-07"
+  },
+  "publication": "UC IPM Pest Management Guidelines: Strawberry UC ANR Publication 3468",
+  "authors": [
+    "F.G. Zalom (emeritus), Entomology, UC Davis",
+    "M.P. Bolda, UC Cooperative Extension Santa Cruz County",
+    "S.K. Dara, UC Cooperative Extension Santa Barbara County",
+    "S.V. Joseph, Entomology, University of Georgia"
+  ],
+  "acknowledgements": [
+    "A.D. Howell, UC Cooperative Extension Ventura County (Lewis mite)",
+    "P.A. Phillips (emeritus), UC Cooperative Extension Ventura County",
+    "N.C. Toscano, Entomology, UC Riverside"
+  ],
+  "sections": [
+    {
+      "heading_path": [
+        "Description of the Pest"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Adult moths are white with orange abdomens and black spots on their wings. Unlike females, the hind wings of male moths are orange. Larvae, or caterpillars, are black with many tufts of long orange, black, and white hairs, and tend to curl up in a ball when disturbed. Very young caterpillars feed in a large, gregarious mass for the first two to three instars before dispersing. Mature caterpillars are almost 2 inches long."
+        },
+        {
+          "type": "paragraph",
+          "text": "Overwintering mature caterpillars pupate in spring. Emerging moths lay their round, shiny eggs in several rows forming a neat cluster on the undersides of leaves. There are several generations each year."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When saltmarsh caterpillars first hatch, they remain clustered and feed on the undersides of the leaves where the eggs were laid. They skeletonize the foliage of plants adjacent to the egg mass. As caterpillars grow and disperse, they eat small holes (0.25–0.4 inch [6–10 mm] diameter) in the leaves. This type of damage is generally of little or no concern, but the caterpillars can also make superficial bites in the fruit, causing losses."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Biological control generally keeps saltmarsh caterpillar numbers low. If late summer populations develop, a spot treatment may adequately control these caterpillars."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Biological Control"
+      ],
+      "category": "biological_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Young larvae have a high mortality rate, perhaps from a naturally occurring virus, which helps to limit caterpillar numbers. There are also several natural enemies, including parasitic wasps and flies that help to control this pest."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Cultural Control"
+      ],
+      "category": "cultural_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Caterpillars migrating from adjacent fields or uncultivated areas can be stopped by physical barriers such as a plowed ditch, a ditch of water, or a slippery, vertical aluminum foil fence several inches tall."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Organically Acceptable Methods"
+      ],
+      "category": "organic_control",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use cultural and biological controls and sprays of Bacillus thuringiensis and the Entrust formulation of spinosad on organically certified strawberries."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Treatment Decisions"
+      ],
+      "category": "monitoring",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sprays are best applied while the young caterpillars are still in the gregarious, skeletonizing phase. They are most susceptible to Bacillus thuringiensis at this time. Because populations are localized, spot treatments are recommended."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Management",
+        "Treatment Decisions"
+      ],
+      "category": "chemical_control",
+      "blocks": [
+        {
+          "type": "table_note",
+          "text": "Not all registered pesticides are listed. The following are ranked with the pesticides having the greatest IPM value listed first—the most effective and least harmful to natural enemies, honey bees, and the environment are at the top of the table. When choosing a pesticide, consider information relating to air and water quality, resistance management, and the pesticide's properties and application timing. Always read the label of the product being used."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option A: SPINOSAD\n- Example trade name: Entrust)#; Amount per acre: 1.25–2 oz; REI‡ (hours): 4; PHI‡ (days): 1\n- Example trade name: Success; Amount per acre: 4–6 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5\nComments: Most effective against younger larvae. Rotate to an insecticide with a different mode of action after two successive applications. Maintaining proper pH of the spray tank water is critical for maximum efficacy. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option B: BACILLUS THURINGIENSIS ssp. KURSTAKI#\n- Example trade name: various products; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: 11A\nComments: Use when loopers are in the 1st or 2nd instar. Apply to plants when they are dry."
+        },
+        {
+          "type": "treatment",
+          "text": "Treatment option C: METHOXYFENOZIDE\n- Example trade name: Intrepid 2F; Amount per acre: 6–12 fl oz; REI‡ (hours): 4; PHI‡ (days): 3\nMode-of-action group: 18"
+        },
+        {
+          "type": "table_note",
+          "text": "‡\nRestricted entry interval (REI) is the number of hours (unless otherwise noted) from treatment until the treated area can be safely entered without protective clothing. Preharvest interval (PHI) is the number of days from treatment to harvest. In some cases, the REI exceeds the PHI. The longer of two intervals is the minimum time that must elapse before harvest.\n#\nAcceptable for use on organically grown produce.\n[1]\nRotate insecticides with a different mode-of-action group number, and do not use products with the same mode-of-action group number more than twice per season to help prevent the development of resistance. For example, the organophosphates have a group number of 1B; insecticides with a 1B group number should be alternated with insecticides that have a group number other than 1B. Mode-of-action group numbers for insecticides and miticides (un=unknown or uncertain mode of action) are assigned by IRAC (Insecticide Resistance Action Committee)."
+        }
+      ]
+    }
+  ],
+  "treatments": [
+    {
+      "label": "A",
+      "group": "",
+      "active_ingredient": "SPINOSAD",
+      "products": [
+        {
+          "trade_name": "Entrust)#",
+          "Amount per acre": "1.25–2 oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "1"
+        },
+        {
+          "trade_name": "Success",
+          "Amount per acre": "4–6 fl oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "1"
+        }
+      ],
+      "mode_of_action": "5",
+      "comments": "Most effective against younger larvae. Rotate to an insecticide with a different mode of action after two successive applications. Maintaining proper pH of the spray tank water is critical for maximum efficacy. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging.",
+      "notes": [],
+      "text": "Treatment option A: SPINOSAD\n- Example trade name: Entrust)#; Amount per acre: 1.25–2 oz; REI‡ (hours): 4; PHI‡ (days): 1\n- Example trade name: Success; Amount per acre: 4–6 fl oz; REI‡ (hours): 4; PHI‡ (days): 1\nMode-of-action group: 5\nComments: Most effective against younger larvae. Rotate to an insecticide with a different mode of action after two successive applications. Maintaining proper pH of the spray tank water is critical for maximum efficacy. Highly toxic to bees; do not spray directly or allow to drift onto blooming crops or weeds where bees are foraging."
+    },
+    {
+      "label": "B",
+      "group": "",
+      "active_ingredient": "BACILLUS THURINGIENSIS ssp. KURSTAKI#",
+      "products": [
+        {
+          "trade_name": "various products",
+          "Amount per acre": "Label rates",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "0"
+        }
+      ],
+      "mode_of_action": "11A",
+      "comments": "Use when loopers are in the 1st or 2nd instar. Apply to plants when they are dry.",
+      "notes": [],
+      "text": "Treatment option B: BACILLUS THURINGIENSIS ssp. KURSTAKI#\n- Example trade name: various products; Amount per acre: Label rates; REI‡ (hours): 4; PHI‡ (days): 0\nMode-of-action group: 11A\nComments: Use when loopers are in the 1st or 2nd instar. Apply to plants when they are dry."
+    },
+    {
+      "label": "C",
+      "group": "",
+      "active_ingredient": "METHOXYFENOZIDE",
+      "products": [
+        {
+          "trade_name": "Intrepid 2F",
+          "Amount per acre": "6–12 fl oz",
+          "REI‡ (hours)": "4",
+          "PHI‡ (days)": "3"
+        }
+      ],
+      "mode_of_action": "18",
+      "comments": "",
+      "notes": [],
+      "text": "Treatment option C: METHOXYFENOZIDE\n- Example trade name: Intrepid 2F; Amount per acre: 6–12 fl oz; REI‡ (hours): 4; PHI‡ (days): 3\nMode-of-action group: 18"
+    }
+  ],
+  "references": [],
+  "notices": [],
+  "outbound_links": [
+    {
+      "url": "https://ipm.ucanr.edu/PMG/E/I-LP-EACR-AD.004.html",
+      "text": "Adult moths"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/E/I-LP-EACR-LV.009.html",
+      "text": "Larvae"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/E/I-LP-EACR-EG.001.html",
+      "text": "eggs"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/PMG/E/I-LP-EACR-LV.002.html",
+      "text": "remain clustered"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/agriculture/strawberry/Relative-Toxicities-of-Insecticides-and-Miticides-Used-in-Strawberry-to-Natural-Enemies-and-Honey-Bees/",
+      "text": "least harmful to natural enemies, honey bees"
+    },
+    {
+      "url": "https://ipm.ucanr.edu/mitigation/",
+      "text": "environment"
+    },
+    {
+      "url": "http://irac-online.org/",
+      "text": "IRAC (Insecticide Resistance Action Committee)"
+    }
+  ],
+  "content_sha256": "1fd8d82dc0d19e648fc8be8b25e93ea5b879dde2f9144eb8dfa753ff5bd98270",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}

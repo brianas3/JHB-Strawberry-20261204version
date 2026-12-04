@@ -1,0 +1,3110 @@
+[
+  {
+    "url": "https://ipm.ucanr.edu/mitigation/",
+    "text": "environment",
+    "found_in": [
+      "pmg__aphids",
+      "pmg__beet-armyworm",
+      "pmg__cabbage-looper",
+      "pmg__corn-earworm",
+      "pmg__cutworms",
+      "pmg__cyclamen-mite",
+      "pmg__garden-symphylans",
+      "pmg__leafrollers",
+      "pmg__lewis-spider-mite",
+      "pmg__lygus-bug",
+      "pmg__nematodes",
+      "pmg__root-beetles",
+      "pmg__saltmarsh-caterpillar",
+      "pmg__slugs",
+      "pmg__spider-mites",
+      "pmg__spotted-wing-drosophila",
+      "pmg__vinegar-fly",
+      "pmg__western-flower-thrips",
+      "pmg__whiteflies"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/Relative-Toxicities-of-Insecticides-and-Miticides-Used-in-Strawberry-to-Natural-Enemies-and-Honey-Bees/",
+    "text": "least harmful to natural enemies, honey bees",
+    "found_in": [
+      "pmg__aphids",
+      "pmg__beet-armyworm",
+      "pmg__cabbage-looper",
+      "pmg__corn-earworm",
+      "pmg__cutworms",
+      "pmg__cyclamen-mite",
+      "pmg__garden-symphylans",
+      "pmg__leafrollers",
+      "pmg__lewis-spider-mite",
+      "pmg__lygus-bug",
+      "pmg__root-beetles",
+      "pmg__saltmarsh-caterpillar",
+      "pmg__slugs",
+      "pmg__spider-mites",
+      "pmg__spotted-wing-drosophila",
+      "pmg__vinegar-fly",
+      "pmg__western-flower-thrips",
+      "pmg__whiteflies"
+    ]
+  },
+  {
+    "url": "http://irac-online.org/",
+    "text": "IRAC (Insecticide Resistance Action Committee)",
+    "found_in": [
+      "pmg__beet-armyworm",
+      "pmg__cabbage-looper",
+      "pmg__corn-earworm",
+      "pmg__cutworms",
+      "pmg__cyclamen-mite",
+      "pmg__garden-symphylans",
+      "pmg__leafrollers",
+      "pmg__lewis-spider-mite",
+      "pmg__lygus-bug",
+      "pmg__relative-toxicities-of-insecticides-and-miticides-used-in-strawberry-to-natural-enemies-and-honey-bees",
+      "pmg__root-beetles",
+      "pmg__saltmarsh-caterpillar",
+      "pmg__slugs",
+      "pmg__spider-mites",
+      "pmg__spotted-wing-drosophila",
+      "pmg__vinegar-fly",
+      "pmg__western-flower-thrips",
+      "pmg__whiteflies"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=64",
+    "text": "spinosad",
+    "found_in": [
+      "pestnotes__armyworms",
+      "pestnotes__corn-earworm-or-tomato-fruitworm",
+      "pestnotes__cutworms",
+      "pestnotes__earwigs",
+      "pestnotes__loopers",
+      "pestnotes__snails-and-slugs",
+      "pestnotes__spotted-wing-drosophila",
+      "pestnotes__strawberry-leafrollers",
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/IPMPROJECT/about_urban.html",
+    "text": "About Pest Notes",
+    "found_in": [
+      "pestnotes__aphids",
+      "pestnotes__earwigs",
+      "pestnotes__hoplia-beetle",
+      "pestnotes__nematodes",
+      "pestnotes__snails-and-slugs",
+      "pestnotes__spider-mites",
+      "pestnotes__spotted-wing-drosophila",
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/glossary.html",
+    "text": "Glossary",
+    "found_in": [
+      "pestnotes__aphids",
+      "pestnotes__earwigs",
+      "pestnotes__hoplia-beetle",
+      "pestnotes__nematodes",
+      "pestnotes__snails-and-slugs",
+      "pestnotes__spider-mites",
+      "pestnotes__spotted-wing-drosophila",
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/warning.html",
+    "text": "WARNING ON THE USE OF PESTICIDES",
+    "found_in": [
+      "pestnotes__aphids",
+      "pestnotes__earwigs",
+      "pestnotes__hoplia-beetle",
+      "pestnotes__nematodes",
+      "pestnotes__snails-and-slugs",
+      "pestnotes__spider-mites",
+      "pestnotes__spotted-wing-drosophila",
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/index.html",
+    "text": "List of other Pest Notes",
+    "found_in": [
+      "pestnotes__aphids",
+      "pestnotes__earwigs",
+      "pestnotes__hoplia-beetle",
+      "pestnotes__nematodes",
+      "pestnotes__snails-and-slugs",
+      "pestnotes__spider-mites",
+      "pestnotes__spotted-wing-drosophila",
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/IPMPROJECT/ADS/manual_landscape.html",
+    "text": "Pests of Landscape Trees and Shrubs: An Integrated Pest Management Guide",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite",
+      "pestnotes__hoplia-beetle",
+      "pestnotes__pillbugs-and-sowbugs",
+      "pestnotes__snails-and-slugs",
+      "pestnotes__spider-mites",
+      "pestnotes__spittlebugs",
+      "pestnotes__thrips",
+      "pestnotes__weevils"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/minute-pirate-bugs/",
+    "text": "minute pirate bugs",
+    "found_in": [
+      "pestnotes__spider-mites",
+      "pestnotes__spittlebugs",
+      "pmg__corn-earworm",
+      "pmg__cyclamen-mite",
+      "pmg__lygus-bug",
+      "pmg__spider-mites",
+      "pmg__western-flower-thrips",
+      "pmg__whiteflies"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/IPMPROJECT/ADS/manual_gardenfarms.html",
+    "text": "Pests of the Garden and Small Farm: A Grower's Guide to Using Less Pesticide",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite",
+      "pestnotes__earwigs",
+      "pestnotes__lygus-bugs",
+      "pestnotes__nematodes",
+      "pestnotes__snails-and-slugs",
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/green-lacewings/",
+    "text": "lacewing",
+    "found_in": [
+      "pestnotes__aphids",
+      "pestnotes__spider-mites",
+      "pmg__aphids",
+      "pmg__spider-mites",
+      "pmg__whiteflies"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=142",
+    "text": "horticultural oils",
+    "found_in": [
+      "pestnotes__aphids",
+      "pestnotes__broad-mite-and-cyclamen-mite",
+      "pestnotes__corn-earworm-or-tomato-fruitworm",
+      "pestnotes__spider-mites",
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/caterpillar-hyposoter-parasitoid/",
+    "text": "Hyposoter",
+    "found_in": [
+      "pestnotes__armyworms",
+      "pestnotes__corn-earworm-or-tomato-fruitworm",
+      "pestnotes__loopers",
+      "pmg__beet-armyworm",
+      "pmg__cabbage-looper"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/trichogramma-parasitoids/",
+    "text": "Trichogramma",
+    "found_in": [
+      "pestnotes__armyworms",
+      "pestnotes__corn-earworm-or-tomato-fruitworm",
+      "pestnotes__loopers",
+      "pestnotes__strawberry-leafrollers",
+      "pmg__cabbage-looper"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=95",
+    "text": "Bacillus thuringiensis",
+    "found_in": [
+      "pestnotes__armyworms",
+      "pestnotes__corn-earworm-or-tomato-fruitworm",
+      "pestnotes__cutworms",
+      "pestnotes__loopers",
+      "pestnotes__strawberry-leafrollers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/bigeyed-bugs/",
+    "text": "Bigeyed bugs",
+    "found_in": [
+      "pestnotes__lygus-bugs",
+      "pestnotes__spider-mites",
+      "pmg__lygus-bug",
+      "pmg__spider-mites",
+      "pmg__whiteflies"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=50",
+    "text": "insecticidal soaps",
+    "found_in": [
+      "pestnotes__aphids",
+      "pestnotes__broad-mite-and-cyclamen-mite",
+      "pestnotes__spider-mites",
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=38",
+    "text": "neem",
+    "found_in": [
+      "pestnotes__aphids",
+      "pestnotes__broad-mite-and-cyclamen-mite",
+      "pestnotes__spider-mites",
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/sixspotted-thrips/",
+    "text": "sixspotted thrips",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite",
+      "pestnotes__spider-mites",
+      "pmg__cyclamen-mite",
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://www.cdpr.ca.gov/docs/county/cacltrs/penfltrs/penf2020/202010.htm",
+    "text": "California Department of Pesticide Regulation website",
+    "found_in": [
+      "pestnotes__earwigs",
+      "pestnotes__hoplia-beetle",
+      "pestnotes__spider-mites",
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/syrphids/",
+    "text": "syrphid fly",
+    "found_in": [
+      "pestnotes__aphids",
+      "pestnotes__spittlebugs",
+      "pmg__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=28",
+    "text": "malathion",
+    "found_in": [
+      "pestnotes__aphids",
+      "pestnotes__spotted-wing-drosophila",
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/PESTS/ID/idcaterpillar.html",
+    "text": "View armyworm species and look-alike caterpillars",
+    "found_in": [
+      "pestnotes__armyworms",
+      "pestnotes__corn-earworm-or-tomato-fruitworm",
+      "pestnotes__loopers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/GARDEN/CONTROLS/genpredators.html",
+    "text": "general predators",
+    "found_in": [
+      "pestnotes__armyworms",
+      "pestnotes__corn-earworm-or-tomato-fruitworm",
+      "pestnotes__loopers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=70",
+    "text": "sulfur",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite",
+      "pestnotes__snails-and-slugs",
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=111",
+    "text": "carbaryl",
+    "found_in": [
+      "pestnotes__earwigs",
+      "pestnotes__spider-mites",
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/damsel-bugs/",
+    "text": "damsel bugs",
+    "found_in": [
+      "pestnotes__lygus-bugs",
+      "pmg__lygus-bug",
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://www.cdpr.ca.gov/laws-and-regulations/california-code-of-regulations-title-3-food-and-agriculture-division-6-pesticides-and-pest-control-operations/chapter-4-environmental-protection/#article-2-neonicotinoid-pesticide-exposure-protection",
+    "text": "California neonicotinoid regulations",
+    "found_in": [
+      "pmg__aphids",
+      "pmg__lygus-bug",
+      "pmg__whiteflies"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/M/I-HO-MPER-NM.010.html",
+    "text": "",
+    "found_in": [
+      "pestnotes__aphids",
+      "pmg__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/S-FL-SCEN-SE.002.html",
+    "text": "protective covers",
+    "found_in": [
+      "pestnotes__aphids",
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=108",
+    "text": "canola oil",
+    "found_in": [
+      "pestnotes__aphids",
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=47",
+    "text": "permethrin",
+    "found_in": [
+      "pestnotes__aphids",
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=86",
+    "text": "acephate",
+    "found_in": [
+      "pestnotes__aphids",
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=22",
+    "text": "imidacloprid",
+    "found_in": [
+      "pestnotes__aphids",
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/DISEASES/viraldis.html",
+    "text": "Virus diseases",
+    "found_in": [
+      "pestnotes__armyworms",
+      "pestnotes__loopers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/I-AC-SPAL-CD.009.html",
+    "text": "strawberry",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite",
+      "pmg__cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-LP-HZEA-AD.003.html",
+    "text": "moths",
+    "found_in": [
+      "pestnotes__corn-earworm-or-tomato-fruitworm",
+      "pmg__corn-earworm"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-LP-HZEA-EG.018.html",
+    "text": "eggs",
+    "found_in": [
+      "pestnotes__corn-earworm-or-tomato-fruitworm",
+      "pmg__corn-earworm"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-LP-AIPS-LV.004.html",
+    "text": "Black cutworm.",
+    "found_in": [
+      "pestnotes__cutworms",
+      "pmg__cutworms"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-LP-PSAU-LV.014.html",
+    "text": "Variegated cutworm",
+    "found_in": [
+      "pestnotes__cutworms",
+      "pmg__cutworms"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/protectivecov.html",
+    "text": "protective cloth",
+    "found_in": [
+      "pestnotes__cutworms",
+      "pestnotes__loopers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=111&uaiStatusKey=9",
+    "text": "carbaryl",
+    "found_in": [
+      "pestnotes__hoplia-beetle",
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TRNI-EG.011.html",
+    "text": "Eggs",
+    "found_in": [
+      "pestnotes__loopers",
+      "pmg__cabbage-looper"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/C/I-HM-CASP-AD.002.html",
+    "text": "Calocoris bug",
+    "found_in": [
+      "pestnotes__lygus-bugs",
+      "pmg__lygus-bug"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-AD.022.html",
+    "text": "twospotted spider mite",
+    "found_in": [
+      "pestnotes__spider-mites",
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-AD.001.html",
+    "text": "red or orange mated females",
+    "found_in": [
+      "pestnotes__spider-mites",
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/western-predatory-mite/",
+    "text": "western predatory mite",
+    "found_in": [
+      "pestnotes__spider-mites",
+      "pmg__cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/phytoseiulus-predatory-mites/",
+    "text": "Phytoseiulus",
+    "found_in": [
+      "pestnotes__spider-mites",
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/spider-mite-destroyer/",
+    "text": "spider mite destroyer lady beetle",
+    "found_in": [
+      "pestnotes__spider-mites",
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/F/I-DP-FELT-LV.004.html",
+    "text": "cecidomyid",
+    "found_in": [
+      "pestnotes__spider-mites",
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/D/I-DP-DSUZ-KC.002.html",
+    "text": "large ovipositor",
+    "found_in": [
+      "pestnotes__spotted-wing-drosophila",
+      "pmg__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/D/I-DP-DSUZ-CD.008.html",
+    "text": "small puncture",
+    "found_in": [
+      "pestnotes__spotted-wing-drosophila",
+      "pmg__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/D/I-DP-DSUZ-CD.010.html",
+    "text": "entry site for infection",
+    "found_in": [
+      "pestnotes__spotted-wing-drosophila",
+      "pmg__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-LP-ACIT-LV.002.html",
+    "text": "Larvae",
+    "found_in": [
+      "pestnotes__strawberry-leafrollers",
+      "pmg__leafrollers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/O/I-CO-OCRI-AD.001.html",
+    "text": "blackish",
+    "found_in": [
+      "pestnotes__weevils",
+      "pmg__root-beetles"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/GENERAL/ceofficefinder.html",
+    "text": "farm advisors",
+    "found_in": [
+      "pmg__nematodes",
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/drip-fumigation/",
+    "text": "DRIP FUMIGATION",
+    "found_in": [
+      "pmg__nematodes",
+      "pmg__root-beetles"
+    ]
+  },
+  {
+    "url": "https://www.cdpr.ca.gov/docs/legbills/calcode/020404.htm",
+    "text": "Restricted Materials Use Requirements",
+    "found_in": [
+      "pmg__nematodes",
+      "pmg__root-beetles"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PDF/QT/qtaphids.pdf",
+    "text": "PDF of this Quick Tips",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PDF/QTSP/qtspaphids.pdf",
+    "text": "PDF de estos Notas Breves",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/M/I-HO-MEUP-NM.006.html",
+    "text": "green",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-HO-PCAL-CO.001.html",
+    "text": "waxy",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/E/I-HO-ELAN-AD.001.html",
+    "text": "woolly",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/M/I-HO-MAVE-AD.004.html",
+    "text": "cornicles",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/M/I-HO-MPER-AD.002.html",
+    "text": "dense groups",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/G/I-HO-GYPO-AD.003.html",
+    "text": "leafhoppers",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-HM-TPAC-CO.003.html",
+    "text": "plant bugs",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-HO-AFAB-CO.012.html",
+    "text": "",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/B/I-HO-BBRA-AD.011.html",
+    "text": "",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-HO-AGOS-AD.024.html",
+    "text": "",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/M/I-HO-MEUP-CO.002.html",
+    "text": "",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-HO-APOM-NM.002.html",
+    "text": "",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/B/I-HO-BHEL-CO.003.html",
+    "text": "",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-HO-HPRU-CO.003.html",
+    "text": "",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/D/I-HO-DPLA-IF.002.html",
+    "text": "",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/E/I-HO-ELAN-CO.004.html",
+    "text": "",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG//P/I-HO-PCAL-CO.001.html",
+    "text": "",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/I-HO-SKAH-AD.001.html",
+    "text": "",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/C/I-HO-CCUR-AD.001.html",
+    "text": "",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/I-HO-SCEL-NM.003.html",
+    "text": "",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-HO-ANER-CO.001.html",
+    "text": "",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/M/I-HO-MROS-CO.008.html",
+    "text": "",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/I/I-HO-ILIR-AD.001.html",
+    "text": "",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pni7404-2.html",
+    "text": "many generations a year",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-HO-AGOS-CD.011.html",
+    "text": "shedding their skin",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/D/I-HO-DPLA-EG.003.html",
+    "text": "eggs",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-HO-HPRU-EG.001.html",
+    "text": "alternative host",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-HO-AFAB-CO.001.html",
+    "text": "stunt shoots",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-HO-PCOR-CD.001.html",
+    "text": "sooty mold fungus",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-HO-TCOW-CD.001.html",
+    "text": "gall formations",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-HO-PBUR-CD.001.html",
+    "text": "lettuce root aphid",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-HO-PBUR-CD.016.html",
+    "text": "leaf galls",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/I/I-HO-ILIR-MO.006.html",
+    "text": "water-sensitive paper",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/I/I-HO-ILIR-MO.001.html",
+    "text": "This type of monitoring",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/NE/aphidius_spp.html",
+    "text": "parasitic wasps",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-HO-AGOS-LT.011.html",
+    "text": "mummy",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pni7404-3.html",
+    "text": "generation time",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/convergent-lady-beetle/",
+    "text": "lady beetle",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/soldier-beetles/",
+    "text": "soldier beetles",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/",
+    "text": "Natural Enemies Gallery",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/B/I-HO-BBRA-AD.024.html",
+    "text": "fungal diseases",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-HO-ACEA-CO.005.html",
+    "text": "ants tend aphids",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/C-NC-APPL-LS.003.html",
+    "text": "band of sticky material",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/B/C-CH-BAIT-LS.003.html",
+    "text": "ant stakes",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/WEEDS/sowthistles.html",
+    "text": "sowthistle",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/WEEDS/mustards.html",
+    "text": "mustards",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/C/S-GA-CULT-MU.003.html",
+    "text": "Silver-colored reflective mulches",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn74111.html",
+    "text": "Pest Notes: Hackberry Woolly Aphid",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/IPMPROJECT/ADS/manual_landscape.html",
+    "text": "Pests of Landscape Trees and Shrubs: An Integrated Pest Management Guide",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/IPMPROJECT/ADS/manual_gardenfarms.html",
+    "text": "Pests of the Garden and Small Farm: A Grower's Guide to Using Less Pesticide",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/PMG/PESTNOTES/pn74111.html",
+    "text": "Pest Notes: Hackberry Woolly Aphid",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/compare-active-ingredients/?conKey=4368",
+    "text": "Compare Risks from Pesticides Mentioned",
+    "found_in": [
+      "pestnotes__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/I-LP-SGUA-AD.001.html",
+    "text": "adult",
+    "found_in": [
+      "pestnotes__armyworms"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/DISORDERS/zincdeficiency.html",
+    "text": "zinc deficiency",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/GARDEN/ENVIRON/herbicide.html",
+    "text": "injury from herbicides",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=84",
+    "text": "2,4,-D",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/A-AP-PTOX-FO.002.html",
+    "text": "glyphosate",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-AC-PLAT-EG.001.html",
+    "text": "eggs",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-AC-PLAT-LC.001.html",
+    "text": "Cyclamen and broad mites develop through 4 life stages",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-AC-PLAT-CD.009.html",
+    "text": "peppers",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ucanr.edu/blogs/blogcore/postdetail.cfm?postnum=19254",
+    "text": "caneberries",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-AC-POLE-AD.004.html",
+    "text": "citrus rust mites",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/INVERT/gallblistermites.html",
+    "text": "Eriophyidae",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-AC-PLAT-CD.006.html",
+    "text": "discolor and appear scabby",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/I-AC-SPAL-FO.006.html",
+    "text": "kalanchoe",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-AC-ACAL-AD.010.html",
+    "text": "Neoseiulus",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/GARDEN/CONTROLS/antmanagement.html",
+    "text": "control ants",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/agriculture/natural-enemy-releases-for-biological-control-of-crop-pests/",
+    "text": "Natural Enemy Releases for Biological Control of Crop Pests",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/mitigation/protect_beneficials.html",
+    "text": "Protecting Natural Enemies and Pollinators",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=85",
+    "text": "abamectin",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "http://entnemdept.ufl.edu/creatures/orn/broad_mite.htm",
+    "text": "Common Name: Broad Mite Scientific Name: Polyphagotarsonemus latus (Banks) (Arachnida: Acari: Tarsonemidae)",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "http://entnemdept.ufl.edu/creatures/orn/cyclamen_mite.htm",
+    "text": "Common Name: Cyclamen Mite Scientific Name: Phytonemus pallidus (Banks) (Arachnida: Acari: Tarsonemidae)",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/IPMPROJECT/ADS/manual_citrus.html",
+    "text": "Integrated Pest Management for Citrus",
+    "found_in": [
+      "pestnotes__broad-mite-and-cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-LP-HZEA-LV.049.html",
+    "text": "Larvae",
+    "found_in": [
+      "pestnotes__corn-earworm-or-tomato-fruitworm"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-LP-HZEA-PU.001.html",
+    "text": "pupate",
+    "found_in": [
+      "pestnotes__corn-earworm-or-tomato-fruitworm"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/F/I-LP-FSUB-LV.001.html",
+    "text": "Granulate cutworm",
+    "found_in": [
+      "pestnotes__cutworms"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PDF/QT/qtearwigs.pdf",
+    "text": "PDF of this Quick Tips",
+    "found_in": [
+      "pestnotes__earwigs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PDF/QTSP/qtspearwigs.pdf",
+    "text": "PDF de estos Notas Breves",
+    "found_in": [
+      "pestnotes__earwigs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/F/I-DM-FAUR-AD.007.html",
+    "text": "adult earwig",
+    "found_in": [
+      "pestnotes__earwigs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/compare-active-ingredients/?conKey=4456",
+    "text": "Compare Risks from Pesticides Mentioned",
+    "found_in": [
+      "pestnotes__earwigs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-CO-HDIS-AD.001.html",
+    "text": "hoplia beetle",
+    "found_in": [
+      "pestnotes__hoplia-beetle"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-CO-HDIS-AD.014.html",
+    "text": "holes in the petals",
+    "found_in": [
+      "pestnotes__hoplia-beetle"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-CO-HCAL-LV.007.html",
+    "text": "strawberries",
+    "found_in": [
+      "pestnotes__hoplia-beetle"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=28&uaiStatusKey=9",
+    "text": "malathion",
+    "found_in": [
+      "pestnotes__hoplia-beetle"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=129&uaiStatusKey=9",
+    "text": "cyfluthrin",
+    "found_in": [
+      "pestnotes__hoplia-beetle"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7466.html",
+    "text": "Pest Notes: Roses: Insects and Mites",
+    "found_in": [
+      "pestnotes__hoplia-beetle"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/compare-active-ingredients/?conKey=4493",
+    "text": "Compare Risks from Pesticides Mentioned",
+    "found_in": [
+      "pestnotes__hoplia-beetle"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TRNI-PU.002.html",
+    "text": "pupa",
+    "found_in": [
+      "pestnotes__loopers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TRNI-AD.004.html",
+    "text": "moths",
+    "found_in": [
+      "pestnotes__loopers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/caterpillar-copidosoma-parasitoids/",
+    "text": "Copidosoma",
+    "found_in": [
+      "pestnotes__loopers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/PESTS/stinkbug.html",
+    "text": "stink bugs",
+    "found_in": [
+      "pestnotes__lygus-bugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/L/I-HM-LHES-KC.003.html",
+    "text": "scutellum",
+    "found_in": [
+      "pestnotes__lygus-bugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/L/I-HM-LELI-AD.003.html",
+    "text": "Pale legume bug",
+    "found_in": [
+      "pestnotes__lygus-bugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/L/I-HM-LHES-AD.019.html",
+    "text": "Western tarnished plant bug",
+    "found_in": [
+      "pestnotes__lygus-bugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/L/I-HM-LHES-EG.005.html",
+    "text": "Eggs",
+    "found_in": [
+      "pestnotes__lygus-bugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/L/I-HM-LHES-NM.017.html",
+    "text": "instars (nymphs) resemble green or yellowish aphids",
+    "found_in": [
+      "pestnotes__lygus-bugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/L/I-HM-LHES-KC.001.html",
+    "text": "this illustration",
+    "found_in": [
+      "pestnotes__lygus-bugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/N/I-HM-NLON-AD.001.html",
+    "text": "Buckeye bug",
+    "found_in": [
+      "pestnotes__lygus-bugs"
+    ]
+  },
+  {
+    "url": "https://bugguide.net/node/view/272454",
+    "text": "brushlike or comblike",
+    "found_in": [
+      "pestnotes__lygus-bugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/C/I-HM-CVER-AD.001.html",
+    "text": "Mullein plant bug",
+    "found_in": [
+      "pestnotes__lygus-bugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-HM-PCAL-AD.001.html",
+    "text": "Proba bug",
+    "found_in": [
+      "pestnotes__lygus-bugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-HM-PVAC-AD.001.html",
+    "text": "Psallus plant bug",
+    "found_in": [
+      "pestnotes__lygus-bugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/L/I-HM-LHES-CD.059.html",
+    "text": "small, dead area",
+    "found_in": [
+      "pestnotes__lygus-bugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/anaphes-egg-parasitoids/",
+    "text": "Anaphes iole",
+    "found_in": [
+      "pestnotes__lygus-bugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/M/N-RK-MSPP-AD.001.html",
+    "text": "root knot nematodes",
+    "found_in": [
+      "pestnotes__nematodes"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/N-LS-PNEG-AD.005.html",
+    "text": "root lesion nematodes",
+    "found_in": [
+      "pestnotes__nematodes"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/N-CY-HSPP-AD.001.html",
+    "text": "sugarbeet cyst nematode",
+    "found_in": [
+      "pestnotes__nematodes"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/N-CN-TSEM-AD.002.html",
+    "text": "citrus nematode",
+    "found_in": [
+      "pestnotes__nematodes"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/D/N-SB-DSPP-CD.009.html",
+    "text": "stem and bulb nematode",
+    "found_in": [
+      "pestnotes__nematodes"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/M/N-RK-MSPP-LC.004.html",
+    "text": "6 stages—an egg stage, 4 immature stages, and an adult stage",
+    "found_in": [
+      "pestnotes__nematodes"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/M/N-RK-MSPP-CD.077.html",
+    "text": "distinctive swellings",
+    "found_in": [
+      "pestnotes__nematodes"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/V/S-AF-VEGG-MC.001.html",
+    "text": "nodules",
+    "found_in": [
+      "pestnotes__nematodes"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/M/N-RK-MSPP-CD.072.html",
+    "text": "Aboveground symptoms",
+    "found_in": [
+      "pestnotes__nematodes"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/N-CY-HSCH-FS.001.html",
+    "text": "aboveground symptoms",
+    "found_in": [
+      "pestnotes__nematodes"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/N-CY-HSCH-CD.001.html",
+    "text": "shortened or deformed",
+    "found_in": [
+      "pestnotes__nematodes"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/N-LS-PVUL-CD.008.html",
+    "text": "reduced growth",
+    "found_in": [
+      "pestnotes__nematodes"
+    ]
+  },
+  {
+    "url": "http://anrcatalog.ucanr.edu/Details.aspx?itemNo=3359",
+    "text": "Pests of Landscape Trees and Shrubs: An Integrated Pest Management Guide",
+    "found_in": [
+      "pestnotes__nematodes"
+    ]
+  },
+  {
+    "url": "https://anrcatalog.ucanr.edu/Details.aspx?itemNo=21377E",
+    "text": "Soil Solarization: A Nonpesticidal Method for Controlling Diseases, Nematodes and Weeds",
+    "found_in": [
+      "pestnotes__nematodes"
+    ]
+  },
+  {
+    "url": "https://ucanr.edu/About/DirectorySearch/index.cfm?facultyid=1808",
+    "text": "A.T. Ploeg",
+    "found_in": [
+      "pestnotes__nematodes"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7472.html",
+    "text": "centipedes and millipedes",
+    "found_in": [
+      "pestnotes__pillbugs-and-sowbugs"
+    ]
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by/3.0/us/",
+    "text": "Creative Commons Attribution 3.0 License",
+    "found_in": [
+      "pestnotes__pillbugs-and-sowbugs"
+    ]
+  },
+  {
+    "url": "https://cchp.ucsf.edu/sites/g/files/tkssra181/f/IPM_Checklist_ECEP_2018.pdf",
+    "text": "Integrated Pest Management Checklist for Early Care and Education Programs",
+    "found_in": [
+      "pestnotes__pillbugs-and-sowbugs"
+    ]
+  },
+  {
+    "url": "https://wiki.bugwood.org/HPIPM:Pillbug",
+    "text": "Colorado Insects of Interest: Pillbug",
+    "found_in": [
+      "pestnotes__pillbugs-and-sowbugs"
+    ]
+  },
+  {
+    "url": "http://entnemdept.ufl.edu/creatures/MISC/Armadillidium_vulgare.htm",
+    "text": "Common Name: Pillbug, Roly-poly, Woodlouse, Scientific Name: Armadillidium vulgare (Latreille) (Malacostraca: Isopoda: Armadillidiidae)",
+    "found_in": [
+      "pestnotes__pillbugs-and-sowbugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PDF/QT/qtsnailsslugs.pdf",
+    "text": "PDF of this Quick Tips",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PDF/QTSP/qtspsnailslugs.pdf",
+    "text": "PDF de estos Notas Breves",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-AD.016.html",
+    "text": "brown garden snail",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-SM-ARET-AD.022.html",
+    "text": "gray garden slug",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-EG.004.html",
+    "text": "eggs",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-EG.009.html",
+    "text": "pearly white eggs",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-AD.032.html",
+    "text": "hiding places",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-AD.004.html",
+    "text": "tree trunks",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-AD.006.html",
+    "text": "irregular holes",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-SM-ARET-IM.007.html",
+    "text": "strawberries",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-AD.040.html",
+    "text": "plant bark",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-CD.002.html",
+    "text": "Citrus",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/soil-solarization-for-gardens-landscapes/",
+    "text": "Pest Notes: Soil Solarization for Gardens and Landscapes",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-SM-ARET-TR.031.html",
+    "text": "melon rinds",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-TR.006.html",
+    "text": "wooden traps",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-TR.011.html",
+    "text": "Scrape off",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-SM-ARET-TR.022.html",
+    "text": "beer-baited traps",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-SM-ARET-TR.014.html",
+    "text": "ground level",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-SM-ARET-TR.027.html",
+    "text": "drown",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-MC.008.html",
+    "text": "Copper foil",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-SM-HASP-TR.002.html",
+    "text": "banding tree trunks",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=134&uaiStatusKey=9",
+    "text": "diatomaceous earth",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/O/I-CO-OOLE-AD.015.html",
+    "text": "devil's coach horse",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/decollate-snail/",
+    "text": "decollate snail",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/R/I-SM-RDEC-BH.009.html",
+    "text": "control",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=24&uaiStatusKey=9",
+    "text": "Iron phosphate",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=8&uaiStatusKey=9",
+    "text": "ferric sodium EDTA",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=33&uaiStatusKey=9",
+    "text": "metaldehyde",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "http://calag.ucanr.edu/archive/?type=pdf&article=ca.v037n09p15",
+    "text": "Snail Barriers. California Agriculture",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/compare-active-ingredients/?conKey=4548",
+    "text": "Compare Risks from Pesticides Mentioned",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ucanr.edu/people/cheryl-wilen",
+    "text": "C.A. Wilen",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ucanr.edu/people/karey-windbiel",
+    "text": "K. Windbiel-Rojas",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ucanr.edu/people/andrew-m-sutherland",
+    "text": "A.M. Sutherland",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ucanr.edu/people/belinda-messenger-sikes",
+    "text": "B. Messenger-Sikes",
+    "found_in": [
+      "pestnotes__snails-and-slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PDF/QT/qtspidermites.pdf",
+    "text": "PDF of this Quick Tips",
+    "found_in": [
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PDF/QTSP/qtspspidermites.pdf",
+    "text": "PDF de estos Notas Breves",
+    "found_in": [
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-AD.032.html",
+    "text": "Pacific spider mite",
+    "found_in": [
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TTUR-AD.011.html",
+    "text": "strawberry spider mite",
+    "found_in": [
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-CO.004.html",
+    "text": "undersurfaces of leaves",
+    "found_in": [
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-CD.060.html",
+    "text": "webbing",
+    "found_in": [
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-NM.005.html",
+    "text": "Immatures",
+    "found_in": [
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-CD.113.html",
+    "text": "stippling",
+    "found_in": [
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/C/S-NC-CULT-MO.005.html",
+    "text": "Check the undersides",
+    "found_in": [
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/F/I-TS-FOCC-AD.015.html",
+    "text": "Western flower thrips",
+    "found_in": [
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/C/S-GR-CULT-SA.001.html",
+    "text": "Dusty conditions",
+    "found_in": [
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=121",
+    "text": "clove oil",
+    "found_in": [
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=46",
+    "text": "mint oils",
+    "found_in": [
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=55",
+    "text": "rosemary oil",
+    "found_in": [
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/compare-active-ingredients/?conKey=4550",
+    "text": "Compare Risks from Pesticides Mentioned",
+    "found_in": [
+      "pestnotes__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/leafhoppers/",
+    "text": "leafhoppers",
+    "found_in": [
+      "pestnotes__spittlebugs"
+    ]
+  },
+  {
+    "url": "https://my.ucanr.edu/sites/SoCo/files/240796.pdf",
+    "text": "Sharpshooters/Spittlebug",
+    "found_in": [
+      "pestnotes__spittlebugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/INVERT/suckingbugs.html",
+    "text": "Distinguishing Among Sucking Insects That Resemble Each Other",
+    "found_in": [
+      "pestnotes__spittlebugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/oleander-leaf-scorch/pest-notes/",
+    "text": "oleander leaf scorch",
+    "found_in": [
+      "pestnotes__spittlebugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7492.html",
+    "text": "glassy-winged sharpshooter",
+    "found_in": [
+      "pestnotes__spittlebugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/assassin-bugs/",
+    "text": "assassin bugs",
+    "found_in": [
+      "pestnotes__spittlebugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/spiders/",
+    "text": "spiders",
+    "found_in": [
+      "pestnotes__spittlebugs"
+    ]
+  },
+  {
+    "url": "http://esc-sec.ca/wp/wp-content/uploads/2017/03/AAFC_insects_and_arachnids_part_10.pdf",
+    "text": "Spittlebugs of Canada",
+    "found_in": [
+      "pestnotes__spittlebugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/D/I-DP-DSUZ-LV.012.html",
+    "text": "Larvae",
+    "found_in": [
+      "pestnotes__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/D/I-DP-DSUZ-CD.003.html",
+    "text": "sunken areas",
+    "found_in": [
+      "pestnotes__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/D/I-DP-DSUZ-TR.001.html",
+    "text": "traps",
+    "found_in": [
+      "pestnotes__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "http://ir.library.oregonstate.edu/xmlui/bitstream/handle/1957/20883/em9026.pdf",
+    "text": "Protecting Garden Fruits from Spotted Wing Drosophila (Drosophila suzukii)",
+    "found_in": [
+      "pestnotes__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://digitalcollections.library.oregon.gov/nodes/view/44814?lsk=8515afd0ec8a5e4d06b49b863bef4675",
+    "text": "Identifying Drosophila suzukii",
+    "found_in": [
+      "pestnotes__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "http://ir.library.oregonstate.edu/xmlui/bitstream/handle/1957/19525/em9021.pdf",
+    "text": "Recognize Fruit Damage from Spotted Wing Drosophila",
+    "found_in": [
+      "pestnotes__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/compare-active-ingredients/?conKey=4554",
+    "text": "Compare Risks from Pesticides Mentioned",
+    "found_in": [
+      "pestnotes__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ucanr.edu/people/janet-caprile",
+    "text": "J.L. Caprile",
+    "found_in": [
+      "pestnotes__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ucanr.edu/people/mark-p-bolda",
+    "text": "M.P. Bolda",
+    "found_in": [
+      "pestnotes__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ucanr.edu/people/joseph-grant",
+    "text": "J.A. Grant",
+    "found_in": [
+      "pestnotes__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ucanr.edu/people/david-r-haviland",
+    "text": "D.R. Haviland",
+    "found_in": [
+      "pestnotes__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ucanr.edu/About/DirectorySearch/index.cfm?facultyid=2330",
+    "text": "R.A. Van Steenwyk",
+    "found_in": [
+      "pestnotes__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-LP-PPER-AD.004.html",
+    "text": "Adult moths",
+    "found_in": [
+      "pestnotes__strawberry-leafrollers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-LP-ACIT-AD.010.html",
+    "text": "Adult orange tortrix moths",
+    "found_in": [
+      "pestnotes__strawberry-leafrollers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7429.html",
+    "text": "Pest Notes: Thrips",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PDF/QT/qtthrips.pdf",
+    "text": "PDF of this Quick Tips",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PDF/QTSP/qtspthrips.pdf",
+    "text": "PDF de estos Notas Breves",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/C008/m008bppredthrips.html",
+    "text": "beneficial predators",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/K/I-TS-KMYO-CD.004.html",
+    "text": "galling",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn74165.html",
+    "text": "Pest Notes: Myoporum Thrips",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/F/I-TS-FVES-NM.002.html",
+    "text": "Franklinothrips orizabensis",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pni7429-1.html",
+    "text": "see photos",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/F/I-TS-FOCC-LC.001.html",
+    "text": "the life cycle",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/F/I-TS-FOCC-CD.042.html",
+    "text": "color break",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/G/I-TS-GFIC-CD.003.html",
+    "text": "galled foliage",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/F/I-TS-FOCC-CD.085.html",
+    "text": "dark streaks",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/I/D-FL-INSV-FO.012.html",
+    "text": "Impatiens necrotic spot virus",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/D-FL-TSWV-FO.003.html",
+    "text": "Tomato spotted wilt virus",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/I-TS-SCIT-CD.029.html",
+    "text": "citrus fruit surface",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-CD.134.html",
+    "text": "mites",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/F/I-DM-FAUR-MO.011.html",
+    "text": "shaking foliage",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=j0v6RfRKjHM&feature=youtu.be",
+    "text": "Watch the online video",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/I-TS-SCIT-TR.008.html",
+    "text": "sticky traps",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-TS-AFAS-AD.001.html",
+    "text": "banded-wing thrips",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/L/I-TS-LMAL-LV.002.html",
+    "text": "black hunter thrips",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/F/I-TS-FVES-AD.001.html",
+    "text": "Franklinothrips",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/I-TS-SSEX-AD.022.html",
+    "text": "sixspotted thrips",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/thrips/pni7429-1a.html",
+    "text": "cages",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/R/M-IT-RSCH-TP.058.html",
+    "text": "reflective mulch",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=91",
+    "text": "azadirachtin",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=53",
+    "text": "pyrethrins",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=140",
+    "text": "dinotefuran",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=62",
+    "text": "bleach",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=101",
+    "text": "bifenthrin",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=129",
+    "text": "cyfluthrin",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/IPMPROJECT/ADS/manual_floriculture.html",
+    "text": "Integrated Pest Management for Floriculture and Nurseries",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://anrcatalog.ucanr.edu/Details.aspx?itemNo=3332",
+    "text": "Pests of the Garden and Small Farm: A Grower’s Guide to Using Less Pesticide",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "http://keys.lucidcentral.org/keys/v3/thrips_of_california/Thrips_of_California.html",
+    "text": "Thrips of California 2012 (CD-ROM)",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://sfyl.ifas.ufl.edu/media/sfylifasufledu/miami-dade/documents/vegetable-production/chili_thrips_deck.pdf",
+    "text": "Pest Thrips of the United States: Field Identification Guide. USDA-CSREES Regional Integrated Pest Management Centers",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/compare-active-ingredients/?conKey=4564",
+    "text": "Compare Risks from Pesticides Mentioned",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ucanr.edu/people/james-bethke",
+    "text": "J.A. Bethke",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ucanr.edu/people/lucia-g-varela",
+    "text": "L.G. Varela",
+    "found_in": [
+      "pestnotes__thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/C/I-CO-COCC-AD.002.html",
+    "text": "brown",
+    "found_in": [
+      "pestnotes__weevils"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-CO-PCER-AD.001.html",
+    "text": "gray",
+    "found_in": [
+      "pestnotes__weevils"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/R/I-CO-RFER-AD.001.html",
+    "text": "a mix of bright and dull",
+    "found_in": [
+      "pestnotes__weevils"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/INVERT/palmweevil.html",
+    "text": "giant palm weevils",
+    "found_in": [
+      "pestnotes__weevils"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/INVERT/ID/idblvinwee.html",
+    "text": "species of weevil",
+    "found_in": [
+      "pestnotes__weevils"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/O/I-CO-OSUL-FO.002.html",
+    "text": "chew foliage",
+    "found_in": [
+      "pestnotes__weevils"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/INVERT/yuccaweevil.html",
+    "text": "agave and yucca",
+    "found_in": [
+      "pestnotes__weevils"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/INVERT/rosecurculio.html",
+    "text": "Rose curculio weevils",
+    "found_in": [
+      "pestnotes__weevils"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/INVERT/fullerrosebeetle.html",
+    "text": "Fuller rose beetle",
+    "found_in": [
+      "pestnotes__weevils"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/O/I-CO-OSUL-MO.001.html",
+    "text": "corrugated side",
+    "found_in": [
+      "pestnotes__weevils"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/O/I-CO-OSUL-MO.002.html",
+    "text": "pitfall traps",
+    "found_in": [
+      "pestnotes__weevils"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/S-CI-SCEN-MO.018.html",
+    "text": "a collecting surface such as a white cloth",
+    "found_in": [
+      "pestnotes__weevils"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/GARDEN/PLANTS/INVERT/tblblvineweev.html",
+    "text": "some rhododendrons are resistant to root-feeding weevils",
+    "found_in": [
+      "pestnotes__weevils"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/C-NC-APPL-LS.005.html",
+    "text": "sticky material",
+    "found_in": [
+      "pestnotes__weevils"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/N-EP-SCAR-LC.001.html",
+    "text": "entomopathogenic nematodes",
+    "found_in": [
+      "pestnotes__weevils"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/home-and-landscape/pesticide-active-ingredients-database/active-ingredient-details/?uaiKey=143",
+    "text": "Heterorhabditis bacteriophora",
+    "found_in": [
+      "pestnotes__weevils"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/C/I-HO-CFRA-AD.001.html",
+    "text": "Strawberry aphid",
+    "found_in": [
+      "pmg__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/C/I-HO-CFRA-CO.001.html",
+    "text": "transverse striations",
+    "found_in": [
+      "pmg__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-HO-AGOS-UP.003.html",
+    "text": "Melon aphid",
+    "found_in": [
+      "pmg__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/M/I-HO-MEUP-AD.013.html",
+    "text": "potato aphid",
+    "found_in": [
+      "pmg__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/M/I-HO-MPER-AD.005.html",
+    "text": "adults",
+    "found_in": [
+      "pmg__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/M/I-HO-MEUP-NM.007.html",
+    "text": "a pink form and a green form",
+    "found_in": [
+      "pmg__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/C/I-HO-CFRA-CD.001.html",
+    "text": "sooty molds",
+    "found_in": [
+      "pmg__aphids"
+    ]
+  },
+  {
+    "url": "https://irac-online.org/",
+    "text": "Insecticide Resistance Action Committee",
+    "found_in": [
+      "pmg__aphids"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/I-LP-SGUA-AD.002.html",
+    "text": "gray and brown moth",
+    "found_in": [
+      "pmg__beet-armyworm"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/I-LP-SGUA-EG.024.html",
+    "text": "eggs",
+    "found_in": [
+      "pmg__beet-armyworm"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/I-LP-SGUA-LV.037.html",
+    "text": "Older beet armyworm larvae",
+    "found_in": [
+      "pmg__beet-armyworm"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/I-LP-SPRA-HE.001.html",
+    "text": "parasite larva",
+    "found_in": [
+      "pmg__beet-armyworm"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/I-LP-SGUA-LV.038.html",
+    "text": "turn black",
+    "found_in": [
+      "pmg__beet-armyworm"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TRNI-LV.038.html",
+    "text": "Loopers",
+    "found_in": [
+      "pmg__cabbage-looper"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TRNI-LV.043.html",
+    "text": "characteristic arching or looping motion",
+    "found_in": [
+      "pmg__cabbage-looper"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TRNI-AD.003.html",
+    "text": "Adult moths",
+    "found_in": [
+      "pmg__cabbage-looper"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TRNI-CT.008.html",
+    "text": "Copidosoma truncatellum",
+    "found_in": [
+      "pmg__cabbage-looper"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TRNI-NP.010.html",
+    "text": "nuclear polyhedrosis virus",
+    "found_in": [
+      "pmg__cabbage-looper"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-LP-HZEA-LV.023.html",
+    "text": "older larvae",
+    "found_in": [
+      "pmg__corn-earworm"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-LP-HZEA-CD.030.html",
+    "text": "burrowing into fruit",
+    "found_in": [
+      "pmg__corn-earworm"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-LP-HZEA-TS.028.html",
+    "text": "parasitic wasp",
+    "found_in": [
+      "pmg__corn-earworm"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-LP-HZEA-TR.005.html",
+    "text": "Texas-style",
+    "found_in": [
+      "pmg__corn-earworm"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/I-AC-SPAL-AD.026.html",
+    "text": "cyclamen mites",
+    "found_in": [
+      "pmg__cyclamen-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/F/I-DM-FAUR-AD.005.html",
+    "text": "Earwigs",
+    "found_in": [
+      "pmg__european-earwig"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/F/I-DM-FAUR-TR.001.html",
+    "text": "small cans",
+    "found_in": [
+      "pmg__european-earwig"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/I-SY-SIMM-AD.003.html",
+    "text": "symphylans",
+    "found_in": [
+      "pmg__garden-symphylans"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/S/I-SY-SIMM-CD.002.html",
+    "text": "damage",
+    "found_in": [
+      "pmg__garden-symphylans"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-LP-PPER-AD.002.html",
+    "text": "adult garden tortrix",
+    "found_in": [
+      "pmg__leafrollers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-LP-PPER-LV.002.html",
+    "text": "Caterpillars",
+    "found_in": [
+      "pmg__leafrollers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-LP-ACIT-AD.011.html",
+    "text": "Orange tortrix moths",
+    "found_in": [
+      "pmg__leafrollers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-LP-PPYR-AD.002.html",
+    "text": "Apple pandemis moths",
+    "found_in": [
+      "pmg__leafrollers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-LP-PPYR-LV.042.html",
+    "text": "Apple pandemis caterpillars",
+    "found_in": [
+      "pmg__leafrollers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PDF/PMG/LBAMinCAnurseries.pdf",
+    "text": "(View field identification guide)",
+    "found_in": [
+      "pmg__leafrollers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/E/I-LP-EPOS-AD.003.html",
+    "text": "Adults",
+    "found_in": [
+      "pmg__leafrollers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/E/I-LP-EPOS-LV.002.html",
+    "text": "caterpillar",
+    "found_in": [
+      "pmg__leafrollers"
+    ]
+  },
+  {
+    "url": "https://www.cdfa.ca.gov/exec/county/countymap/",
+    "text": "county Agricultural Commissioner's office",
+    "found_in": [
+      "pmg__leafrollers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TORT-CD.001.html",
+    "text": "tie one or more strawberry leaves together",
+    "found_in": [
+      "pmg__leafrollers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-LP-PPER-CD.006.html",
+    "text": "nest in creases",
+    "found_in": [
+      "pmg__leafrollers"
+    ]
+  },
+  {
+    "url": "http://stream.ucanr.edu/relay/nbmurray/Scouting_and_Field_Identification_of_Light_Brown_A_-_20140709_154356_7.html",
+    "text": "detection in strawberry fields",
+    "found_in": [
+      "pmg__leafrollers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TORT-LV.001.html",
+    "text": "calyx",
+    "found_in": [
+      "pmg__leafrollers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-LP-TORT-KC.001.html",
+    "text": "frass",
+    "found_in": [
+      "pmg__leafrollers"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/E/I-AC-ELEW-AD.001.html",
+    "text": "Lewis mite",
+    "found_in": [
+      "pmg__lewis-spider-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-MC.016.html",
+    "text": "Learn to differentiate",
+    "found_in": [
+      "pmg__lewis-spider-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/E/I-AC-ELEW-AD.002.html",
+    "text": "Lewis and twospotted spider mites",
+    "found_in": [
+      "pmg__lewis-spider-mite"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/L/I-HM-LHES-AD.004.html",
+    "text": "Adults",
+    "found_in": [
+      "pmg__lygus-bug"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/L/I-HM-LHES-NM.013.html",
+    "text": "immature forms",
+    "found_in": [
+      "pmg__lygus-bug"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/L/I-HM-LHES-AD.028.html",
+    "text": "lack a cuneus",
+    "found_in": [
+      "pmg__lygus-bug"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/L/I-HM-LHES-CD.090.html",
+    "text": "cat-faced",
+    "found_in": [
+      "pmg__lygus-bug"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/L/I-HM-LHES-AI.002.html",
+    "text": "Anaphes iole",
+    "found_in": [
+      "pmg__lygus-bug"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/E/I-AR-ERIS-AD.002.html",
+    "text": "spiders",
+    "found_in": [
+      "pmg__lygus-bug"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/C734/strawberry-lygusurvey.pdf",
+    "text": "example survey form",
+    "found_in": [
+      "pmg__lygus-bug"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/L/I-HM-LHES-MO.014.html",
+    "text": "beating it with your hand",
+    "found_in": [
+      "pmg__lygus-bug"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/FIG/str-f39.html",
+    "text": "Calculating degree-days",
+    "found_in": [
+      "pmg__lygus-bug"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/calludt.cgi/DDMODEL?MODEL=LB&CROP=strawberries",
+    "text": "Accumulate degree-days",
+    "found_in": [
+      "pmg__lygus-bug"
+    ]
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=RNYevBVIhYQ",
+    "text": "Using Degree-Days to Time Insecticide Applications in Fruit and Nut Orchards",
+    "found_in": [
+      "pmg__lygus-bug"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/N-FO-AFRA-CD.001.html",
+    "text": "small curled or crinkled leaves",
+    "found_in": [
+      "pmg__nematodes"
+    ]
+  },
+  {
+    "url": "http://www.ipm.ucanr.edu/bee-precaution-pesticide-ratings/",
+    "text": "honey bees",
+    "found_in": [
+      "pmg__nematodes"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/beeprecaution/",
+    "text": "Bee Precaution Pesticide Ratings",
+    "found_in": [
+      "pmg__relative-toxicities-of-insecticides-and-miticides-used-in-strawberry-to-natural-enemies-and-honey-bees"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/IPMPROJECT/ADS/manual_naturalenemies.html",
+    "text": "An Illustrated Guide to Biological Pest Control",
+    "found_in": [
+      "pmg__relative-toxicities-of-insecticides-and-miticides-used-in-strawberry-to-natural-enemies-and-honey-bees"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/Authors-and-Credits",
+    "text": "Authors and Credits",
+    "found_in": [
+      "pmg__relative-toxicities-of-insecticides-and-miticides-used-in-strawberry-to-natural-enemies-and-honey-bees"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-CO-PCER-CD.014.html",
+    "text": "feed on strawberry foliage",
+    "found_in": [
+      "pmg__root-beetles"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-CO-PCER-LV.002.html",
+    "text": "the larvae",
+    "found_in": [
+      "pmg__root-beetles"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-CO-PCER-CD.004.html",
+    "text": "damage",
+    "found_in": [
+      "pmg__root-beetles"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-CO-PCER-AD.003.html",
+    "text": "Fuller rose beetle",
+    "found_in": [
+      "pmg__root-beetles"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/O/I-CO-OSUL-AD.005.html",
+    "text": "black vine weevil",
+    "found_in": [
+      "pmg__root-beetles"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-CO-HDIS-AD.004.html",
+    "text": "adults",
+    "found_in": [
+      "pmg__root-beetles"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-CO-HCAL-LV.002.html",
+    "text": "C-shaped",
+    "found_in": [
+      "pmg__root-beetles"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-CO-HCAL-CD.007.html",
+    "text": "feed on the roots",
+    "found_in": [
+      "pmg__root-beetles"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/H/I-CO-HCAL-CD.010.html",
+    "text": "severely stunt and eventually kill",
+    "found_in": [
+      "pmg__root-beetles"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/P/I-CO-PCER-CD.012.html",
+    "text": "large scallops",
+    "found_in": [
+      "pmg__root-beetles"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/E/I-LP-EACR-AD.004.html",
+    "text": "Adult moths",
+    "found_in": [
+      "pmg__saltmarsh-caterpillar"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/E/I-LP-EACR-LV.009.html",
+    "text": "Larvae",
+    "found_in": [
+      "pmg__saltmarsh-caterpillar"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/E/I-LP-EACR-EG.001.html",
+    "text": "eggs",
+    "found_in": [
+      "pmg__saltmarsh-caterpillar"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/E/I-LP-EACR-LV.002.html",
+    "text": "remain clustered",
+    "found_in": [
+      "pmg__saltmarsh-caterpillar"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-SM-ARET-AD.015.html",
+    "text": "mottled gray",
+    "found_in": [
+      "pmg__slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-SM-ARET-AD.059.html",
+    "text": "rough holes",
+    "found_in": [
+      "pmg__slugs"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-EG.005.html",
+    "text": "eggs",
+    "found_in": [
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TCIN-AD.005.html",
+    "text": "Carmine spider mite",
+    "found_in": [
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-CD.098.html",
+    "text": "stunted",
+    "found_in": [
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-AC-ACAL-AD.001.html",
+    "text": "Neoseiulus (Amblyseius) californicus",
+    "found_in": [
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/M/I-AC-MOCC-AD.045.html",
+    "text": "Galendromus occidentalis",
+    "found_in": [
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/O/I-CO-OOVI-AD.018.html",
+    "text": "black rove beetle",
+    "found_in": [
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/brown-lacewings/",
+    "text": "brown lacewings",
+    "found_in": [
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-AC-TSPP-MO.008.html",
+    "text": "mid-tier leaves",
+    "found_in": [
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/FIG/I-AC-TSPP-MO.024.html",
+    "text": "using a mite-brushing machine",
+    "found_in": [
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/C734/strawberry-mitesurvey.pdf",
+    "text": "sampling form",
+    "found_in": [
+      "pmg__spider-mites"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PDF/PMG/SWD_IDCard.pdf",
+    "text": "View male/female identification card",
+    "found_in": [
+      "pmg__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/D/I-DP-DSUZ-AD.027.html",
+    "text": "males",
+    "found_in": [
+      "pmg__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/D/I-DP-DSUZ-KC.003.html",
+    "text": "black spot",
+    "found_in": [
+      "pmg__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/D/I-DP-DSUZ-AD.028.html",
+    "text": "female",
+    "found_in": [
+      "pmg__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/D/I-DP-DSUZ-LV.004.html",
+    "text": "Larvae",
+    "found_in": [
+      "pmg__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/D/I-DP-DSUZ-CD.009.html",
+    "text": "sunken areas",
+    "found_in": [
+      "pmg__spotted-wing-drosophila"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/D/I-DP-DSPP-LV.001.html",
+    "text": "larva",
+    "found_in": [
+      "pmg__vinegar-fly"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/D/I-DP-DSPP-AD.001.html",
+    "text": "Adults",
+    "found_in": [
+      "pmg__vinegar-fly"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/F/I-TS-FOCC-AD.010.html",
+    "text": "Western flower thrips",
+    "found_in": [
+      "pmg__western-flower-thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/F/I-TS-FOCC-AD.013.html",
+    "text": "Adults",
+    "found_in": [
+      "pmg__western-flower-thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/L/I-HM-LHES-CD.054.html",
+    "text": "cat-facing",
+    "found_in": [
+      "pmg__western-flower-thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/F/I-TS-FOCC-CD.087.html",
+    "text": "Type I bronzing",
+    "found_in": [
+      "pmg__western-flower-thrips"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-HO-TVAP-EG.002.html",
+    "text": "Eggs",
+    "found_in": [
+      "pmg__whiteflies"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-HO-TVAP-PU.001.html",
+    "text": "long, waxy filaments",
+    "found_in": [
+      "pmg__whiteflies"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-HO-TVAP-AD.017.html",
+    "text": "Adult greenhouse whiteflies",
+    "found_in": [
+      "pmg__whiteflies"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-HO-ASPI-NM.001.html",
+    "text": "short waxy ones",
+    "found_in": [
+      "pmg__whiteflies"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-HO-ASPI-AD.002.html",
+    "text": "Iris whitefly adults",
+    "found_in": [
+      "pmg__whiteflies"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/A/I-HO-ASPI-AD.003.html",
+    "text": "dot on each wing",
+    "found_in": [
+      "pmg__whiteflies"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-HO-TVAP-CD.007.html",
+    "text": "black sooty mold",
+    "found_in": [
+      "pmg__whiteflies"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/natural-enemies/whitefly-encarsia-formosa-parasitoid/",
+    "text": "Encarsia",
+    "found_in": [
+      "pmg__whiteflies"
+    ]
+  },
+  {
+    "url": "https://ipm.ucanr.edu/PMG/T/I-HO-TVAP-EF.012.html",
+    "text": "parasitized",
+    "found_in": [
+      "pmg__whiteflies"
+    ]
+  }
+]

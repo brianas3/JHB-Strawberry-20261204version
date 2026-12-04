@@ -1,0 +1,337 @@
+{
+ "request_id": "e07d1eed1cca",
+ "received_at": "2026-11-09T19:21:32+00:00",
+ "county": "Ventura",
+ "status": "answered",
+ "diagnosis": {
+  "label": "strawberry_lygus_damage",
+  "confidence": 0.9729,
+  "pest_group": "lygus_bugs",
+  "display_name": "Lygus bugs",
+  "source": "vision_service"
+ },
+ "advice": {
+  "type": "diagnosis",
+  "diagnosis": {
+   "label": "strawberry_lygus_damage",
+   "confidence": 0.9729,
+   "pest_group": "lygus_bugs",
+   "display_name": "Lygus bugs"
+  },
+  "status": "answered",
+  "message": "Possible lygus bugs: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it.",
+  "summary": "",
+  "steps": [
+   {
+    "category": "identification",
+    "text": "Lygus bugs are pests that can cause irregularly shaped strawberries. Adults are about 0.25 inch long, oval, and flattened, with greenish or brownish color and reddish-brown markings on their wings. They have a distinct yellow or pale green triangle in the center of their back.",
+    "citations": [
+     "S2"
+    ],
+    "support": "partial",
+    "support_note": "The text describes the adult lygus bug's appearance but does not mention the length or the specific color and markings in detail as claimed."
+   },
+   {
+    "category": "identification",
+    "text": "Immature lygus bugs are pale green and move more rapidly than aphids. Third and later instar nymphs have five black dots on their back, while Calocoris has two prominent black dots and dark wing tips.",
+    "citations": [
+     "S1"
+    ],
+    "support": "partial",
+    "support_note": "The text confirms immature lygus bugs are pale green and move more rapidly than aphids but does not mention the five black dots on the back of later instar nymphs."
+   },
+   {
+    "category": "damage",
+    "text": "Lygus bugs damage strawberries by puncturing individual seeds, leading to irregularly shaped, cat-faced strawberries with straw-colored, large, hollow seeds.",
+    "citations": [
+     "S3"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "monitoring",
+    "text": "Use a beat sheet to sample four 200-foot lengths of row in each block, sampling one plant every 20 feet. Apply sprays when one lygus nymph is found in 20 plants sampled.",
+    "citations": [
+     "S4"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "cultural_control",
+    "text": "Control weeds along roadways, ditches, and field borders to prevent spring buildup of lygus bug numbers. Mow or disc under cover crops before they flower and while lygus bugs are still in the nymphal stages.",
+    "citations": [
+     "S6"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "biological_control",
+    "text": "Naturally occurring predators that feed on the nymphal stages of lygus bug include bigeyed bugs, damsel bugs, minute pirate bugs, and several species of spiders.",
+    "citations": [
+     "S8"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "organic_control",
+    "text": "Use biological and cultural controls and insecticidal soap sprays on organically certified strawberries.",
+    "citations": [
+     "S9"
+    ],
+    "support": "supported"
+   },
+   {
+    "category": "chemical_control",
+    "text": "If chemical control is necessary, use Bifenthrin or Fenpropathrin, but limit to two applications per year to reduce resistance development.",
+    "citations": [
+     "S10",
+     "S11"
+    ],
+    "support": "supported"
+   }
+  ],
+  "confirm_in_field": "Use a beat sheet to sample plants and look for the characteristic yellow or pale green triangle on the back of adults (S2).",
+  "warnings": [
+   "Pesticide details come from UC IPM tables last updated 2018-07. Always follow the current product label and local regulations."
+  ],
+  "sources": [
+   {
+    "id": "S1",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+    "title": "Lygus Bug (Western Tarnished Plant Bug)",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Description of the Pest",
+    "category": "identification",
+    "pest_group": "lygus_bugs",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.6878,
+    "excerpt": "The immature forms are pale green and look similar to an aphid. They can be distinguished from aphids by their more rapid movements.\n\nNymphs of the third and later instars are green and characterized by five black dots on the back – two on the segment immediately behind the head, two on the next segment, and one in the middle of the abdomen. A similar nonpest species that may be confused with lygu"
+   },
+   {
+    "id": "S2",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+    "title": "Lygus Bug (Western Tarnished Plant Bug)",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Description of the Pest",
+    "category": "identification",
+    "pest_group": "lygus_bugs",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.6674,
+    "excerpt": "Western tarnished plant bug, which is commonly referred to as lygus bug, is a serious pest in Central Coast and Oxnard strawberry-growing areas where strawberries are typically grown past May and through the summer months, but they rarely become a pest in Southern California and the Central Valley where fresh market berry harvest is generally complete by the end of June. However, lygus bug is an o"
+   },
+   {
+    "id": "S3",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+    "title": "Lygus Bug (Western Tarnished Plant Bug)",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Damage",
+    "category": "damage",
+    "pest_group": "lygus_bugs",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.8315,
+    "excerpt": "Lygus bugs are one of the causes of irregularly shaped, cat-faced strawberries; another cause may be poor pollination, which results in small undeveloped seeds. Lygus bugs damage fruit by puncturing individual seeds; this, in turn, stops development of the berry in the area surrounding the feeding site. Straw-colored seeds that are large and hollow are a good indication of lygus bug damage. Lygus "
+   },
+   {
+    "id": "S4",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+    "title": "Lygus Bug (Western Tarnished Plant Bug)",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Monitoring and Treatment Decisions",
+    "category": "monitoring",
+    "pest_group": "lygus_bugs",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.6889,
+    "excerpt": "- When a beat sheet (12-inch embroidery hoop with muslin or other device of similar size) is used:\n  - Divide the field into blocks and sample four 200-foot lengths of row in each block.\n  - Sample one plant every 20 feet of row by placing the beating tray under the plant and beating it with your hand.\n  - Apply sprays when one lygus nymph is found in 20 plants sampled.\n- Continue weekly monitorin"
+   },
+   {
+    "id": "S6",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+    "title": "Lygus Bug (Western Tarnished Plant Bug)",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Cultural Control",
+    "category": "cultural_control",
+    "pest_group": "lygus_bugs",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.7406,
+    "excerpt": "Controlling weeds along roadways, ditches, and field borders near strawberry fields to help prevent spring buildup of lygus bug numbers is fundamental to lygus bug management in strawberries. Overwintered lygus bugs lay eggs in weeds in January that hatch in March. Carry out weed control measures in March and early April while lygus bugs are still nymphs. Once adults are present on weeds, they wil"
+   },
+   {
+    "id": "S8",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+    "title": "Lygus Bug (Western Tarnished Plant Bug)",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Biological Control",
+    "category": "biological_control",
+    "pest_group": "lygus_bugs",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.7596,
+    "excerpt": "Anaphes iole is a naturally occurring parasitic wasp. It can be found in strawberry fields and surrounding lygus bug habitat, but because thresholds for this pest are very low, economically acceptable results are not achieved. A nymphal parasitoid, Peristenus relictus, is also found in some strawberry production areas.\n\nNaturally occurring predators that feed on the nymphal stages of lygus bug inc"
+   },
+   {
+    "id": "S9",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+    "title": "Lygus Bug (Western Tarnished Plant Bug)",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Organically Acceptable Methods",
+    "category": "organic_control",
+    "pest_group": "lygus_bugs",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.778,
+    "excerpt": "Use biological and cultural controls and insecticidal soap sprays on organically certified strawberries."
+   },
+   {
+    "id": "S10",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+    "title": "Lygus Bug (Western Tarnished Plant Bug)",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Monitoring and Treatment Decisions",
+    "category": "chemical_control",
+    "pest_group": "lygus_bugs",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.7687,
+    "excerpt": "Treatment option B: BIFENTHRIN*\n- Example trade name: Brigade WSB; Amount per acre: Label rates; REI‡ (hours): 12; PHI‡ (days): 0\nMode-of-action group: 3A\nComments: Synthetic pyrethroids are the most effective pesticides currently registered for lygus control in strawberries. However, very high levels of resistance to this pesticide have been identified in some growing areas. Therefore, although t"
+   },
+   {
+    "id": "S11",
+    "url": "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+    "title": "Lygus Bug (Western Tarnished Plant Bug)",
+    "source_name": "UC IPM Pest Management Guidelines: Strawberry",
+    "section": "Management > Monitoring and Treatment Decisions",
+    "category": "chemical_control",
+    "pest_group": "lygus_bugs",
+    "tier": "supplementary",
+    "updated": "2018-07",
+    "score": 0.7462,
+    "excerpt": "Treatment option A: FENPROPATHRIN*\n- Example trade name: Danitol 2.4 EC; Amount per acre: 10.67 fl oz; REI‡ (hours): 24; PHI‡ (days): 2\nMode-of-action group: 3A\nComments: Synthetic pyrethroids are the most effective pesticides currently registered for lygus control in strawberries. However, very high levels of resistance to this pesticide have been identified in some growing areas. Therefore, alth"
+   }
+  ],
+  "llm": {
+   "provider": "local-ollama",
+   "model": "qwen2.5:14b",
+   "latency_s": 58.84
+  },
+  "validation": {
+   "ok": true,
+   "issues": [],
+   "claims": {
+    "status": "checked",
+    "judge_model": "qwen2.5:14b",
+    "verdicts": {
+     "partial": 3,
+     "supported": 7
+    },
+    "dropped": [],
+    "summary_removed": true
+   }
+  },
+  "talk_to_expert": {
+   "recommended": true,
+   "reason": "Confirm with a licensed PCA before applying any pesticide.",
+   "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+  },
+  "cached": true,
+  "jh_products": [],
+  "jh_products_note": "JH Biotech product recommendations are pending JH review.",
+  "generated_at": "2026-11-09T19:21:32+00:00"
+ },
+ "talk_to_expert": {
+  "recommended": true,
+  "reason": "Confirm with a licensed PCA before applying any pesticide.",
+  "contact": "a licensed Pest Control Adviser (PCA), a JH Biotech agronomist, or your local UC Cooperative Extension office"
+ },
+ "risk": {
+  "status": "ok",
+  "county": "Ventura",
+  "pest_group": "lygus_bugs",
+  "date": "2026-11-10",
+  "name": "Lygus Bugs",
+  "basis": "weather",
+  "rules_review": "team draft, pending JH agronomist review",
+  "data_source": "Open-Meteo forecast model for Oxnard (strawberry area) (34.20, -119.18); data CC BY 4.0",
+  "uc_ipm_pages": [
+   "https://ipm.ucanr.edu/agriculture/strawberry/lygus-bug/",
+   "https://ipm.ucanr.edu/home-and-landscape/lygus-bugs/"
+  ],
+  "risk_status": "rated",
+  "level": "low",
+  "reason": "off-season: lygus overwinter as adults outside the field and the degree-day model starts in spring",
+  "rule_source": "UC IPM, Pest Management Guidelines: Lygus Bug: \"Accumulate degree-days for lygus bug using a lower threshold of 54°F.\"",
+  "inputs": {},
+  "weather": {
+   "tmax_f": 88.3,
+   "tmin_f": 58.8,
+   "rh_mean": 42.0,
+   "precip_mm": 0.0,
+   "tmax5_f": 86.6,
+   "tmean5_f": 71.6,
+   "rh5": 40.6,
+   "vpd5": 3.6,
+   "cloud5": 8.0,
+   "leafwet5": 8.0,
+   "soil_t7_f": 63.9,
+   "rain7_mm": 0.0,
+   "rain30_mm": 43.1,
+   "days_since_rain": 9,
+   "et0_7_mm": 27.1,
+   "tmax5_anom_f": 17.9,
+   "winter_rain_pct": null,
+   "kind": "forecast",
+   "normal_tmax_f": 68.8,
+   "normal_tmin_f": 54.1
+  },
+  "missing_data": [
+   "winter_rain_pct"
+  ],
+  "assumptions": [
+   "first lygus adults assumed on 2026-04-15; pass biofix_adult=YYYY-MM-DD with the date seen in the field",
+   "first lygus nymphs assumed on 2026-03-01; pass biofix_nymph=YYYY-MM-DD with the date seen in the field"
+  ],
+  "outlook": [
+   {
+    "date": "2026-11-11",
+    "level": "low",
+    "reason": "off-season: lygus overwinter as adults outside the field and the degree-day model starts in spring"
+   },
+   {
+    "date": "2026-11-12",
+    "level": "low",
+    "reason": "off-season: lygus overwinter as adults outside the field and the degree-day model starts in spring"
+   },
+   {
+    "date": "2026-11-13",
+    "level": "low",
+    "reason": "off-season: lygus overwinter as adults outside the field and the degree-day model starts in spring"
+   },
+   {
+    "date": "2026-11-14",
+    "level": "low",
+    "reason": "off-season: lygus overwinter as adults outside the field and the degree-day model starts in spring"
+   },
+   {
+    "date": "2026-11-15",
+    "level": "low",
+    "reason": "off-season: lygus overwinter as adults outside the field and the degree-day model starts in spring"
+   },
+   {
+    "date": "2026-11-16",
+    "level": "low",
+    "reason": "off-season: lygus overwinter as adults outside the field and the degree-day model starts in spring"
+   },
+   {
+    "date": "2026-11-17",
+    "level": "low",
+    "reason": "off-season: lygus overwinter as adults outside the field and the degree-day model starts in spring"
+   }
+  ],
+  "outlook_summary": "Steady: about LOW for the next 7 days (forecast)."
+ },
+ "message": "Possible lygus bugs: an AI photo prediction, not a confirmed diagnosis. Below is what UC IPM guidance says about confirming it in the field and managing it. Today's Lygus bugs risk in Ventura: LOW — off-season: lygus overwinter as adults outside the field and the degree-day model starts in spring."
+}

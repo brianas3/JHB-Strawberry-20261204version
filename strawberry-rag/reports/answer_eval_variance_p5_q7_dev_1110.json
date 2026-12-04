@@ -1,0 +1,118 @@
+{
+  "name": "p5_q7_dev_1110",
+  "tags": [
+    "p5q7_r1_dev",
+    "p5q7_r2_dev",
+    "p5q7_r3_dev"
+  ],
+  "query_file": "eval/answer_queries.yaml",
+  "made_at": "2026-11-09T18:42:18+00:00",
+  "evaluated_at": [
+    "2026-11-09T18:23:20+00:00",
+    "2026-11-09T18:32:02+00:00",
+    "2026-11-09T18:40:30+00:00"
+  ],
+  "per_provider": {
+    "local-ollama@qwen2.5:7b": {
+      "in_scope_answered": {
+        "runs": [
+          24,
+          23,
+          24
+        ],
+        "mean": 23.667,
+        "min": 23,
+        "max": 24,
+        "of": 28
+      },
+      "in_scope_right_pest_cited": {
+        "runs": [
+          24,
+          23,
+          24
+        ],
+        "mean": 23.667,
+        "min": 23,
+        "max": 24,
+        "of": 28
+      },
+      "in_scope_expected_category": {
+        "runs": [
+          12,
+          11,
+          12
+        ],
+        "mean": 11.667,
+        "min": 11,
+        "max": 12,
+        "of": 12
+      },
+      "out_of_scope_declined": {
+        "runs": [
+          10,
+          10,
+          10
+        ],
+        "mean": 10,
+        "min": 10,
+        "max": 10,
+        "of": 10
+      },
+      "steps_kept": {
+        "runs": [
+          122,
+          123,
+          120
+        ],
+        "mean": 121.667,
+        "min": 120,
+        "max": 123,
+        "of": null
+      },
+      "latency_median_s": {
+        "runs": [
+          2.1,
+          2.1,
+          2.2
+        ],
+        "mean": 2.133,
+        "min": 2.1,
+        "max": 2.2,
+        "of": null
+      },
+      "supported_rate": {
+        "runs": [
+          0.793,
+          0.739,
+          0.773
+        ],
+        "mean": 0.768,
+        "min": 0.739,
+        "max": 0.793,
+        "of": null
+      },
+      "partial": {
+        "runs": [
+          21,
+          26,
+          21
+        ],
+        "mean": 22.667,
+        "min": 21,
+        "max": 26,
+        "of": null
+      },
+      "unsupported": {
+        "runs": [
+          2,
+          3,
+          4
+        ],
+        "mean": 3,
+        "min": 2,
+        "max": 4,
+        "of": null
+      }
+    }
+  }
+}

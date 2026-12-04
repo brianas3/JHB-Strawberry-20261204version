@@ -1,0 +1,74 @@
+{
+  "doc_id": "pestnotes__garden-symphylans",
+  "url": "https://ipm.ucanr.edu/home-and-landscape/garden-symphylans/",
+  "final_url": "https://ipm.ucanr.edu/home-and-landscape/garden-symphylans/",
+  "source_domain": "ipm.ucanr.edu",
+  "source_name": "UC IPM Pest Notes (Home and Landscape)",
+  "source_tier": "primary",
+  "publisher": "University of California Statewide Integrated Pest Management Program (UC IPM)",
+  "seed": "pestnotes",
+  "discovered_from": "https://ipm.ucanr.edu/home-and-landscape/strawberry/",
+  "link_text": "Garden Symphylans",
+  "currently_linked": true,
+  "crop": "strawberry",
+  "pest_name": "Garden Symphylans",
+  "pest_group": "garden_symphylans",
+  "strawberry_specific": false,
+  "fetched_at": "2026-10-23T10:22:40+00:00",
+  "raw_path": "data/raw/html/pestnotes__garden-symphylans.html",
+  "raw_sha256": "591b5ed53c5f9d42ce5c9b0467286a72331c3d8099314ffa443ff0fcddc393d0",
+  "title": "Garden Symphylans",
+  "template": "pest_notes",
+  "scientific_name": null,
+  "dates": {},
+  "publication": null,
+  "authors": [],
+  "acknowledgements": [],
+  "sections": [
+    {
+      "heading_path": [
+        "Identification"
+      ],
+      "category": "identification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Garden symphylans are slender and white. They are not insects; they have twelve pairs of legs, fourteen body segments, and a pair of antennae. They run rapidly when exposed to light."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Damage"
+      ],
+      "category": "damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Symphylans feed on roots of many crops and weeds. They may damage seedlings before or after emergence and may slow the growth of larger plants. They are associated primarily with moist, organically rich soil, and feed on decaying as well as living plant material."
+        }
+      ]
+    },
+    {
+      "heading_path": [
+        "Solutions"
+      ],
+      "category": "management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Garden symphylans are difficult to manage. Flooding for 3 weeks can limit the problem in some situations if your soil will hold the water. Vigorously disturbing the soil when it is dry just prior to planting by rototilling may reduce populations through abrasion of the pest's soft body."
+        }
+      ]
+    }
+  ],
+  "treatments": [],
+  "references": [],
+  "notices": [
+    "The pesticide information on this page may become out of date as products and active ingredients change or become unavailable. Some of the pesticides listed are only available for use by licensed pesticide applicators. No endorsements of named products are intended, nor is criticism implied of products not mentioned."
+  ],
+  "outbound_links": [],
+  "content_sha256": "625cf266b785d22d7ef37c6cd2c12514bcbb11af1a3241f79e3edf07bdec3013",
+  "duplicate_of": null,
+  "cleaned_at": "2026-10-23T10:29:12+00:00"
+}
